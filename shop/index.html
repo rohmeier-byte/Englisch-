@@ -2,19 +2,27 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,800;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Layout: Apple artiger Produktshop. Grosse Typo, viel Weiss, Bilder mit weichen Ecken, Statements als farbige Kacheln. */
+/* Layout: warm und lifestylig. Pastellflächen, runde Formen, Fotos als Hauptmotiv, kleine Herzen als Detail. */
 :root {
-  --bg: #ffffff;
-  --soft: #f5f5f7;
-  --ink: #1d1d1f;
-  --mute: #6e6e73;
-  --line: #d2d2d7;
-  --cobalt: #1f3fe0;
-  --yellow: #f6ec00;
-  --navy: #1b2340;
-  --font: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+  --bg: #fffaf7;
+  --soft: #fbefe9;
+  --ink: #3a2832;
+  --mute: #7d6a73;
+  --line: #ecd9d4;
+  --rose: #f8d5de;
+  --rosedeep: #d9607f;
+  --lilac: #e4dcf6;
+  --mint: #d8eee1;
+  --butter: #fbeec1;
+  --sky: #d9e8f7;
+  --peach: #fbdcc9;
+  --cobalt: #3a2832;
+  --yellow: #fbeec1;
+  --navy: #3a2832;
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --display: "Bricolage Grotesque", "Inter", -apple-system, Arial, sans-serif;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -23,136 +31,146 @@ body {
   background: var(--bg); color: var(--ink); font-family: var(--font);
   font-size: 17px; line-height: 1.47; -webkit-font-smoothing: antialiased;
 }
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: rgba(255,255,255,.92); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: rgba(255,250,247,.92); }
 img { display: block; }
 button { font: inherit; color: inherit; cursor: pointer; }
 a { color: inherit; text-decoration: none; }
-:focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; border-radius: 8px; }
+:focus-visible { outline: 3px solid var(--rosedeep); outline-offset: 3px; border-radius: 8px; }
 .wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 
 /* Nav */
-.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: rgba(255,255,255,.82); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid rgba(0,0,0,.08); }
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: rgba(255,250,247,.82); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--line); }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 52px; gap: 16px; }
-.mark { display: flex; align-items: center; gap: 8px; font-weight: 800; font-style: italic; letter-spacing: -.01em; font-size: 15px; text-transform: uppercase; white-space: nowrap; }
+.mark { display: flex; align-items: center; gap: 8px; font-family: var(--display); font-weight: 800; letter-spacing: -.01em; font-size: 17px; white-space: nowrap; }
 .mark svg { width: 18px; height: 18px; }
-.links { display: flex; gap: 26px; font-size: 13px; color: #424245; }
-.links a:hover { color: #000; }
-.bag { display: inline-flex; align-items: center; gap: 8px; border: 0; background: var(--ink); color: #fff; border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 600; }
+.links { display: flex; gap: 26px; font-size: 14px; color: #5c4a54; }
+.links a:hover { color: var(--rosedeep); }
+.bag { display: inline-flex; align-items: center; gap: 8px; border: 0; background: var(--ink); color: #fff; border-radius: 999px; padding: 8px 15px; font-size: 14px; font-weight: 600; }
 .bag span { background: #fff; color: var(--ink); min-width: 20px; height: 20px; border-radius: 10px; display: grid; place-items: center; font-size: 12px; padding: 0 5px; }
 @media (max-width: 640px) { .links { display: none; } }
 
 /* Hero */
-.hero { text-align: center; padding-block: 72px 40px; }
-.eyebrow { font-size: 14px; font-weight: 600; color: var(--cobalt); letter-spacing: .02em; }
-h1 { font-weight: 800; font-size: clamp(60px, 13vw, 168px); line-height: .92; letter-spacing: -.055em; margin: 14px 0 0; text-wrap: balance; }
-h1 em { font-style: normal; color: var(--cobalt); }
-.lead { font-size: clamp(19px, 2.4vw, 28px); line-height: 1.25; font-weight: 500; letter-spacing: -.01em; max-width: 22em; margin: 22px auto 0; color: #424245; text-wrap: balance; }
-.cta { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
-.btn { display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 999px; padding: 12px 22px; font-size: 17px; font-weight: 500; background: var(--cobalt); color: #fff; transition: transform .2s, background .2s; }
-.btn:hover { background: #1733b8; }
+.hero { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(24px, 5vw, 64px); align-items: center; padding-block: 48px 40px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--rosedeep); background: var(--rose); border-radius: 999px; padding: 7px 14px; }
+.eyebrow svg { width: 15px; height: 15px; }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(44px, 7vw, 92px); line-height: .98; letter-spacing: -.04em; margin: 18px 0 0; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--rosedeep); }
+.lead { font-size: clamp(18px, 2vw, 23px); line-height: 1.4; font-weight: 400; max-width: 24em; margin: 20px 0 0; color: #5c4a54; text-wrap: pretty; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 999px; padding: 14px 26px; font-size: 16px; font-weight: 600; background: var(--ink); color: #fff; transition: transform .2s, background .2s; }
+.btn:hover { background: var(--rosedeep); }
 .btn:active { transform: scale(.97); }
-.btn.ghost { background: transparent; color: var(--cobalt); box-shadow: inset 0 0 0 1.5px var(--cobalt); }
-.btn.ghost:hover { background: rgba(31,63,224,.07); }
-.btn[disabled] { background: #c7c7cc; cursor: not-allowed; }
-.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 44px; }
-.duo figure { margin: 0; position: relative; border-radius: 28px; overflow: hidden; background: var(--soft); aspect-ratio: 3 / 4; min-width: 0; }
+.btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn.ghost:hover { background: var(--rose); }
+.btn[disabled] { background: #d9ccd1; cursor: not-allowed; }
+.duo { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+.duo figure { margin: 0; position: relative; overflow: hidden; background: var(--rose); aspect-ratio: 3 / 4.2; min-width: 0; border-radius: 999px 999px 28px 28px; }
+.duo figure:nth-child(2) { margin-top: 44px; background: var(--lilac); }
 .duo img { width: 100%; height: 100%; object-fit: cover; }
-.duo figcaption { position: absolute; left: 14px; bottom: 14px; background: rgba(255,255,255,.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 600; }
+.duo figcaption { position: absolute; left: 50%; transform: translateX(-50%); bottom: 14px; white-space: nowrap; background: rgba(255,250,247,.92); border-radius: 999px; padding: 7px 14px; font-size: 13px; font-weight: 600; }
+.badge { position: absolute; left: -16px; top: 46%; width: 108px; height: 108px; border-radius: 50%; background: var(--butter); display: grid; place-items: center; text-align: center; font-family: var(--display); font-weight: 700; font-size: 14px; line-height: 1.15; transform: rotate(-12deg); z-index: 2; box-shadow: 0 8px 24px rgba(217,96,127,.2); }
+.badge svg { width: 22px; height: 22px; color: var(--rosedeep); display: block; margin: 0 auto 2px; }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } .badge { left: 6px; width: 92px; height: 92px; font-size: 12px; } }
+
+/* Streifen */
+.strip { background: var(--rose); color: var(--ink); text-align: center; font-size: 14px; font-weight: 500; padding: 9px 16px; }
 
 /* Statements */
 .sect { padding-block: 56px; }
-.sect h2 { font-size: clamp(32px, 5vw, 56px); line-height: 1.07; letter-spacing: -.035em; font-weight: 800; margin: 0; text-wrap: balance; }
+.sect h2 { font-family: var(--display); font-size: clamp(32px, 5vw, 54px); line-height: 1.05; letter-spacing: -.035em; font-weight: 800; margin: 0; text-wrap: balance; }
 .sect .sub { color: var(--mute); font-size: 19px; margin: 10px 0 0; max-width: 34em; }
-.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 32px; }
-.tile { border-radius: 28px; padding: 32px 28px; min-height: 320px; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; overflow: hidden; }
-.tile small { font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; opacity: .8; }
-.tile p { margin: 0; font-weight: 800; letter-spacing: -.04em; line-height: .98; font-size: clamp(38px, 5.2vw, 68px); overflow-wrap: anywhere; }
-.t1 { background: var(--yellow); color: var(--navy); }
-.t1 p { font-style: italic; }
-.t2 { background: var(--cobalt); color: #fff; }
-.t3 { background: var(--soft); color: #000; }
-.t3 p .dot { color: var(--cobalt); }
-@media (max-width: 860px) { .tiles { grid-template-columns: 1fr; } .tile { min-height: 240px; } }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 32px; }
+.tile { border-radius: 32px; padding: 30px 28px; min-height: 300px; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; overflow: hidden; position: relative; }
+.tile small { font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; opacity: .7; }
+.tile p { margin: 0; font-family: var(--display); font-weight: 800; letter-spacing: -.04em; line-height: 1; font-size: clamp(34px, 4.4vw, 58px); overflow-wrap: anywhere; }
+.tile svg { position: absolute; right: 22px; top: 22px; width: 30px; height: 30px; opacity: .85; }
+.t1 { background: var(--rose); color: var(--ink); }
+.t1 svg { color: var(--rosedeep); }
+.t2 { background: var(--lilac); color: var(--ink); }
+.t2 svg { color: #8a74c9; }
+.t3 { background: var(--mint); color: var(--ink); }
+.t3 svg { color: #4f9a74; }
+@media (max-width: 860px) { .tiles { grid-template-columns: 1fr; } .tile { min-height: 220px; } }
 
 /* Shop */
 .bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
-.chip { border: 0; background: var(--soft); border-radius: 999px; padding: 9px 17px; font-size: 15px; font-weight: 500; transition: background .2s; }
-.chip:hover { background: #e8e8ed; }
+.chip { border: 0; background: var(--rose); border-radius: 999px; padding: 9px 17px; font-size: 15px; font-weight: 500; transition: background .2s; }
+.chip:hover { background: #f3c3cf; }
 .chip[aria-pressed="true"] { background: var(--ink); color: #fff; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px 14px; margin-top: 28px; }
 .card { background: none; border: 0; padding: 0; text-align: left; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
-.card .ph { border-radius: 24px; overflow: hidden; background: var(--soft); aspect-ratio: 4 / 5; }
+.card .ph { border-radius: 28px; overflow: hidden; background: var(--rose); aspect-ratio: 4 / 5; }
 .card .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
 .card:hover .ph img { transform: scale(1.04); }
-.card .tag { font-size: 12px; font-weight: 600; color: #b05a00; }
-.card h3 { margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -.015em; line-height: 1.2; }
+.card .tag { font-size: 12px; font-weight: 600; color: var(--rosedeep); }
+.card h3 { margin: 0; font-family: var(--display); font-size: 20px; font-weight: 700; letter-spacing: -.015em; line-height: 1.2; }
 .card .meta { color: var(--mute); font-size: 15px; }
 .card .row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .price { font-weight: 600; font-size: 17px; font-variant-numeric: tabular-nums; }
-.mini { background: var(--cobalt); color: #fff; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 500; }
+.mini { background: var(--ink); color: #fff; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 500; }
 .empty { grid-column: 1 / -1; color: var(--mute); padding: 40px 0; }
 
 /* Lookbook */
 .look { display: grid; grid-template-columns: 1.1fr 1fr; gap: 12px; margin-top: 32px; }
-.panel { border-radius: 28px; background: var(--soft); padding: clamp(24px, 4vw, 48px); display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-width: 0; }
-.panel h3 { margin: 0; font-size: clamp(28px, 4vw, 44px); line-height: 1.05; letter-spacing: -.035em; font-weight: 800; text-wrap: balance; }
-.panel p { margin: 0; color: #424245; font-size: 19px; line-height: 1.4; max-width: 28em; }
+.panel { border-radius: 32px; background: var(--peach); padding: clamp(24px, 4vw, 48px); display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-width: 0; }
+.panel h3 { margin: 0; font-family: var(--display); font-size: clamp(28px, 4vw, 44px); line-height: 1.05; letter-spacing: -.035em; font-weight: 800; text-wrap: balance; }
+.panel p { margin: 0; color: #5c4a54; font-size: 19px; line-height: 1.4; max-width: 28em; }
 .him { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.him .ph { border-radius: 20px; overflow: hidden; background: #fff; aspect-ratio: 3 / 4; }
+.him .ph { border-radius: 22px; overflow: hidden; background: var(--sky); aspect-ratio: 3 / 4; }
 .him img { width: 100%; height: 100%; object-fit: cover; }
-.slot { border-radius: 20px; border: 1.5px dashed #b0b0b8; display: grid; place-items: center; text-align: center; padding: 16px; color: var(--mute); font-size: 14px; aspect-ratio: 3 / 4; background: #fff; }
+.slot { border-radius: 20px; border: 1.5px dashed #b99aa7; display: grid; place-items: center; text-align: center; padding: 16px; color: var(--mute); font-size: 14px; aspect-ratio: 3 / 4; background: #fff; }
 @media (max-width: 860px) { .look { grid-template-columns: 1fr; } }
 
 /* Haltung */
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 32px; }
-.facts h4 { margin: 0 0 6px; font-size: 21px; letter-spacing: -.02em; font-weight: 700; }
+.facts h4 { margin: 0 0 6px; font-family: var(--display); font-size: 22px; letter-spacing: -.02em; font-weight: 700; }
 .facts p { margin: 0; color: var(--mute); font-size: 17px; }
 @media (max-width: 860px) { .facts { grid-template-columns: 1fr; gap: 24px; } }
 
 /* Club */
-.club { background: var(--soft); border-radius: 32px; padding: clamp(32px, 6vw, 72px) clamp(20px, 5vw, 64px); text-align: center; margin-block: 24px 64px; }
-.club h2 { font-size: clamp(32px, 6vw, 64px); line-height: 1.02; letter-spacing: -.04em; font-weight: 800; margin: 0; text-wrap: balance; }
-.club p { color: #424245; font-size: 19px; margin: 12px auto 0; max-width: 28em; }
+.club { background: var(--butter); border-radius: 36px; padding: clamp(32px, 6vw, 72px) clamp(20px, 5vw, 64px); text-align: center; margin-block: 24px 64px; }
+.club h2 { font-family: var(--display); font-size: clamp(32px, 6vw, 64px); line-height: 1.02; letter-spacing: -.04em; font-weight: 800; margin: 0; text-wrap: balance; }
+.club p { color: #5c4a54; font-size: 19px; margin: 12px auto 0; max-width: 28em; }
 .club form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
 .club input { font: inherit; border: 1.5px solid var(--line); background: #fff; border-radius: 999px; padding: 12px 20px; width: min(100%, 340px); color: var(--ink); }
-.club input:focus { border-color: var(--cobalt); outline: none; box-shadow: 0 0 0 3px rgba(31,63,224,.2); }
+.club input:focus { border-color: var(--rosedeep); outline: none; box-shadow: 0 0 0 3px rgba(217,96,127,.25); }
 
 footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var(--mute); font-size: 13px; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
 
 /* Overlay: Quick View und Warenkorb */
-.scrim { position: fixed; inset: 0; background: rgba(0,0,0,.32); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index: 80; opacity: 0; pointer-events: none; transition: opacity .3s; }
+.scrim { position: fixed; inset: 0; background: rgba(58,40,50,.3); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index: 80; opacity: 0; pointer-events: none; transition: opacity .3s; }
 .scrim.on { opacity: 1; pointer-events: auto; }
-.qv { position: fixed; z-index: 90; left: 50%; top: 50%; width: min(960px, calc(100% - 24px)); max-height: calc(100% - 24px); overflow: auto; transform: translate(-50%, -46%) scale(.97); opacity: 0; pointer-events: none; transition: transform .35s cubic-bezier(.2,.7,.2,1), opacity .25s; background: #fff; border-radius: 32px; display: grid; grid-template-columns: 1fr 1fr; box-shadow: 0 30px 80px rgba(0,0,0,.25); }
+.qv { position: fixed; z-index: 90; left: 50%; top: 50%; width: min(960px, calc(100% - 24px)); max-height: calc(100% - 24px); overflow: auto; transform: translate(-50%, -46%) scale(.97); opacity: 0; pointer-events: none; transition: transform .35s cubic-bezier(.2,.7,.2,1), opacity .25s; background: var(--bg); border-radius: 32px; display: grid; grid-template-columns: 1fr 1fr; box-shadow: 0 30px 80px rgba(0,0,0,.25); }
 .qv.on { transform: translate(-50%, -50%) scale(1); opacity: 1; pointer-events: auto; }
-.qv .pic { background: var(--soft); min-height: 320px; }
+.qv .pic { background: var(--rose); min-height: 320px; }
 .qv .pic img { width: 100%; height: 100%; object-fit: cover; max-height: 80vh; }
 .qv .txt { padding: clamp(22px, 4vw, 44px); display: flex; flex-direction: column; gap: 14px; min-width: 0; }
-.qv h3 { margin: 0; font-size: clamp(28px, 4vw, 40px); line-height: 1.05; letter-spacing: -.035em; font-weight: 800; }
-.qv .desc { color: #424245; margin: 0; font-size: 17px; }
+.qv h3 { margin: 0; font-family: var(--display); font-size: clamp(28px, 4vw, 40px); line-height: 1.05; letter-spacing: -.035em; font-weight: 800; }
+.qv .desc { color: #5c4a54; margin: 0; font-size: 17px; }
 .lab { font-size: 13px; font-weight: 600; color: var(--mute); display: flex; justify-content: space-between; margin-top: 6px; }
 .sizes { display: flex; flex-wrap: wrap; gap: 8px; }
 .size { min-width: 52px; border: 1.5px solid var(--line); background: #fff; border-radius: 14px; padding: 11px 14px; font-weight: 500; font-size: 15px; }
 .size:hover { border-color: #8e8e93; }
-.size[aria-pressed="true"] { border-color: var(--cobalt); box-shadow: 0 0 0 1.5px var(--cobalt); color: var(--cobalt); }
-.x { position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: rgba(245,245,247,.95); font-size: 20px; line-height: 1; z-index: 2; }
+.size[aria-pressed="true"] { border-color: var(--rosedeep); box-shadow: 0 0 0 1.5px var(--rosedeep); color: var(--rosedeep); background: var(--rose); }
+.x { position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--rose); font-size: 20px; line-height: 1; z-index: 2; }
 @media (max-width: 720px) { .qv { grid-template-columns: 1fr; } .qv .pic { min-height: 0; aspect-ratio: 4 / 4; } }
 
-.drawer { position: fixed; z-index: 90; top: 0; right: 0; bottom: 0; width: min(440px, 100%); background: #fff; transform: translateX(104%); transition: transform .4s cubic-bezier(.2,.7,.2,1); display: flex; flex-direction: column; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); padding-right: env(safe-area-inset-right, 0px); box-shadow: -20px 0 60px rgba(0,0,0,.15); }
+.drawer { position: fixed; z-index: 90; top: 0; right: 0; bottom: 0; width: min(440px, 100%); background: var(--bg); transform: translateX(104%); transition: transform .4s cubic-bezier(.2,.7,.2,1); display: flex; flex-direction: column; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); padding-right: env(safe-area-inset-right, 0px); box-shadow: -20px 0 60px rgba(0,0,0,.15); }
 .drawer.on { transform: none; }
 .drawer header { display: flex; justify-content: space-between; align-items: center; padding: 20px 22px 12px; }
-.drawer h3 { margin: 0; font-size: 28px; letter-spacing: -.03em; font-weight: 800; }
+.drawer h3 { margin: 0; font-family: var(--display); font-size: 28px; letter-spacing: -.03em; font-weight: 800; }
 .drawer .x { position: static; }
 .ship { padding: 0 22px 14px; font-size: 14px; color: var(--mute); }
 .ship b { color: var(--ink); }
-.track { height: 6px; background: var(--soft); border-radius: 3px; margin-top: 8px; overflow: hidden; }
-.track i { display: block; height: 100%; width: 0; background: var(--cobalt); border-radius: 3px; transition: width .4s; }
+.track { height: 6px; background: var(--rose); border-radius: 3px; margin-top: 8px; overflow: hidden; }
+.track i { display: block; height: 100%; width: 0; background: var(--rosedeep); border-radius: 3px; transition: width .4s; }
 .lines { flex: 1; overflow: auto; padding: 4px 22px; display: flex; flex-direction: column; gap: 16px; }
 .line { display: grid; grid-template-columns: 76px 1fr auto; gap: 14px; align-items: center; }
-.line img { width: 76px; height: 92px; object-fit: cover; border-radius: 14px; background: var(--soft); }
+.line img { width: 76px; height: 92px; object-fit: cover; border-radius: 16px; background: var(--rose); }
 .line b { font-weight: 600; display: block; line-height: 1.25; }
 .line small { color: var(--mute); font-size: 14px; }
-.qty { display: inline-flex; align-items: center; gap: 4px; margin-top: 6px; background: var(--soft); border-radius: 999px; }
+.qty { display: inline-flex; align-items: center; gap: 4px; margin-top: 6px; background: var(--rose); border-radius: 999px; }
 .qty button { width: 30px; height: 30px; border: 0; background: none; font-size: 18px; border-radius: 50%; }
 .qty span { min-width: 20px; text-align: center; font-size: 14px; font-weight: 600; }
 .sum { padding: 18px 22px 22px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; }
@@ -181,49 +199,53 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   </div>
 </header>
 
+<div class="strip">Gratis Versand ab 100 € und ein Dankeschön in jedem Paket</div>
 <main id="top">
   <section class="hero wrap">
-    <div class="eyebrow">Neue Kollektion</div>
-    <h1>Mind<br><em>Open.</em></h1>
-    <p class="lead">Sweatshirts und Shirts mit klarer Haltung. Für Frauen und Männer, die gern weiterdenken.</p>
-    <div class="cta">
-      <a class="btn" href="#shop">Kollektion ansehen</a>
-      <a class="btn ghost" href="#lookbook">Zum Lookbook</a>
+    <div>
+      <span class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.2 5c2 0 3.5 1 4.3 2.4h3C14.3 6 15.8 5 17.8 5c3.4 0 5.2 3.4 3.8 6.7C19.5 16.4 12 21 12 21z"/></svg>Mit Liebe gemacht</span>
+      <h1>Trag, was dein Herz <em>froh</em> macht.</h1>
+      <p class="lead">Kuschelige Sweatshirts und Tees für Frauen und Männer, die gern nett zur Welt sind. Und zu sich selbst.</p>
+      <div class="cta">
+        <a class="btn" href="#shop">Kollektion entdecken</a>
+        <a class="btn ghost" href="#lookbook">Lookbook ansehen</a>
+      </div>
     </div>
     <div class="duo">
+      <div class="badge" aria-hidden="true"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.2 5c2 0 3.5 1 4.3 2.4h3C14.3 6 15.8 5 17.8 5c3.4 0 5.2 3.4 3.8 6.7C19.5 16.4 12 21 12 21z"/></svg>Better<br>World Club</div></div>
       <figure><img src="img/model-black.jpg" alt="Frau in schwarzem Better World Club Sweatshirt mit weißem Hemd" width="720" height="960"><figcaption>Washed Black</figcaption></figure>
       <figure><img src="img/model-grey.jpg" alt="Frau in grauem Better World Club Sweatshirt mit rotem Varsity Druck" width="720" height="960"><figcaption>Varsity Grau</figcaption></figure>
     </div>
   </section>
 
   <section class="sect wrap" id="statements">
-    <h2>Drei Sätze. Ein Gefühl.</h2>
-    <p class="sub">Unsere Teile sagen, was sie meinen. Ohne Logo Flut, mit großer Schrift und einer klaren Idee.</p>
+    <h2>Worte zum Anziehen.</h2>
+    <p class="sub">Kleine Sätze mit großem Herz. Zum Verschenken, Weitersagen und Selbstanziehen.</p>
     <div class="tiles">
-      <div class="tile t1"><small>Tee</small><p>mindset, Baby!</p></div>
-      <div class="tile t2"><small>Haltung</small><p>Think beyond yourself.</p></div>
-      <div class="tile t3"><small>Sweatshirt</small><p>Mind Open<span class="dot">.</span></p></div>
+      <div class="tile t1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.2 5c2 0 3.5 1 4.3 2.4h3C14.3 6 15.8 5 17.8 5c3.4 0 5.2 3.4 3.8 6.7C19.5 16.4 12 21 12 21z"/></svg><small>Tee</small><p>mindset, Baby!</p></div>
+      <div class="tile t2"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.2 5c2 0 3.5 1 4.3 2.4h3C14.3 6 15.8 5 17.8 5c3.4 0 5.2 3.4 3.8 6.7C19.5 16.4 12 21 12 21z"/></svg><small>Für uns alle</small><p>Think beyond yourself.</p></div>
+      <div class="tile t3"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C1 8.4 2.8 5 6.2 5c2 0 3.5 1 4.3 2.4h3C14.3 6 15.8 5 17.8 5c3.4 0 5.2 3.4 3.8 6.7C19.5 16.4 12 21 12 21z"/></svg><small>Sweatshirt</small><p>Mind Open.</p></div>
     </div>
   </section>
 
   <section class="sect wrap" id="shop">
-    <h2>Die Kollektion.</h2>
-    <p class="sub">Schwere Baumwolle, lässiger Schnitt, Druck mit Charakter.</p>
+    <h2>Zum Liebhaben.</h2>
+    <p class="sub">Weiche Stoffe, lässige Schnitte und Farben, die gute Laune machen.</p>
     <div class="bar" role="group" aria-label="Filter" id="filters"></div>
     <div class="grid" id="grid" aria-live="polite"></div>
   </section>
 
   <section class="sect wrap" id="lookbook">
-    <h2>Lookbook.</h2>
-    <p class="sub">So tragen es Frauen ab 35 und Männer mit Stil.</p>
+    <h2>So sieht Wohlfühlen aus.</h2>
+    <p class="sub">Echte Stilmomente von Frauen ab 35 und Männern mit Geschmack.</p>
     <div class="look">
       <div class="panel">
-        <h3>Für sie.<br>Gemacht für Menschen mit Haltung.</h3>
-        <p>Zum weißen Hemd, zur Lederhose oder zur dunklen Jeans. Das Sweatshirt bleibt ruhig und das Statement spricht.</p>
+        <h3>Für sie.<br>Zum Wohlfühlen und Strahlen.</h3>
+        <p>Zum weißen Hemd, zur Lederhose oder zur dunklen Jeans. Ein Sweatshirt, das sich anfühlt wie eine Umarmung.</p>
         <div><a class="btn" href="#shop" data-filter="Frauen">Für sie ansehen</a></div>
       </div>
       <div class="panel">
-        <h3>Für ihn.<br>Oversized, klar, laut genug.</h3>
+        <h3>Für ihn.<br>Entspannt, lässig, mit Herz.</h3>
         <div class="him">
           <div class="ph"><img src="img/tee-mindset.jpg" alt="Navy Tee mit gelbem Statement Druck" width="720" height="1110"></div>
           <div class="slot">Hier kommt dein Tragebild für ihn hin</div>
@@ -234,18 +256,18 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   </section>
 
   <section class="sect wrap">
-    <h2>Was drinsteckt.</h2>
+    <h2>Was uns wichtig ist.</h2>
     <div class="facts">
-      <div><h4>Schwere Qualität</h4><p>Dicker Fleece und festes Jersey. Die Teile fallen weich, behalten ihre Form und werden mit jedem Waschen schöner.</p></div>
-      <div><h4>Ein Schnitt für alle</h4><p>Oversized und unisex. Wer es enger mag, geht eine Größe runter.</p></div>
-      <div><h4>Klare Sätze</h4><p>Jedes Teil trägt eine Aussage, die man gern vor sich hertragen möchte.</p></div>
+      <div><h4>Weich wie ein Lieblingsteil</h4><p>Dicker Fleece und festes Jersey. Die Stücke fallen locker, halten ihre Form und werden mit jedem Waschen schöner.</p></div>
+      <div><h4>Eins für alle</h4><p>Oversized und unisex geschnitten. Wer es enger mag, nimmt eine Größe kleiner.</p></div>
+      <div><h4>Gute Worte</h4><p>Jedes Teil trägt einen Satz, der Mut macht und zum Lächeln bringt.</p></div>
     </div>
   </section>
 
   <section class="wrap" id="club">
     <div class="club">
-      <h2>Werde Teil vom Club.</h2>
-      <p>Neue Drops, Lookbooks und Statements zuerst in dein Postfach.</p>
+      <h2>Schön, dass du da bist.</h2>
+      <p>Komm in den Club und bekomm neue Teile, Lookbooks und liebe Worte zuerst in dein Postfach.</p>
       <form id="join">
         <label for="mail" hidden>E Mail Adresse</label>
         <input id="mail" type="email" placeholder="Deine E Mail Adresse" required autocomplete="email">
@@ -257,7 +279,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <footer>
   <div class="wrap">
-    <span>Better World Club. Mind Open.</span>
+    <span>Better World Club. Mit Liebe gemacht.</span>
     <span>Beispielshop mit Platzhaltertexten und Platzhalterpreisen.</span>
   </div>
 </footer>
@@ -268,7 +290,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <button class="x" id="qvClose" aria-label="Schließen">×</button>
   <div class="pic"><img id="qvImg" alt=""></div>
   <div class="txt">
-    <div class="tag" id="qvTag" style="font-size:13px;font-weight:600;color:#b05a00"></div>
+    <div class="tag" id="qvTag" style="font-size:13px;font-weight:600;color:#d9607f"></div>
     <h3 id="qvName"></h3>
     <div class="price" id="qvPrice" style="font-size:21px"></div>
     <p class="desc" id="qvDesc"></p>
@@ -293,10 +315,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <script>
 (function () {
   var P = [
-    { id: "wash", name: "Better World Club Sweatshirt", sub: "Washed Black", price: 89, img: "img/model-black.jpg", pos: "50% 72%", tags: ["Frauen", "Sweatshirts"], tag: "Bestseller", desc: "Gewaschenes Schwarz, weiche Innenseite und ein cremefarbener Druck. Mit dem Friedenszeichen im O und dem Satz Mind Open." },
-    { id: "varsity", name: "Varsity Sweatshirt", sub: "Heather Grau mit rotem Druck", price: 89, img: "img/model-grey.jpg", pos: "50% 70%", tags: ["Frauen", "Sweatshirts"], tag: "Neu", desc: "Der College Look in Rot auf meliertem Grau. Dicker Flockdruck, ruhiger Rundhals und ein lässiger Fall." },
-    { id: "back", name: "Mind Open Back Print", sub: "Oatmeal mit Cobalt", price: 99, img: "img/back-print.jpg", pos: "50% 50%", tags: ["Frauen", "Männer", "Sweatshirts"], tag: "Unisex", desc: "Die Tür steht offen. Großer Rückendruck in Schwarz und Cobalt, vorne bleibt es ruhig." },
-    { id: "tee", name: "mindset, Baby! Tee", sub: "Navy Washed, Oversized", price: 54, img: "img/tee-mindset.jpg", pos: "50% 45%", tags: ["Frauen", "Männer", "Shirts"], tag: "Unisex", desc: "Schweres Jersey im Vintage Wash mit gelbem Statement. Think beyond yourself." }
+    { id: "wash", name: "Better World Club Sweatshirt", sub: "Washed Black", price: 89, img: "img/model-black.jpg", pos: "50% 72%", bg: "#f8d5de", tags: ["Frauen", "Sweatshirts"], tag: "Bestseller", desc: "Gewaschenes Schwarz, weiche Innenseite und ein cremefarbener Druck mit Friedenszeichen im O. Dein neues Lieblingsstück." },
+    { id: "varsity", name: "Varsity Sweatshirt", sub: "Heather Grau mit rotem Druck", price: 89, img: "img/model-grey.jpg", pos: "50% 70%", bg: "#e4dcf6", tags: ["Frauen", "Sweatshirts"], tag: "Neu", desc: "Der College Look in Rot auf meliertem Grau. Weicher Flockdruck, bequemer Rundhals und ein lockerer Fall." },
+    { id: "back", name: "Mind Open Back Print", sub: "Oatmeal mit Blau", price: 99, img: "img/back-print.jpg", pos: "50% 50%", bg: "#d8eee1", tags: ["Frauen", "Männer", "Sweatshirts"], tag: "Unisex", desc: "Die Tür steht offen. Großer Rückendruck in Schwarz und Blau, vorne bleibt es ganz ruhig." },
+    { id: "tee", name: "mindset, Baby! Tee", sub: "Navy Washed, Oversized", price: 54, img: "img/tee-mindset.jpg", pos: "50% 45%", bg: "#d9e8f7", tags: ["Frauen", "Männer", "Shirts"], tag: "Unisex", desc: "Weiches Jersey im Vintage Wash mit gelbem Statement. Think beyond yourself." }
   ];
   var SIZES = ["XS", "S", "M", "L", "XL"];
   var FILTERS = ["Alle", "Frauen", "Männer", "Sweatshirts", "Shirts"];
@@ -327,7 +349,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     list.forEach(function (p) {
       var c = document.createElement("button");
       c.className = "card"; c.setAttribute("aria-label", p.name + ", " + eur(p.price) + ", Details öffnen");
-      c.innerHTML = '<div class="ph"><img loading="lazy" alt="" src="' + p.img + '" style="object-position:' + p.pos + '"></div>' +
+      c.innerHTML = '<div class="ph" style="background:' + p.bg + '"><img loading="lazy" alt="" src="' + p.img + '" style="object-position:' + p.pos + '"></div>' +
         '<div><div class="tag">' + p.tag + '</div><h3>' + p.name + '</h3><div class="meta">' + p.sub + '</div></div>' +
         '<div class="row"><span class="price">' + eur(p.price) + '</span><span class="mini">Kaufen</span></div>';
       c.onclick = function () { openQV(p.id); };
@@ -403,8 +425,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
   var tt;
   function toast(m) { var t = $("toast"); t.textContent = m; t.classList.add("on"); clearTimeout(tt); tt = setTimeout(function () { t.classList.remove("on"); }, 2800); }
-  $("checkout").onclick = function () { toast(cart.length ? "Das ist ein Beispielshop. Die Kasse folgt." : "Lege zuerst etwas in den Warenkorb."); };
-  $("join").onsubmit = function (e) { e.preventDefault(); toast("Willkommen im Club."); $("join").reset(); };
+  $("checkout").onclick = function () { toast(cart.length ? "Das ist ein Beispielshop. Die Kasse folgt bald." : "Lege zuerst etwas in den Warenkorb."); };
+  $("join").onsubmit = function (e) { e.preventDefault(); toast("Willkommen im Club. Schön, dass du da bist."); $("join").reset(); };
 
   /* Lookbook Buttons setzen den Filter */
   Array.prototype.forEach.call(document.querySelectorAll("[data-filter]"), function (a) {
