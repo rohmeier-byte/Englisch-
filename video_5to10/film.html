@@ -44,8 +44,8 @@ const win=[];
     win.push({e:w1,off:.3+r()*2.5,stay:r()<.13});}
   x+=w+10+Math.floor(r()*14);}})();
 const clock=$(s1,'c','16:59',{top:'250px',fontSize:'250px',textShadow:'0 8px 40px rgba(60,10,60,.45)'});
-const l1=$(s1,'c','Der Tag war lang.',{top:'600px',fontSize:'78px',fontWeight:800});
-const l2=$(s1,'c','Jetzt kommt deiner.',{top:'720px',fontSize:'96px',color:'#ffe3ee',textShadow:'0 6px 30px rgba(60,10,60,.45)'});
+const l1=$(s1,'c','Laptop zu. Jogginghose an.',{top:'600px',fontSize:'64px',fontWeight:800});
+const l2=$(s1,'c','Jetzt bist du dran.',{top:'720px',fontSize:'90px',color:'#ffe3ee',textShadow:'0 6px 30px rgba(60,10,60,.45)'});
 function upS1(t){
   const p=pr(t,0,3);
   sky1.style.background=`linear-gradient(180deg,${mix('#8d94b4','#4a1d52',p)} 0%,${mix('#d9d4de','#ff8f70',p)} 100%)`;
@@ -87,10 +87,10 @@ book:`<svg viewBox="0 0 400 400" width="430" height="430"><path d="M200 130C150 
 moon:`<svg viewBox="0 0 400 400" width="430" height="430"><defs><mask id="mk"><rect width="400" height="400" fill="#fff"/><circle cx="250" cy="165" r="115" fill="#000"/></mask></defs><circle cx="190" cy="205" r="140" fill="#ffe9a8" mask="url(#mk)"/><path d="M300 90l8 20 20 8-20 8-8 20-8-20-20-8 20-8z" fill="#fff"/><path d="M335 230l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#fff"/><g fill="#fff"><ellipse cx="270" cy="320" rx="70" ry="30"/><ellipse cx="225" cy="330" rx="48" ry="26"/><ellipse cx="320" cy="332" rx="46" ry="24"/></g></svg>`};
 const DAYS=[
  {d:'Montag',t:'Koch Montag',tag:'Die Küche gehört dir.<br>Der Abwasch kann warten.',bg:['#ffd9e4','#ffb59a'],ic:ICON.pan},
- {d:'Dienstag',t:'Bewegung',tag:'Kopf frei laufen.<br>Ganz ohne Studio.',bg:['#ffc7d9','#f78fb0'],ic:ICON.heart},
- {d:'Mittwoch',t:'Kreativ',tag:'Einfach mal machen.<br>Perfekt wird überschätzt.',bg:['#e8d4ff','#ffc4e0'],ic:ICON.palette},
- {d:'Donnerstag',t:'Lernen',tag:'Etwas Neues entdecken.<br>Nur für dich.',bg:['#ffe9b8','#ffbfa6'],ic:ICON.book},
- {d:'Freitag',t:'Ruhe',tag:'Runterkommen und die<br>Woche feiern.',bg:['#d3d8ff','#f0c6ff'],ic:ICON.moon}];
+ {d:'Dienstag',t:'Bewegung',tag:'Einmal um den Block.<br>Das Sofa wartet treu.',bg:['#ffc7d9','#f78fb0'],ic:ICON.heart},
+ {d:'Mittwoch',t:'Kreativ',tag:'Malen wie ein Genie.<br>Oder wie ein Kindergarten.',bg:['#e8d4ff','#ffc4e0'],ic:ICON.palette},
+ {d:'Donnerstag',t:'Lernen',tag:'Was Neues im Kopf.<br>Besser als Doomscrollen.',bg:['#ffe9b8','#ffbfa6'],ic:ICON.book},
+ {d:'Freitag',t:'Ruhe',tag:'Füße hoch.<br>Die Woche hat es verdient.',bg:['#d3d8ff','#f0c6ff'],ic:ICON.moon}];
 const dayS=DAYS.map((D,i)=>{
   const sc=$(stage,'scene',null,{background:`linear-gradient(180deg,${D.bg[0]},${D.bg[1]})`});
   const r=rnd(40+i);const blobs=[0,1,2].map(k=>$(sc,'a','',{left:r()*800+'px',top:r()*1500+'px',width:'320px',height:'320px',borderRadius:'50%',background:'rgba(255,255,255,.2)'}));
@@ -149,7 +149,7 @@ function upS4(t){
   const lastPop=n>0?POPS[n/3-1]:-9;
   cnum.textContent=n;cnum.style.transformOrigin='0 60%';TR(cnum,0,0,1+.18*Math.max(0,1-(t-lastPop)/.22));
   fill.style.width=(820*n/30)+'px';
-  cmsg.textContent=n<=3?'Dein Himmel ist noch etwas schüchtern.':n<30?'Da geht was. Weiter so.':'Dein Himmel funkelt.';
+  cmsg.textContent=n<=3?'Dein Himmel ist noch etwas schüchtern.':n<30?'Na also, es funkelt schon.':'Es funkelt. Sehr hübsch.';
   stars.forEach((s,k)=>{
     const tp=POPS[Math.floor(s.rank/3)]+(s.rank%3)*.06;const l=t-tp;
     if(l<0){s.inner.style.background='#fff';s.w.style.opacity=.22;TR(s.w,0,0,.2);s.ringE.style.opacity=0;return}
@@ -167,7 +167,7 @@ $(s5,'a','',{left:'-300px',top:'1640px',width:'1680px',height:'900px',borderRadi
 const t510=$(s5,'c','5 to 10',{top:'330px',fontSize:'285px',textShadow:'0 0 70px rgba(255,79,154,.85)'});
 const t5a=$(s5,'c','Was nach 9 to 5 kommt.',{top:'660px',fontSize:'66px',fontWeight:700,color:'#ffd9e8'});
 const t5b=$(s5,'c','Spoiler: du.',{top:'760px',fontSize:'110px',color:'#fff3a8',textShadow:'0 6px 30px rgba(80,0,60,.5)'});
-const PILLS=['30 Ideen','Null Euro','Keine Menschen','Gute Laune'];
+const PILLS=['30 Ideen','Null Euro','Null Smalltalk','Gute Laune'];
 const pills=PILLS.map((p,i)=>{const col=i%2,row=Math.floor(i/2);return $(s5,'a',p,{left:(70+col*480)+'px',top:(990+row*160)+'px',width:'440px',height:'124px',lineHeight:'124px',textAlign:'center',fontSize:'50px',fontWeight:800,color:'#fff',background:'rgba(120,20,90,.35)',border:'3px solid rgba(255,255,255,.3)',borderRadius:'62px',whiteSpace:'nowrap'})});
 const btn=$(s5,'c','Überrasch mich',{left:'190px',width:'700px',top:'1400px',height:'150px',lineHeight:'150px',fontSize:'64px',color:'#b81b6c',background:'#fff',borderRadius:'75px',boxShadow:'0 20px 60px rgba(40,0,40,.4)'});
 function upS5(t){
