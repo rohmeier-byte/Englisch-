@@ -63,6 +63,7 @@ for bar in range(25):
 # Intro: Uhrticken, Riser
 for k in range(6): add(H,k*BEAT,hat(90)*1.8*(0.6+0.4*(k%2)))
 add(FX,2.0,riser(2.0,3.0),1.0)
+add(K,1.55,kick(),.9); add(H,1.55,hat(40)*2.5)
 # Groove 3.0 bis 16.0 und 21.0 bis 25.0
 def groove(a,b,claps=True):
     t=a
