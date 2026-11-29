@@ -62,20 +62,30 @@ function upS1(t){
 const s2=$(stage,'scene',null,{background:'linear-gradient(180deg,#8f2a78 0%,#c8387e 55%,#ff8fb8 100%)'});
 const st2=starField(s2,70,5);
 const g95=$(s2,'c','9 to 5',{top:'560px',fontSize:'270px',color:CREAM});
-const strike=$(s2,'a','',{left:'150px',top:'735px',width:'780px',height:'28px',borderRadius:'14px',background:PINK,transformOrigin:'0 50%'});
-const g510=$(s2,'c','5 to 10',{top:'610px',fontSize:'285px',color:'#fff',textShadow:'0 0 60px rgba(255,79,154,.8)'});
-const sub1=$(s2,'c','Was nach 9 to 5 kommt.',{top:'1010px',fontSize:'70px',fontWeight:700,color:'#ffd9e8'});
-const sub2=$(s2,'c','Spoiler: du.',{top:'1130px',fontSize:'130px',color:'#fff3a8',textShadow:'0 6px 30px rgba(80,0,60,.5)'});
+const strike=$(s2,'a','',{left:'110px',top:'715px',width:'860px',height:'44px',borderRadius:'22px',background:'#ffe36e',boxShadow:'0 0 40px rgba(255,227,110,.7)',transformOrigin:'0 50%'});
+const strike2=$(s2,'a','',{left:'110px',top:'715px',width:'860px',height:'44px',borderRadius:'22px',background:PINK,boxShadow:'0 0 40px rgba(255,79,154,.8)',transformOrigin:'0 50%'});
+const sub1=$(s2,'c','Der Teil für alle anderen.',{top:'930px',fontSize:'66px',fontWeight:800,color:'#ffe3ee'});
+const du=$(s2,'c','Jetzt bist<br>du dran.',{top:'600px',fontSize:'170px',lineHeight:'1.02',color:'#fff',textShadow:'0 8px 40px rgba(80,0,60,.5)'});
+const g510=$(s2,'c','5 to 10',{top:'560px',fontSize:'285px',color:'#fff',textShadow:'0 0 60px rgba(255,79,154,.8)'});
+const own=$(s2,'c','Deine eigene Zeit.',{top:'930px',fontSize:'86px',fontWeight:800,color:'#ffe3ee'});
+const sub2=$(s2,'c','Spoiler: du.',{top:'1090px',fontSize:'130px',color:'#fff3a8',textShadow:'0 6px 30px rgba(80,0,60,.5)'});
 function upS2(t){
   st2(t);
-  const a=pr(t,3,3.28);g95.style.opacity=a>0?1:0;
-  const out=pr(t,4.45,4.7);
-  TR(g95,0,-out*120,(1.5-.5*eo4(a))*(1-.2*out));g95.style.opacity=(a>0?1:0)*(1-out);
-  const sw=eo4(pr(t,4,4.3));strike.style.transform=`scaleX(${sw}) rotate(-3deg)`;strike.style.opacity=1-out;
-  const b=pr(t,4.5,4.9);g510.style.opacity=t>=4.5?1:0;TR(g510,0,0,t>=4.5?2.4-1.4*eob(b):1);
-  const c=pr(t,5.0,5.3);sub1.style.opacity=c;TR(sub1,0,(1-eo3(c))*40,1);
-  const d=pr(t,5.5,5.85);sub2.style.opacity=d>0?1:0;TR(sub2,0,0,.4+.6*eob(d),-3*(1-d));
-  TR(s2,0,0,1+.03*pr(t,3,6));
+  const a=pr(t,3,3.3);
+  const out=pr(t,6.3,6.6);
+  const shake=(t>=5&&t<5.25?(5.25-t)*60:0)+(t>=5.5&&t<5.75?(5.75-t)*60:0);
+  g95.style.opacity=(a>0?1:0)*(1-out)*(t>5.6?.55:1);
+  TR(g95,Math.sin(t*90)*shake,out*160,(1.5-.5*eo4(a))*(1-.25*out));
+  sub1.style.opacity=pr(t,3.8,4.1)*(1-out);TR(sub1,0,(1-eo3(pr(t,3.8,4.1)))*40,1);
+  const sw=eo4(pr(t,5,5.25)),sw2=eo4(pr(t,5.5,5.75));
+  strike.style.transform=`scaleX(${sw}) rotate(-5deg)`;strike2.style.transform=`scaleX(${sw2}) rotate(4deg)`;
+  strike.style.opacity=strike2.style.opacity=1-out;
+  const d=pr(t,6.5,6.85);const dout=pr(t,8.2,8.45);
+  du.style.opacity=(d>0?1:0)*(1-dout);TR(du,0,dout*-80,(.5+.5*eob(d))*(1-.1*dout),-4*(1-d));
+  const b=pr(t,8.5,8.9);g510.style.opacity=t>=8.5?1:0;TR(g510,0,0,t>=8.5?2.4-1.4*eob(b):1);
+  const e=pr(t,9.3,9.6);own.style.opacity=e;TR(own,0,(1-eo3(e))*40,1);
+  const f=pr(t,10.2,10.55);sub2.style.opacity=f>0?1:0;TR(sub2,0,0,.4+.6*eob(f),-3*(1-f));
+  TR(s2,0,0,1+.03*pr(t,3,11.5));
 }
 
 /* ---------- Scene 3: Fünf Abende ---------- */
@@ -110,17 +120,17 @@ const dayS=DAYS.map((D,i)=>{
   const cnt=$(sc,'c','',{top:'0'});
   const ring=$(sc,'a','',{display:'none',left:'465px',top:'1470px',width:'150px',height:'150px'});
   ring.innerHTML=`<svg viewBox="0 0 150 150" width="150" height="150"><circle cx="75" cy="75" r="60" fill="#fff" stroke="#f3cfe0" stroke-width="12"/><circle class="arc" cx="75" cy="75" r="60" fill="none" stroke="${PINK}" stroke-width="12" stroke-linecap="round" transform="rotate(-90 75 75)" stroke-dasharray="0 377"/><text class="num" x="75" y="88" text-anchor="middle" font-family="Inter Display,Inter" font-weight="900" font-size="40" fill="${PLUM}">0/6</text></svg>`;
-  return {chips,cnt,sc,blobs,lab,tit,badge,tag,ring,arc:ring.querySelector('.arc'),num:ring.querySelector('.num'),start:6+3.5*i,r};
+  return {chips,cnt,sc,blobs,lab,tit,badge,tag,ring,arc:ring.querySelector('.arc'),num:ring.querySelector('.num'),start:11.5+4*i,r};
 });
 function upS3(t){
   dayS.forEach((o,i)=>{
-    const l=t-o.start,on=l>=0&&l<3.5;o.sc.style.display=on?'block':'none';if(!on)return;
+    const l=t-o.start,on=l>=0&&l<4;o.sc.style.display=on?'block':'none';if(!on)return;
     o.blobs.forEach((b,k)=>TR(b,Math.sin(t*.8+k*2)*60,Math.cos(t*.7+k)*50,1+.2*Math.sin(t+k)));
     const a=pr(l,.05,.35);o.lab.style.opacity=a;TR(o.lab,0,-30*(1-eo3(a)),1);
     const b=pr(l,.1,.45);o.tit.style.opacity=b;TR(o.tit,0,70*(1-eo4(b)),.9+.1*eo4(b));
     const c=pr(l,0,.5);TR(o.badge,0,Math.sin(t*4)*10,eob(c),(1-c)*-25);
     const d=pr(l,.55,.9);o.tag.style.opacity=d;TR(o.tag,0,40*(1-eo3(d)),1);
-    o.chips.forEach((ch,k)=>{const st=.6+k*.6,q=pr(l,st,st+.4),tk=pr(l,st+.45,st+.8),side=k%2?1:-1;
+    o.chips.forEach((ch,k)=>{const st=.7+k*.7,q=pr(l,st,st+.4),tk=pr(l,st+.45,st+.8),side=k%2?1:-1;
       ch.c.style.opacity=q;TR(ch.c,side*(1-eo4(q))*500,0,1+.03*Math.sin(tk*Math.PI));
       const on=tk>0;ch.ck.style.background=on?PINK:'transparent';ch.ck.style.borderColor=on?PINK:'#d9a3bf';
       ch.ck.innerHTML=on?'<div style="position:absolute;left:14px;top:5px;width:12px;height:22px;border:solid #fff;border-width:0 6px 6px 0;transform:rotate(45deg)"></div>':'';
@@ -129,13 +139,42 @@ function upS3(t){
       ch.c.style.background=on?'#fff':'rgba(255,255,255,.75)';
       TR(ch.tx,on?4*tk:0,0,1);
     });
-    if(l>.6){const kk=Math.min(2,Math.floor((l-.6)/.6)),ph=((l-.6)%.6)/.6;TR(o.badge,0,Math.sin(t*4)*10,1+.06*Math.sin(ph*Math.PI),(kk%2?1:-1)*4*Math.sin(ph*Math.PI));}
+    if(l>.7){const kk=Math.min(2,Math.floor((l-.7)/.7)),ph=((l-.7)%.7)/.7;TR(o.badge,0,Math.sin(t*4)*10,1+.06*Math.sin(ph*Math.PI),(kk%2?1:-1)*4*Math.sin(ph*Math.PI));}
     const e=0;
     const done=l>=1.2;const f=eo3(pr(l,1.2,1.6));
     o.arc.setAttribute('stroke-dasharray',`${377/6*f} 377`);o.num.textContent=done?'1/6':'0/6';
     
-    TR(o.sc,0,0,1+.02*l);
+    TR(o.sc,0,0,1+.015*l);
   });
+}
+
+
+/* ---------- Szene Gleichgewicht ---------- */
+const s6=$(stage,'scene',null,{background:'linear-gradient(180deg,#fff1f5 0%,#ffd6e6 55%,#ffb3d1 100%)'});
+const b6=[0,1,2,3].map(k=>$(s6,'a','',{left:(k*260-60)+'px',top:(200+k*330)+'px',width:'340px',height:'340px',borderRadius:'50%',background:'rgba(255,255,255,.45)'}));
+const m1=$(s6,'c','Mehr als Arbeit.',{top:'230px',fontSize:'104px',color:PLUM});
+const m2=$(s6,'c','Abends hast du mehr Zeit,<br>als du denkst.',{top:'400px',fontSize:'64px',fontWeight:800,color:'#a30f58',lineHeight:'1.2'});
+const m3=$(s6,'c','Gleichgewicht.',{top:'1530px',fontSize:'104px',color:PLUM});
+const stand=$(s6,'a','',{left:'470px',top:'1190px',width:'140px',height:'260px',background:`linear-gradient(180deg,${PLUM},#7a2a72)`,clipPath:'polygon(50% 0%,100% 100%,0% 100%)'});
+const basebar=$(s6,'a','',{left:'340px',top:'1440px',width:'400px',height:'34px',borderRadius:'17px',background:PLUM});
+const beam=$(s6,'a','',{left:'140px',top:'1180px',width:'800px',height:'26px',borderRadius:'13px',background:`linear-gradient(90deg,${PLUM},${PINK})`,transformOrigin:'50% 50%'});
+const wl=$(beam,'a','9 to 5',{left:'-20px',top:'-210px',width:'260px',height:'190px',lineHeight:'190px',textAlign:'center',borderRadius:'36px',background:PLUM,color:'#fff',fontSize:'66px',boxShadow:'0 20px 40px rgba(60,10,60,.35)',transformOrigin:'50% 100%'});
+const wr=$(beam,'a','5 to 10',{left:'560px',top:'-170px',width:'260px',height:'150px',lineHeight:'150px',textAlign:'center',borderRadius:'36px',background:`linear-gradient(135deg,${PINK},#ff8fc0)`,color:'#fff',fontSize:'62px',boxShadow:'0 20px 40px rgba(255,79,154,.45)',transformOrigin:'50% 100%'});
+const pivot=$(s6,'a','',{left:'515px',top:'1163px',width:'50px',height:'50px',borderRadius:'50%',background:'#fff',border:'10px solid '+PLUM,boxSizing:'border-box'});
+const sparks=[0,1,2,3,4,5].map(k=>$(s6,'a','',{left:(200+k*130)+'px',top:'900px',width:'46px',height:'46px',background:GOLD,clipPath:STAR,opacity:0}));
+function upS6(t){
+  const m=t-31.5;
+  b6.forEach((b,k)=>TR(b,Math.sin(t*.8+k*2)*50,Math.cos(t*.7+k)*40,1));
+  const a1=pr(m,.2,.55);m1.style.opacity=a1;TR(m1,0,(1-eo4(a1))*60,.9+.1*eo4(a1));
+  const a2=pr(m,2.2,2.6);m2.style.opacity=a2;TR(m2,0,(1-eo3(a2))*40,1);
+  const a3=pr(m,5.0,5.4);m3.style.opacity=a3;TR(m3,0,0,.6+.4*eob(a3));
+  const tilt=-13*(1-eio(pr(m,2.6,4.9)))+(m>4.9?3.5*Math.sin((m-4.9)*9)*Math.exp(-(m-4.9)*3):0);
+  const arrive=pr(m,0,.5);beam.style.opacity=stand.style.opacity=basebar.style.opacity=pivot.style.opacity=arrive;
+  TR(beam,0,(1-eo3(arrive))*80,1,tilt);
+  const g=pr(m,3.2,4.9);
+  TR(wl,0,0,1-.08*g,-tilt);TR(wr,0,0,1+.2*eob(g),-tilt);
+  wr.style.boxShadow=`0 20px 40px rgba(255,79,154,${.45+.4*g})`;
+  sparks.forEach((sp,k)=>{const q=pr(m,4.9+k*.08,5.3+k*.08);sp.style.opacity=q*(1-pr(m,6.1,6.6));TR(sp,0,-q*70-k*6,.4+eob(q)*.8,q*120)});
 }
 
 /* ---------- Scene 4: Sternenhimmel ---------- */
@@ -199,25 +238,26 @@ function upS5(t){
 }
 
 /* ---------- Overlays ---------- */
-const WIPES=[3,6,9.5,13,16.5,20,23.5,28.5];
+const WIPES=[3,11.5,15.5,19.5,23.5,27.5,31.5,38.5,43.5];
 const wipe=$(stage,'a','',{left:'-200px',top:'0',width:'1500px',height:'1920px',background:`linear-gradient(90deg,${PINK} 0%,#ff8fc0 60%,#fff 100%)`,display:'none'});
 const flash=$(stage,'a','',{left:0,top:0,width:'1080px',height:'1920px',background:'#fff',opacity:0});
 const vig=$(stage,'a','',{left:0,top:0,width:'1080px',height:'1920px',background:'radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(30,0,35,.35) 100%)'});
 const blk=$(stage,'a','',{left:0,top:0,width:'1080px',height:'1920px',background:'#000',opacity:0});
-const FL=[3,4.5,28.5];
+const FL=[3,5.0,5.5,8.5,43.5];
 function update(t){
   s1.style.display=t<3?'block':'none';
-  s2.style.display=(t>=3&&t<6)?'block':'none';
-  s4.style.display=(t>=23.5&&t<28.5)?'block':'none';
-  s5.style.display=t>=28.5?'block':'none';
-  if(t<6||t>=23.5)dayS.forEach(o=>{o.sc.style.display='none'});
-  if(t<3)upS1(t);else if(t<6)upS2(t);else if(t<23.5)upS3(t);else if(t<28.5)upS4(t-7.5);else upS5(t-7.5);
+  s2.style.display=(t>=3&&t<11.5)?'block':'none';
+  s6.style.display=(t>=31.5&&t<38.5)?'block':'none';
+  s4.style.display=(t>=38.5&&t<43.5)?'block':'none';
+  s5.style.display=t>=43.5?'block':'none';
+  if(t<11.5||t>=31.5)dayS.forEach(o=>{o.sc.style.display='none'});
+  if(t<3)upS1(t);else if(t<11.5)upS2(t);else if(t<31.5)upS3(t);else if(t<38.5)upS6(t);else if(t<43.5)upS4(t-22.5);else upS5(t-22.5);
   if(t<6||t>=16){} else {}
   let w=false;
   for(const T of WIPES){const p=(t-(T-.2))/.4;if(p>0&&p<1){w=true;wipe.style.display='block';wipe.style.transform=`translateX(${lerp(-1500,1100,p)}px) skewX(-10deg)`;}}
   if(!w)wipe.style.display='none';
   let f=0;for(const T of FL){if(t>=T)f=Math.max(f,.75*(1-pr(t,T,T+.28)))}flash.style.opacity=f;
-  blk.style.opacity=pr(t,32.85,33.5);
+  blk.style.opacity=pr(t,47.85,48.5);
 }
 window.update=update;update(0);
 </script></body></html>
