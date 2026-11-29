@@ -1,6 +1,6 @@
 # Synthetisiert den Soundtrack komplett selbst (keine Fremdquellen, keine Lizenzfragen).
 import numpy as np, wave, sys
-sr=44100; DUR=31.0; N=int(sr*DUR); rng=np.random.default_rng(7)
+sr=44100; DUR=33.5; N=int(sr*DUR); rng=np.random.default_rng(7)
 def buf(): return np.zeros(N)
 def add(b,start,sig,g=1.0):
     i=int(start*sr)
@@ -55,10 +55,10 @@ kicks=[]
 chords=[[220,261.63,329.63],[174.61,220,261.63],[261.63,329.63,392],[196,246.94,293.66]]
 roots=[55,43.65,65.41,49.0]
 # Pad die ganze Zeit, Takte à 2 s
-for bar in range(16):
+for bar in range(17):
     t0=bar*2.0; ch=chords[bar%4]
     g=.5 if t0<3 else 1.0
-    if 21<=t0<26: g=1.1
+    if 23.5<=t0<28.5: g=1.1
     add(P,t0,padn(ch,2.0),g)
 # Intro: Uhrticken, Riser
 for k in range(6): add(H,k*BEAT,hat(90)*1.8*(0.6+0.4*(k%2)))
@@ -80,7 +80,7 @@ def groove(a,b,claps=True):
             tt0=t+h*.25
             if tt0<b: add(B,tt0,bass(r*(2 if h%2==1 and (int(tt0*4)%8==3) else 1),.24),.9)
         t+=1.0
-groove(3.0,6.0,claps=False); groove(6.0,21.0); groove(26.0,30.0)
+groove(3.0,6.0,claps=False); groove(6.0,23.5); groove(28.5,32.5)
 # Arp 6.0–16.0 und 21.0–25.0
 def arp(a,b):
     t=a; i=0
@@ -88,28 +88,28 @@ def arp(a,b):
         bar=int(t//2); ch=chords[bar%4]; pat=[0,1,2,1,0,1,2,1]
         f=ch[pat[i%8]]*2 if (i//8)%2==0 else ch[pat[i%8]]*4
         add(A,t,pluck(f),.55); t+=.125; i+=1
-arp(6.0,21.0); arp(26.0,30.0)
+arp(6.0,23.5); arp(28.5,32.5)
 # Breakdown 16–21: sanfter Herzschlag und Sternenglöckchen
 for bar in range(8,10):
     pass
-for k in range(0,10): add(K,21.0+k*1.0,kick(),.35)
+for k in range(0,10): add(K,23.5+k*1.0,kick(),.35)
 bells=[880,1046.5,1174.7,1318.5,1568,1760,2093,2349,2637,3136]
-for i,f in enumerate(bells): add(CH,21.5+i*.33,bell(f,2.2,.45))
-for f in (880,1318.5,1760,2093): add(CH,24.5,bell(f,3.2,.5))
+for i,f in enumerate(bells): add(CH,24.0+i*.33,bell(f,2.2,.45))
+for f in (880,1318.5,1760,2093): add(CH,27.0,bell(f,3.2,.5))
 # Aufbau 19–21
-add(FX,24.0,riser(24.0,26.0),1.1)
-t=24.5; d=.25
-while t<26.0:
+add(FX,26.5,riser(26.5,28.5),1.1)
+t=27.0; d=.25
+while t<28.5:
     add(C,t,snare(),.9); t+=d; d=max(.0625,d*.82)
 # Einschläge
-add(FX,3.0,impact(.8)); add(FX,4.5,impact(1.0)); add(FX,26.0,impact(1.2))
-add(K,4.5,kick(),1.4); add(K,26.0,kick(),1.4)
+add(FX,3.0,impact(.8)); add(FX,4.5,impact(1.0)); add(FX,28.5,impact(1.2))
+add(K,4.5,kick(),1.4); add(K,28.5,kick(),1.4)
 add(FX,3.9,riser(3.9,4.5),.8)
 # Schluss-Akkord
-for f in (220,329.63,440,659.26): add(CH,30.0,bell(f,1.2,.4))
+for f in (220,329.63,440,659.26): add(CH,32.5,bell(f,1.2,.4))
 # Sidechain
 sc=np.ones(N)
-for k in kicks+[4.5,26.0]:
+for k in kicks+[4.5,28.5]:
     i=int(k*sr); n=int(.28*sr)
     if i+n<N: sc[i:i+n]=np.minimum(sc[i:i+n],1-.7*np.exp(-tt(n)*14))
 # Echo für Arp
@@ -125,7 +125,7 @@ t=tt(N); pan=.5+.15*np.sin(2*np.pi*.1*t)
 Lc=dry*(1-pan*.4)+wl; Rc=dry*(1-(1-pan)*.4)+wr
 m=np.tanh(np.stack([Lc,Rc])*.9)
 fade=np.minimum(1,t/.15)*np.minimum(1,np.maximum(0,(DUR-t)/1.2))
-m=m*fade; m=m/np.abs(m).max()*.89
+m=m*fade; m=m/np.abs(m).max()*.80
 pcm=(m.T*32767).astype(np.int16)
 with wave.open(sys.argv[1],'wb') as w:
     w.setnchannels(2);w.setsampwidth(2);w.setframerate(sr);w.writeframes(pcm.tobytes())
