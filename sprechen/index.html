@@ -676,7 +676,7 @@ function viewPath() {
   const rows = PILLARS.map(p => {
     const d = doneIn(p.id), n = exOf(p.id).length;
     const g = p.group !== last ? `<p class="grp">${esc(p.group)}</p>` : ''; last = p.group;
-    return `${g}<button type="button" class="ex station-row" data-pillar="${p.id}"><span class="t">${d >= n ? '✓ ' : ''}${esc(p.name)}${p.id === sug.id ? ' ·  Vorschlag' : ''}</span><span class="d">${d} von ${n}</span></button>`;
+    return `${g}<button type="button" class="ex station-row" data-pillar="${p.id}"><span class="t">${d >= n ? '✓ ' : ''}${esc(p.name)}${p.id === sug.id ? ' · Vorschlag' : ''}</span><span class="d">${d} von ${n}</span></button>`;
   }).join('');
   return `<div><span class="label">Alle Übungen</span><h2>Wähl eine Säule</h2></div><div class="rows">${rows}</div>`;
 }
@@ -864,6 +864,8 @@ function viewExercise() {
   return taskView(e, p);
 }
 
+function foldOpen(key, force) { return (force || (ex.fold && ex.fold[key])) ? ' open' : ''; }
+
 function taskView(e, p) {
   let task = '';
   if (e.kind === 'read') task = `<div class="card"><span class="label">Lies laut</span><p class="task">${markup(textFor(e))}</p></div>`;
@@ -881,11 +883,11 @@ function taskView(e, p) {
   ${fr ? `<div class="card"><span class="label">Satzanfänge</span><p class="task">${markup(fr)}</p></div>` : ''}
   <button type="button" class="gold huge" data-timer>Start</button>
   <p class="small soft center">Nach dem Start tippst du ins Feld und startest Wispr Flow. Zum Schluss auf Stopp.</p>
-  <details class="fold"><summary>Tipps</summary><p class="small">${esc(e.how)}</p>
+  <details class="fold" data-fold="tips"${foldOpen('tips')}><summary>Tipps</summary><p class="small">${esc(e.how)}</p>
     ${g ? `<ol class="todo">${g.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}
     ${e.kind === 'dice' ? '<p class="small soft">Die Bedeutung der 2 ist aus Zusammenfassungen des Videos abgeleitet und noch nicht am Original geprüft.</p>' : ''}
     <p class="small soft">Technik: ${esc(e.src || p.src)}. Übung in eigenen Worten.</p></details>
-  <details class="fold"><summary>Aufnahme und Verlauf</summary>${measureBlock()}${historyBlock(e)}</details>`;
+  <details class="fold" data-fold="rec"${foldOpen('rec', ex.analyzing || ex.err || ex.recording || ex.starting)}><summary>Aufnahme und Verlauf</summary>${measureBlock()}${historyBlock(e)}</details>`;
 }
 
 function resultView(e, p) {
@@ -898,7 +900,7 @@ function resultView(e, p) {
   ${awardBlock()}
   ${coachBlock()}
   <div class="row"><button type="button" data-again>Nochmal</button><button type="button" class="primary" data-nextex>Nächste Übung</button></div>
-  <details class="fold"><summary>Text, Messung und Verlauf</summary>
+  <details class="fold" data-fold="res"${foldOpen('res', ex.analyzing || ex.err || ex.recording || ex.starting)}><summary>Text, Messung und Verlauf</summary>
     <label class="small soft" for="txt">Dein Text, du kannst ihn ändern.</label>
     <textarea id="txt" placeholder="Hier steht dein gesprochener Text">${esc(ex.transcript)}</textarea>
     ${measureBlock()}${ex.result ? resultBlock(e) : ''}${historyBlock(e)}</details>`;
@@ -1496,6 +1498,8 @@ document.addEventListener('change', e => {
   if (t.matches && t.matches('input[data-media]') && t.files && t.files[0] && ex && !ex.recording && !ex.starting && !ex.analyzing) { const f = t.files[0]; try { t.value = ''; } catch (x) {} const b = $('#txt'); if (b) ex.transcript = b.value; handleAudio(f, ex); return; }
   if (t.dataset && t.dataset.check !== undefined && ex) { const i = +t.dataset.check; ex.checked = t.checked ? [...new Set([...ex.checked, i])] : ex.checked.filter(x => x !== i); }
 });
+// Merkt, welche Aufklappbereiche offen sind, damit sie beim Neuzeichnen nicht zuklappen.
+document.addEventListener('toggle', e => { const d = e.target; if (d && d.dataset && d.dataset.fold && ex) { ex.fold = ex.fold || {}; ex.fold[d.dataset.fold] = d.open; } }, true);
 document.addEventListener('input', e => { if (e.target.id === 'txt' && ex) ex.transcript = e.target.value; });
 // Im Sprechmodus bleibt die Aufgabe oben sichtbar: Schiebt die Tastatur die Seite hoch, scrollen wir zurück, solange das Feld noch zu sehen ist.
 document.addEventListener('focusin', e => {
