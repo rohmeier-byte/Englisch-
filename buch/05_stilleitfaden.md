@@ -8,7 +8,9 @@ Eine Frau zwischen 30 und 55. Sie arbeitet, kümmert sich um Familie oder Freund
 
 ## Wie wir klingen
 
-Wie die beste Freundin, die sich mit KI auskennt und beim zweiten Glas Wein erzählt, was bei ihr wirklich funktioniert. Warm und frech, mit vielen Details aus dem Alltag, aus denen auch der Humor kommt.
+Wie die beste Freundin, die sich mit KI auskennt und beim zweiten Glas Wein erzählt, was bei ihr wirklich funktioniert. **Frech mit einer Nuance spicy:** Selbstironie, kleine Seitenhiebe auf Alltag, Kalender und Partner, ein bisschen Augenzwinkern. Lieber eine Pointe zu viel als brav. (Korrektur von Nicole nach dem Probekapitel.)
+
+**Nicole und Diana kommen vor.** Als „wir“ erzählen sie, wie sie selbst KI nutzen: Dashboards für die Arbeit, Listen, Chats zum Sortieren, Sprache statt Tippen, Excel und Präsentationen. Und jedes Kapitel macht spürbar, dass KI genau diesem Lebensbereich ein Upgrade verpasst. Warm und frech, mit vielen Details aus dem Alltag, aus denen auch der Humor kommt.
 
 **Unsere Vorbilder stehen schon im Buch.** So klingt das ganze Buch:
 
@@ -60,7 +62,7 @@ Diese Muster erkennen Leserinnen als Text von KI. Der Prüfagent zählt sie in j
 | Deutung am Satzende („…, was zeigt, wie wichtig …“) | **0** | |
 | Ausrufezeichen | **1 pro Seite** | |
 | Doppelpunkte, Klammern und Auslassungspunkte als Ersatz für Gedankenstriche | **2 pro Seite** | |
-| Absatz endet mit Pointensatz oder Moral | **1 pro Seite** | |
+| Absatz endet mit Moral | **1 pro Seite** | Pointen sind ausdrücklich erwünscht (Korrektur nach dem Probekapitel) |
 | Kapitelende mit Moral oder Zusammenfassung | **0** | jedes „Fazit“ im alten Buch |
 | Reste aus dem Chat („Gerne!“, „Hier ist …“, „Ich hoffe, das hilft“) in Beispielantworten | **0** | |
 
