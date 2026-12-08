@@ -24,13 +24,13 @@ Schlaf, Bewegung, Ernährung und Kopf hängen zusammen wie die Kabel hinter dem 
 
 ### Schlaf
 
-Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Nach einer kurzen Nacht fällt dir das Konzentrieren schwerer, du bist dünnhäutiger als sonst, und der Heißhunger auf etwas Süßes meldet sich zuverlässig vor dem Mittag. Das hat meist wenig mit Charakter zu tun. Dein Körper ist müde und holt sich Treibstoff, wo er ihn schnell kriegt. Eine Stunde früher aufstehen, um Zeit zu gewinnen, ist deshalb ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren.
+Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Nach einer kurzen Nacht fällt dir das Konzentrieren schwerer, du bist dünnhäutiger als sonst, und der Heißhunger auf etwas Süßes meldet sich zuverlässig vor dem Mittag. Dein Körper läuft auf Reserve und holt sich Treibstoff, wo er ihn schnell kriegt, meist in Form von Schokolade. Eine Stunde früher aufstehen, um Zeit zu gewinnen, ist deshalb ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren.
 
 Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. Noch eine Folge, noch ein Video, noch ein Blick aufs Handy, das praktischerweise direkt neben dem Kopfkissen liegt. Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet.
 
 Viele Frauen erzählen, dass abends keine Zeit für Rituale bleibt. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war. Wer es genauer mag, stellt das Ladekabel in den Flur und kauft einen schlichten Wecker, der nichts kann außer klingeln. Auch ein eher kühles, dunkles Zimmer und etwas weniger Koffein am Nachmittag helfen vielen.
 
-Dein Assistent kann dir daraus eine Routine bauen, die in dein Leben passt, mit Wäschebergen und Elternabend, und zum Leben einer Yogalehrerin auf Bali nichts beitragen muss.
+Dein Assistent kann dir daraus eine Routine bauen, die in dein Leben passt, mit Wäschebergen und Elternabend. Die Yogalehrerin auf Bali darf draußen bleiben.
 
 **Prompt:**
 
@@ -44,17 +44,17 @@ Das Handy im Schlafzimmer ist für viele die härteste Nuss, deshalb lohnt sich 
 
 > Ich schaue abends bis zum Einschlafen aufs Handy und nutze es morgens als Wecker. Hilf mir, es in einer Woche aus dem Schlafzimmer zu bekommen. Plane kleine Schritte für jeden Tag, schlage einen Platz zum Laden vor und sag mir, was ich mit den fünf Minuten im Bett anfangen kann.
 
-Du bekommst einen Wochenplan mit Mini-Schritten, der dich nicht über Nacht zur Handy-Mönchin macht.
+Du bekommst einen Wochenplan mit Mini-Schritten, bei dem du allenfalls Handy-Mönchin in Teilzeit wirst.
 
 Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App inzwischen oft ein KI-Coach. Er zeigt dir, wie lange du wirklich geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst. Als Befund taugt es nicht, dazu unten im Hinweiskasten mehr. Symptome deutet dein Assistent hier übrigens nie, denn dafür gibt es Ärztinnen.
 
 ### Bewegung
 
-Niemand verlangt, dass du morgen einen Halbmarathon läufst. Dein Körper wurde allerdings nicht für acht Stunden Sitzen gebaut, und das merkst du spätestens im Nacken. Bewegung macht vieles leichter: Viele fühlen sich danach wacher und etwas gelassener, der Rücken meldet sich seltener, und das Nachmittagstief fällt manchen weniger heftig aus. Versprechen kann das niemand, ausprobieren kostet nichts.
+Niemand verlangt, dass du morgen einen Halbmarathon läufst. Dein Körper wurde allerdings nicht für acht Stunden Sitzen gebaut, und das merkst du spätestens im Nacken. Bewegung macht vieles leichter. Viele fühlen sich danach wacher und etwas gelassener, der Rücken meldet sich seltener, und das Nachmittagstief fällt manchen weniger heftig aus. Versprechen kann das niemand, ausprobieren kostet nichts.
 
 Im Alltag läuft es meistens so: Du nimmst dir vor, montags um 18 Uhr zum Sport zu gehen. Dann kommt ein Meeting, das überzieht, die Kita ruft an oder das Sofa hat einen besseren Auftritt. Aus dem Plan für eine Stunde Sport wird kein Sport, und das schlechte Gewissen läuft gratis mit. Kleine Dinge funktionieren hier besser, weil sie in die Lücken passen: zehn Minuten Spaziergang in der Mittagspause, Telefonate im Gehen, die Treppe, wenn der Aufzug lockt, fünf Minuten Dehnen neben dem Wasserkocher oder ein Song, zu dem du in der Küche tanzt, während die Nudeln kochen. Die Nudeln sehen es dir nach.
 
-Die App deiner Uhr kann dir kurze Einheiten vorschlagen und merkt, wann du dich ewig nicht bewegt hast. Sie tippt dir dann aufs Handgelenk, mit der Sanftheit eines Paketboten, der zum dritten Mal klingelt. Dein Assistent hilft beim Rest, zum Beispiel mit einem Plan, der deinen Terminkalender kennt.
+Die App deiner Uhr kann dir je nach Modell kurze Einheiten vorschlagen und merkt, wann du dich ewig nicht bewegt hast. Sie tippt dir dann aufs Handgelenk, mit der Sanftheit eines Paketboten, der zum dritten Mal klingelt. Dein Assistent hilft beim Rest, zum Beispiel mit einem Plan, der deinen Terminkalender kennt.
 
 **Prompt:**
 
@@ -72,14 +72,14 @@ Heraus kommen drei Routen für drei Stimmungen, dazu ein Trick, der dich vom Stu
 
 ### Ernährung
 
-Wenn du nach dem Essen müde wirst, liegt es oft am Teller und selten an deiner Willenskraft. Was du isst, spielt für Stimmung, Konzentration und das berüchtigte Nachmittagstief eine Rolle, und der Heißhunger um 16 Uhr hat häufig eine Vorgeschichte: ein Frühstück aus Kaffee, ein Mittagessen im Stehen, dazwischen nichts, was lange satt macht. Mit Weißmehl und Zucker allein kommt dein Körper nicht weit. Er mag Eiweiß, gute Fette und Vollkorn, dazu Gemüse, Hülsenfrüchte und Nüsse. Je weniger verarbeitet, desto besser. Dafür brauchst du kein Ernährungsstudium.
+Wenn du nach dem Essen müde wirst, sitzt der Übeltäter oft auf dem Teller, und deine Willenskraft hat Feierabend. Was du isst, beeinflusst Stimmung, Konzentration und das berüchtigte Nachmittagstief, und der Heißhunger um 16 Uhr hat häufig eine Vorgeschichte: ein Frühstück aus Kaffee, ein Mittagessen im Stehen, dazwischen nichts, was lange satt macht. Mit Weißmehl und Zucker allein kommt dein Körper nicht weit. Er mag Eiweiß, gute Fette und Vollkorn, dazu Gemüse, Hülsenfrüchte und Nüsse. Je weniger verarbeitet, desto besser. Dafür brauchst du kein Ernährungsstudium.
 
 Ein paar kleine Stellschrauben, die sich im Alltag bewährt haben:
 
 - **Eiweiß am Morgen.** Ein Joghurt mit Nüssen, ein Ei oder ein Stück Käse auf dem Brot hält viele länger satt als das Croissant im Gehen.
 - **Gemüse zu jeder warmen Mahlzeit.** Tiefkühlgemüse zählt, es schmeckt dem Brokkoli im Gemüsefach egal, ob du ihn gerettet hast.
 - **Weniger Verarbeitetes.** Wirf beim Einkauf einen Blick auf die Zutatenliste. Je kürzer sie ist und je mehr du davon aussprechen kannst, desto besser.
-- **Wasser.** Eine gefüllte Flasche auf dem Schreibtisch erinnert dich öfter als jede App. Manche Müdigkeit am Nachmittag ist schlicht Durst.
+- **Wasser.** Eine gefüllte Flasche auf dem Schreibtisch erinnert dich öfter als jede App. Hinter manchem Nachmittagstief steckt schlicht Durst.
 
 Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu denken. Die Antwort auf „Was gibt es heute?“ lautet dann meistens Toast, und das Gemüsefach starrt dich vorwurfsvoll an. Hier hilft dein Assistent, und zwar mit einem Foto. Du machst ein Bild von deinem Kühlschrank, schickst es ab und lässt dir ein Abendessen bauen.
 
@@ -121,7 +121,7 @@ Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan 
 
 Heraus kommen drei Abendideen und eine Notfallliste für schwache Momente, damit der Abend nicht nach zwanzig Minuten endet.
 
-Wenn du magst, bitte deinen Assistenten zusätzlich um einen Wochenplan mit festen Zeiten für Essen, Bewegung und Pausen. Er darf ruhig realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt (das ist ungefähr jeder dritte).
+Wenn du magst, bitte deinen Assistenten zusätzlich um einen Wochenplan mit festen Zeiten für Essen, Bewegung und Pausen. Er darf ruhig realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt. Bei vielen ist das der Mittwoch.
 
 ## Hinweis Gesundheit
 
