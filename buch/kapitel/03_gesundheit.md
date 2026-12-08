@@ -24,9 +24,11 @@ Schlaf, Bewegung, Ernährung und Kopf hängen zusammen wie die Kabel hinter dem 
 
 ### Schlaf
 
-Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Eine Stunde früher aufstehen, um Zeit zu gewinnen, ist ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren.
+Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Nach einer kurzen Nacht fällt dir das Konzentrieren schwerer, du bist dünnhäutiger als sonst, und der Heißhunger auf etwas Süßes meldet sich zuverlässig vor dem Mittag. Das hat meist wenig mit Charakter zu tun. Dein Körper ist müde und holt sich Treibstoff, wo er ihn schnell kriegt. Eine Stunde früher aufstehen, um Zeit zu gewinnen, ist deshalb ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren.
 
-Viele Frauen erzählen, dass abends keine Zeit für Rituale bleibt. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen (ja, auch der Wecker kann ein Wecker sein). Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war.
+Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. Noch eine Folge, noch ein Video, noch ein Blick aufs Handy, das praktischerweise direkt neben dem Kopfkissen liegt. Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet.
+
+Viele Frauen erzählen, dass abends keine Zeit für Rituale bleibt. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war. Wer es genauer mag, stellt das Ladekabel in den Flur und kauft einen schlichten Wecker, der nichts kann außer klingeln. Auch ein eher kühles, dunkles Zimmer und etwas weniger Koffein am Nachmittag helfen vielen.
 
 Dein Assistent kann dir daraus eine Routine bauen, die in dein Leben passt, mit Wäschebergen und Elternabend, und zum Leben einer Yogalehrerin auf Bali nichts beitragen muss.
 
@@ -36,11 +38,21 @@ Dein Assistent kann dir daraus eine Routine bauen, die in dein Leben passt, mit 
 
 Heraus kommt ein Ablauf mit zwei Varianten, die du direkt ausprobieren kannst, auch an Tagen, an denen du dich vor dem Zähneputzen drücken willst.
 
+Das Handy im Schlafzimmer ist für viele die härteste Nuss, deshalb lohnt sich ein zweiter Prompt dafür.
+
+**Prompt:**
+
+> Ich schaue abends bis zum Einschlafen aufs Handy und nutze es morgens als Wecker. Hilf mir, es in einer Woche aus dem Schlafzimmer zu bekommen. Plane kleine Schritte für jeden Tag, schlage einen Platz zum Laden vor und sag mir, was ich mit den fünf Minuten im Bett anfangen kann.
+
+Du bekommst einen Wochenplan mit Mini-Schritten, der dich nicht über Nacht zur Handy-Mönchin macht.
+
 Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App inzwischen oft ein KI-Coach. Er zeigt dir, wie lange du wirklich geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst. Als Befund taugt es nicht, dazu unten im Hinweiskasten mehr. Symptome deutet dein Assistent hier übrigens nie, denn dafür gibt es Ärztinnen.
 
 ### Bewegung
 
-Niemand verlangt, dass du morgen einen Halbmarathon läufst. Dein Körper wurde allerdings nicht für acht Stunden Sitzen gebaut, und das merkst du spätestens im Nacken. Schon kleine Dinge helfen: zehn Minuten Spaziergang in der Mittagspause, fünf Minuten Dehnen neben dem Wasserkocher oder ein Song, zu dem du in der Küche tanzt, während die Nudeln kochen. Die Nudeln sehen es dir nach.
+Niemand verlangt, dass du morgen einen Halbmarathon läufst. Dein Körper wurde allerdings nicht für acht Stunden Sitzen gebaut, und das merkst du spätestens im Nacken. Bewegung macht vieles leichter: Viele fühlen sich danach wacher und etwas gelassener, der Rücken meldet sich seltener, und das Nachmittagstief fällt manchen weniger heftig aus. Versprechen kann das niemand, ausprobieren kostet nichts.
+
+Im Alltag läuft es meistens so: Du nimmst dir vor, montags um 18 Uhr zum Sport zu gehen. Dann kommt ein Meeting, das überzieht, die Kita ruft an oder das Sofa hat einen besseren Auftritt. Aus dem Plan für eine Stunde Sport wird kein Sport, und das schlechte Gewissen läuft gratis mit. Kleine Dinge funktionieren hier besser, weil sie in die Lücken passen: zehn Minuten Spaziergang in der Mittagspause, Telefonate im Gehen, die Treppe, wenn der Aufzug lockt, fünf Minuten Dehnen neben dem Wasserkocher oder ein Song, zu dem du in der Küche tanzt, während die Nudeln kochen. Die Nudeln sehen es dir nach.
 
 Die App deiner Uhr kann dir kurze Einheiten vorschlagen und merkt, wann du dich ewig nicht bewegt hast. Sie tippt dir dann aufs Handgelenk, mit der Sanftheit eines Paketboten, der zum dritten Mal klingelt. Dein Assistent hilft beim Rest, zum Beispiel mit einem Plan, der deinen Terminkalender kennt.
 
@@ -50,9 +62,24 @@ Die App deiner Uhr kann dir kurze Einheiten vorschlagen und merkt, wann du dich 
 
 Du bekommst fünf Mini-Übungen, die auch im Büro funktionieren, ohne dass jemand fragt, was du da machst.
 
+Für den Spaziergang in der Mittagspause hilft ein Plan, der Wetter und Termine kennt.
+
+**Prompt:**
+
+> Ich habe in meiner Mittagspause etwa [Minuten] Zeit und sitze sonst den ganzen Tag. Mach mir drei Spaziergang-Varianten für schönes Wetter, Regen und Tage mit vollem Kalender. Dazu eine Idee, wie ich den ersten Spaziergang morgen wirklich antreten kann, wenn mir um 12 Uhr die Lust fehlt.
+
+Heraus kommen drei Routen für drei Stimmungen, dazu ein Trick, der dich vom Stuhl holt.
+
 ### Ernährung
 
-Wenn du nach dem Essen müde wirst, liegt es oft am Teller und selten an deiner Willenskraft. Mit Weißmehl und Zucker allein kommt dein Körper nicht weit. Er mag Eiweiß, gute Fette und Vollkorn, dazu Gemüse, Hülsenfrüchte und Nüsse. Je weniger verarbeitet, desto besser. Dafür brauchst du kein Ernährungsstudium.
+Wenn du nach dem Essen müde wirst, liegt es oft am Teller und selten an deiner Willenskraft. Was du isst, spielt für Stimmung, Konzentration und das berüchtigte Nachmittagstief eine Rolle, und der Heißhunger um 16 Uhr hat häufig eine Vorgeschichte: ein Frühstück aus Kaffee, ein Mittagessen im Stehen, dazwischen nichts, was lange satt macht. Mit Weißmehl und Zucker allein kommt dein Körper nicht weit. Er mag Eiweiß, gute Fette und Vollkorn, dazu Gemüse, Hülsenfrüchte und Nüsse. Je weniger verarbeitet, desto besser. Dafür brauchst du kein Ernährungsstudium.
+
+Ein paar kleine Stellschrauben, die sich im Alltag bewährt haben:
+
+- **Eiweiß am Morgen.** Ein Joghurt mit Nüssen, ein Ei oder ein Stück Käse auf dem Brot hält viele länger satt als das Croissant im Gehen.
+- **Gemüse zu jeder warmen Mahlzeit.** Tiefkühlgemüse zählt, es schmeckt dem Brokkoli im Gemüsefach egal, ob du ihn gerettet hast.
+- **Weniger Verarbeitetes.** Wirf beim Einkauf einen Blick auf die Zutatenliste. Je kürzer sie ist und je mehr du davon aussprechen kannst, desto besser.
+- **Wasser.** Eine gefüllte Flasche auf dem Schreibtisch erinnert dich öfter als jede App. Manche Müdigkeit am Nachmittag ist schlicht Durst.
 
 Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu denken. Die Antwort auf „Was gibt es heute?“ lautet dann meistens Toast, und das Gemüsefach starrt dich vorwurfsvoll an. Hier hilft dein Assistent, und zwar mit einem Foto. Du machst ein Bild von deinem Kühlschrank, schickst es ab und lässt dir ein Abendessen bauen.
 
@@ -62,11 +89,21 @@ Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu d
 
 Heraus kommt ein Rezept aus dem, was da ist, auch wenn es nur zwei Eier, ein halber Brokkoli und der Rest Feta sind. Wenn du magst, ergänze „vegetarisch“ oder „in 15 Minuten“. Wer Allergien hat oder etwas nicht verträgt, schreibt das dazu, denn dein Assistent kann zwar Brokkoli erkennen, aber keine Gedanken lesen.
 
+Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefert.
+
+**Prompt:**
+
+> Plane mir fünf Abendessen für [Anzahl] Personen, jeweils unter 30 Minuten, mit Eiweiß und mindestens einer Portion Gemüse. Berücksichtige: [Allergien, Abneigungen, Vorräte]. Schreib dazu eine Einkaufsliste, nach Supermarktabteilungen sortiert.
+
+Du bekommst fünf Gerichte und eine Einkaufsliste, damit du am Donnerstag nicht wieder vor dem offenen Kühlschrank stehst und auf Inspiration wartest.
+
 Wer genauer hinschauen will, was auf dem Teller landet, kann Yazio ausprobieren. Die deutsche App lässt sich kostenlos nutzen (manche Funktionen gibt es nur mit Abo) und zeigt dir, ob dein Mittagessen aus Nährstoffen besteht oder nur aus Hoffnung.
 
 ### Kopf
 
-Der gesündeste Smoothie bringt wenig, wenn dein Kopf im Dauerstress hängt. Kleine Pausen helfen mehr, als man denkt. Probiere fünf Minuten Dankbarkeit am Morgen, noch vor der ersten Mail. Probiere die 4-7-8-Atmung, bei der du vier Sekunden einatmest, sieben hältst und acht ausatmest. Und gönn dir einen Abend pro Woche, an dem das Handy im Flur schläft und dein Partner lernt, dass Gespräche auch ohne Streamingdienst funktionieren.
+Der gesündeste Smoothie bringt wenig, wenn dein Kopf im Dauerstress hängt. Dauerstress sitzt selten nur im Kopf: Er drückt auf den Schlaf, macht Lust auf Süßes und lässt die Schultern Richtung Ohren wandern. Im Alltag sieht das so aus, dass du beim Zähneputzen Mails liest, beim Kochen Nachrichten beantwortest und dich abends wunderst, warum im Kopf noch Licht brennt. Das Handy ist dabei der Dauergast, der nie nach Hause geht.
+
+Kleine Pausen helfen mehr, als man denkt. Probiere fünf Minuten Dankbarkeit am Morgen, noch vor der ersten Mail: drei Dinge aufschreiben, die gut waren, und wenn es nur der Kaffee ist. Probiere die 4-7-8-Atmung, bei der du vier Sekunden einatmest, sieben hältst und acht ausatmest. Wenn dir dabei schwindelig wird, atme einfach normal weiter und lass die Zahlen kleiner. Und gönn dir einen Abend pro Woche als Digital Detox, an dem das Handy im Flur schläft und dein Partner lernt, dass Gespräche auch ohne Streamingdienst funktionieren.
 
 Für geführte Meditationen und Einschlafhilfen auf Deutsch lohnt sich Insight Timer. Du findest dort eine riesige Sammlung, viele Übungen kosten nichts, und du darfst so lange stöbern, bis eine Stimme dabei ist, die du nicht nervig findest.
 
@@ -75,6 +112,14 @@ Für geführte Meditationen und Einschlafhilfen auf Deutsch lohnt sich Insight T
 > Ich bin gerade gestresst, weil [Situation]. Gib mir drei Methoden, mit denen ich innerhalb von fünf Minuten runterkomme und meine Gedanken ordne. Erkläre jede in zwei Sätzen, damit ich sie sofort machen kann.
 
 Du bekommst drei Mini-Übungen für den Moment, in dem du am liebsten die Tür zuknallen würdest.
+
+Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan B.
+
+**Prompt:**
+
+> Ich möchte einmal pro Woche einen Abend ohne Handy und Bildschirme verbringen. Mein Alltag: [kurz beschreiben]. Schlage mir drei Abendideen vor, die ohne Bildschirm Spaß machen, und was ich mache, wenn mich um 20 Uhr die Entzugserscheinungen packen.
+
+Heraus kommen drei Abendideen und eine Notfallliste für schwache Momente, damit der Abend nicht nach zwanzig Minuten endet.
 
 Wenn du magst, bitte deinen Assistenten zusätzlich um einen Wochenplan mit festen Zeiten für Essen, Bewegung und Pausen. Er darf ruhig realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt (das ist ungefähr jeder dritte).
 
@@ -94,7 +139,7 @@ Lina, 34, arbeitet im Marketing und lebte von drei Tassen Kaffee am Morgen und e
 
 Eines Abends fotografierte sie den Kühlschrank, aus purer Neugier und ohne jede Hoffnung. Zwei Minuten später stand ein Linsengericht auf dem Plan, das sie tatsächlich kochte. Am nächsten Tag ließ sie sich vom Assistenten eine Abendroutine bauen, in der das Handy um 21:30 Uhr im Flur landet. Ihr Freund fand das erst übertrieben, dann ruhig.
 
-Die App ihrer Uhr schlug ihr nach zwei Wochen vor, den Spaziergang nach dem Mittagessen zu verlängern. Lina machte daraus ihr heimliches Telefonat-Ritual. Mit Yazio sah sie, dass ihr Eiweiß fehlte, und tauschte die Kekse im Notfallfach gegen Nüsse und Joghurt. Nach einem Monat war sie um 15 Uhr noch wach, was für ihre Verhältnisse an ein Wunder grenzte. Ihr Kommentar dazu: „Mein Nachmittagstief ist noch da, aber wir duzen uns jetzt.“
+Die App ihrer Uhr schlug ihr nach zwei Wochen vor, den Spaziergang nach dem Mittagessen zu verlängern. Lina machte daraus ihr heimliches Telefonat-Ritual. Dazu kam eine Flasche Wasser auf dem Schreibtisch, die sie anfangs für Deko hielt. Mit Yazio sah sie, dass ihr Eiweiß fehlte, und tauschte die Kekse im Notfallfach gegen Nüsse und Joghurt. Nach einem Monat war sie um 15 Uhr noch wach, was für ihre Verhältnisse an ein Wunder grenzte. Ihr Kommentar dazu: „Mein Nachmittagstief ist noch da, aber wir duzen uns jetzt.“
 
 ## Mini-Action für heute
 
