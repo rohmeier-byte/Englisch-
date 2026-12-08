@@ -4,9 +4,9 @@
 
 Dienstag, 9:40 Uhr, Meeting. Du hast einen Gedanken, und er ist gut. Du holst Luft, öffnest den Mund und hörst dich sagen: „Ich weiß nicht, ob das jetzt passt, aber vielleicht könnte man eventuell …“ Drei Sekunden später sagt der Kollege von gegenüber exakt deinen Gedanken, nur mit mehr Selbstbewusstsein und weniger Konjunktiv. Alle nicken. Jemand sagt „Super Idee“. Du nickst auch, denn was bleibt dir übrig.
 
-Viele Frauen kennen diese Szene in Varianten. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Das Muster dahinter kommt aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, nicht zu laut, nicht zu viel. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dabei dich selbst verlierst.
+Viele Frauen kennen diese Szene in Varianten. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Das Muster dahinter kommt aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, nicht zu laut, nicht zu viel. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dich dabei selbst verlierst.
 
-Dieses Kapitel baut dir keine neue Persönlichkeit. Es zeigt, wie du mit deinem Assistenten übst, bis der Satz sitzt, den du sagen willst. Und wie du ihn dann sagst, ohne vorher um Erlaubnis zu fragen.
+Deine Persönlichkeit darfst du behalten, sie ist bereits ziemlich gut. Dieses Kapitel zeigt dir, wie du mit deinem Assistenten übst, bis der Satz sitzt, den du sagen willst. Und wie du ihn dann sagst, ohne vorher um Erlaubnis zu fragen.
 
 ## Selbstcheck
 
@@ -53,15 +53,15 @@ Ein praktischer Trick: Gib dem Perfektionismus eine Frist. Du darfst einen Text,
 
 **Prompt:**
 
-> Richte mir eine tägliche Aufgabe ein: Jeden Morgen um 8:00 Uhr schickst du mir einen einzigen kurzen Satz, der mir hilft, mit einer unperfekten Version loszulegen, statt zu warten. Der Ton soll freundlich und ein bisschen frech sein, ohne Kalenderspruch-Kitsch.
+> Richte mir eine tägliche Aufgabe ein: Jeden Morgen um 8:00 Uhr schickst du mir einen einzigen kurzen Satz, der mir hilft, mit einer unperfekten Version loszulegen. Warten gilt nicht. Der Ton soll freundlich und ein bisschen frech sein, ohne Kalenderspruch-Kitsch.
 
-Du bekommst jeden Morgen eine kleine Erlaubnis in den Posteingang. Wie geplante Aufgaben funktionieren, steht in Kapitel 1.
+Du bekommst jeden Morgen eine kleine Erlaubnis in den Posteingang. Wie geplante Aufgaben funktionieren, steht in Kapitel 1 (je nach Anbieter mit Abo).
 
-## Empowerment: Haltung statt Hashtag
+## Empowerment: Haltung für Alltag und Dienstag
 
-Empowerment ist keine Parole für Social Media. Es ist die tägliche Entscheidung, nicht leiser zu werden, wenn du dir sicher bist. Das klingt groß, besteht im Alltag aber aus kleinen Handgriffen.
+Empowerment gehört auf keine Instagram-Kachel, es passiert im Alltag. Es ist die tägliche Entscheidung, nicht leiser zu werden, wenn du dir sicher bist. Das klingt groß und besteht aus kleinen Handgriffen.
 
-Du vertraust dir, auch wenn niemand klatscht. Schreib heute drei Dinge auf, auf die du stolz bist, ganz ohne Publikum und ohne Story. Du setzt eine Grenze aus Respekt vor dir selbst und nicht aus Trotz. Formuliere heute ein klares, freundliches Nein. Du sprichst aus, was du sonst runtergeschluckt hättest. Sag heute einen einzigen Satz, der sonst im Hals stecken geblieben wäre.
+Du vertraust dir, auch wenn niemand klatscht. Schreib heute drei Dinge auf, auf die du stolz bist, ganz ohne Publikum und ohne Story. Du setzt eine Grenze aus Respekt vor dir selbst, ganz ohne Türenknallen. Formuliere heute ein klares, freundliches Nein. Du sprichst aus, was du sonst runtergeschluckt hättest. Sag heute einen einzigen Satz, der sonst im Hals stecken geblieben wäre.
 
 Dein Assistent kann dir dabei helfen, deine eigene Stimme zu hören. Er weiß es nicht besser als du. Er hat nur den Vorteil, dass er dich nicht unterbricht.
 
@@ -75,19 +75,19 @@ Wer jetzt denkt „Das klingt sicher nach Training für den Ernstfall“, hat re
 
 ## KI und Gefühl: Technologie braucht beides
 
-Lange wurde Technik dafür gebaut, Prozesse schneller, schlanker und profitabler zu machen. Gefühle galten dabei als Störung im System. Dabei ist ein perfekt gedeckter Tisch ohne Gäste eben nur ein gedeckter Tisch.
+Lange wurde Technik dafür gebaut, Prozesse schneller und profitabler zu machen. Gefühle galten dabei als Störung im System. Dabei ist ein perfekt gedeckter Tisch ohne Gäste eben nur ein gedeckter Tisch.
 
 Ein KI-Assistent spiegelt, was du ihm gibst. Gibst du ihm Chaos, kommt sortiertes Chaos zurück. Gibst du ihm deine Fragen, bekommst du Fragen zurück, die dich weiterbringen. Er kann dir Ordnung in den Kopf bringen und Raum im Kalender freischaufeln. Dafür musst du aber wissen, wohin du willst und warum. Sonst hast du am Ende einen sehr effizienten Tag, der dich nicht interessiert.
 
-Ein Beispiel aus dem Alltag: Du bittest den Assistenten, deine Woche nach deinen Werten zu sortieren, und fragst ausnahmsweise nicht, wie du noch mehr in weniger Zeit schaffst. Er zeigt dir dann schwarz auf weiß, dass der Termin mit deiner besten Freundin dreimal verschoben wurde und die Tabellenpflege am Freitagabend nie. Das ist unbequem und deshalb nützlich. Datenschutz bleibt dabei dein Job: Namen anderer Menschen und sensible Details lässt du weg, wie in Kapitel 1 beschrieben.
+Ein Beispiel aus dem Alltag: Du bittest den Assistenten, deine Woche nach deinen Werten zu sortieren, und lässt die Frage nach noch mehr in weniger Zeit ausnahmsweise weg. Er zeigt dir dann schwarz auf weiß, dass der Termin mit deiner besten Freundin dreimal verschoben wurde und die Tabellenpflege am Freitagabend nie. Das ist unbequem und deshalb nützlich. Datenschutz bleibt dabei dein Job: Namen anderer Menschen und sensible Details lässt du weg, wie in Kapitel 1 beschrieben.
 
 Zwei Fragen, die du heute stellen kannst: Was brauche ich, damit ich abends alles erledigt habe und mich außerdem gut fühle? Und welche drei Gedanken halten mich klein, und wie würde ich denken, wenn ich mir vertraue?
 
 ## Werte: dein persönlicher Algorithmus des Guten
 
-Lange drehte sich Erfolg um Leistung: was du kannst, wie hart du arbeitest, wie viel du schaffst. Mit KI verschiebt sich die Frage. Schnell, präzise und ausdauernd sind Maschinen inzwischen auch. Was dich unterscheidet, ist, wofür du stehst.
+Lange drehte sich Erfolg um Leistung: was du kannst und wie viel du schaffst. Mit KI verschiebt sich die Frage. Schnell und ausdauernd sind Maschinen inzwischen auch. Was dich unterscheidet, ist, wofür du stehst.
 
-Viele Frauen, die wir kennen und die wir gern als Vorbild nehmen, haben eine erkennbare Haltung. Sie wissen, was sie wollen und was nicht. Sie bleiben bei ihren Werten, auch wenn das unbequem wird, und nutzen Technologie, ohne sich dabei zu verbiegen. Ihre Karriere, ihre Beziehungen und ihre Netzwerke stehen auf einem Fundament, das nicht laut ist, aber trägt.
+Viele Frauen, die wir kennen und die wir gern als Vorbild nehmen, haben eine erkennbare Haltung. Sie wissen, was sie wollen und was nicht. Sie bleiben bei ihren Werten, auch wenn das unbequem wird, und nutzen Technologie, ohne sich dabei zu verbiegen. Ihre Karriere, ihre Beziehungen und ihre Netzwerke stehen auf einem Fundament, das leise ist und trotzdem hält.
 
 Wie sieht das bei dir aus? Welche drei Werte sind dir so wichtig, dass du sie auch in schwierigen Situationen nicht aus den Augen verlieren willst? Lebst du im Alltag und im Job danach? Oder gibt es Momente, in denen du dagegen handelst, weil es gerade bequemer ist?
 
@@ -99,11 +99,11 @@ Du bekommst eine Übung im Gesprächsformat, bei der am Ende drei Werte und drei
 
 ## Freundlichkeit: unterschätzt und unbequem effektiv
 
-Freundlichkeit hat ein Imageproblem. Viele halten sie für „nett, aber nicht wichtig“, und Erfolg soll angeblich aus Härte, Durchsetzung und Strategie entstehen. Dabei bleibt in Erinnerung, wie es sich angefühlt hat, mit dir zusammen zu sein. Vertrauen entsteht durch Interesse an dem Menschen gegenüber und selten durch schöne Worte. Wenn vieles automatisiert und glatt klingt, fällt eine menschliche Geste doppelt auf.
+Freundlichkeit hat ein Imageproblem. Viele halten sie für „nett, aber nicht wichtig“, und Erfolg soll angeblich aus Härte und Strategie entstehen. Dabei bleibt in Erinnerung, wie es sich angefühlt hat, mit dir zusammen zu sein. Vertrauen entsteht durch Interesse an dem Menschen gegenüber und selten durch schöne Worte. Wenn vieles automatisiert und glatt klingt, fällt eine menschliche Geste doppelt auf.
 
 Freundlichkeit lässt sich üben, wie ein Muskel, der nach drei Wochen Büro-Sofa-Kombination ein bisschen eingerostet ist. Eine liebevolle Nachricht an Menschen, die damit nicht rechnen. Ein Kompliment, das du ernst meinst. Zuhören, um zu verstehen und nicht, um die nächste Antwort vorzubereiten. Dankbarkeit als Standardeinstellung.
 
-Dein Assistent kann dabei helfen, Worte zu finden, wenn dir gerade keine einfallen. Die Regel: Du formst das Ergebnis so um, dass du dich in jedem Satz wiedererkennst. Es soll nach dir klingen und nicht nach einem Textbaustein.
+Dein Assistent kann dabei helfen, Worte zu finden, wenn dir gerade keine einfallen. Die Regel: Du formst das Ergebnis so um, dass du dich in jedem Satz wiedererkennst. Es soll nach dir klingen, auch der Textbaustein darf draußen bleiben.
 
 **Prompt:**
 
@@ -115,13 +115,13 @@ Dabei entsteht ein Text, der nach dir klingt, weil dein Detail darin steckt.
 
 > Formuliere ein Wochenbriefing für mein Team, das Leistung und Menschlichkeit zusammenbringt. Es soll motivieren, klare Prioritäten nennen und das Gefühl von Zusammenhalt vermitteln. Inhalt der Woche: [Stichpunkte]. Ton: warm, direkt, ohne Floskeln.
 
-Du bekommst einen Entwurf, den du in fünf Minuten in deine Worte bringst, statt eine Stunde auf ein leeres Dokument zu starren.
+Du bekommst einen Entwurf, den du in fünf Minuten in deine Worte bringst. Das leere Dokument bleibt dir erspart.
 
 ## Führen mit Herz und Strategie
 
 Viele Frauen erzählen, dass sie in Gesprächen Zusammenhänge erfassen, bevor andere merken, dass es einen gibt. Sie stellen die Fragen, die keiner stellen will, und bringen oft Struktur ins Projekt mit, dazu Snacks und Seelensupport. Das gilt längst nicht für alle und nicht nur für Frauen. Aber wo es zutrifft, ist es eine Stärke, die in einer Welt voller schneller Antworten gebraucht wird.
 
-Ein Führungsstil, der technisches Verständnis mit Mitgefühl verbindet, denkt strategisch und handelt dabei menschlich. Er nutzt KI, um Aufgaben zu erleichtern, und lässt sich davon nicht die Verbindung zu den Menschen abnehmen. Das Motto dazu: Ich nehme das Leben ernst, aber nicht immer mich selbst.
+Ein Führungsstil, der technisches Verständnis mit Mitgefühl verbindet, denkt strategisch und handelt dabei menschlich. Er nutzt KI, um Aufgaben zu erleichtern, und lässt sich davon nicht die Verbindung zu den Menschen abnehmen. Das Motto dazu: Ich nehme das Leben ernst und mich selbst nur in Maßen.
 
 ## Alltagsgeschichte: Nina und die Grußkarten
 
@@ -129,7 +129,7 @@ Nina ist zweifache Mutter und arbeitet in Teilzeit im Büro. Sie fühlte sich of
 
 Als sie anfing, ChatGPT auszuprobieren, wollte sie eigentlich nur eine Geburtstagskarte für ihre Schwester gestalten. Es wurde eine mit Wortwitz, selbst gemalter Illustration und einem Spruch, über den die halbe Verwandtschaft lachte. Danach kamen weitere. Der Assistent half ihr, Ideen zu sortieren, Texte zu verfeinern und den Mut zu fassen, die Karten tatsächlich zu zeigen.
 
-Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, mit dem Titel „Karten“, dienstags von 20 bis 21 Uhr, und zwar als Termin und nicht als To-do. Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Und ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
+Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, mit dem Titel „Karten“, dienstags von 20 bis 21 Uhr, mit Alarm, wie einen Zahnarzttermin, und nicht als To-do, das hinter der Wäsche rutscht. Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Atemlänge passte. An einem Dienstag um 9:40 Uhr sagte sie ihn laut, ohne „vielleicht“ und ohne „nur kurz“: „Ich schlage vor, wir stellen das Projekt auf Donnerstag um.“ Es wurde kurz still, dann nickte die Runde, und niemand fragte, ob sie sich das auch wirklich überlegt habe. Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Und ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
 
 ## Mini-Action: dein 7-Tage-Glow-up
 
@@ -141,28 +141,28 @@ Heute nur eine Sache. Gib deinem Assistenten diesen Prompt:
 
 Das hat uns dein Assistent als Vorschlag zurückgegeben, und wir lassen ihn hier stehen:
 
-- **Tag 1:** Nenne drei Dinge, die dich wirklich glücklich machen. Kaffee zählt nur, wenn er richtig gut ist.
+- **Tag 1:** Nenne drei Dinge, die dich glücklich machen. Kaffee zählt nur, wenn er richtig gut ist.
 - **Tag 2:** Tausche einen Glaubenssatz, der dich bremst, gegen eine freche Affirmation aus.
 - **Tag 3:** Tu etwas, das du sonst vermeidest, und feier dich dafür.
 - **Tag 4:** Schreib fünf Dinge auf, für die du heute dankbar bist.
 - **Tag 5:** Plane 30 Minuten für dich, ohne Handy.
 - **Tag 6:** Sag einem Menschen, warum er dir wichtig ist.
-- **Tag 7:** Gönn dir etwas Schönes, weil du Lust darauf hast und nicht, weil du es dir erst verdienen musst.
+- **Tag 7:** Gönn dir etwas Schönes, ohne vorher irgendetwas dafür geleistet zu haben.
 
 ## Buchtipp
 
-**Tara Brach: „Mit dem Herzen eines Buddha“** (deutsche Ausgabe von „Radical Acceptance“), Verlag und Erscheinungsjahr der deutschen Ausgabe [prüfen]. Ein Buch über Mitgefühl mit dir selbst und mit anderen. Es zeigt, wie Veränderung durch liebevolle Zuwendung entsteht und nicht durch Selbstoptimierung.
+**Tara Brach: „Radical Acceptance“** (Bantam, 2003). Titel, Verlag und Erscheinungsjahr der deutschen Ausgabe [prüfen]. Ein Buch über Mitgefühl mit dir selbst und mit anderen. Es zeigt, wie Veränderung durch liebevolle Zuwendung entsteht, und kommt ganz ohne Selbstoptimierung aus.
 
 **Prompt:**
 
-> Fasse das Buch „Mit dem Herzen eines Buddha“ von Tara Brach in fünf Hauptgedanken zusammen und gib mir eine kleine Übung für heute daraus. Weise darauf hin, wenn du dir bei einer Angabe nicht sicher bist.
+> Fasse das Buch „Radical Acceptance“ von Tara Brach in fünf Hauptgedanken zusammen und gib mir eine kleine Übung für heute daraus. Weise darauf hin, wenn du dir bei einer Angabe nicht sicher bist.
 
-Du bekommst fünf Gedanken und eine Übung, die den Griff zum Buch nicht ersetzt, aber die Entscheidung erleichtert.
+Du bekommst fünf Gedanken und eine Übung. Danach weißt du, ob das Buch auf deinen Nachttisch gehört.
 
 ## Dein Glow-up-Level
 
 - [ ] Ich habe den Satz für mein nächstes Meeting mit meinem Assistenten geübt und ihn laut gesagt.
 - [ ] Ich habe meine drei wichtigsten Werte aufgeschrieben und eine Handlung dazu für diese Woche gewählt.
-- [ ] Ich habe jemandem eine Nachricht geschickt, die nach mir klingt und mit der keiner erwartet hat.
+- [ ] Ich habe jemandem eine Nachricht geschickt, die nach mir klingt und mit der keiner gerechnet hat.
 
 Das war das letzte Themenkapitel. Auf den nächsten Seiten wartet der Abschluss mit einer Toolbox auf einer Seite, damit du alles, was du ausprobiert hast, griffbereit hast.

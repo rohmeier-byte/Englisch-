@@ -4,7 +4,7 @@
 
 Es ist 20:40 Uhr. Ihr sitzt auf dem Sofa, jeder mit eigenem Handy, dazwischen die Fernbedienung als neutrale Zone. Er scrollt durch Fußballergebnisse, du durch Reels von Menschen, die im Urlaub glücklicher aussehen als du. Irgendwann fragt einer von euch: „Was wollen wir schauen?“ Der andere sagt: „Keine Ahnung, du?“ Zwanzig Minuten später läuft die dritte Folge einer Serie, die keinen von euch interessiert.
 
-Niemand hat etwas Böses getan. Es ist nur nichts passiert, und genau das schleicht sich an. Die Finanzen laufen, der Job läuft, der Haushalt läuft irgendwie. Nur die Beziehung läuft so nebenher mit, wie das Radio in der Küche.
+Böse Absicht war keine im Spiel, es ist einfach nichts passiert, und genau das schleicht sich an. Die Finanzen laufen, der Job läuft, der Haushalt läuft irgendwie. Nur die Beziehung läuft so nebenher mit, wie das Radio in der Küche.
 
 ## Selbstcheck: Wie nah ist nah?
 
@@ -20,19 +20,19 @@ Wenn du bei der dritten Frage länger überlegen musstest als bei der Frage nach
 
 ## Nähe ist Aufmerksamkeit mit Terminen
 
-Mit 90 blickst du zurück. An welchen Tag erinnerst du dich dann? Sicher nicht an die Steuererklärung, die du um 23:57 Uhr abgeschickt hast. Du erinnerst dich an Menschen, an Gespräche, die hängengeblieben sind, an stille Gesten, die mehr gesagt haben als drei Absätze Text.
+Mit 90 blickst du zurück, und die Steuererklärung, die du um 23:57 Uhr abgeschickt hast, ist längst vergessen. Hängengeblieben sind Menschen, Gespräche und stille Gesten, die mehr gesagt haben als drei Absätze Text.
 
-Trotzdem geben wir ausgerechnet dafür die schlechtesten Zeiten her. Das Abendessen kann schön sein oder zur Nebensache werden, wenn beide aufs Handy schauen und mit dem Kopf in der Mail von 16 Uhr stecken. Nähe verdunstet selten mit einem Knall. Sie geht leise, wie der Akku bei 3 Prozent, wenn man das Ladekabel nicht findet.
+Trotzdem geben wir ausgerechnet dafür die schlechtesten Zeiten her. Das Abendessen kann schön sein oder zur Nebensache werden, wenn beide aufs Handy schauen und mit dem Kopf in der Mail von 16 Uhr stecken. Nähe verabschiedet sich ohne Knall und ohne Abschiedsbrief, so leise wie der Akku bei 3 Prozent, wenn man das Ladekabel nicht findet.
 
-Große Reisen halten Beziehungen selten zusammen. Es ist der Kuss am Morgen, der nicht nach Pflicht schmeckt. Die Hand im Vorbeigehen. Ein Blick, der sagt: Ich sehe dich. Der größte Beziehungskiller heißt übrigens Gleichgültigkeit, und Streit ist dagegen fast ein Lebenszeichen. Wenn keine Fragen mehr kommen und keine Träume, bleibt nur die To-do-Liste mit zwei Namen drauf.
+Zusammen hält Beziehungen der Kuss am Morgen, der nach Lust schmeckt und nach keiner Pflicht. Dazu die Hand im Vorbeigehen und ein Blick, der sagt: Ich sehe dich. Die Weltreise darfst du trotzdem buchen. Der größte Beziehungskiller heißt übrigens Gleichgültigkeit, und Streit ist dagegen fast ein Lebenszeichen. Wenn keine Fragen mehr kommen und keine Träume, bleibt nur die To-do-Liste mit zwei Namen drauf.
 
-Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt es dauerhaft, spürst du es. Frag dich in einer ruhigen Minute: Fühle ich mich gesehen? Und bin ich selbst jemand, der sieht? Eine Beziehung, in der beide wachsen, lernt gemeinsam Neues und redet über die Zukunft statt nur über den Wochenplan. Aus Lebensabschnittspartnern werden dann Entwicklungspartner, und das klingt nach Seminar, fühlt sich aber nach Urlaub an.
+Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt es dauerhaft, spürst du es. Frag dich in einer ruhigen Minute: Fühle ich mich gesehen? Und bin ich selbst jemand, der sieht? Eine Beziehung, in der beide wachsen, lernt gemeinsam Neues und redet über die Zukunft und gern auch mal über etwas anderes als den Wochenplan. Aus Lebensabschnittspartnern werden dann Entwicklungspartner, und das klingt nach Seminar, fühlt sich aber nach Urlaub an.
 
 ## KI im Einsatz: Dein Assistent als Erinnerungsdienst für Herzensdinge
 
-KI ersetzt keine Nähe. Sie erinnert dich allerdings zuverlässiger als dein Kopf daran, dass du eigentlich mal wieder etwas Schönes tun wolltest. Wie oft hast du gedacht „Ich müsste mal …“, und dann war Monatsende?
+Küssen musst du schon selbst, aber erinnern kann dich dein Assistent zuverlässiger als dein Kopf daran, dass du eigentlich mal wieder etwas Schönes tun wolltest. Wie oft hast du gedacht „Ich müsste mal …“, und dann war Monatsende?
 
-**Tipp 1: Liebevolle Gesten als geplante Aufgabe.** Wie die Morgennachricht aus der Einleitung richtest du das einmal ein (Schritte stehen in Kapitel 1). Danach liefert dein Assistent zuverlässig, auch wenn du gerade nicht an Romantik denkst.
+**Tipp 1: Liebevolle Gesten als geplante Aufgabe.** Wie die Morgennachricht aus der Einleitung richtest du das einmal ein (Schritte stehen in Kapitel 1). Danach liefert dein Assistent zuverlässig, auch wenn du gerade nicht an Romantik denkst. Geplante Aufgaben gibt es je nach Anbieter nur mit Abo. Ohne sie fragst du den Prompt eben jeden Sonntag selbst ab.
 
 **Prompt:**
 
@@ -62,7 +62,7 @@ Du bekommst einen Fahrplan für einen Abend, an dem ihr beide mehr lacht als son
 
 > Schlage mir drei Ideen für einen Abend zu zweit vor. Wohnort: [Ort]. Wetter heute: [Wetter]. Wir mögen [Interessen], haben bis [Uhrzeit] Zeit und möchten höchstens [Betrag] ausgeben. Eine Idee darf überraschend sein.
 
-Heraus kommen drei konkrete Vorschläge, aus denen ihr nur noch wählen müsst. Das ist die Variante für Menschen, die sonst den Abend mit der Streamingauswahl verbringen.
+Heraus kommen drei konkrete Vorschläge, zum Beispiel Open-Air-Kino bei gutem Wetter, aus denen ihr nur noch wählen müsst. Das ist die Variante für Menschen, die sonst den Abend mit der Streamingauswahl verbringen.
 
 **Tipp 5: Geschenkideen für Menschen, die angeblich schon alles haben.** Jeder kennt jemanden, bei dem Wünsche mit „Ich brauch nichts“ beantwortet werden. Dann hilft eine Liste, die du über Wochen füllst. Sprich einfach in dein Handy (Wispr Flow macht daraus sauberen Text, mehr dazu in Kapitel 1), sobald dir etwas auffällt: „Er hat vom Werkzeugkasten seines Vaters erzählt“ oder „Sie guckt seit Monaten ständig nach Pflanzen“.
 
@@ -86,9 +86,9 @@ Du bekommst eine Nachricht, die du in zehn Sekunden anpassen kannst. Gib ihr ein
 
 Julia und Tobias waren seit zwölf Jahren verheiratet. Dann kam der Alltag. Ihre Gespräche drehten sich um Rechnungen, Termine und „Hast du schon …?“, und die Spülmaschine war mehr als einmal Verhandlungsthema.
 
-Julia spürte, dass etwas fehlte. Statt zu warten, bis sich von allein etwas ändert, tippte sie in ihren Assistenten: „Gib mir fünf tiefgehende Fragen für meinen Partner, um unsere Beziehung wieder zu vertiefen.“ Beim Abendessen stellte sie die erste. Tobias schaute sie an, als hätte sie gefragt, ob er ihr die Steuer erklärt. Dann antwortete er, und zwar lange. Er sprach über Dinge, die er seit Jahren nicht mehr gesagt hatte.
+Julia spürte, dass etwas fehlte. Aufs Wunder von allein wollte sie nicht warten und tippte in ihren Assistenten: „Gib mir fünf tiefgehende Fragen für meinen Partner, um unsere Beziehung wieder zu vertiefen.“ Beim Abendessen stellte sie die erste. Tobias schaute sie an, als hätte sie gefragt, ob er ihr die Steuer erklärt. Dann antwortete er, und zwar lange. Er sprach über Dinge, die er seit Jahren nicht mehr gesagt hatte.
 
-Ein paar Tage später bat sie ihren Assistenten um Date-Ideen für Eltern mit wenig Zeit. Eine Woche später saßen die beiden um sieben Uhr morgens mit einem Thermobecher Kaffee im Park, ohne Handy und ohne Programm. Es war kein großes Event. Es war ein Anfang, und Tobias bestellte danach von sich aus den nächsten Termin.
+Ein paar Tage später bat sie ihren Assistenten um Date-Ideen für Eltern mit wenig Zeit. Eine Woche später saßen die beiden um sieben Uhr morgens mit einem Thermobecher Kaffee im Park, ohne Handy und ohne Programm. Als Event ging das nicht durch, als Anfang schon, und Tobias bestellte danach von sich aus den nächsten Termin.
 
 ## Mini-Action für heute
 

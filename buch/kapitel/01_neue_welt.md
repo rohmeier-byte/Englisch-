@@ -85,7 +85,7 @@ Auch Kleinkram geht. Frag deinen Assistenten morgens, ob du einen Schirm brauchs
 
 ## Wenn der Kopf zum Schreibtisch wird
 
-Es gibt Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Für solche Momente brauchst du kein Coachingprogramm mit zehn Punkten, sondern genau einen Satz an deinen Assistenten:
+Es gibt Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Für solche Momente reicht ein einziger Satz an deinen Assistenten, ganz ohne Coachingprogramm mit zehn Punkten:
 
 **Prompt:**
 
@@ -95,9 +95,9 @@ Heraus kommen ein einfacher Atemrhythmus und eine Frage, die den Faden zurückgi
 
 ## Du bleibst die Regisseurin
 
-Dein Assistent ist die Lichttechnikerin hinter der Bühne. Sie justiert Scheinwerfer, sortiert Kabel und sagt Bescheid, wenn der Auftritt in zehn Minuten beginnt. Was gespielt wird, entscheidest du. Er schlägt vor, du streichst durch. Er liefert dir eine zweite Sicht auf eine knifflige Entscheidung, du suchst dir die aus, die zu dir passt.
+Dein Assistent ist die Lichttechnikerin hinter der Bühne. Sie justiert Scheinwerfer, sortiert Kabel und sagt Bescheid, wenn der Auftritt in zehn Minuten beginnt. Was gespielt wird, entscheidest du. Sie schlägt vor, du streichst durch. Sie liefert dir eine zweite Sicht auf eine knifflige Entscheidung, du suchst dir die aus, die zu dir passt.
 
-Dein Humor, deine Haltung und dein Bauchgefühl lassen sich nicht herunterladen, und deshalb sitzt du in diesem Theater in der ersten Reihe. Der Assistent übernimmt den Kleinkram, damit du Luft hast für den Teil des Lebens, der Applaus verdient. Wer sich vor dem Ersetztwerden fürchtet, darf gern erst einmal die Morgennachricht ausprobieren. Die ersetzt bisher nur den Wecker.
+Dein Humor, deine Haltung und dein Bauchgefühl lassen sich nicht herunterladen, und deshalb sitzt du in diesem Theater in der ersten Reihe. Der Kleinkram wandert zu ihr, damit du Luft hast für den Teil des Lebens, der Applaus verdient. Wer sich vor dem Ersetztwerden fürchtet, darf gern erst einmal die Morgennachricht ausprobieren. Die ersetzt bisher nur den Wecker.
 
 ## Antworten prüfen
 
