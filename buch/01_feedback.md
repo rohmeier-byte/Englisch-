@@ -63,7 +63,7 @@ Die Tools sind der Teil, der am schnellsten altert. Stand der Prüfung im Dezemb
 Grundsätzliche Punkte:
 
 - **Das Buch kennt fast nur ChatGPT.** 2026 nutzen viele Frauen Gemini (im Android Handy), Copilot (im Büro), Meta AI (in WhatsApp und Instagram) oder Claude. Eine Leserin mit einem anderen Assistenten fühlt sich nicht angesprochen.
-- **Lange Toollisten altern am schnellsten.** Im ganzen Buch werden über 40 Tools empfohlen, allein die Toolbox am Ende nennt rund 20. Ein Jahr später ist ein Teil davon verschwunden, und genau das sieht man in Rezensionen.
+- **Lange Toollisten altern am schnellsten.** Im ganzen Buch werden über 40 Tools empfohlen, allein die Toolbox am Ende nennt rund 20. Ein Jahr später ist ein Teil davon verschwunden, und genau das sieht man in Rezensionen. Vorschlag: Im Buch stehen nur fünf bis acht feste Größen, die vollständige Toolliste liegt per QR Code auf eurer Website und wird dort gepflegt.
 - **Die eigenen Coachinnen MIA und LOU.** MIA wird an sechs Stellen empfohlen, mit Beispielprompt und Antwort, und als „humorvolle Therapeutin“ bezeichnet. Wenn es sie nicht mehr gibt, laufen Leserinnen ins Leere. Dasselbe gilt für LOU und den QR Code am Ende.
 
 ### 3. Die Prompts sind zu allgemein
@@ -127,12 +127,13 @@ Dazu wechseln die Anführungszeichen zwischen „deutsch“ und “englisch”.
 - **Die Titelseite** ist schwarze Schrift auf Weiß, ohne Gestaltung. Für die Zielgruppe „Frau, Glow up, High Vibes“ verschenkt das viel. Das Cover ist auf Amazon das wichtigste Verkaufsargument.
 - **Der Titel** „High Tech, High Vibes, Happy Life“ ist eingängig. Der Untertitel wechselt zwischen Titelseite und Innenteil und ist lang. Für Amazon zählen Untertitel mit Suchbegriffen wie „KI im Alltag“, „ChatGPT für Frauen“, „Selfcare“.
 - **Seite 4** besteht nur aus einem Satz mit Gerätenamen. Das ist Werbung ohne Not.
+- **Der „Genie“ aus der Flasche** (Seite 15) ist ein Anglizismus. Auf Deutsch heißt er Flaschengeist.
 
 ### 8. Rechtliches und Verantwortung
 
-- **Finanztipps.** Konkrete Anbieter (Trade Republic, Scalable, N26, Revolut) mit „perfekt für deinen ersten ETF“ wirken wie Empfehlungen. Ein kurzer Hinweis, dass das keine Anlageberatung ist, gehört dazu. Das 70/20/10 Modell ist für viele Frauen mit Miete in Hamburg oder München unrealistisch; die Beispielrechnung mit 3.000 Euro netto und 600 Euro Spaßbudget kann Leserinnen mit kleinerem Einkommen eher frustrieren.
+- **Finanztipps.** Konkrete Anbieter (Trade Republic, Scalable, N26, Revolut) mit „perfekt für deinen ersten ETF“ wirken wie Empfehlungen. Ein kurzer Hinweis, dass das keine Anlageberatung ist, gehört dazu. Sarahs Geschichte in Kapitel 4 mit N26 und Trade Republic liest sich wie Werbung; dort würde ich die Markennamen streichen. Das 70/20/10 Modell ist für viele Frauen mit Miete in Hamburg oder München unrealistisch; die Beispielrechnung mit 3.000 Euro netto und 600 Euro Spaßbudget kann Leserinnen mit kleinerem Einkommen eher frustrieren.
 - **Gesundheit und Psyche.** Eine KI als „Therapeutin“ zu bezeichnen, ist heikel. Seit 2025 gibt es viel Berichterstattung über Menschen in Krisen, die sich auf Chatbots verlassen haben. Ein Satz, wann man sich echte Hilfe holt (Hausarzt, Telefonseelsorge 0800 111 0 111), schützt Leserinnen und euch.
-- **Amazon KDP fragt bei jeder Veröffentlichung**, ob Texte oder Bilder mit KI erstellt wurden. Wenn ihr die Neuauflage mit KI überarbeitet, müsst ihr das dort angeben. Bei einem Buch über KI ist diese Angabe sogar ein Argument.
+- **Amazon KDP fragt bei jeder Veröffentlichung**, ob Texte oder Bilder mit KI erstellt wurden. Amazon unterscheidet dabei zwei Fälle. Stammen Texte, Bilder oder Übersetzungen von einer KI, müsst ihr das angeben. Schreibt ihr selbst und die KI hilft nur beim Überarbeiten, Ideen sammeln oder Korrigieren, entfällt die Angabe. Bei der Neuauflage solltet ihr deshalb vorher festlegen, wer was schreibt.
 - **Impressum.** Hier steht eine private Wohnadresse. Das ist für ein Impressum Pflicht, es gibt aber Impressumsdienste, die eine Geschäftsadresse stellen, wenn ihr das lieber hättet.
 
 ## Wie das Buch heute am Markt dasteht
@@ -147,7 +148,8 @@ Dazu wechseln die Anführungszeichen zwischen „deutsch“ und “englisch”.
 - ein Untertitel mit Suchbegriffen
 - die ersten zehn Seiten als Leseprobe: Der Chaosmorgen gehört genau dorthin
 - etwas, das bleibt, wenn die Tools sich ändern: eine Begleitseite oder eine eigene Coachin, die ihr selbst aktualisiert, damit das Buch nicht jedes Jahr veraltet
-- echte Stimmen von euch beiden. Zwillingsschwestern, die zusammen schreiben, ist eine schöne Geschichte, die im Buch bisher nur auf einer halben Seite vorkommt
+- echte Stimmen von euch beiden. Zwillingsschwestern, die zusammen schreiben, ist eine schöne Geschichte, die im Buch bisher nur auf einer halben Seite vorkommt. Die Alltagsgeschichten handeln alle von erfundenen Frauen. Wenn ihr dort eure eigenen Erlebnisse erzählt, kann euch das niemand nachmachen, und ein Buch von echten Menschen hebt sich von den vielen Ratgebern ab, die inzwischen komplett von KI geschrieben auf Amazon landen
+- eine klare Entscheidung zum Bonus: Gibt es LOU und BetterMind noch, und soll das Buch künftig zu AKASHA passen?
 
 
 ## Mein Vorschlag für den nächsten Schritt
