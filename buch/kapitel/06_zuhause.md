@@ -38,7 +38,7 @@ Drei Dinge machen aus einer Wohnung einen Ort, der dich auflädt.
 
 > Ich zeige dir gleich per Kamera meinen [Raum, z. B. Wohnzimmer]. Sag mir danach, was du siehst, und gib mir fünf konkrete, günstige Ideen, wie der Raum gemütlicher und besser strukturiert wird. Mein Stil ist [z. B. hell und skandinavisch], und ich habe [z. B. zwei Stunden am Wochenende] Zeit.
 
-Heraus kommt eine Einschätzung, die ehrlicher ist als die deiner Schwiegermutter, und dazu eine kurze Liste für den Samstag. Die Kamerafunktion gibt es in der App von ChatGPT, Claude und Gemini. Wer lieber Fotos hochlädt, bekommt dasselbe Ergebnis.
+Heraus kommt eine Einschätzung, die direkter ausfällt als die deiner Schwiegermutter, und dazu eine kurze Liste für den Samstag. Die Kamerafunktion gibt es in der App von ChatGPT, Claude und Gemini. Wer lieber Fotos hochlädt, bekommt dasselbe Ergebnis.
 
 **Prompt:**
 
@@ -54,17 +54,17 @@ Dabei entsteht ein Text, den Vermieter tatsächlich zu Ende lesen. Gib hier kein
 
 ## Minimalismus: Raum für das, was zählt
 
-Minimalismus heißt nicht, in einem leeren Zimmer mit einer Matratze und einer Zimmerpflanze zu leben, außer du stehst darauf. Er bedeutet, Platz für das zu schaffen, was dir gut tut, in der Wohnung, im Kopf und im Terminkalender.
+Ein leeres Zimmer mit einer Matratze und einer Zimmerpflanze ist Minimalismus in der Extremversion, die nur taugt, wenn du darauf stehst. Für alle anderen heißt er schlicht, Platz für das zu schaffen, was dir gut tut: in der Wohnung, im Kopf und im Terminkalender. Wer weniger besitzt, putzt weniger, sucht weniger und streitet seltener darüber, wem die Socke auf dem Boden gehört.
 
-Jeder Gegenstand will etwas von dir. Er will abgestaubt, sortiert, repariert oder irgendwann entsorgt werden. Der Pulli, den du nie trägst, nimmt nicht nur Platz im Schrank ein, sondern jeden Morgen einen kurzen Gedanken in deinem Kopf: „Den müsste ich mal anziehen. Oder weggeben. Oder umnähen.“ Das summiert sich, und dann stehst du im Flur und fühlst dich müde, ohne dass etwas passiert ist.
+Jeder Gegenstand will etwas von dir. Er will abgestaubt, sortiert, repariert oder irgendwann entsorgt werden. Der Pulli, den du nie trägst, belegt Platz im Schrank und jeden Morgen einen kurzen Gedanken in deinem Kopf: „Den müsste ich mal anziehen. Oder weggeben. Oder umnähen.“ Das summiert sich, und dann stehst du im Flur und fühlst dich müde, ohne dass etwas passiert ist.
 
 Drei Schritte reichen für den Anfang:
 
 1. Sortiere aus, was du weder benutzt noch liebst.
 2. Gib jedem Ding, das bleibt, einen festen Platz.
-3. Kaufe künftig bewusster ein, lieber ein gutes Stück als drei Schnäppchen.
+3. Kaufe künftig überlegter ein, lieber ein gutes Stück als drei Schnäppchen.
 
-Frag dich dabei nicht, ob du etwas „irgendwann“ brauchst. Frag dich, ob es dich heute freut oder entlastet. Was in keine der beiden Kategorien fällt, darf gehen, auch das Hochzeitsgeschenk von der Tante.
+Die Frage „Brauche ich das irgendwann?“ kannst du streichen, denn die beantwortet jeder Gegenstand mit Ja. Frag dich lieber, ob er dich heute freut oder entlastet. Was in keine der beiden Kategorien fällt, darf gehen, auch das Hochzeitsgeschenk von der Tante.
 
 ### Die 30-Tage-Challenge als geplante Aufgabe
 
@@ -96,7 +96,7 @@ Sie wollte radikal werden, hatte aber weder Zeit noch Kraft. Also fragte sie ihr
 
 Die Antwort war unspektakulär. Sie solle mit der einfachsten Ecke anfangen, der Kommode im Flur, und danach jeden Tag eine einzige Schublade vornehmen. Sabine probierte es aus, nach Marie Kondos Frage: „Macht mich das glücklich?“ Eine Schublade am Tag, mit einem Kind, das ständig dazwischenfragte, ob es auch aussortiert wird.
 
-Nach drei Monaten hatte sie nicht nur freie Flächen, sondern einen Esstisch, an dem gegessen wurde. „Ich hätte nie gedacht, dass mein Chaos draußen so viel mit dem Chaos in meinem Kopf zu tun hat. Als die Wohnung ruhiger wurde, wurde ich es auch.“
+Nach drei Monaten hatte sie freie Flächen und einen Esstisch, an dem wieder gegessen wurde. „Ich hätte nie gedacht, dass mein Chaos draußen so viel mit dem Chaos in meinem Kopf zu tun hat. Als die Wohnung ruhiger wurde, wurde ich es auch.“
 
 ## Mini-Action für heute
 

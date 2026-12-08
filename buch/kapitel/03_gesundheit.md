@@ -24,11 +24,11 @@ Schlaf, Bewegung, Ernährung und Kopf hängen zusammen wie die Kabel hinter dem 
 
 ### Schlaf
 
-Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Weniger Schlaf für mehr Zeit ist ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren.
+Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Eine Stunde früher aufstehen, um Zeit zu gewinnen, ist ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren.
 
 Viele Frauen erzählen, dass abends keine Zeit für Rituale bleibt. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen (ja, auch der Wecker kann ein Wecker sein). Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war.
 
-Dein Assistent kann dir daraus eine Routine bauen, die zu deinem Leben passt und nicht zu dem einer Yogalehrerin auf Bali.
+Dein Assistent kann dir daraus eine Routine bauen, die in dein Leben passt, mit Wäschebergen und Elternabend, und zum Leben einer Yogalehrerin auf Bali nichts beitragen muss.
 
 **Prompt:**
 
@@ -36,7 +36,7 @@ Dein Assistent kann dir daraus eine Routine bauen, die zu deinem Leben passt und
 
 Heraus kommt ein Ablauf mit zwei Varianten, die du direkt ausprobieren kannst, auch an Tagen, an denen du dich vor dem Zähneputzen drücken willst.
 
-Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App inzwischen oft ein KI-Coach. Er zeigt dir, wie lange du wirklich geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst. Als Befund taugt es nicht, dazu unten mehr.
+Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App inzwischen oft ein KI-Coach. Er zeigt dir, wie lange du wirklich geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst. Als Befund taugt es nicht, dazu unten im Hinweiskasten mehr. Symptome deutet dein Assistent hier übrigens nie, denn dafür gibt es Ärztinnen.
 
 ### Bewegung
 
@@ -52,7 +52,7 @@ Du bekommst fünf Mini-Übungen, die auch im Büro funktionieren, ohne dass jema
 
 ### Ernährung
 
-Wenn du nach dem Essen müde wirst, steckt oft keine Willensschwäche dahinter. Dein Körper kommt mit Weißmehl und Zucker allein nicht weit. Er mag Eiweiß, gute Fette und Vollkorn, dazu Gemüse, Hülsenfrüchte und Nüsse. Je weniger verarbeitet, desto besser. Das ist keine Wissenschaft für Fortgeschrittene.
+Wenn du nach dem Essen müde wirst, liegt es oft am Teller und selten an deiner Willenskraft. Mit Weißmehl und Zucker allein kommt dein Körper nicht weit. Er mag Eiweiß, gute Fette und Vollkorn, dazu Gemüse, Hülsenfrüchte und Nüsse. Je weniger verarbeitet, desto besser. Dafür brauchst du kein Ernährungsstudium.
 
 Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu denken. Die Antwort auf „Was gibt es heute?“ lautet dann meistens Toast, und das Gemüsefach starrt dich vorwurfsvoll an. Hier hilft dein Assistent, und zwar mit einem Foto. Du machst ein Bild von deinem Kühlschrank, schickst es ab und lässt dir ein Abendessen bauen.
 
@@ -60,13 +60,13 @@ Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu d
 
 > Hey KI, das ist ein Foto meines Kühlschrank-Inhalts. Zeig mir, was du draufhast, und kreiere daraus spontan ein leckeres Abendessen. Gerne easy, aber mit Wow-Effekt!
 
-Heraus kommt ein Rezept aus dem, was da ist, auch wenn es nur zwei Eier, ein halber Brokkoli und der Rest Feta sind. Wenn du magst, ergänze „vegetarisch“ oder „in 15 Minuten“.
+Heraus kommt ein Rezept aus dem, was da ist, auch wenn es nur zwei Eier, ein halber Brokkoli und der Rest Feta sind. Wenn du magst, ergänze „vegetarisch“ oder „in 15 Minuten“. Wer Allergien hat oder etwas nicht verträgt, schreibt das dazu, denn dein Assistent kann zwar Brokkoli erkennen, aber keine Gedanken lesen.
 
-Wer genauer hinschauen will, was auf dem Teller landet, kann Yazio ausprobieren. Die deutsche App lässt sich kostenlos nutzen und zeigt dir, ob dein Mittagessen aus Nährstoffen besteht oder nur aus Hoffnung.
+Wer genauer hinschauen will, was auf dem Teller landet, kann Yazio ausprobieren. Die deutsche App lässt sich kostenlos nutzen (manche Funktionen gibt es nur mit Abo) und zeigt dir, ob dein Mittagessen aus Nährstoffen besteht oder nur aus Hoffnung.
 
 ### Kopf
 
-Der gesündeste Smoothie bringt wenig, wenn dein Kopf im Dauerstress hängt. Kleine Pausen helfen mehr, als man denkt. Fünf Minuten Dankbarkeit am Morgen. Die 4-7-8-Atmung: vier Sekunden einatmen, sieben halten, acht ausatmen. Ein Abend pro Woche, an dem das Handy im Flur schläft und dein Partner lernt, dass Gespräche auch ohne Streamingdienst funktionieren.
+Der gesündeste Smoothie bringt wenig, wenn dein Kopf im Dauerstress hängt. Kleine Pausen helfen mehr, als man denkt. Probiere fünf Minuten Dankbarkeit am Morgen, noch vor der ersten Mail. Probiere die 4-7-8-Atmung, bei der du vier Sekunden einatmest, sieben hältst und acht ausatmest. Und gönn dir einen Abend pro Woche, an dem das Handy im Flur schläft und dein Partner lernt, dass Gespräche auch ohne Streamingdienst funktionieren.
 
 Für geführte Meditationen und Einschlafhilfen auf Deutsch lohnt sich Insight Timer. Du findest dort eine riesige Sammlung, viele Übungen kosten nichts, und du darfst so lange stöbern, bis eine Stimme dabei ist, die du nicht nervig findest.
 
@@ -75,6 +75,8 @@ Für geführte Meditationen und Einschlafhilfen auf Deutsch lohnt sich Insight T
 > Ich bin gerade gestresst, weil [Situation]. Gib mir drei Methoden, mit denen ich innerhalb von fünf Minuten runterkomme und meine Gedanken ordne. Erkläre jede in zwei Sätzen, damit ich sie sofort machen kann.
 
 Du bekommst drei Mini-Übungen für den Moment, in dem du am liebsten die Tür zuknallen würdest.
+
+Wenn du magst, bitte deinen Assistenten zusätzlich um einen Wochenplan mit festen Zeiten für Essen, Bewegung und Pausen. Er darf ruhig realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt (das ist ungefähr jeder dritte).
 
 ## Hinweis Gesundheit
 
@@ -90,9 +92,9 @@ Du bekommst drei Mini-Übungen für den Moment, in dem du am liebsten die Tür z
 
 Lina, 34, arbeitet im Marketing und lebte von drei Tassen Kaffee am Morgen und einem Mittagessen, das sie zwischen zwei Calls verschluckte. Abends lag sie erschöpft auf dem Sofa, den Vorsatz „heute noch Sport“ im Gepäck, den sie nie auspackte.
 
-Eines Abends fotografierte sie den Kühlschrank, mehr aus Neugier als aus Hoffnung. Zwei Minuten später stand ein Linsengericht auf dem Plan, das sie tatsächlich kochte. Am nächsten Tag ließ sie sich vom Assistenten eine Abendroutine bauen, in der das Handy um 21:30 Uhr im Flur landet. Ihr Freund fand das erst übertrieben, dann ruhig.
+Eines Abends fotografierte sie den Kühlschrank, aus purer Neugier und ohne jede Hoffnung. Zwei Minuten später stand ein Linsengericht auf dem Plan, das sie tatsächlich kochte. Am nächsten Tag ließ sie sich vom Assistenten eine Abendroutine bauen, in der das Handy um 21:30 Uhr im Flur landet. Ihr Freund fand das erst übertrieben, dann ruhig.
 
-Die App ihrer Uhr schlug ihr nach zwei Wochen vor, den Spaziergang nach dem Mittagessen zu verlängern. Lina machte daraus ihr heimliches Telefonat-Ritual. Mit Yazio sah sie, dass ihr Eiweiß fehlte, und tauschte die Kekse im Notfallfach gegen Nüsse und Joghurt. Nach einem Monat war sie nicht perfekt, aber um 15 Uhr noch wach. Ihr Kommentar dazu: „Ich habe mein Nachmittagstief nicht besiegt, aber wir duzen uns jetzt.“
+Die App ihrer Uhr schlug ihr nach zwei Wochen vor, den Spaziergang nach dem Mittagessen zu verlängern. Lina machte daraus ihr heimliches Telefonat-Ritual. Mit Yazio sah sie, dass ihr Eiweiß fehlte, und tauschte die Kekse im Notfallfach gegen Nüsse und Joghurt. Nach einem Monat war sie um 15 Uhr noch wach, was für ihre Verhältnisse an ein Wunder grenzte. Ihr Kommentar dazu: „Mein Nachmittagstief ist noch da, aber wir duzen uns jetzt.“
 
 ## Mini-Action für heute
 

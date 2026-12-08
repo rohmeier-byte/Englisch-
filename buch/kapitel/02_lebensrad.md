@@ -6,7 +6,7 @@ Drück dein Leben kurz auf Pause und schau von oben drauf, so wie aus dem Flugze
 
 Meistens läuft es ungleich. Im Job rollt es, aber der Rücken meldet sich mit einer Beschwerde, die klingt wie ein Kündigungsschreiben. Das Konto sieht ordentlich aus, doch Freundinnen hörst du nur noch als Sprachnachricht, die du auf 1,5-facher Geschwindigkeit abspielst. Oder die Wohnung ist ein Traum, nur du bist selten drin.
 
-Genau dafür gibt es das Lebensrad. Es ist ein Kreis mit sechs Bereichen, und du gibst jedem Bereich eine Zahl. Das war es schon. Kein Test, keine Auswertung durch irgendwen, nur du und ein Stift.
+Genau dafür gibt es das Lebensrad. Es ist ein Kreis mit sechs Bereichen, und du gibst jedem Bereich eine Zahl. Das war es schon. Niemand prüft das, niemand wertet es aus, und die Schulnote bekommst du auch nicht. Du brauchst einen Stift und fünf Minuten.
 
 ## Die sechs Bereiche
 
@@ -39,7 +39,7 @@ Nimm einen Stift oder eine Notiz-App. Bewerte jeden Bereich von 1 (läuft gar ni
 | Persönliche Entwicklung | | |
 | Achtsamkeit, Intuition und Manifestation | | |
 
-Die dritte Spalte ist der eigentliche Trick. Gesucht ist der kleinste Schritt, mehr braucht es hier nicht. Bei Schlaf kann das heißen: Handy abends in die Küche legen. Bei Beziehungen: Mama anrufen, bevor sie fragt, ob du noch lebst. Ein Punkt mehr heißt selten ein neues Leben, meistens heißt er eine einzige Handlung.
+Die dritte Spalte ist der eigentliche Trick. Gesucht ist der kleinste Schritt, mehr braucht es hier nicht. Bei Schlaf kann das heißen: Handy abends in die Küche legen. Bei Beziehungen: Mama anrufen, bevor sie fragt, ob du noch lebst. Für einen Punkt mehr brauchst du kein neues Leben, eine einzige Handlung reicht.
 
 ## KI im Einsatz
 
@@ -55,4 +55,4 @@ Du musst dem Vorschlag nicht folgen. Wenn dein Gefühl sagt, dass Zuhause vor Ge
 
 ## Und jetzt
 
-Ab Kapitel 3 kannst du entweder der Reihe nach lesen oder direkt bei deinem niedrigsten Wert einsteigen. Wir beginnen in der Reihenfolge des Rades, mit dem Bereich, der alles andere trägt. Ohne einen Körper, der mitspielt, wird auch der schönste Plan zur Theorie. Los geht es mit deiner Gesundheit.
+Ab Kapitel 3 kannst du entweder der Reihe nach lesen oder direkt bei deinem niedrigsten Wert einsteigen. Wir beginnen in der Reihenfolge des Rades, mit dem Bereich, der alles andere trägt. Los geht es mit deiner Gesundheit.

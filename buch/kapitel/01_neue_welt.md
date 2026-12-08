@@ -1,0 +1,202 @@
+*Ein Prompt ist nur eine Bestellung.
+Wer „Salat“ sagt, bekommt eben irgendeinen.*
+
+# Kapitel 1: Neue Welt: KI als Alltagshelferin
+
+Du stehst im Flur, in der einen Hand den Autoschlüssel, in der anderen das Handy, und fragst dich, ob du die Mülltonne rausgestellt hast. Die Antwort steht nirgends. Im Kalender steht dafür, dass heute Zahnarzt ist. Seit zwanzig Minuten schon. Du erinnerst dich dunkel, dass dein Kopf dich gestern Abend noch daran erinnern wollte, aber der hatte offenbar schon Feierabend.
+
+Genau für diese Momente gibt es KI-Assistenten. Sie sind keine Zauberei und auch kein Roboter mit Blinklicht, der dir nachts das Handy aufladet. Sie sind Programme, mit denen du schreiben oder sprechen kannst wie mit einer sehr belesenen Kollegin, die nie genervt die Augen verdreht. Du fragst, sie antwortet. Du bittest, sie erledigt. Und wenn du dich unklar ausdrückst, rät sie, was du meinen könntest, und liegt dabei erstaunlich oft richtig.
+
+Bevor wir ins Erklären kommen, richtest du dir als Erstes die Morgennachricht aus der Einleitung ein. Das dauert etwa fünf Minuten, und danach hast du schon mehr geschafft als so mancher Montag.
+
+## Deine Morgennachricht in sechs Schritten
+
+Die Nachricht um 6:45 Uhr und die Frage um halb acht sind geplante Aufgaben. Du erklärst deinem Assistenten einmal, was er wann tun soll, und ab dann meldet er sich jeden Tag von selbst. Die Menüs ändern sich bei den Anbietern ständig, deshalb beschreiben wir hier keine Klickwege. Die Schritte sind bei ChatGPT, Claude und Gemini im Kern dieselben, und im Zweifel fragst du den Assistenten selbst, wo er die Funktion versteckt hat.
+
+**Schritt 1: Assistent holen.** Lade dir die App von ChatGPT, Claude oder Gemini aufs Handy und leg ein Konto an. Wer ohnehin Gmail und Google Drive nutzt, fährt mit Gemini meist am bequemsten, weil das Konto schon da ist. Die Grundfunktionen kosten nichts. Geplante Aufgaben und der Zugriff auf Kalender und Mails gibt es je nach Anbieter nur mit Abo. Schau also kurz nach, was dein Anbieter gerade für dich freischaltet, bevor du dich über eine fehlende Funktion ärgerst.
+
+**Schritt 2: Konto verbinden.** Wenn dein Assistent in Kalender, Mails oder Ordner schauen soll, erlaubst du ihm das in den Einstellungen. Das ist freiwillig. Ohne Verbindung funktioniert die Morgennachricht trotzdem, sie weiß dann nur nichts über deinen Terminkalender und kann dich nicht an den Zahnarzt erinnern. Gib dem Assistenten nur Zugriff auf das, was er für die Aufgabe braucht.
+
+**Schritt 3: Die erste Aufgabe planen.** Du sagst dem Assistenten in einem normalen Chat, was er tun soll und wann. Das geht getippt oder gesprochen. Zum Beispiel so:
+
+**Prompt:**
+
+> Richte eine geplante Aufgabe ein, die jeden Morgen um 6:45 Uhr läuft. Schick mir dann eine kurze Nachricht mit drei Teilen: meine Termine heute, alles Wichtige aus meinen Mails und die Punkte von meiner Einkaufsliste, die ich auf dem Weg erledigen könnte. Schreib freundlich, knapp und mit einem Augenzwinkern, höchstens acht Sätze.
+
+Dabei kommt eine Morgennachricht heraus, die du morgens zwischen Zähneputzen und Kaffee lesen kannst. Der Assistent bestätigt dir meist, was er eingerichtet hat. Wenn nicht, fragst du nach, ob die Aufgabe gespeichert ist.
+
+**Schritt 4: Die Lebensfrage planen.** Die zweite Aufgabe ist kürzer und gefällt vielen am besten:
+
+**Prompt:**
+
+> Richte eine zweite geplante Aufgabe ein, jeden Morgen um 7:30 Uhr. Stell mir eine einzige Frage, über die ich beim Kaffee nachdenken kann. Sie soll mich zu einer kleinen Entscheidung für heute bringen, auf die ich in einem Jahr stolz sein werde. Jeden Tag eine andere Frage, nie dieselbe zweimal.
+
+Du bekommst damit jeden Morgen einen kleinen Denkanstoß, bevor die Welt ihre Wünsche anmeldet.
+
+**Schritt 5: Benachrichtigungen erlauben.** Damit die Nachricht dich auch erreicht, erlaubst du der App, dir Mitteilungen zu schicken. An dieser Stelle scheitern die meisten. Das Handy fragt, und man tippt gedankenlos auf „Nicht erlauben“. Die Technik hat damit nichts zu tun.
+
+**Schritt 6: Einmal testen.** Bitte den Assistenten, die Aufgabe jetzt sofort einmal auszuführen. Passt der Ton nicht, sagst du ihm einfach, was anders sein soll: kürzer, frecher, ohne Smileys. Er merkt sich das für die nächsten Tage.
+
+Und falls dein Anbieter geplante Aufgaben nur gegen Abo anbietet, das du gerade nicht hast, hilft ein Trick. Leg dir eine feste Erinnerung im Handy an, die dich um 6:45 Uhr daran erinnert, deinem Assistenten drei Wörter zu schreiben: „Mein Tag, bitte.“ Das ist weniger glamourös, bringt dir aber dieselbe Nachricht, nur mit einem Handgriff mehr.
+
+## Die drei Assistenten im Vergleich
+
+Du musst dich nicht für ein Leben lang entscheiden. Probier einen aus, und wenn er dir nicht liegt, nimmst du den nächsten. Die Wechselkosten liegen bei null, und beleidigt ist keiner von ihnen. Die Prompts in diesem Buch funktionieren in allen dreien.
+
+**ChatGPT** kann am meisten auf einmal. Bilder erzeugen, Projekte anlegen, geplante Aufgaben, einen Agenten losschicken, der Erledigungen übernimmt. Das ist der Schweizer Taschenmesser-Typ, der auf jeder Party etwas aus der Tasche zieht, was keiner bestellt hat. Kostenlos nutzbar mit Grenzen.
+
+**Claude** schreibt die natürlichsten Texte. Wenn deine Mail an die Schwiegermutter freundlich klingen soll und trotzdem klar ist, dass du Weihnachten nicht zum dritten Mal in Folge ausrichtest, ist Claude deine erste Wahl. Stark bei langen Dokumenten, und er merkt sich deine Projekte. Ebenfalls kostenlos nutzbar mit Grenzen.
+
+**Gemini** arbeitet mit Gmail, Kalender, Fotos und Maps zusammen und erzeugt auch Videos. Wer seine halbe Existenz bei Google gespeichert hat, spart sich hier das Hin- und Herkopieren. Auch hier gibt es eine kostenlose Version mit Grenzen.
+
+**Copilot** lohnt sich für alle, die den Arbeitstag in Word und Outlook verbringen. **Meta AI** steckt schon in WhatsApp, du musst also nur eine neue Unterhaltung anfangen.
+
+## Prompts: Bestellen wie im Restaurant
+
+Ein Prompt ist die Anweisung, die du deinem Assistenten gibst. Am besten stellst du dir eine Bestellung im Restaurant vor.
+
+„Einen Salat, bitte!“ Das kann alles Mögliche sein. Ein Gurkensalat? Eine schicke Quinoa-Bowl? Ein Oktopus-Carpaccio (ähm, nein danke)? Der Kellner rät, und du isst, was kommt.
+
+Probier es so:
+
+**Prompt:**
+
+> Ich hätte gern einen knackigen Rucola-Salat mit Ziegenkäse, karamellisierten Walnüssen und Honig-Senf-Dressing. Das Dressing bitte extra.
+
+Jetzt weiß die Küche, was auf den Teller soll. Mit deinem Assistenten läuft es genauso. Sag ihm, was du brauchst, für wen, in welchem Ton und wie lang es sein darf. Gib ihm eine Rolle („Du bist meine Ernährungsberaterin“), nenn ein Beispiel für das, was du magst, und schreib dazu, was er auf keinen Fall tun soll. Wenn die erste Antwort nicht passt, bestellst du nach: „Kürzer“, „frecher“, „mit Zahlen“. Niemand schickt im Restaurant den ganzen Teller zurück, ohne ein Wort zu sagen. Du sagst „mehr Walnüsse“, und es gibt mehr Walnüsse.
+
+## Was dein Assistent außerdem kann
+
+**Sprechen statt tippen.** Alle drei Assistenten haben einen Sprachmodus, in dem du einfach redest. Noch bequemer wird es mit Wispr Flow. Das Programm schreibt, was du sagst, in jede App, in Mails, Chats und Notizen. Dabei glättet es den Text und streicht die Ähms und Füllwörter. Du diktierst Mails, Ideen und Notizen aus Gesprächen beim Spazierengehen, im geparkten Auto oder auf dem Sofa mit hochgelegten Füßen. Dein Daumen wird es dir danken.
+
+**Fotos zeigen.** Du fotografierst den Kühlschrank, den Kleiderschrank, das Wohnzimmer oder den Brief vom Amt, den du schon dreimal gelesen und nicht verstanden hast. Der Assistent sieht hin und antwortet. Aus zwei Eiern, einem halben Brokkoli und einem Stück Feta macht er ein Abendessen, ohne dabei zu kichern.
+
+**Projekte und Gedächtnis.** In einem Projekt sammelst du alles zu einem Thema an einem Ort: Dokumente, Vorgaben, frühere Gespräche. Außerdem merkt sich dein Assistent auf Wunsch, was du ihm über dich erzählt hast, etwa dass du vegetarisch isst, einen Hund hast und Montagnachmittage hasst. Du musst es nicht jedes Mal neu erklären. In den Einstellungen siehst du, was gespeichert ist, und kannst es löschen.
+
+**Geplante Aufgaben.** Die hast du gerade eingerichtet. Sie eignen sich für alles, was regelmäßig wiederkommt: eine Erinnerung an den Geburtstag deiner Schwester mit Geschenkidee gleich dazu, ein wöchentlicher Wochenplan am Sonntagabend, ein Nachrichtenüberblick, der dir nicht das Herz schwer macht.
+
+**Agenten.** Ein Agent ist ein Assistent, der neben dem Reden auch Schritte selbst ausführt. Er recherchiert, vergleicht Angebote, füllt Formulare vor und fasst zusammen, was er gefunden hat. Du gibst ihm eine Aufgabe, etwa „Finde drei Hotels in Strandnähe, die Hunde erlauben, und stell sie mir in einer Tabelle gegenüber“, und siehst ihm dabei zu oder holst dir einen Kaffee. Kaufen und Buchen lässt du ihn nie allein, das machst du am Ende selbst. Agenten gibt es je nach Anbieter nur mit Abo.
+
+**Bilder erzeugen.** Eine Geburtstagskarte mit dem Hund im Ballonkleid, eine Einladung zum Mädelsabend, ein Vision Board für Kapitel 9. Du beschreibst, was du dir vorstellst, und der Assistent malt es. Gemini erzeugt auf Wunsch auch kurze Videos. Sollen Freundinnen oder Kinder auf dem Bild zu sehen sein, fragst du vorher kurz nach, ob das für sie in Ordnung ist.
+
+**Listen für alles.** Einkauf, Packliste, Geschenkideen für Menschen, die angeblich schon alles haben. Du sprichst alles ungeordnet ins Handy, und der Assistent sortiert es nach Supermarktabteilung, Reihenfolge oder Dringlichkeit. Das spart dir die Zettel, die du ohnehin zu Hause liegen lässt. In Kapitel 5 und 6 begegnen dir Listen wieder, zum Beispiel für kleine Gesten und fürs Ausmisten.
+
+Auch Kleinkram geht. Frag deinen Assistenten morgens, ob du einen Schirm brauchst, und er sagt es dir, ohne vorwurfsvoll auf deine Wolkenapp zu blicken. Kleine Fragen wie diese sind der beste Einstieg, weil du sofort merkst, ob die Antwort stimmt.
+
+## Antworten prüfen
+
+Dein Assistent klingt immer überzeugt, auch wenn er danebenliegt. Er erfindet manchmal Fakten, Zahlen und sogar Quellen, und zwar im selben freundlichen Ton, in dem er dir das richtige Rezept verrät. Fachleute nennen das Halluzinieren. Du nennst es am besten „Das schau ich nach“.
+
+Frag deshalb nach, wenn es zählt:
+
+**Prompt:**
+
+> Woher weißt du das? Nenn mir die Quellen mit Link, und sag mir, bei welchen Punkten du dir nicht sicher bist.
+
+Der Assistent zeigt dir, was er belegen kann und was nur plausibel klingt. Klick die Links an, und lies nach, ob dort wirklich steht, was behauptet wird. Bei Gesundheit, Geld und rechtlichen Fragen gilt immer: Der Assistent bereitet deine Fragen vor, die Antwort holst du dir bei einer Ärztin, einer Beraterin oder einer Anwältin.
+
+## Datenschutz in drei Handgriffen
+
+Alles, was du einem Assistenten schreibst, liegt auf den Servern eines Unternehmens. Dafür reichen drei Handgriffe.
+
+1. **Training abschalten.** In den Datenschutzeinstellungen der App findest du bei allen drei Anbietern die Möglichkeit, deine Chats nicht zum Training der KI verwenden zu lassen. Schalte sie aus, bevor du das erste persönliche Gespräch führst.
+2. **Keine sensiblen Daten eingeben.** Gesundheitsdaten, Kontonummern, Passwörter und die vollen Namen anderer Menschen bleiben draußen. Für Anna aus der Buchhaltung reicht „eine Kollegin“.
+3. **Für heikle Fragen den temporären Chat nutzen.** Er wird nicht im Verlauf gespeichert und taucht auch nicht im Gedächtnis auf.
+
+## Zehn Einsatzbereiche mit Prompts
+
+Hier sind zehn Bereiche, in denen dein Assistent dir sofort etwas abnimmt. Kopiere die Prompts, ersetze die Platzhalter in eckigen Klammern durch deine Angaben, und schau, was passiert.
+
+**1. Einkaufsplanung**
+
+**Prompt:**
+
+> Du bist meine Ernährungsberaterin. Erstelle mir eine Einkaufsliste für die Woche mit einfachen, gesunden Rezepten für [Anzahl] Personen. Berücksichtige, dass [Besonderheit, z. B. vegetarisch oder keine Pilze] gilt, und sortiere die Liste nach Supermarktabteilung.
+
+Heraus kommen ein Wochenplan und eine Liste, die du im Laden von oben nach unten abarbeitest.
+
+**2. Geschenkideen**
+
+**Prompt:**
+
+> Schlag mir zehn Geschenke für [Person, z. B. meine beste Freundin] vor. Sie mag [Interessen, z. B. Bücher, Reisen, Musik], mein Budget liegt bei [Betrag], und es soll nichts sein, was sie schon hat.
+
+Du bekommst Ideen, die persönlicher sind als der Gutschein, der wieder an der Kasse hängen bleibt.
+
+**3. Geld sparen**
+
+**Prompt:**
+
+> Gib mir fünf einfache Strategien, wie ich im Alltag Geld sparen kann, ohne mich eingeschränkt zu fühlen. Meine groben Ausgaben pro Monat: [Wohnen, Lebensmittel, Abos, Freizeit]. Fasse alles in einer Tabelle zusammen, die ich in Excel oder Google Tabellen übernehmen kann.
+
+Dabei entsteht eine übersichtliche Tabelle mit konkreten Sparideen. Das Buch gibt dir keine Anlageberatung, und mehr dazu steht in Kapitel 4.
+
+**4. Lernen und Wissen aufnehmen**
+
+**Prompt:**
+
+> Erkläre mir [Thema, z. B. wie eine Wärmepumpe funktioniert] in einfachen Worten, mit einem Beispiel aus dem Alltag. Stell mir danach drei Fragen, damit ich prüfen kann, ob ich es verstanden habe.
+
+Du lernst wie im Gespräch mit jemandem, der Geduld hat. Eine Fremdsprache übst du genauso, einfach im Dialog.
+
+**5. Beziehungen und Gespräche**
+
+**Prompt:**
+
+> Wie kann ich mit [Person, z. B. meiner Schwester] ein tiefes Gespräch führen, das nicht an der Oberfläche bleibt? Gib mir fünf Fragen, die zu unserer Situation passen: [kurze Beschreibung].
+
+Du hast fünf Gesprächsanfänge, die weiter tragen als „Und sonst so?“.
+
+**6. Schlaf**
+
+**Prompt:**
+
+> Ich schlafe so: [Zeiten, Einschlafdauer, Handy im Bett ja oder nein, Koffein, Abendroutine]. Gib mir drei konkrete Tipps, wie ich schneller einschlafen und erholter aufwachen kann.
+
+Das Ergebnis sind drei Änderungen, die du heute Abend ausprobieren kannst. Bei anhaltenden Schlafproblemen gehört die Frage in die Arztpraxis.
+
+**7. Entscheidungen treffen**
+
+**Prompt:**
+
+> Hilf mir bei einer Entscheidung zwischen [Option A] und [Option B]. Stell mir erst drei Fragen zu dem, was mir wichtig ist, und leg dann Vor- und Nachteile auf kurze und lange Sicht gegenüber.
+
+Du siehst schwarz auf weiß, was du eigentlich schon wusstest.
+
+**8. Bewegung ohne Fitnessstudio**
+
+**Prompt:**
+
+> Gib mir ein Fünf-Minuten-Workout für morgens, das den Kreislauf anwirft, ohne dass ich ins Schwitzen komme. Ich habe [Einschränkungen, z. B. Knie, wenig Platz] und keine Geräte.
+
+Du bekommst fünf Minuten, die auch im Schlafanzug klappen.
+
+**9. Nachhaltiger leben**
+
+**Prompt:**
+
+> Nenn mir fünf kleine Veränderungen, die ich heute umsetzen kann, damit mein Alltag umweltfreundlicher wird. Ich wohne [Wohnsituation] und habe [Zeit pro Woche] Zeit.
+
+Das Ergebnis sind fünf Ideen im Maßstab deines echten Lebens, ohne dass du morgen deine Möbel verbrennst.
+
+**10. Souveräner auftreten**
+
+**Prompt:**
+
+> Ich will in [Situation, z. B. Meetings, Elterngesprächen] souveräner auftreten. Spiel [Person, z. B. meinen Chef] und lass mich einen Satz üben. Gib mir danach Rückmeldung, wie er bei dir angekommen ist.
+
+Du übst den Satz mit einem Gegenüber, das nicht beleidigt ist, wenn du ihn viermal neu startest.
+
+## Mini-Action für heute
+
+Richte die Morgennachricht ein. Nur diese eine Sache, in den nächsten fünf Minuten, bevor der Tag dich wieder frisst.
+
+## Dein Glow-up-Level
+
+- [ ] Ich habe einen Assistenten installiert und mein erstes Gespräch geführt.
+- [ ] Ich habe das Training in den Datenschutzeinstellungen abgeschaltet und die Morgennachricht eingerichtet.
+- [ ] Ich habe einen Prompt aus den zehn Einsatzbereichen ausprobiert und die erste Antwort mit einem Wunsch nach Änderung verfeinert.
+
+## Weiter geht’s
+
+Dein Assistent ist startklar, und du weißt, wie du ihn bestellst. Jetzt fehlt noch die Frage, wohin es überhaupt gehen soll. In Kapitel 2 schaust du dir mit dem Lebensrad an, wo du gerade stehst, und dein Assistent hilft dir, die Lücken zu sehen, die du bisher mit Kaffee zugedeckt hast.

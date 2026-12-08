@@ -12,7 +12,7 @@ Dieses Kapitel ist für diese Minute. Du brauchst keine Esoterik-Ausbildung und 
 ## Selbstcheck
 
 - Wüsstest du aus dem Stand fünf Dinge zu nennen, die du dir wünschst, ohne dass eines davon „mehr Schlaf“ heißt?
-- Gehört dein letzter großer Wunsch wirklich dir, oder hat ihn dir ein Feed, eine Schwiegermutter oder eine Schulfreundin mit Hausbau eingepflanzt?
+- Gehört dein letzter großer Wunsch tatsächlich dir, oder hat ihn dir ein Feed, eine Schwiegermutter oder eine Schulfreundin mit Hausbau eingepflanzt?
 - Wie viele Vision Boards hast du schon gebastelt und wie viele davon hängen noch?
 - Wenn dein Wunsch morgen wahr würde, wüsstest du, was du als Erstes tun müsstest?
 - Welchen Satz sagst du innerlich am häufigsten, wenn es um dein Wunschleben geht?
@@ -47,11 +47,11 @@ Dein Assistent ist gut darin, aus Gefühlsnebel Sätze zu machen. Er stellt Frag
 
 > Ich möchte herausfinden, was ich mir wünsche. Stell mir nacheinander zehn Fragen zu [Beruf / Beziehung / Zuhause / Gesundheit], eine pro Nachricht, und warte meine Antwort ab. Danach fasst du meine Wünsche in fünf Sätzen in der Gegenwartsform zusammen.
 
-Heraus kommt eine Wunschliste, die nach dir klingt und nicht nach Poesiealbum.
+Heraus kommt eine Wunschliste, die nach dir klingt und kein bisschen nach Poesiealbum.
 
 **Prompt:**
 
-> Hier ist mein Wunsch: [Wunsch]. Prüfe ihn auf Fremdbestimmung. Welche Teile könnten aus Vergleichen, Erwartungen anderer oder Gewohnheit stammen? Stell mir drei Fragen, an denen ich merke, ob er wirklich meiner ist.
+> Hier ist mein Wunsch: [Wunsch]. Prüfe ihn auf Fremdbestimmung. Welche Teile könnten aus Vergleichen, Erwartungen anderer oder Gewohnheit stammen? Stell mir drei Fragen, an denen ich merke, ob er meiner ist.
 
 Das Ergebnis ist ein Wunsch, der Klartext spricht, falls er gar keiner war.
 
@@ -113,7 +113,7 @@ Setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleb
 
 **Rhonda Byrne: „The Secret. Das Geheimnis“**, Goldmann, 2007 (Originalausgabe 2006) [prüfen]
 
-Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Gedanken und Gefühle haben für die Autorin Einfluss darauf, was uns begegnet, Dankbarkeit verstärkt das, und Visualisieren hilft beim Dranbleiben. Das Buch erzählt das als Überzeugung, nicht als Beweis. Lies es als Anregung und prüfe, was sich für dich stimmig anfühlt.
+Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Gedanken und Gefühle haben für die Autorin Einfluss darauf, was uns begegnet, Dankbarkeit verstärkt das, und Visualisieren hilft beim Dranbleiben. Das Buch beschreibt eine Überzeugung und liefert keinen Beweis. Lies es als Anregung und prüfe, was sich für dich stimmig anfühlt.
 
 ## Dein Glow-up-Level
 

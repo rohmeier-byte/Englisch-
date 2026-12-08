@@ -24,7 +24,7 @@ Mit 90 blickst du zurück. An welchen Tag erinnerst du dich dann? Sicher nicht a
 
 Trotzdem geben wir ausgerechnet dafür die schlechtesten Zeiten her. Das Abendessen kann schön sein oder zur Nebensache werden, wenn beide aufs Handy schauen und mit dem Kopf in der Mail von 16 Uhr stecken. Nähe verdunstet selten mit einem Knall. Sie geht leise, wie der Akku bei 3 Prozent, wenn man das Ladekabel nicht findet.
 
-Große Reisen halten Beziehungen selten zusammen. Es ist der Kuss am Morgen, der nicht nach Pflicht schmeckt. Die Hand im Vorbeigehen. Ein Blick, der sagt: Ich sehe dich. Das Gegenteil von Liebe ist übrigens nicht Streit. Es ist Gleichgültigkeit: keine Fragen mehr, keine Träume, nur noch die To-do-Liste mit zwei Namen drauf.
+Große Reisen halten Beziehungen selten zusammen. Es ist der Kuss am Morgen, der nicht nach Pflicht schmeckt. Die Hand im Vorbeigehen. Ein Blick, der sagt: Ich sehe dich. Der größte Beziehungskiller heißt übrigens Gleichgültigkeit, und Streit ist dagegen fast ein Lebenszeichen. Wenn keine Fragen mehr kommen und keine Träume, bleibt nur die To-do-Liste mit zwei Namen drauf.
 
 Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt es dauerhaft, spürst du es. Frag dich in einer ruhigen Minute: Fühle ich mich gesehen? Und bin ich selbst jemand, der sieht? Eine Beziehung, in der beide wachsen, lernt gemeinsam Neues und redet über die Zukunft statt nur über den Wochenplan. Aus Lebensabschnittspartnern werden dann Entwicklungspartner, und das klingt nach Seminar, fühlt sich aber nach Urlaub an.
 
@@ -52,7 +52,7 @@ Du bekommst Fragen wie „Was würdest du gern noch mit mir erleben, bevor wir a
 
 **Prompt:**
 
-> Plane für uns ein Dinner zu zweit mit vertauschten Rollen. Gib mir einen Ablauf in vier Schritten, fünf typische Sätze, die jeder vom anderen im Alltag sagt (hier meine Beobachtungen: [Beispiele]), und zwei Gesprächsfragen für den Nachtisch. Der Ton soll liebevoll und albern sein, nicht gemein.
+> Plane für uns ein Dinner zu zweit mit vertauschten Rollen. Gib mir einen Ablauf in vier Schritten, fünf typische Sätze, die jeder vom anderen im Alltag sagt (hier meine Beobachtungen: [Beispiele]), und zwei Gesprächsfragen für den Nachtisch. Der Ton soll liebevoll und albern sein, ohne Seitenhiebe unter die Gürtellinie.
 
 Du bekommst einen Fahrplan für einen Abend, an dem ihr beide mehr lacht als sonst in einer Woche.
 
@@ -74,7 +74,7 @@ Am Ende steht eine sortierte Liste, die du nicht fünf Minuten vor dem Geburtsta
 
 ## Freundschaften: Hallo sagen vor dem Geburtstag
 
-Freundinnen verlierst du nicht durch Streit. Du verlierst sie durch das Aufschieben von „Ich melde mich mal“. Auch hier kann ein Assistent kleine Anstöße geben, ganz ohne Aufwand. Lass dir regelmäßig eine Erinnerung schicken, dich bei einer bestimmten Freundin zu melden, ohne Anlass und ohne Geburtstag.
+Freundinnen verlierst du meist durch das Aufschieben von „Ich melde mich mal“. Auch hier kann ein Assistent kleine Anstöße geben, ganz ohne Aufwand. Lass dir regelmäßig eine Erinnerung schicken, dich bei einer bestimmten Freundin zu melden, ohne Anlass und ohne Geburtstag.
 
 **Prompt:**
 
