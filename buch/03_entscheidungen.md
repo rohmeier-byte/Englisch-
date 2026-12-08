@@ -9,4 +9,4 @@
 6. **Formate.** Taschenbuch (bestehende Ausgabe aktualisieren) und Kindle Ebook mit anklickbaren Links und kopierbaren Prompts.
 7. **Kein fester Termin.** Kapitel für Kapitel überarbeiten, hochladen, wenn alles fertig ist.
 8. **Altes Cover bleibt.** Eine Coverdatei liegt nicht mehr vor. Deshalb soll das neue PDF genau dieselbe Seitenzahl haben wie das alte (164 Seiten im PDF). Dann bleibt der Buchrücken gleich breit, und das Cover bei KDP passt ohne Änderung. Ändert sich die Seitenzahl doch, gibt es zwei Wege: Wurde das Cover mit dem Cover Creator von KDP gebaut, passt KDP den Rücken selbst an. Sonst wird das Cover nach dem Amazon Bild nachgebaut. Wie das alte Cover entstanden ist, klärt Nicole.
-9. **Impressum.** Offen, Frage noch nicht beantwortet.
+9. **Impressum bleibt wie es ist.** Die Adresse in Eppendorf bleibt.
