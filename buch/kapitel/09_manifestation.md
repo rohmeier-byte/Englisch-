@@ -21,7 +21,7 @@ Dieses Kapitel ist für diese Minute. Du brauchst keine Esoterik-Ausbildung und 
 
 Manifestieren heißt für viele Frauen, die wir kennen: Ich werde mir klar darüber, was ich will, wie ich mich damit fühlen möchte, und ich fange an, mich ein Stück weit so zu verhalten, als wäre es schon da. Dann geschieht etwas, das sich nach Zufall anfühlt und doch nach Einladung aussieht.
 
-Wie das genau funktioniert, weiß niemand sicher. Manche erleben es als Anziehung, als würden Gedanken und Gefühle eine Art Magnet bilden. Andere sprechen von Frequenz oder davon, dass das Universum antwortet. Wieder andere sagen nüchtern: Wer genau weiß, was sie will, bemerkt Gelegenheiten, an denen sie vorher vorbeigelaufen ist. Das lässt sich vorsichtig auch psychologisch deuten, denn unsere Aufmerksamkeit richtet sich auf das, was uns wichtig ist. Bewiesen ist die Sache mit dem Universum nicht, und du musst sie auch nicht glauben.
+Wie das genau funktioniert, weiß niemand sicher. Manche erleben es als Anziehung, als würden Gedanken und Gefühle eine Art Magnet bilden. Andere sprechen von Frequenz oder davon, dass das Universum antwortet. Wieder andere sagen nüchtern: Wer genau weiß, was sie will, bemerkt Gelegenheiten, an denen sie vorher vorbeigelaufen ist. Das lässt sich vorsichtig auch psychologisch deuten, denn unsere Aufmerksamkeit richtet sich auf das, was uns wichtig ist. Bewiesen ist davon nichts, und du musst auch nichts davon glauben, um dieses Kapitel zu nutzen.
 
 Wir erzählen es so, wie viele es erleben: Wer wiederholt übt, sich ein Leben auszumalen, handelt oft anders, spricht anders und wird anders wahrgenommen. Und das verändert, was passiert. Wünschen allein liefert nichts, auch wenn es sich gut anfühlt. Dein Tun gehört dazu, sonst bleibt es ein sehr schönes Hobby.
 
@@ -59,7 +59,7 @@ Das Ergebnis ist ein Wunsch, der Klartext spricht, falls er gar keiner war.
 
 > Ich glaube gerade den Satz: „[Glaubenssatz, z. B. Ich werde nie finanziell frei sein]“. Hilf mir, ihn zu hinterfragen, und formuliere drei Varianten, die ich glaubwürdig finden könnte, ohne dass es nach Schönreden klingt.
 
-Du bekommst Sätze, die du dir wirklich zumuten kannst, zum Beispiel „Ich bin offen für neue Möglichkeiten beim Geld“.
+Du bekommst Sätze, die du dir wirklich zumuten kannst, zum Beispiel „Ich bin offen für mehr Möglichkeiten beim Geld“.
 
 **Prompt:**
 
@@ -77,9 +77,9 @@ Sie schrieb den Satz auf einen Zettel und klebte ihn an den Badezimmerspiegel. D
 
 ## Dein Vision Board
 
-Ein Vision Board ist mehr als eine hübsche Collage. Es zeigt dir, wohin du dich gerade ausrichtest, und wirkt am besten, wenn du es beim Anschauen auch fühlst. Frag dich dabei: Erlaube ich mir, das zu empfangen? Oder glaube ich insgeheim, dass es für andere gedacht ist?
+Ein Vision Board ist eine Collage mit Auftrag. Es zeigt dir, wohin du dich gerade ausrichtest, und wirkt am besten, wenn du es beim Anschauen auch fühlst. Frag dich dabei: Erlaube ich mir, das zu empfangen? Oder glaube ich insgeheim, dass es für andere gedacht ist?
 
-Für die Bilder brauchst du keine Zeitschriften mehr. Du kannst sie in ChatGPT oder Gemini mit dem Bildgenerator erstellen lassen oder in Canva zusammenbauen. Das geht in zehn Minuten.
+Für die Bilder brauchst du keine Zeitschriften mehr. Du kannst sie in ChatGPT oder Gemini mit dem Bildgenerator erstellen lassen oder in Canva zusammenbauen. Das geht in zehn Minuten. Claude zeichnet keine Bilder, schreibt dir aber auf Wunsch die Bildbeschreibung, die du in Gemini, ChatGPT oder Canva einfügst. Das fertige Board darf anschließend dein Handyhintergrund werden.
 
 **Prompt:**
 
@@ -95,7 +95,7 @@ Heraus kommt das Gerüst für dein Board, bevor du in Canva die erste Vorlage ö
 
 ## Wunschleben als Gewohnheit
 
-Manifestation lebt von einer Handvoll kleiner Gewohnheiten statt von einem Wochenendworkshop. Meditation, Journaling, Dankbarkeit und Bewegung bringen dich in die Stimmung, in der du dein Wunschleben überhaupt wahrnimmst. Insight Timer hat dafür viele kostenlose Meditationen auf Deutsch. Und dein Assistent schreibt dir auf Wunsch eine Mini-Meditation:
+Manifestation lebt von einer Handvoll kleiner Gewohnheiten, ein Wochenendworkshop allein macht noch keinen Dienstag besser. Meditation, Journaling, Dankbarkeit und Bewegung bringen dich in die Stimmung, in der du dein Wunschleben überhaupt wahrnimmst. Insight Timer hat dafür viele kostenlose Meditationen auf Deutsch. Und dein Assistent schreibt dir auf Wunsch eine Mini-Meditation:
 
 **Prompt:**
 

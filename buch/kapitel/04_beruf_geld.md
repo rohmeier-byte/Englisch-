@@ -6,7 +6,7 @@ Montag, 9:03 Uhr. Dein Kalender sieht aus wie ein Tetris-Spiel kurz vor dem Game
 
 Dazu kommt der Kontoauszug, den du seit Wochen nicht öffnest. Der liegt in deinem Kopf wie die Steuererklärung in der Schublade, nur lauter.
 
-Beruf und Geld gehören in ein Kapitel, weil sie im Alltag Zwillinge sind. Wer im Job nur funktioniert, verdient oft weniger, als sie könnte, und gibt es dann aus, ohne zu merken wofür. In diesem Kapitel nimmt dir KI zuerst die Fleißarbeit ab, danach üben wir Gehaltsverhandlung mit einem Chef, der knausriger ist als dein aktueller, und am Ende bekommt dein Geld eine Struktur, die in einer Viertelstunde steht.
+Beruf und Geld gehören in ein Kapitel, weil sie im Alltag Zwillinge sind. Wer im Job nur funktioniert, bittet selten um mehr und gibt das Gehalt dann aus, ohne zu merken wofür. In diesem Kapitel nimmt dir KI zuerst die Fleißarbeit ab. Danach übst du die Gehaltsverhandlung mit einem Chef, der knausriger ist als dein aktueller, und am Ende bekommt dein Geld eine Struktur, die in einer Viertelstunde steht.
 
 ## Selbstcheck: Wo zwickt es?
 
@@ -42,7 +42,7 @@ Das klingt nach IT-Abteilung, geht aber so: Du kippst deine ganze Wochenlage in 
 
 > Ich diktiere dir gleich alles, was gerade in meinem Job offen ist: Projekte, Termine, Aufgaben und Dinge, auf die ich warte. Bitte baue daraus ein Dashboard als Tabelle mit den Spalten Projekt, nächster Schritt, Frist, Dringlichkeit (rot, gelb, grün) und Wer ist gefragt. Sortiere nach Frist. Markiere oben, was heute passieren muss, und frag nach, wenn Angaben fehlen.
 
-Heraus kommt eine Übersicht, die du in Excel, Google Tabellen oder als Seite im Projekt deines Assistenten weiterpflegst. Wer Gemini oder Copilot mit Kalender und Mails verbunden hat, kann sich das Dashboard jeden Morgen automatisch aktualisieren lassen (Details zu geplanten Aufgaben stehen in Kapitel 1).
+Heraus kommt eine Übersicht, die du in Excel, Google Tabellen oder als Seite im Projekt deines Assistenten weiterpflegst. Wer Gemini oder Copilot mit Kalender und Mails verbunden hat, kann sich das Dashboard jeden Morgen automatisch aktualisieren lassen. Je nach Anbieter gibt es das nur mit Abo (Details zu geplanten Aufgaben stehen in Kapitel 1).
 
 ### Excel und Pivot-Tabellen: Übersetzung aus dem Finnischen
 
@@ -80,6 +80,16 @@ Mitschreiben ist die Disziplin, in der man gleichzeitig zuhören, tippen und klu
 
 Für Mails und Konzepte auf Englisch hilft DeepL, das übersetzt und poliert, bis es klingt wie von jemandem, der den Konjunktiv beherrscht. Und Canva baut dir Infografiken, Angebotsflyer oder einen Social-Media-Beitrag, oft per Spracheingabe direkt am Handy. Die Designabteilung darf weiter Kaffee trinken.
 
+### Dein Karriere-Check am Monatsende
+
+Wer sich nur durch Projekte führt, merkt irgendwann, dass sie selbst seit Jahren auf der Stelle tritt. Gönn dir deshalb einmal im Monat zwanzig Minuten mit deinem Assistenten, am besten samstags mit Kaffee und ohne Posteingang.
+
+**Prompt:**
+
+> Erstelle mir ein Karriere-Template, das ich jeden Monat in zwanzig Minuten durchgehen kann. Es soll Reflexionsfragen zu meinen Erfolgen und meiner Energie im Job enthalten, drei Ziele für den nächsten Monat und ein Feld für Fähigkeiten, die ich lernen möchte. Frag mich Schritt für Schritt danach und fasse am Ende alles auf einer Seite zusammen.
+
+Du bekommst eine Vorlage, die du in dein Projekt legst, damit dein Assistent nächsten Monat noch weiß, was du dir vorgenommen hast.
+
 ## Gehaltsverhandlung: Üben mit dem knausrigen Chef
 
 Hier macht KI den größten Unterschied. Die meisten von uns haben das Gespräch hundertmal im Kopf geführt, unter der Dusche, immer mit besserem Ende als in echt. Dein Assistent spielt jetzt den Chef, der sich blöd stellt, auf das Budget verweist und „Da muss ich erst Rücksprache halten“ sagt. Du übst, bis dein Puls ruhig bleibt.
@@ -114,7 +124,7 @@ Du bekommst Sätze, die du dir auf einen Zettel schreiben kannst, ohne dass dein
 
 ## Das Drei-Konten-Modell: 70, 20, 10
 
-Die Idee ist einfach und deshalb gut: Dein Einkommen wird beim Eintreffen auf drei Konten verteilt, jedes mit einer klaren Aufgabe. Das ist ein Vorschlag und kein Gesetz. Die Quoten darfst du an dein Leben anpassen, zum Beispiel wenn die Miete in deiner Stadt 50 Prozent frisst oder wenn du gerade für etwas Konkretes sparst. Wichtig ist, dass du eine Struktur hast und sie nicht jeden Monat neu verhandelst.
+Die Idee ist einfach und deshalb gut: Dein Einkommen wird beim Eintreffen auf drei Konten verteilt, jedes mit einer klaren Aufgabe. Es bleibt ein Vorschlag, und du wirst dafür von niemandem kontrolliert. Die Quoten darfst du an dein Leben anpassen, zum Beispiel wenn die Miete in deiner Stadt 50 Prozent frisst oder wenn du gerade für etwas Konkretes sparst. Wichtig ist, dass du eine Struktur hast und sie nicht jeden Monat neu verhandelst.
 
 **1. Fixkosten-Konto (etwa 70 Prozent).** Hier landen Miete oder Kredit, Strom, Internet, Versicherungen, Lebensmittel, Handyvertrag und Abos. Daueraufträge übernehmen den Rest, und du denkst zwischen Duschen und Frühstück nicht mehr an die Stromrechnung.
 
@@ -137,7 +147,7 @@ Bei 2.200 Euro ist der Raum eng, und die 70 Prozent sind schnell ausgeschöpft. 
 
 Das Ergebnis ist ein Plan mit deinen Zahlen aus deinem Leben.
 
-Fürs Aufspüren von Fixkosten hilft Finanzguru. Die deutsche Budget-App erkennt Verträge und Abos in deinen Umsätzen, was bei den meisten zu einem Aha-Moment führt: Das Fitnessstudio, in dem du seit April nicht warst, kostet noch immer. Dein Assistent kann dir danach helfen, Kündigungen zu formulieren.
+Fürs Aufspüren von Fixkosten hilft Finanzguru. Die deutsche Budget-App erkennt Verträge und Abos in deinen Umsätzen (die Grundfunktionen sind kostenlos nutzbar), was bei den meisten zu einem Aha-Moment führt: Das Fitnessstudio, in dem du seit April nicht warst, kostet noch immer. Dein Assistent kann dir danach helfen, Kündigungen zu formulieren.
 
 **Prompt:**
 
@@ -175,11 +185,11 @@ Dann kam die Gehaltsverhandlung. Sarah übte dreimal mit der KI als knausrigem C
 
 ## Mini-Action für heute
 
-Frag deinen Assistenten, welche Aufgabe in deinem Job dir am meisten Kraft raubt und wie du sie vereinfachen, abgeben oder automatisieren kannst. Sprich die Antwort auf die Frage ruhig ein, mit allen Details. Mehr ist heute nicht nötig.
+Frag deinen Assistenten, welche Aufgabe in deinem Job dir am meisten Kraft raubt und wie du sie vereinfachen, abgeben oder automatisieren kannst. Sprich die Antwort auf die Frage ruhig ein, mit allen Details. Wer danach noch Lust hat, bittet um eine No-Budget-Challenge für die nächste Woche und schaut, wie kreativ der Montag ohne Spontankäufe wird. Mehr ist heute nicht nötig.
 
 ## Buchtipp
 
-**Natascha Wegelin: „Madame Moneypenny. Wie Frauen ihre Finanzen selbst in die Hand nehmen können“** (Rowohlt, 2018)
+**Natascha Wegelin: „Madame Moneypenny“** (Titelzusatz, Verlag und Erscheinungsjahr [prüfen], die alte Fassung nannte den Zusatz „Was Managerinnen ihren Freundinnen empfehlen“)
 
 Das Buch erklärt Geldthemen für Frauen ohne Fachchinesisch und mit viel Alltag, von der Absicherung bis zur Frage, wie man mit dem Partner über Geld spricht. Ideal, wenn du nach diesem Kapitel mehr wissen willst, ohne dass dir jemand ein Produkt verkauft.
 

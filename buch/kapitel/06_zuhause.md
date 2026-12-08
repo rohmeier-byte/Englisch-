@@ -6,7 +6,7 @@ Es ist 6:50 Uhr. Du schlägst die Augen auf, und das Erste, was du siehst, ist d
 
 Bevor du den ersten Kaffee getrunken hast, hat dein Gehirn schon fünf Baustellen gezählt. Du bist noch nicht aufgestanden und fühlst dich bereits wie eine Hausverwaltung im Rückstand.
 
-Dann gibt es den anderen Morgen. Du siehst ein leeres Fensterbrett mit einer Pflanze, die überlebt hat, eine freie Tischplatte und einen Stuhl, auf dem tatsächlich nur ein Stuhl steht. Der Unterschied liegt nicht in deiner Disziplin. Er liegt in dem, was dein Blick den ganzen Tag über auffängt, und das sind bei den meisten Menschen mehrere hundert Dinge, die leise „Erledige mich“ rufen.
+Dann gibt es den anderen Morgen. Du siehst ein leeres Fensterbrett mit einer Pflanze, die überlebt hat, eine freie Tischplatte und einen Stuhl, auf dem tatsächlich nur ein Stuhl steht. Mit Disziplin hat der Unterschied wenig zu tun. Es kommt darauf an, was dein Blick den ganzen Tag über auffängt, und das sind bei den meisten Menschen mehrere hundert Dinge, die leise „Erledige mich“ rufen.
 
 ## Selbstcheck: Wie sieht es bei dir aus?
 
@@ -28,7 +28,7 @@ Drei Dinge machen aus einer Wohnung einen Ort, der dich auflädt.
 
 **Geborgenheit.** Du kommst abends heim und kannst abschalten. Du hast einen Rückzugsort, und sei es nur die Ecke mit der Decke. Dafür helfen kleine Dinge: warmes Licht am Abend, ein Duft, den du magst, und eine Trennung zwischen dem Platz, an dem du arbeitest, und dem, an dem du dich erholst. Der Laptop gehört nicht neben das Kopfkissen, auch wenn er dort so schön warm wird.
 
-**Inspiration.** Dein Zuhause darf dich wach machen. Manche Frauen brauchen dafür Pflanzen, andere ein Regal mit Büchern, wieder andere eine einzige schöne Wand. Ein paar Kerzen, eine Decke und ein umgestelltes Sofa reichen oft aus, damit ein Raum wieder neu wirkt. Frag dich auch, ob du in der richtigen Umgebung lebst: Brauchst du das Brummen der Stadt, oder tut dir Weite gut?
+**Inspiration.** Dein Zuhause darf dich wach machen. Manche Frauen brauchen dafür Pflanzen, andere ein Regal mit Büchern, wieder andere eine einzige schöne Wand. Ein paar Kerzen, eine Decke und ein umgestelltes Sofa reichen oft aus, damit ein Raum wieder frisch wirkt. Frag dich auch, ob du in der richtigen Umgebung lebst: Brauchst du das Brummen der Stadt, oder tut dir Weite gut?
 
 **Menschen.** Ein Ort wird lebendig, wenn Menschen darin vorkommen. Kennst du deine Nachbarn mit Vornamen? Gibt es ein Café, in dem dich jemand grüßt? Ein Lächeln im Treppenhaus kostet nichts und verändert erstaunlich viel. Dein Assistent kann dir außerdem Veranstaltungen, Kurse und Gruppen in deiner Umgebung heraussuchen, wenn du ihm sagst, was dich interessiert.
 
@@ -44,7 +44,7 @@ Heraus kommt eine Einschätzung, die direkter ausfällt als die deiner Schwieger
 
 > Welche Umgebung passt zu meiner Persönlichkeit? Ich bin [eher introvertiert / eher extrovertiert] und liebe [z. B. Natur, Kunst, Nachtleben]. Stell mir fünf Fragen, bevor du etwas empfiehlst.
 
-Du bekommst eine Antwort, die zu dir passt und nicht zu irgendeinem Wohnmagazin.
+Du bekommst eine Antwort, die zu dir passt, auch wenn sie in keinem Wohnmagazin vorkommt.
 
 **Prompt:**
 
@@ -54,7 +54,7 @@ Dabei entsteht ein Text, den Vermieter tatsächlich zu Ende lesen. Gib hier kein
 
 ## Minimalismus: Raum für das, was zählt
 
-Ein leeres Zimmer mit einer Matratze und einer Zimmerpflanze ist Minimalismus in der Extremversion, die nur taugt, wenn du darauf stehst. Für alle anderen heißt er schlicht, Platz für das zu schaffen, was dir gut tut: in der Wohnung, im Kopf und im Terminkalender. Wer weniger besitzt, putzt weniger, sucht weniger und streitet seltener darüber, wem die Socke auf dem Boden gehört.
+Ein leeres Zimmer mit einer Matratze und einer Zimmerpflanze ist Minimalismus in der Extremversion, die nur taugt, wenn du darauf stehst. Für alle anderen heißt er schlicht, Platz für das zu schaffen, was dir guttut: in der Wohnung, im Kopf und im Terminkalender. Wer weniger besitzt, putzt weniger, sucht weniger und streitet seltener darüber, wem die Socke auf dem Boden gehört.
 
 Jeder Gegenstand will etwas von dir. Er will abgestaubt, sortiert, repariert oder irgendwann entsorgt werden. Der Pulli, den du nie trägst, belegt Platz im Schrank und jeden Morgen einen kurzen Gedanken in deinem Kopf: „Den müsste ich mal anziehen. Oder weggeben. Oder umnähen.“ Das summiert sich, und dann stehst du im Flur und fühlst dich müde, ohne dass etwas passiert ist.
 
@@ -64,11 +64,11 @@ Drei Schritte reichen für den Anfang:
 2. Gib jedem Ding, das bleibt, einen festen Platz.
 3. Kaufe künftig überlegter ein, lieber ein gutes Stück als drei Schnäppchen.
 
-Die Frage „Brauche ich das irgendwann?“ kannst du streichen, denn die beantwortet jeder Gegenstand mit Ja. Frag dich lieber, ob er dich heute freut oder entlastet. Was in keine der beiden Kategorien fällt, darf gehen, auch das Hochzeitsgeschenk von der Tante.
+Die Frage „Brauche ich das irgendwann?“ kannst du streichen, denn die beantwortet jeder Gegenstand mit Ja. Die bessere Frage lautet: Freut er mich heute, oder entlastet er mich? Was in keine der beiden Kategorien fällt, darf gehen, auch das Hochzeitsgeschenk von der Tante.
 
 ### Die 30-Tage-Challenge als geplante Aufgabe
 
-Eine Aufräumaktion am Wochenende endet bei den meisten damit, dass am Sonntagabend das ganze Wohnzimmer voller Kisten steht und alle schlechte Laune haben. Besser ist ein kleiner Schritt pro Tag. Dein Assistent kann dir diese Schritte schicken, jeden Tag zur selben Uhrzeit, als geplante Aufgabe.
+Eine Aufräumaktion am Wochenende endet bei den meisten damit, dass am Sonntagabend das ganze Wohnzimmer voller Kisten steht und alle schlechte Laune haben. Besser ist ein kleiner Schritt pro Tag. Dein Assistent kann dir diese Schritte schicken, jeden Tag zur selben Uhrzeit, als geplante Aufgabe (je nach Anbieter gibt es das nur mit Abo).
 
 **Prompt:**
 
@@ -78,7 +78,7 @@ Danach bekommst du an jedem Abend eine Aufgabe, die in eine Viertelstunde passt.
 
 ## Digitaler Minimalismus
 
-Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem Stuhl. Tausende ungelesene Mails, eine Foto-Mediathek mit 14 Versionen desselben Sonnenuntergangs und ein Feed, der dich um 23 Uhr noch einmal schnell „was nachsehen“ lässt, bis es 23:50 Uhr ist.
+Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem Stuhl. Tausende ungelesene Mails, eine Fotomediathek mit 14 Versionen desselben Sonnenuntergangs und ein Feed, der dich um 23 Uhr noch einmal schnell „was nachsehen“ lässt, bis es 23:50 Uhr ist.
 
 **Prompt:**
 
