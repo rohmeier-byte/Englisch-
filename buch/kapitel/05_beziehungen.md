@@ -1,4 +1,4 @@
-*Die Liebe deines Lebens wohnt im selben Haushalt und hat trotzdem seit Dienstag keine Frage mehr von dir gehört, die nicht mit „Hast du schon“ anfing.*
+*Die Liebe deines Lebens wohnt im selben Haushalt und hat trotzdem seit Dienstag nur noch Fragen von dir gehört, die mit „Hast du schon“ anfingen.*
 
 # Kapitel 5: Beziehungen und Kommunikation
 
@@ -24,7 +24,7 @@ Mit 90 blickst du zurück, und die Steuererklärung, die du um 23:57 Uhr abgesch
 
 Trotzdem geben wir ausgerechnet dafür die schlechtesten Zeiten her. Das Abendessen kann schön sein oder zur Nebensache werden, wenn beide aufs Handy schauen und mit dem Kopf in der Mail von 16 Uhr stecken. Nähe verabschiedet sich ohne Knall und ohne Abschiedsbrief, so leise wie der Akku bei 3 Prozent, wenn man das Ladekabel nicht findet.
 
-Zusammen hält Beziehungen der Kuss am Morgen, der nach Lust schmeckt und nach keiner Pflicht. Dazu die Hand im Vorbeigehen und ein Blick, der sagt: Ich sehe dich. Die Weltreise darfst du trotzdem buchen. Der größte Beziehungskiller heißt übrigens Gleichgültigkeit, und Streit ist dagegen fast ein Lebenszeichen. Wenn keine Fragen mehr kommen und keine Träume, bleibt nur die To-do-Liste mit zwei Namen drauf.
+Zusammen hält Beziehungen der Kuss am Morgen, der nach Lust schmeckt. Dazu die Hand im Vorbeigehen und ein Blick, der sagt: Ich sehe dich. Die Weltreise darfst du trotzdem buchen. Der größte Beziehungskiller heißt übrigens Gleichgültigkeit, und Streit ist dagegen fast ein Lebenszeichen. Wenn keine Fragen mehr kommen und keine Träume, bleibt nur die To-do-Liste mit zwei Namen drauf.
 
 Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt es dauerhaft, spürst du es. Frag dich in einer ruhigen Minute: Fühle ich mich gesehen? Und bin ich selbst jemand, der sieht? Eine Beziehung, in der beide wachsen, lernt gemeinsam Neues und redet über die Zukunft und gern auch mal über etwas anderes als den Wochenplan. Aus Lebensabschnittspartnern werden dann Entwicklungspartner, und das klingt nach Seminar, fühlt sich aber nach Urlaub an.
 
@@ -88,7 +88,7 @@ Julia und Tobias waren seit zwölf Jahren verheiratet. Dann kam der Alltag. Ihre
 
 Julia spürte, dass etwas fehlte. Aufs Wunder von allein wollte sie nicht warten und tippte in ihren Assistenten: „Gib mir fünf tiefgehende Fragen für meinen Partner, um unsere Beziehung wieder zu vertiefen.“ Beim Abendessen stellte sie die erste. Tobias schaute sie an, als hätte sie gefragt, ob er ihr die Steuer erklärt. Dann antwortete er, und zwar lange. Er sprach über Dinge, die er seit Jahren nicht mehr gesagt hatte.
 
-Ein paar Tage später bat sie ihren Assistenten um Date-Ideen für Eltern mit wenig Zeit. Eine Woche später saßen die beiden um sieben Uhr morgens mit einem Thermobecher Kaffee im Park, ohne Handy und ohne Programm. Als Event ging das nicht durch, als Anfang schon, und Tobias bestellte danach von sich aus den nächsten Termin.
+Ein paar Tage später bat sie ihren Assistenten um Date-Ideen für Eltern mit wenig Zeit. Eine Woche später saßen die beiden um sieben Uhr morgens mit einem Thermobecher Kaffee im Park, ohne Handy und ohne Programm. Das war ein kleiner Anfang, und Tobias bestellte danach von sich aus den nächsten Termin.
 
 ## Mini-Action für heute
 
