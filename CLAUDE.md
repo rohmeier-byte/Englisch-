@@ -17,3 +17,4 @@
 
 ## Schreibstil in sichtbarem Text
 - Keine Bindestriche und Gedankenstriche, keine Formulierungen wie „nicht X, sondern Y“.
+- Das Wort „ehrlich“ in allen Formen vermeiden (auch „mal ehrlich“, „Hand aufs Herz“), es klingt nach KI.

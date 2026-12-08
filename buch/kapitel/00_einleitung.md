@@ -3,9 +3,9 @@ Was du damit anstellst, geht niemanden etwas an.*
 
 # Einleitung: Dein Weckruf zum Glow-up
 
-Kurze Frage zum Aufwärmen: Wie viele Tabs hast du gerade offen? Im Browser und im Kopf? Wenn die ehrliche Antwort „zu viele“ lautet, bist du hier richtig.
+Kurze Frage zum Aufwärmen: Wie viele Tabs hast du gerade offen? Im Browser und im Kopf? Wenn die Antwort „zu viele“ lautet und du dabei leise lachst, bist du hier richtig.
 
-Dieses Buch nimmt dich mit in einen Alltag, in dem dir ein KI-Assistent die nervigen Sachen abnimmt. Die Packliste, die Steuerunterlagen, die dritte Erinnerungsmail an den Handwerker. Damit mehr Zeit bleibt für alles, worauf du wirklich Lust hast.
+Dieses Buch nimmt dich mit in einen Alltag, in dem dir ein KI-Assistent die nervigen Sachen abnimmt. Die Packliste, die Steuerunterlagen, die dritte Erinnerungsmail an den Handwerker. Damit mehr Zeit bleibt für alles, worauf du Lust hast.
 
 Die Technik rast gerade so schnell, dass man sich fühlt wie in einer Pferdekutsche auf der Autobahn. Sieht charmant aus, aber alle hupen. Höchste Zeit, umzusteigen.
 
@@ -85,7 +85,7 @@ Kapitel 1 erklärt dir die Grundlagen. In Kapitel 2 schaust du mit dem Lebensrad
 
 Ab Kapitel 3 findest du in jedem Kapitel:
 
-- einen **Selbstcheck** mit ein paar ehrlichen Fragen
+- einen **Selbstcheck** mit ein paar Fragen, die ein bisschen piksen
 - **Prompts** zum Ausprobieren. So heißen die Anweisungen, die du deinem Assistenten gibst. Sie funktionieren in ChatGPT, Claude und Gemini. Was in eckigen Klammern steht, ersetzt du durch deine eigenen Angaben.
 - die **Alltagsgeschichte** einer Frau, die es ausprobiert hat
 - eine **Mini-Action** für heute

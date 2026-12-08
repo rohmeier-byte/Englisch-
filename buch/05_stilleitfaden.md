@@ -66,7 +66,7 @@ Diese Muster erkennen Leserinnen als Text von KI. Der Prüfagent zählt sie in j
 | Kapitelende mit Moral oder Zusammenfassung | **0** | jedes „Fazit“ im alten Buch |
 | Reste aus dem Chat („Gerne!“, „Hier ist …“, „Ich hoffe, das hilft“) in Beispielantworten | **0** | |
 
-**Diese Wörter und Wendungen fliegen ganz raus:** Gamechanger, Superpower, Superkraft, nächstes Level, tauche ein, Reise (im übertragenen Sinn), kraftvoll, magisch, Magic, Schlüssel zu, in der heutigen schnelllebigen Welt, wichtiger denn je, spielt eine entscheidende Rolle, atemberaubend, Und das Beste?, Lass uns, Let’s do this, Boom, Yes.
+**Diese Wörter und Wendungen fliegen ganz raus:** Gamechanger, Superpower, Superkraft, nächstes Level, tauche ein, Reise (im übertragenen Sinn), kraftvoll, magisch, Magic, Schlüssel zu, in der heutigen schnelllebigen Welt, wichtiger denn je, spielt eine entscheidende Rolle, atemberaubend, Und das Beste?, Lass uns, Let’s do this, Boom, Yes. Dazu **ehrlich** in allen Formen (ehrlich, ehrlicherweise, Ehrlichkeit, „mal ehrlich“, „Hand aufs Herz“), weil es nach KI klingt (Korrektur von Nicole). „Wirklich“ höchstens zweimal pro Kapitel.
 
 **Typische Wörter des Genres, sparsam (je höchstens einmal pro Kapitel):** sanft, Raum halten, Raum schaffen, Fülle, Leichtigkeit, Wesenskern, Rückverbindung, Kraftquelle, Königsdisziplin, Glitzer, Funke, Licht, Kompass, Frequenz, Universum.
 
