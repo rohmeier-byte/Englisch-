@@ -43,22 +43,6 @@ Die Nachricht um 6:45 Uhr und die Frage um halb acht sind zwei geplante Aufgaben
 
 Wie das alles funktioniert, zeigen wir dir in Kapitel 1. Schritt für Schritt und ohne Fachchinesisch.
 
-## So nutzen wir zwei KI
-
-Wir sind Nicole und Diana, Zwillingsschwestern. KI gehört bei uns so selbstverständlich zum Alltag wie die Kaffeemaschine. Sie ist nur zuverlässiger.
-
-**Dashboards statt Zettelwirtschaft.** Unsere Projekte, Termine und Aufgaben laufen auf einem Dashboard zusammen, das uns die KI gebaut hat. Ein Blick am Morgen, und wir wissen, wo es brennt. Früher hieß unser System „Post-its am Bildschirmrand“.
-
-**Listen für alles.** Einkauf, Packliste, Geschenkideen für Menschen, die angeblich schon alles haben. Wir sprechen kurz rein, und der Assistent sortiert.
-
-**Sprechen statt tippen.** Wir diktieren fast alles: Mails, Ideen, Notizen aus Gesprächen. Beim Spazierengehen, im Auto oder auf dem Sofa mit den Füßen hoch.
-
-**Excel und Präsentationen.** Bei Pivot-Tabellen haben wir uns früher gefühlt wie in einem Vortrag auf Finnisch. Heute beschreiben wir, was wir sehen wollen, und der Assistent baut die Formel oder gleich die ganze Tabelle. Eine Präsentation entsteht in einer Viertelstunde, mit Folien, bei denen im Meeting jemand „Wow“ sagt.
-
-**Gedanken sortieren im Chat.** Wenn der Kopf abends zu voll ist, schreiben wir alles auf, was rummst. Der Assistent stellt dann Fragen, wie eine gute Freundin sie stellen würde, und hat auch um 23 Uhr noch Zeit.
-
-Wenn es dir richtig schlecht geht, gehören echte Menschen ans Telefon: die Telefonseelsorge (0800 111 0 111, kostenlos, rund um die Uhr), deine Ärztin oder eine Therapeutin. Mehr dazu in Kapitel 8.
-
 ## Jeder Lebensbereich bekommt ein Upgrade
 
 KI kann viel mehr als Büro. In diesem Buch gehen wir mit dir durch alle Bereiche deines Lebens, und überall wartet ein Upgrade.

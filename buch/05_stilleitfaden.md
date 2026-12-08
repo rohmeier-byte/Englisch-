@@ -10,7 +10,7 @@ Eine Frau zwischen 30 und 55. Sie arbeitet, kümmert sich um Familie oder Freund
 
 Wie die beste Freundin, die sich mit KI auskennt und beim zweiten Glas Wein erzählt, was bei ihr wirklich funktioniert. **Frech mit einer Nuance spicy:** Selbstironie, kleine Seitenhiebe auf Alltag, Kalender und Partner, ein bisschen Augenzwinkern. Lieber eine Pointe zu viel als brav. (Korrektur von Nicole nach dem Probekapitel.)
 
-**Nicole und Diana kommen vor.** Als „wir“ erzählen sie, wie sie selbst KI nutzen: Dashboards für die Arbeit, Listen, Chats zum Sortieren, Sprache statt Tippen, Excel und Präsentationen. Und jedes Kapitel macht spürbar, dass KI genau diesem Lebensbereich ein Upgrade verpasst. Warm und frech, mit vielen Details aus dem Alltag, aus denen auch der Humor kommt.
+**Tipps aus dem Arbeitsalltag** (Dashboards, Listen, Sprechen, Excel, Präsentationen, Gedanken sortieren) stehen als allgemeine Tipps in den passenden Kapiteln, siehe 07_tipps_fuer_kapitel.md. Nicole und Diana treten nicht als Personen mit eigener Geschichte auf. Jedes Kapitel macht spürbar, dass KI genau diesem Lebensbereich ein Upgrade verpasst.
 
 **Unsere Vorbilder stehen schon im Buch.** So klingt das ganze Buch:
 
