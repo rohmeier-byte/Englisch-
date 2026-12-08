@@ -21,7 +21,7 @@ Beantworte die Fragen schnell, ohne Schönfärben. Dein erster Impuls trifft mei
 - Wann hast du zuletzt eine Entscheidung getroffen, ohne vorher drei Menschen und zwei Suchmaschinen zu befragen?
 - Gibt es etwas, das du schon lange spürst und dir trotzdem nicht erlaubst, auszusprechen?
 
-Wenn du bei zwei oder mehr Fragen innerlich geseufzt hast, bist du in guter Gesellschaft. Das Handy liegt dabei übrigens griffbereit neben dem Buch, wir sehen es.
+Wenn du bei zwei oder mehr Fragen innerlich geseufzt hast, bist du in guter Gesellschaft. Das Handy liegt übrigens griffbereit neben dem Buch und beobachtet dich beim Seufzen.
 
 ## Was Achtsamkeit ist (und was nicht verlangt wird)
 
@@ -37,7 +37,7 @@ Wer sich dabei spirituell fühlen möchte, kann das tun, und wer einfach nur sch
 
 Du kennst das. Du lernst jemanden kennen, und noch bevor er seinen Namen fertig gesagt hat, denkt etwas in dir: „Hm.“ Später stellt sich heraus, dass dieses Hm recht hatte. Oder du hast einen Job angenommen, der auf dem Papier perfekt war und dich nach drei Wochen leer gemacht hat. Der Bauch hatte längst gesprochen, aber der Kopf hatte die Moderation übernommen.
 
-Intuition ist kein Zauber. Sie ist gespeicherte Erfahrung, die schneller arbeitet, als du sie erklären kannst. Dein Gehirn erkennt Muster, bevor du sie in Worte fassen kannst, und dein Körper meldet das über Spannung, Unruhe oder ein plötzliches Aufatmen. Das Gefühl liefert einen Hinweis, und der Kopf darf ihn danach gegenprüfen. Die Reihenfolge macht den Unterschied: erst spüren, dann rechnen.
+Intuition ist gespeicherte Erfahrung, die schneller arbeitet, als du sie erklären kannst. Dein Gehirn erkennt Muster, bevor du sie in Worte fassen kannst, und dein Körper meldet das über Spannung, Unruhe oder ein plötzliches Aufatmen. Das Gefühl liefert einen Hinweis, und der Kopf darf ihn danach gegenprüfen. Die Reihenfolge macht den Unterschied: erst spüren, dann rechnen.
 
 Zwischen deinem Bauchgefühl und einer KI besteht ein klarer Arbeitsunterschied. Die Maschine erkennt Muster in Unmengen von Daten, aber sie weiß nicht, wie sich Dienstagabend für dich anfühlt. Dein Auto schlägt dir vielleicht pünktlich den Weg zum Pilatesstudio vor. Ob du heute wirklich hinwillst, weißt nur du. Der Assistent liefert die Landkarte, du entscheidest, ob du dort überhaupt hinwillst.
 
@@ -55,13 +55,13 @@ Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen 
 
 ## Digital Detox im Alltag
 
-Zwischen Meeting und Abendessen findet niemand eine freie Stunde, also bau Stille in Wege ein, die du ohnehin gehst. Das Handy bleibt im Flugmodus, solange du im Aufzug stehst, auf die Bahn wartest oder die Spülmaschine ausräumst. Beim Zähneputzen schaust du aus dem Fenster statt auf den Bildschirm. Nach dem Mittagessen drehst du eine Runde um den Block, ohne Kopfhörer, dafür mit offenen Ohren für die Vögel, den Lieferwagen und den Nachbarn, der schon wieder mit seinem Laubbläser kämpft.
+Zwischen Meeting und Abendessen findet niemand eine freie Stunde, also bau Stille in Wege ein, die du ohnehin gehst. Das Handy bleibt im Flugmodus, solange du im Aufzug stehst, auf die Bahn wartest oder die Spülmaschine ausräumst. Beim Zähneputzen schaust du aus dem Fenster und lässt den Bildschirm im Schrank. Nach dem Mittagessen drehst du eine Runde um den Block, ohne Kopfhörer, dafür mit offenen Ohren für die Vögel, den Lieferwagen und den Nachbarn, der schon wieder mit seinem Laubbläser kämpft.
 
 Wer kleine Pausen sammelt, hat nach einer Woche mehr Stille als jemand, der sich ein Wochenende im Kloster vornimmt und dann doch absagt. Dein Assistent kann dir dabei helfen, die Pausen in deinen Kalender zu setzen, an Stellen, die machbar sind. Frag ihn, wo in deiner Woche am wenigsten los ist, und trag dort drei Mal zehn Minuten Nichtstun ein.
 
-## Reflexionsübung: Das Gespräch mit deinem Zukunfts-Ich
+## Reflexionsübung: Fünf Minuten mit dir
 
-Setz dich hin und schließe die Augen. Du begegnest einer Version von dir, die gelassen durchs Leben geht und trotzdem alles erledigt bekommt (ja, die gibt es, vermutlich hat sie einen guten Assistenten). Was würde sie dir raten? Schreib die ersten Gedanken auf, die auftauchen, ohne sie zu bewerten. Danach beantwortest du für dich:
+Setz dich hin und schließe die Augen. Dein Zukunfts-Ich aus Kapitel 7 schaut vorbei, die Version von dir, die gelassen durchs Leben geht und trotzdem alles erledigt bekommt (ja, die gibt es, vermutlich hat sie einen guten Assistenten). Was würde sie dir raten? Schreib die ersten Gedanken auf, die auftauchen, ohne sie zu bewerten. Danach beantwortest du für dich:
 
 - Wie sieht deine Beziehung zu dir selbst gerade aus?
 - Wann hast du zuletzt bei dir eingecheckt?
@@ -74,7 +74,7 @@ Der Assistent ist hier eine Taschenlampe. Er leuchtet in Ecken, du entscheidest,
 
 **Prompt:**
 
-> Stell mir jeden Morgen um 7:30 Uhr eine einzige kurze Reflexionsfrage, die mir hilft, achtsam in den Tag zu starten. Keine Ratschläge, nur die Frage.
+> Stell mir jeden Morgen um 7:30 Uhr eine einzige kurze Reflexionsfrage, die mir hilft, achtsam in den Tag zu starten. Gib mir ausschließlich die Frage und keine Ratschläge.
 
 Du bekommst jeden Morgen eine Frage, die dich begleitet, bevor die erste Mail dich einholt. Geplante Aufgaben gibt es je nach Anbieter nur mit Abo. Ohne sie fragst du einfach selbst.
 
@@ -106,11 +106,11 @@ So triffst du Entscheidungen mit beidem, Gefühl und Verstand, ohne dass eines d
 
 **Insight Timer** bietet eine riesige Sammlung geführter Meditationen, viele davon auf Deutsch und kostenlos nutzbar. Such dir eine Fünf-Minuten-Einheit heraus und teste sie an einem Tag, an dem du keine Lust hast. Gerade dann lernst du am meisten.
 
-**Dein KI-Assistent** eignet sich fürs Journaling. Du schreibst oder sprichst deine Gedanken ein, und er stellt Fragen wie eine Freundin, die um 23 Uhr noch wach ist und nicht gähnt. Wispr Flow hilft dir dabei, wenn du lieber sprichst als tippst.
+**Dein KI-Assistent** eignet sich fürs Journaling. Du schreibst oder sprichst deine Gedanken ein, und er stellt Fragen wie eine Freundin, die um 23 Uhr noch wach ist und nicht gähnt. Der Sprachmodus hilft dir dabei, wenn du lieber sprichst als tippst. Wie du abends deine Gedanken im Chat sortierst, steht ausführlich in Kapitel 7.
 
 > **Wenn es dir richtig schlecht geht**
 >
-> KI-Assistenten und Meditations-Apps sind keine Therapie. Wenn du dich über Wochen niedergeschlagen, leer oder ständig ängstlich fühlst, kaum noch schlafen kannst oder dir Gedanken kommen, dir etwas anzutun, such bitte Menschen auf, nicht eine App. Sprich mit deiner Hausärztin, einem Psychotherapeuten oder einer Beratungsstelle.
+> Für Behandlung sind Menschen zuständig, KI-Assistenten und Meditations-Apps sind dafür nicht gebaut. Wenn du dich über Wochen niedergeschlagen, leer oder ständig ängstlich fühlst, kaum noch schlafen kannst oder dir Gedanken kommen, dir etwas anzutun, sprich bitte mit deiner Hausärztin, einem Psychotherapeuten oder einer Beratungsstelle. Wie du Gedanken im Chat sortierst, ohne dich darin zu verlieren, steht in Kapitel 7.
 >
 > Die Telefonseelsorge ist kostenlos und rund um die Uhr erreichbar: **0800 111 0 111**. In akuter Gefahr wählst du den Notruf 112.
 
@@ -120,7 +120,7 @@ Lena war immer unterwegs. Meetings, Deadlines, To-do-Listen, dazwischen ein Jogh
 
 Dann zog ihr Körper die Reißleine. Sie schlief schlecht, hatte ständig Kopfschmerzen und fuhr bei Kleinigkeiten aus der Haut, einmal wegen eines Kugelschreibers. Nichts Dramatisches, aber genug, um aufzuwachen. Sie ließ sich ärztlich durchchecken, es war nichts Ernstes, und die Ärztin sagte nur: „Sie brauchen Pausen.“
 
-Lenas erster Schritt war winzig. Sie nahm sich fünf Minuten Stille am Morgen vor, noch vor dem Handy. Ein KI-Assistent kam ins Spiel, als sie sich jeden Morgen eine Reflexionsfrage schicken ließ. Dazu installierte sie Insight Timer und hörte kurze Meditationen, meistens im Bus. Statt direkt in die Nachrichten zu starten, schrieb sie drei Dinge auf, für die sie dankbar war. Anfangs war das „Kaffee, Kaffee, Kaffee“.
+Lenas erster Schritt war winzig. Sie nahm sich fünf Minuten Stille am Morgen vor, noch vor dem Handy. Ein KI-Assistent kam ins Spiel, als sie sich jeden Morgen eine Reflexionsfrage schicken ließ. Dazu installierte sie Insight Timer und hörte kurze Meditationen, meistens im Bus. Bevor sie die Nachrichten öffnete, schrieb sie drei Dinge auf, für die sie dankbar war. Anfangs war das „Kaffee, Kaffee, Kaffee“.
 
 Nach drei Monaten war sie kein Zen-Mönch geworden. Sie rannte nicht mehr durch den Tag, und wenn sie Ja sagte, war es wieder ihr eigenes Ja. Zu ihrer Schwester sagte sie: „Ich dachte früher, Achtsamkeit sei etwas für Leute mit viel Zeit. Inzwischen weiß ich, dass es mir Zeit gibt.“
 
@@ -130,7 +130,7 @@ Bitte deinen Assistenten um eine Fünf-Minuten-Atemübung und mach sie heute, be
 
 ## Buchtipp
 
-**Michael A. Singer: „Die Seele will frei sein“** (Ullstein, 2016). Singer beschreibt, wie du die ständige innere Stimme beobachten lernst, ohne dich von jeder Laune mitreißen zu lassen. Das Buch liest sich wie ein ruhiger Spaziergang mit jemandem, der viel nachgedacht hat. Wenn du den Inhalt vorher testen willst, hilft dein Assistent:
+**Michael A. Singer: „Die Seele will frei sein“** (Ullstein, 2016 [prüfen]). Singer beschreibt, wie du die ständige innere Stimme beobachten lernst, ohne dich von jeder Laune mitreißen zu lassen. Das Buch liest sich wie ein ruhiger Spaziergang mit jemandem, der viel nachgedacht hat. Wenn du den Inhalt vorher testen willst, hilft dein Assistent:
 
 **Prompt:**
 

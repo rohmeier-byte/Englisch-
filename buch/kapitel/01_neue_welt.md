@@ -37,13 +37,13 @@ Du bekommst damit jeden Morgen einen kleinen Denkanstoß, bevor die Welt ihre W�
 
 **Schritt 6: Einmal testen.** Bitte den Assistenten, die Aufgabe jetzt sofort einmal auszuführen. Passt der Ton nicht, sagst du ihm einfach, was anders sein soll: kürzer, frecher, ohne Smileys. Er merkt sich das für die nächsten Tage.
 
-Und falls dein Anbieter geplante Aufgaben nur gegen Abo anbietet, das du gerade nicht hast, hilft ein Trick. Leg dir eine feste Erinnerung im Handy an, die dich um 6:45 Uhr daran erinnert, deinem Assistenten drei Wörter zu schreiben: „Mein Tag, bitte.“ Das ist weniger glamourös, bringt dir aber dieselbe Nachricht, nur mit einem Handgriff mehr.
+Und falls dein Anbieter geplante Aufgaben nur gegen Abo anbietet, das du gerade nicht hast, hilft ein Trick. Leg dir eine feste Erinnerung im Handy an, die dich um 6:45 Uhr daran erinnert, deinem Assistenten drei Wörter zu schreiben: „Mein Tag, bitte.“ Das ist unglamouröser, liefert dir aber dieselbe Nachricht, nur mit einem Handgriff extra.
 
 ## Die drei Assistenten im Vergleich
 
 Du musst dich nicht für ein Leben lang entscheiden. Probier einen aus, und wenn er dir nicht liegt, nimmst du den nächsten. Die Wechselkosten liegen bei null, und beleidigt ist keiner von ihnen. Die Prompts in diesem Buch funktionieren in allen dreien.
 
-**ChatGPT** kann am meisten auf einmal. Bilder erzeugen, Projekte anlegen, geplante Aufgaben, einen Agenten losschicken, der Erledigungen übernimmt. Das ist der Schweizer Taschenmesser-Typ, der auf jeder Party etwas aus der Tasche zieht, was keiner bestellt hat. Kostenlos nutzbar mit Grenzen.
+**ChatGPT** kann am meisten auf einmal. Bilder erzeugen, Projekte anlegen, geplante Aufgaben, einen Agenten losschicken, der Erledigungen übernimmt. Welche dieser Funktionen du bekommst, hängt vom Tarif ab. Das ist der Typ Schweizer Taschenmesser, der auf jeder Party etwas aus der Tasche zieht, was keiner bestellt hat. Kostenlos nutzbar mit Grenzen.
 
 **Claude** schreibt die natürlichsten Texte. Wenn deine Mail an die Schwiegermutter freundlich klingen soll und trotzdem klar ist, dass du Weihnachten nicht zum dritten Mal in Folge ausrichtest, ist Claude deine erste Wahl. Stark bei langen Dokumenten, und er merkt sich deine Projekte. Ebenfalls kostenlos nutzbar mit Grenzen.
 
@@ -67,11 +67,11 @@ Jetzt weiß die Küche, was auf den Teller soll. Mit deinem Assistenten läuft e
 
 ## Was dein Assistent außerdem kann
 
-**Sprechen statt tippen.** Alle drei Assistenten haben einen Sprachmodus, in dem du einfach redest. Noch bequemer wird es mit Wispr Flow. Das Programm schreibt, was du sagst, in jede App, in Mails, Chats und Notizen. Dabei glättet es den Text und streicht die Ähms und Füllwörter. Du diktierst Mails, Ideen und Notizen aus Gesprächen beim Spazierengehen, im geparkten Auto oder auf dem Sofa mit hochgelegten Füßen. Dein Daumen wird es dir danken.
+**Sprechen statt tippen.** Alle drei Assistenten haben einen Sprachmodus, in dem du einfach redest. Noch bequemer wird es mit Wispr Flow, einer eigenen App, die je nach Umfang gratis oder mit Abo läuft. Das Programm schreibt, was du sagst, in jede App, in Mails, Chats und Notizen. Dabei glättet es den Text und streicht die Ähms und Füllwörter. Du diktierst Mails, Ideen und Notizen aus Gesprächen beim Spazierengehen, im geparkten Auto oder auf dem Sofa mit hochgelegten Füßen. Dein Daumen wird es dir danken.
 
 **Fotos zeigen.** Du fotografierst den Kühlschrank, den Kleiderschrank, das Wohnzimmer oder den Brief vom Amt, den du schon dreimal gelesen und nicht verstanden hast. Der Assistent sieht hin und antwortet. Aus zwei Eiern, einem halben Brokkoli und einem Stück Feta macht er ein Abendessen, ohne dabei zu kichern.
 
-**Projekte und Gedächtnis.** In einem Projekt sammelst du alles zu einem Thema an einem Ort: Dokumente, Vorgaben, frühere Gespräche. Außerdem merkt sich dein Assistent auf Wunsch, was du ihm über dich erzählt hast, etwa dass du vegetarisch isst, einen Hund hast und Montagnachmittage hasst. Du musst es nicht jedes Mal neu erklären. In den Einstellungen siehst du, was gespeichert ist, und kannst es löschen.
+**Projekte und Gedächtnis.** In einem Projekt sammelst du alles zu einem Thema an einem Ort: Dokumente, Vorgaben, frühere Gespräche. Auf Wunsch merkt sich dein Assistent, was du ihm über dich erzählt hast, etwa dass du vegetarisch isst, einen Hund hast und Montagnachmittage hasst. Du musst es nicht jedes Mal neu erklären. In den Einstellungen siehst du, was gespeichert ist, und kannst es löschen.
 
 **Geplante Aufgaben.** Die hast du gerade eingerichtet. Sie eignen sich für alles, was regelmäßig wiederkommt: eine Erinnerung an den Geburtstag deiner Schwester mit Geschenkidee gleich dazu, ein wöchentlicher Wochenplan am Sonntagabend, ein Nachrichtenüberblick, der dir nicht das Herz schwer macht.
 
@@ -82,6 +82,22 @@ Jetzt weiß die Küche, was auf den Teller soll. Mit deinem Assistenten läuft e
 **Listen für alles.** Einkauf, Packliste, Geschenkideen für Menschen, die angeblich schon alles haben. Du sprichst alles ungeordnet ins Handy, und der Assistent sortiert es nach Supermarktabteilung, Reihenfolge oder Dringlichkeit. Das spart dir die Zettel, die du ohnehin zu Hause liegen lässt. In Kapitel 5 und 6 begegnen dir Listen wieder, zum Beispiel für kleine Gesten und fürs Ausmisten.
 
 Auch Kleinkram geht. Frag deinen Assistenten morgens, ob du einen Schirm brauchst, und er sagt es dir, ohne vorwurfsvoll auf deine Wolkenapp zu blicken. Kleine Fragen wie diese sind der beste Einstieg, weil du sofort merkst, ob die Antwort stimmt.
+
+## Wenn der Kopf zum Schreibtisch wird
+
+Es gibt Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Für solche Momente brauchst du kein Coachingprogramm mit zehn Punkten, sondern genau einen Satz an deinen Assistenten:
+
+**Prompt:**
+
+> Ich brauche kurz eine Pause. Gib mir eine Anleitung, mit der ich in zwei Minuten runterkomme, ohne Hilfsmittel und ohne Räucherstäbchen. Stell mir danach eine einzige Frage, was ich als Nächstes tun könnte.
+
+Heraus kommen ein einfacher Atemrhythmus und eine Frage, die den Faden zurückgibt. Das Ganze funktioniert wie ein Notizbuch, das antwortet. Ist die Erschöpfung ein Dauergast, gehört sie in die Hände von Fachleuten. Die Telefonseelsorge (0800 111 0 111) ist kostenlos und rund um die Uhr erreichbar.
+
+## Du bleibst die Regisseurin
+
+Dein Assistent ist die Lichttechnikerin hinter der Bühne. Sie justiert Scheinwerfer, sortiert Kabel und sagt Bescheid, wenn der Auftritt in zehn Minuten beginnt. Was gespielt wird, entscheidest du. Er schlägt vor, du streichst durch. Er liefert dir eine zweite Sicht auf eine knifflige Entscheidung, du suchst dir die aus, die zu dir passt.
+
+Dein Humor, deine Haltung und dein Bauchgefühl lassen sich nicht herunterladen, und deshalb sitzt du in diesem Theater in der ersten Reihe. Der Assistent übernimmt den Kleinkram, damit du Luft hast für den Teil des Lebens, der Applaus verdient. Wer sich vor dem Ersetztwerden fürchtet, darf gern erst einmal die Morgennachricht ausprobieren. Die ersetzt bisher nur den Wecker.
 
 ## Antworten prüfen
 
@@ -169,7 +185,7 @@ Du siehst schwarz auf weiß, was du eigentlich schon wusstest.
 
 > Gib mir ein Fünf-Minuten-Workout für morgens, das den Kreislauf anwirft, ohne dass ich ins Schwitzen komme. Ich habe [Einschränkungen, z. B. Knie, wenig Platz] und keine Geräte.
 
-Du bekommst fünf Minuten, die auch im Schlafanzug klappen.
+Du bekommst fünf Minuten, die auch im Schlafanzug klappen. Bei Beschwerden oder Vorerkrankungen sprichst du vorher mit deiner Ärztin.
 
 **9. Nachhaltiger leben**
 
@@ -185,7 +201,7 @@ Das Ergebnis sind fünf Ideen im Maßstab deines echten Lebens, ohne dass du mor
 
 > Ich will in [Situation, z. B. Meetings, Elterngesprächen] souveräner auftreten. Spiel [Person, z. B. meinen Chef] und lass mich einen Satz üben. Gib mir danach Rückmeldung, wie er bei dir angekommen ist.
 
-Du übst den Satz mit einem Gegenüber, das nicht beleidigt ist, wenn du ihn viermal neu startest.
+Du übst den Satz mit einem Gegenüber, das nicht beleidigt ist, wenn du ihn viermal von vorn beginnst.
 
 ## Mini-Action für heute
 
