@@ -70,7 +70,7 @@ Diese Muster erkennen Leserinnen als Text von KI. Der Prüfagent zählt sie in j
 
 ## Bindestriche im Buch
 
-Gedankenstriche sind gestrichen. Bindestriche verwenden wir nur dort, wo die Rechtschreibung sie verlangt (E-Mail, To-do, Glow-up, KI-Assistent). In einem gedruckten Buch wirkt „E Mail“ wie ein Tippfehler. **Bitte bestätigen.** Die Arbeitsdokumente wie dieser Leitfaden bleiben bewusst ohne Bindestriche.
+Gedankenstriche sind gestrichen. Bindestriche verwenden wir nur dort, wo die Rechtschreibung sie verlangt (E-Mail, To-do, Glow-up, KI-Assistent). In einem gedruckten Buch wirkt „E Mail“ wie ein Tippfehler. **Bestätigt am 8. Dezember 2026.** Die Arbeitsdokumente wie dieser Leitfaden bleiben bewusst ohne Bindestriche.
 
 ## Feste Bausteine pro Kapitel
 

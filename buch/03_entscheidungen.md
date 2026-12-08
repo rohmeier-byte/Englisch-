@@ -10,3 +10,5 @@
 7. **Kein fester Termin.** Kapitel für Kapitel überarbeiten, hochladen, wenn alles fertig ist.
 8. **Altes Cover bleibt.** Eine Coverdatei liegt nicht mehr vor. Deshalb soll das neue PDF genau dieselbe Seitenzahl haben wie das alte (164 Seiten im PDF). Dann bleibt der Buchrücken gleich breit, und das Cover bei KDP passt ohne Änderung. Ändert sich die Seitenzahl doch, gibt es zwei Wege: Wurde das Cover mit dem Cover Creator von KDP gebaut, passt KDP den Rücken selbst an. Sonst wird das Cover nach dem Amazon Bild nachgebaut. Wie das alte Cover entstanden ist, klärt Nicole.
 9. **Impressum bleibt wie es ist.** Die Adresse in Eppendorf bleibt.
+10. **Freigabe von Stilleitfaden, Inhaltsverzeichnis und Toolauswahl.** Im Buch stehen Bindestriche nach Duden (E-Mail, To-do, Glow-up), Gedankenstriche nirgends.
+11. **Kapitel 1 beginnt mit der Anleitung für die Morgennachricht** (geplante Aufgabe), weil die Einleitung darauf verweist.
