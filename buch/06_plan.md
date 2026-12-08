@@ -8,7 +8,7 @@ Seitenbudget in Buchseiten. Zusammen wieder 158 Buchseiten plus 6 Seiten Titelei
 |---|---|---|---|---|---|
 | | **Einleitung: Dein Weckruf zum Glow up** | Chaosmorgen, der andere Morgen, was du mitnimmst | Der KI Morgen ist heute echt möglich und wird mit echten Funktionen erzählt | 6 | 9 |
 | 1 | **Neue Welt: KI als Alltagshelferin** | Was KI ist, Prompts wie eine Bestellung im Restaurant, zehn Einsatzbereiche | ChatGPT, Claude und Gemini im Vergleich. Sprechen, Fotos zeigen, Projekte und Gedächtnis, geplante Aufgaben, Agenten, Antworten prüfen, Datenschutz | 16 | 20 |
-| 2 | **Standortbestimmung: Dein Lebensrad** | Sechs Lebensbereiche, ehrliche Einschätzung | Ein einziges Bild (das Lebensrad), vollständige Liste, Vorlage zum Ausfüllen | 6 | 6 |
+| 2 | **Standortbestimmung: Dein Lebensrad** | Sechs Lebensbereiche, Einschätzung ohne Schönfärben | Ein einziges Bild (das Lebensrad), vollständige Liste, Vorlage zum Ausfüllen | 6 | 6 |
 | 3 | **Gesundheit und Energie** | Schlaf, Bewegung, Ernährung, Kopf | Fotos vom Kühlschrank, Uhr als Coach, Hinweis zu Fachleuten | 10 | 12 |
 | 4 | **Beruf und Geld** | Sinnfrage, Stärken, Tools im Job, Glaubenssätze zu Geld, Drei Konten Modell | Agenten im Job, Finanzguru, Rechenbeispiel für mehrere Einkommen, keine Brokernamen | 22 | 20 |
 | 5 | **Beziehungen und Kommunikation** | Nähe, Rituale, Gesprächsfragen, Freundschaften | Geplante Erinnerungen für liebevolle Gesten, Rollentauschdinner bleibt | 12 | 12 |

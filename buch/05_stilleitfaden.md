@@ -58,7 +58,7 @@ Diese Muster erkennen Leserinnen als Text von KI. Der Prüfagent zählt sie in j
 | Klarheit, Energie, bewusst, echt | je **3** | 60 Mal „Klarheit“ im alten Buch |
 | Die Botschaft „KI ersetzt dich nicht“ | **1** | stand mehrfach im Buch |
 | „Studien zeigen“, „Experten sagen“ ohne Quelle | **0** | „psychologische Studien zeigen“ |
-| Satzanfänge wie „Darüber hinaus“, „Zudem“, „Mal ehrlich“, „Und genau deshalb“, „Und ja“ | **1** | „Denn mal ehrlich“ |
+| Satzanfänge wie „Darüber hinaus“, „Zudem“, „Und genau deshalb“, „Und ja“ | **1** | „Denn mal ehrlich“ |
 | Deutung am Satzende („…, was zeigt, wie wichtig …“) | **0** | |
 | Ausrufezeichen | **1 pro Seite** | |
 | Doppelpunkte, Klammern und Auslassungspunkte als Ersatz für Gedankenstriche | **2 pro Seite** | |
@@ -80,7 +80,7 @@ Die Einleitung, Kapitel 1 und Kapitel 2 haben einen eigenen Aufbau ohne Alltagsg
 
 1. **Zitatseite** vor dem Kapitel, ein Satz, neu formuliert.
 2. **Einstiegsszene**, eine halbe bis ganze Seite, mit Humor.
-3. **Selbstcheck**, drei bis fünf ehrliche Fragen.
+3. **Selbstcheck**, drei bis fünf Fragen, die ein bisschen piksen.
 4. **Hauptteil** mit Wissen und Übungen.
 5. **KI im Einsatz**, drei bis fünf Prompts, die in allen Assistenten funktionieren, jeweils mit einem Satz, was dabei herauskommt.
 6. **Alltagsgeschichte** einer erfundenen Frau. Jeder Name kommt nur einmal vor: Lina (Gesundheit), Sarah (Beruf und Geld), Julia (Beziehungen), Sabine (Zuhause), Miriam (Entwicklung), Lena (Achtsamkeit), Carla (Manifestation), Nina (Weiblichkeit).
