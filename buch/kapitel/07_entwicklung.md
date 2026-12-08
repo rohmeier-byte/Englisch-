@@ -5,7 +5,7 @@ Aufhören, dich zu verstecken, reicht völlig.*
 
 Sonntag, 21:40 Uhr. Dein Zuhause ist aufgeräumt, die Wäsche liegt (ungefähr) im Schrank, und du sitzt auf dem Sofa mit dem Gefühl, dass irgendwas fehlt. Im Kühlschrank liegt es nicht, im Terminkalender auch nicht. Es fehlt in der Rubrik „Ich“.
 
-Du hast dir vor drei Jahren vorgenommen, mehr aus deinen Talenten zu machen. Seither setzt du sie vor allem für Wäscheberge, Elternabende und das Weiterleiten fremder Probleme ein. Dein Vorsatz liegt irgendwo zwischen dem Fitnessstudio-Vertrag und dem Spanischkurs, beide aus den besten Absichten abgeschlossen.
+Vor drei Jahren hast du dir vorgenommen, mehr aus deinen Talenten zu machen. Seither setzt du sie vor allem für Wäscheberge, Elternabende und das Weiterleiten fremder Probleme ein. Dein Vorsatz liegt irgendwo zwischen dem Fitnessstudio-Vertrag und dem Spanischkurs, beide aus den besten Absichten abgeschlossen.
 
 Persönliche Entwicklung klingt nach Seminar im Tagungshotel, nach Räucherstäbchen und Menschen, die „Ich bin im Fluss“ sagen. Du musst dafür weder den Job kündigen noch barfuß über Kohlen laufen. Es reicht, ab und zu die Frage zu stellen, die dein Alltag sonst übertönt: Was will ich eigentlich?
 
@@ -30,7 +30,7 @@ Wer sich solche Fragen stellt, hört auf, sich selbst zu übergehen. Du wirst di
 
 ## Das Zukunfts-Ich
 
-Wo stehst du gerade, und wo willst du hin? Fang mit dem Zielbild an, und zwar mit einem sehr kleinen.
+Wo stehst du, und wo willst du hin? Fang mit einem sehr kleinen Zielbild an.
 
 **Übung: Dein Zukunfts-Ich.** Du wachst eines Tages auf, und alles fühlt sich leichter und ruhiger an. Du sitzt mit dem Kaffee am Fenster, die Sonne fällt auf deinen Schoß, und du denkst: Irgendwas ist anders. Welche Dinge hast du in den letzten Wochen anders gemacht, damit du genau hier sitzen kannst?
 
@@ -38,7 +38,7 @@ Schreib die Antwort auf, am besten in drei bis fünf Sätzen. Es sind fast immer
 
 ## Kommunikation: Wie du ankommst
 
-Wer sich besser versteht, spricht anders. Deine Worte werden direkter, deine Grenzen hörbar, und manche Gespräche, vor denen du dich drei Wochen gedrückt hast, dauern plötzlich zwei Minuten. Das wirkt im Job, in der Partnerschaft und beim Telefonat mit der Handwerkerfirma, die seit Monaten „nächste Woche“ sagt.
+Wer sich besser versteht, spricht anders. Deine Grenzen werden hörbar, und Gespräche, vor denen du dich drei Wochen gedrückt hast, dauern plötzlich zwei Minuten. Das wirkt im Job, in der Partnerschaft und beim Telefonat mit der Handwerkerfirma, die seit Monaten „nächste Woche“ sagt.
 
 Manche Menschen ziehen andere mühelos in ihren Bann. Andere reden lauter, wiederholen sich und verpuffen trotzdem. Den Unterschied macht die Verbindung, die durch die Worte entsteht, mit dem Argument hat das selten zu tun. Drei Prinzipien bringen dich erstaunlich weit.
 
@@ -64,15 +64,15 @@ Aus „Ich bin nicht gut genug“ wird zum Beispiel: „Ich lerne schnell, und m
 
 ## Dein Assistent als Sparringspartnerin
 
-Ein Coach an deiner Seite, der dich erinnert, Fragen stellt und nachhakt: Das war früher teuer und musste in den Kalender. Heute kann dein KI-Assistent diese Rolle übernehmen. Er hat eine Eigenschaft, die menschliche Sparringspartnerinnen manchmal verlieren: Er hört geduldig zu, auch beim vierten Mal Hin und Her.
+Ein Coach, der dich erinnert, Fragen stellt und nachhakt, war früher teuer und musste in den Kalender. Heute übernimmt dein KI-Assistent diese Rolle und hört geduldig zu, auch beim vierten Mal Hin und Her.
 
 Stark ist das Gedächtnis. ChatGPT, Claude und Gemini können sich Dinge über dich merken, wenn du es erlaubst (die Speicherfunktion steckt in den Einstellungen, nachsehen und löschen kannst du jederzeit). Wenn du ihm einmal erzählst, was du dir vornimmst, fragt er zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ Das ist eine Sparringspartnerin, die deine Vorsätze nicht vergisst, anders als du.
 
-Für größere Themen lohnt sich ein eigenes Projekt in deinem Assistenten. Leg eines an, nenn es „Mein Weg“ und gib ihm am Anfang Hintergrund: Wer du bist, was du erreichen willst, wo du feststeckst. Mit NotebookLM machst du aus einem Buch zur Persönlichkeitsentwicklung einen Podcast auf Deutsch für den Spaziergang.
+Für größere Themen lohnt sich ein eigenes Projekt. Leg eines an, nenn es „Mein Weg“ und erzähl ihm am Anfang, wer du bist, was du erreichen willst und wo du feststeckst. Mit NotebookLM machst du aus einem Buch zur Persönlichkeitsentwicklung einen Podcast auf Deutsch für den Spaziergang.
 
 ### Tipp: Gedanken sortieren im Chat
 
-Manche Abende sind einfach laut im Kopf. Die Besprechung läuft in Dauerschleife, du hast mit der Schwester gestritten, und irgendwas zwickt, das du nicht benennen kannst. Schreib abends alles auf, was rumort. Ungeordnet, ohne Rechtschreibung, am besten diktiert mit Wispr Flow, während du mit dem Handy auf dem Sofa liegst.
+Manche Abende sind laut im Kopf. Die Besprechung läuft in Dauerschleife, du hast mit der Schwester gestritten, und irgendwas zwickt, das du nicht benennen kannst. Schreib abends alles auf, was rumort. Ungeordnet, ohne Rechtschreibung, am besten diktiert mit Wispr Flow, während du mit dem Handy auf dem Sofa liegst.
 
 Dann bitte deinen Assistenten, Fragen zu stellen wie eine gute Freundin. Er sortiert, fragt nach, spiegelt dir Muster zurück und hat um 23 Uhr noch Zeit, wenn die menschliche Freundin längst schläft oder ihre eigenen Kinder ins Bett bringt. Danach schläfst du meistens besser, weil das Karussell nicht mehr nur im Kopf läuft.
 
@@ -82,15 +82,15 @@ Dann bitte deinen Assistenten, Fragen zu stellen wie eine gute Freundin. Er sort
 
 **Prompt:** Du bist meine Sparringspartnerin für persönliche Entwicklung. Stell mir nacheinander zehn Fragen, mit denen ich herausfinde, was ich im Leben wirklich will. Warte nach jeder Frage auf meine Antwort und hake nach, wenn ich ausweiche.
 
-Du bekommst eine Art Interview, das tiefer geht als jeder Persönlichkeitstest aus dem Wartezimmer.
+Das Ergebnis ist ein Interview, das tiefer geht als jeder Persönlichkeitstest aus dem Wartezimmer.
 
 **Prompt:** Ich möchte [Ziel, zum Beispiel: im Beruf selbstbewusster auftreten]. Merk dir das. Frag mich jeden Sonntag, was ich in dieser Woche dafür getan habe, und hilf mir, den nächsten kleinen Schritt festzulegen.
 
-Dein Assistent wird zur Erinnerung, die dich liebevoll nervt. Kombiniere das mit einer geplanten Aufgabe aus Kapitel 1, dann kommt die Frage ohne dein Zutun.
+Dein Assistent wird zur Erinnerung, die dich liebevoll nervt. Als geplante Aufgabe aus Kapitel 1 kommt die Frage ohne dein Zutun.
 
 **Prompt:** Du bist Kommunikationstrainerin. Ich muss [Situation, zum Beispiel: ein Gespräch mit meiner Kollegin über die Aufgabenverteilung] führen. Gib mir fünf Formulierungen, die klar und freundlich sind, und spiel die Kollegin, damit ich üben kann.
 
-Du übst das schwierige Gespräch vorher und gehst mit einem Satz hinein, der schon einmal gesprochen wurde.
+Du übst das schwierige Gespräch vorher und gehst mit Sätzen hinein, die schon einmal gesprochen wurden.
 
 **Prompt:** Mein Glaubenssatz lautet: [Satz]. Hilf mir zu prüfen, ob er stimmt. Stell mir Fragen, finde Gegenbeispiele aus meinem Leben und schlag drei neue Formulierungen vor, die ich mir glauben könnte.
 
@@ -104,7 +104,7 @@ Du erhältst eine Liste von Stärken mit konkreten nächsten Schritten.
 
 Miriam war seit vielen Jahren Bürokauffrau, gut in ihrem Job und leise in den Meetings. Ihr Traum war es, Immobilien zu verkaufen. Sobald sie daran dachte, meldete sich die Stimme: „Was, wenn ich scheitere? Was, wenn ich nicht gut genug bin?“ Also ließ sie es bleiben, jahrelang, und tröstete sich mit Wohnungsanzeigen am Sonntagabend.
 
-Dann beschloss sie, sich wichtiger zu nehmen. Sie begann mit einer Morgenroutine, die so klein war, dass sie nicht scheitern konnte: drei Dinge aufschreiben, für die sie dankbar war. Ihr Assistent schickte ihr jeden Morgen eine neue Reflexionsfrage. Abends diktierte sie ihm, was sie umtrieb, und er hakte nach, bis sie selbst merkte, wo das Problem lag. Außerdem ließ sie sich mit NotebookLM Fachbücher über Vertrieb und Immobilien als Podcast vorlesen, auf dem Weg zur Arbeit.
+Dann beschloss sie, sich wichtiger zu nehmen, und startete mit einer Morgenroutine, an der man nicht scheitern kann: drei Dinge aufschreiben, für die sie dankbar war. Ihr Assistent schickte ihr jeden Morgen eine neue Reflexionsfrage. Abends diktierte sie ihm, was sie umtrieb, und er hakte nach, bis sie selbst merkte, wo das Problem lag. Außerdem ließ sie sich mit NotebookLM Fachbücher über Vertrieb und Immobilien als Podcast vorlesen, auf dem Weg zur Arbeit.
 
 Nach sechs Monaten bewarb sie sich auf eine Stelle im Vertrieb. Im Vorstellungsgespräch trat sie ruhig auf, weil sie die schwierigen Fragen vorher mit ihrem Assistenten durchgespielt hatte, inklusive der gemeinen. Sie bekam die Stelle. Einen Satz klebte sie sich an den Badezimmerspiegel: „Ich habe aufgehört, darauf zu warten, dass sich etwas verändert. Ich bin selbst die Veränderung geworden.“
 
