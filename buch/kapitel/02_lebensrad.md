@@ -10,7 +10,7 @@ Genau dafür gibt es das Lebensrad. Es ist ein Kreis mit sechs Bereichen, und du
 
 ## Die sechs Bereiche
 
-Stell dir ein Rad mit sechs Speichen vor. Läuft eine Speiche schief, eiert das ganze Rad. Deshalb schauen wir uns alle sechs an, und zwar in genau der Reihenfolge, in der sie in diesem Buch drankommen.
+Unser Lebensrad sieht aus wie eine Blüte mit sechs Blütenblättern. Bleibt ein Blatt mickrig, hängt die ganze Blüte schief. Deshalb schauen wir uns alle sechs an, und zwar in genau der Reihenfolge, in der sie in diesem Buch drankommen.
 
 **1. Gesundheit und Energie** (Kapitel 3). Schlaf, Bewegung, Essen und der Zustand deines Akkus um 15 Uhr. Dieser Bereich ist der Boden, auf dem der Rest steht.
 
@@ -24,22 +24,28 @@ Stell dir ein Rad mit sechs Speichen vor. Läuft eine Speiche schief, eiert das 
 
 **6. Achtsamkeit, Intuition und Manifestation** (Kapitel 8 und 9). Das ist die spirituelle Seite: Ruhe, Bauchgefühl und die Frage, wohin du eigentlich willst. Wie viel davon du daraus machst, entscheidest du selbst.
 
-Kapitel 10 (Weiblichkeit, Werte und Wirkung) hat keine eigene Speiche. Es sitzt in der Nabe und hält alle sechs zusammen. Dort geht es darum, wofür du stehst und wie du damit nach außen auftrittst.
+Kapitel 10 (Weiblichkeit, Werte und Wirkung) hat kein eigenes Blütenblatt. Es sitzt in der Mitte und hält alle sechs zusammen. Dort geht es darum, wofür du stehst und## Deine Blüte
 
-## Deine Vorlage
+![Dein Lebensrad als Blüte mit sechs Blütenblättern](../grafik/lebensrad_bluete.png)
 
-Nimm einen Stift oder eine Notiz-App. Bewerte jeden Bereich von 1 (läuft gar nicht) bis 10 (könnte nicht besser sein). Trag die Zahl ein, die dir zuerst einfällt. Wer zu lange nachdenkt, rechnet sich die Lage schön, und das Rad rollt dann nur auf dem Papier.
+Nimm einen Stift. Jedes Blütenblatt hat zehn Stufen, innen die 1 (läuft gar nicht), außen die 10 (könnte nicht besser sein). Mal jedes Blatt von der Mitte aus bis zu der Zahl aus, die dir zuerst einfällt. Wer zu lange nachdenkt, rechnet sich die Lage schön, und die Blüte blüht dann nur auf dem Papier.
 
-| Bereich | Wert (1 bis 10) | Was würde einen Punkt mehr bringen? |
-|---|---|---|
-| Gesundheit und Energie | | |
-| Beruf und Geld | | |
-| Beziehungen | | |
-| Zuhause | | |
-| Persönliche Entwicklung | | |
-| Achtsamkeit, Intuition und Manifestation | | |
+Am Ende siehst du auf einen Blick, wo deine Blüte schon offen ist und wo sie noch Sonne braucht. Fotografier die Seite mit dem Handy. In ein paar Monaten malst du die Blüte noch einmal aus und legst beide Fotos nebeneinander.
 
-Die dritte Spalte ist der eigentliche Trick. Gesucht ist der kleinste Schritt, mehr braucht es hier nicht. Bei Schlaf kann das heißen: Handy abends in die Küche legen. Bei Beziehungen: Mama anrufen, bevor sie fragt, ob du noch lebst. Für einen Punkt mehr brauchst du kein neues Leben, eine einzige Handlung reicht.
+Dann kommt der eigentliche Trick. Schreib zu jedem Bereich den kleinsten Schritt auf, der dir einen Punkt mehr bringen würde.
+
+| Bereich | Was würde einen Punkt mehr bringen? |
+|---|---|
+| Gesundheit und Energie | |
+| Beruf und Geld | |
+| Beziehungen | |
+| Zuhause | |
+| Persönliche Entwicklung | |
+| Achtsamkeit, Intuition und Manifestation | |
+
+Gesucht ist der kleinste Schritt, mehr braucht es hier nicht. Bei Schlaf kann das heißen: Handy abends in die Küche legen. Bei Beziehungen: Mama anrufen, bevor sie fragt, ob du noch lebst. Für einen Punkt mehr brauchst du kein neues Leben, eine einzige Handlung reicht.
+
+Leben, eine einzige Handlung reicht.
 
 ## KI im Einsatz
 
@@ -47,7 +53,7 @@ Wenn du deine Zahlen hast, kann dein Assistent daraus eine Reihenfolge machen. E
 
 **Prompt:**
 
-> Ich habe mein Lebensrad ausgefüllt. Hier sind meine Werte von 1 bis 10 und mein jeweiliger Schritt für einen Punkt mehr: Gesundheit und Energie [Wert, Schritt], Beruf und Geld [Wert, Schritt], Beziehungen [Wert, Schritt], Zuhause [Wert, Schritt], Persönliche Entwicklung [Wert, Schritt], Achtsamkeit, Intuition und Manifestation [Wert, Schritt]. Mein Alltag sieht so aus: [kurze Beschreibung, zum Beispiel Arbeitszeit, Familie, freie Abende]. Schlage mir eine Reihenfolge für die sechs Bereiche vor. Begründe jeden Platz in ein bis zwei Sätzen und sag mir, welche Bereiche sich gegenseitig beeinflussen. Gib mir zum Schluss für den ersten Bereich eine Aufgabe, die ich diese Woche in zehn Minuten schaffe.
+> Ich habe mein Lebensrad ausgefüllt. Hier sind meine Werte von 1 bis 10 und mein jeweiliger Schritt für einen Punkt mehr: Gesundheit und Energie 4 (Handy abends in die Küche legen), Beruf und Geld 7 (einmal im Monat aufs Konto schauen), Beziehungen 6 (meine Freundin Anna anrufen), Zuhause 5 (den Stuhl mit den Klamotten räumen), Persönliche Entwicklung 3 (das Spanischbuch wieder aufschlagen), Achtsamkeit, Intuition und Manifestation 4 (morgens fünf Minuten still sitzen). Ich arbeite 30 Stunden pro Woche, habe zwei Kinder und meistens nur den Dienstagabend für mich. Schlage mir eine Reihenfolge für die sechs Bereiche vor. Begründe jeden Platz in ein bis zwei Sätzen und sag mir, welche Bereiche sich gegenseitig beeinflussen. Gib mir zum Schluss für den ersten Bereich eine Aufgabe, die ich diese Woche in zehn Minuten schaffe.
 
 Du bekommst eine begründete Reihenfolge und einen ersten Schritt, den du ohne Vorbereitung gehen kannst.
 

@@ -26,15 +26,17 @@ Ein Tipp aus dem Alltag: Lass deinen Assistenten daraus eine Stärkenliste bauen
 
 **Prompt:**
 
-> Ich arbeite als [Beruf] und erledige in einer normalen Woche diese Dinge: [Aufgaben, einfach aufzählen oder reindiktieren]. Bitte finde heraus, welche meiner Stärken in dieser Liste stecken, die ich selbst für selbstverständlich halte. Formuliere zu jeder Stärke einen Satz, den ich in einem Mitarbeitergespräch sagen könnte.
+> Ich arbeite als Projektassistentin und erledige in einer normalen Woche diese Dinge: Termine für fünf Leute koordinieren, Protokolle schreiben, Rechnungen prüfen, neue Kolleginnen einarbeiten und die Dienstreisen organisieren, bei denen sonst alle den Zug verpassen würden. Bitte finde heraus, welche meiner Stärken in dieser Liste stecken, die ich selbst für selbstverständlich halte. Formuliere zu jeder Stärke einen Satz, den ich in einem Mitarbeitergespräch sagen könnte.
 
 Du bekommst eine Liste mit Stärken in Sätzen, die nach dir klingen und nach Argument.
 
 ## KI im Büro: Schluss mit der Zettelwirtschaft
 
-### Dashboard statt Zettelwirtschaft
+In vielen Teams bleibt eine Sorte Arbeit an denen hängen, die zuverlässig sind: das Protokoll, die Terminumfrage, der Statusbericht, die Folien für den Chef. Sie zählt selten als Leistung, frisst aber die Stunden, in denen du etwas Sichtbares hättest tun können. Zurückgeholte Zeit bringt dir noch keine Beförderung. Wer aber in der Runde sagt „Das ist Freitag fertig, hier ist die Übersicht“, wird gesehen, und wer mit sauberen Zahlen und ordentlichen Folien kommt, wird zum nächsten Termin eingeladen. Die folgenden Abschnitte nehmen dir genau diese Fleißarbeit ab.
 
-Früher hingen Post-its am Bildschirmrand. Gelbe für dringend, rosa für „irgendwann“, und ein vergilbter mit dem Wort „Angebot???“, dessen Bedeutung niemand mehr kennt. Heute lässt du dir stattdessen ein Dashboard bauen, eine einzige Übersicht für Projekte, Termine und Aufgaben. Ein Blick am Morgen, und du weißt, wo es brennt.
+### Das Dashboard gegen die Zettelwirtschaft
+
+Früher hingen Post-its am Bildschirmrand. Gelbe für dringend, rosa für „irgendwann“, und ein vergilbter mit dem Wort „Angebot???“, dessen Bedeutung niemand mehr kennt. Heute lässt du dir stattdessen ein Dashboard bauen, eine einzige Übersicht für Projekte, Termine und Aufgaben. Ein Blick am Morgen, und du weißt, wo es brennt. Und wenn die Chefin um 16:45 Uhr fragt, wie der Stand beim Kundenprojekt ist, antwortest du in zehn Sekunden und musst nicht erst „Ich schau kurz nach“ murmeln.
 
 Das klingt nach IT-Abteilung, geht aber so: Du kippst deine ganze Wochenlage in den Chat, am schnellsten per Sprache mit Wispr Flow, und lässt sortieren.
 
@@ -42,35 +44,35 @@ Das klingt nach IT-Abteilung, geht aber so: Du kippst deine ganze Wochenlage in 
 
 > Ich diktiere dir gleich alles, was gerade in meinem Job offen ist: Projekte, Termine, Aufgaben und Dinge, auf die ich warte. Bitte baue daraus ein Dashboard als Tabelle mit den Spalten Projekt, nächster Schritt, Frist, Dringlichkeit (rot, gelb, grün) und Wer ist gefragt. Sortiere nach Frist. Markiere oben, was heute passieren muss, und frag nach, wenn Angaben fehlen.
 
-Heraus kommt eine Übersicht, die du in Excel, Google Tabellen oder als Seite im Projekt deines Assistenten weiterpflegst. Wer Gemini oder Copilot mit Kalender und Mails verbunden hat, kann sich das Dashboard jeden Morgen automatisch aktualisieren lassen. Je nach Anbieter gibt es das nur mit Abo (Details zu geplanten Aufgaben stehen in Kapitel 1).
+Heraus kommt eine Übersicht, die du in Excel, Google Tabellen oder als Seite im Projekt deines Assistenten weiterpflegst. Wer Gemini oder Copilot mit Kalender und Mails verbunden hat, kann sich das Dashboard jeden Morgen automatisch aktualisieren lassen. Je nach Anbieter gibt es das nur mit Abo (Details zu geplanten Aufgaben stehen in Kapitel 1). Wichtig ist nur die Gewohnheit: Freitags zehn Minuten aktualisieren, und die Spalte „Wer ist gefragt“ zeigt dir und allen anderen schwarz auf weiß, woran es hängt.
 
 ### Excel und Pivot-Tabellen: Übersetzung aus dem Finnischen
 
-Pivot-Tabellen fühlten sich lange an wie ein Vortrag auf Finnisch. Man nickt, versteht ein Wort („Tabelle“) und hofft, dass niemand Fragen stellt. Die Wende kam, als jemand auf die Idee kam, die Formel einfach zu bestellen wie einen Salat im Restaurant: Du beschreibst, was du sehen willst, und die KI baut es.
+Pivot-Tabellen fühlten sich lange an wie ein Vortrag auf Finnisch. Man nickt, versteht ein Wort („Tabelle“) und hofft, dass niemand Fragen stellt. Die Wende kam, als jemand auf die Idee kam, die Formel einfach zu bestellen wie einen Salat im Restaurant: Du beschreibst, was du sehen willst, und die KI baut es. Das lohnt sich, weil Zahlen im Meeting Gewicht haben. Wer erklären kann, warum der Umsatz im März eingebrochen ist, wird in der nächsten Runde gefragt, während die Kollegin mit drei Stunden Copy-and-paste im Monatsbericht hinten sitzt.
 
 **Prompt:**
 
-> Hier sind die Spalten meiner Excel-Tabelle: [Spaltennamen]. Ich möchte sehen, wie sich [Umsatz, Stunden, Ausgaben] pro [Monat, Kunde, Kategorie] entwickeln. Erkläre mir Schritt für Schritt, wie ich dafür eine Pivot-Tabelle anlege, oder gib mir die passende Formel mit einem Beispiel. Schreib dazu, was ich anklicken muss.
+> Hier sind die Spalten meiner Excel-Tabelle: Datum, Kunde, Projekt, Stunden, Betrag. Ich möchte sehen, wie sich der Umsatz pro Kunde und Monat entwickelt. Erkläre mir Schritt für Schritt, wie ich dafür eine Pivot-Tabelle anlege, oder gib mir die passende Formel mit einem Beispiel. Schreib dazu, was ich anklicken muss.
 
 Du bekommst eine Anleitung in normalem Deutsch, die du neben das Excel-Fenster legst. Mit demselben Trick baust du dein Haushaltsbuch und, wie du gleich siehst, die Rechnung fürs Drei-Konten-Modell.
 
 ### Präsentationen in einer Viertelstunde
 
-Du hast eine Stunde Zeit, brauchst zwölf Folien, und die Vorlage der Firma sieht aus wie ein Behördenbescheid aus den Neunzigern. Mit deinem Assistenten oder mit Gamma ist das in rund fünfzehn Minuten erledigt. Du gibst Thema, Zielgruppe und Kernaussagen vor, das Tool baut Gliederung, Texte und Layout, und du kürzt, was zu viel ist.
+Du hast eine Stunde Zeit, brauchst zwölf Folien, und die Vorlage der Firma sieht aus wie ein Behördenbescheid aus den Neunzigern. Mit deinem Assistenten oder mit Gamma ist das in rund fünfzehn Minuten erledigt. Du gibst Thema, Zielgruppe und Kernaussagen vor, das Tool baut Gliederung, Texte und Layout, und du kürzt, was zu viel ist. Folien sind im Büro eine Bühne, und wer sie baut, steht vorne. Eine Stellschraube, die viel bringt: Gib jeder Folie als Titel eine ganze Aussage wie „Der Umsatz wächst im Süden“ und kein einzelnes Wort wie „Umsatz“.
 
 **Prompt:**
 
-> Erstelle mir eine Präsentation mit zehn Folien zum Thema [Thema] für [Zielgruppe, zum Beispiel Geschäftsführung oder Kundinnen]. Ziel: Am Ende soll [Entscheidung oder Reaktion] stehen. Gib mir zu jeder Folie einen kurzen Titel, drei Stichpunkte und eine Idee für ein Bild oder Diagramm. Halte die Sprache einfach, ohne Floskeln.
+> Erstelle mir eine Präsentation mit zehn Folien zum Thema „Homeoffice am Freitag für unser Team“ für die Geschäftsführung. Ziel: Am Ende soll ein Testlauf über drei Monate stehen. Gib mir zu jeder Folie einen kurzen Titel, drei Stichpunkte und eine Idee für ein Bild oder Diagramm. Halte die Sprache einfach, ohne Floskeln.
 
 Wenn du die Gliederung hast, kopierst du sie in Gamma, und kurz darauf sagt im Meeting jemand „Wow“. Du lächelst und erwähnst nicht, dass es eine Viertelstunde gedauert hat.
 
 ### Agenten: Die Kollegin, die nie Mittagspause macht
 
-Ein KI-Agent erledigt Schritte selbst, statt nur zu antworten. Er recherchiert, vergleicht Quellen und legt dir am Ende ein Ergebnis hin. Das ist praktisch, wenn du ein Kundengespräch vorbereitest und keine Lust hast, dich durch die alte Mailkorrespondenz, die Website und drei Branchenartikel zu klicken.
+Ein KI-Agent erledigt Schritte selbst und liefert mehr als eine Antwort. Er recherchiert, vergleicht Quellen und legt dir am Ende ein Ergebnis hin. Das ist praktisch, wenn du ein Kundengespräch vorbereitest und keine Lust hast, dich durch die alte Mailkorrespondenz, die Website und drei Branchenartikel zu klicken.
 
 **Prompt:**
 
-> Bereite mich auf ein Gespräch mit [Firma oder Person] vor. Recherchiere, was es zuletzt Neues über das Unternehmen gibt, was die Branche gerade beschäftigt und welche Fragen ich stellen sollte. Fasse alles auf einer Seite zusammen, nenne die Quellen und markiere, was du nicht sicher weißt.
+> Bereite mich auf ein Gespräch mit der Einkaufsleiterin eines mittelständischen Möbelherstellers vor. Recherchiere, was es zuletzt Neues über das Unternehmen gibt, was die Branche gerade beschäftigt und welche Fragen ich stellen sollte. Fasse alles auf einer Seite zusammen, nenne die Quellen und markiere, was du nicht sicher weißt.
 
 Das Ergebnis ist ein Steckbrief mit Gesprächsansätzen. Prüfe die Quellen kurz, bevor du etwas davon als Tatsache vorträgst. Kundinnen merken, wenn du vorbereitet bist, und noch mehr, wenn du danach zuhörst.
 
@@ -96,17 +98,21 @@ Hier macht KI den größten Unterschied. Die meisten von uns haben das Gespräch
 
 **Prompt:**
 
-> Spiele meinen Chef bzw. meine Chefin in einem Gehaltsgespräch. Du bist freundlich, aber knausrig und weichst aus („Budget ist knapp“, „Mal sehen im nächsten Quartal“). Ich bin [Beruf] seit [Dauer] bei [Firma], verdiene derzeit [Betrag] brutto und möchte [Wunschbetrag]. Meine Argumente: [Stärken und Erfolge]. Führe das Gespräch Satz für Satz mit mir, antworte immer nur mit einem kurzen Absatz und bleib in der Rolle. Wenn ich sage „Stopp“, gibst du mir Feedback zu meiner Wortwahl.
+> Spiele meinen Chef bzw. meine Chefin in einem Gehaltsgespräch. Du bist freundlich, aber knausrig und weichst aus („Budget ist knapp“, „Mal sehen im nächsten Quartal“). Ich bin seit vier Jahren Teamassistentin in einer Agentur, verdiene derzeit 3.400 Euro brutto und möchte 3.800 Euro. Meine Argumente: Ich habe das neue Buchungssystem eingeführt, zwei Kolleginnen eingearbeitet und übernehme seit einem Jahr die Urlaubsvertretung der Office Managerin. Führe das Gespräch Satz für Satz mit mir, antworte immer nur mit einem kurzen Absatz und bleib in der Rolle. Wenn ich sage „Stopp“, gibst du mir Feedback zu meiner Wortwahl.
 
 Du bekommst ein Gespräch, das dir bei der dritten Runde schon leichter fällt. Sprich deine Antworten ruhig laut ein, mit Wispr Flow, damit sie schon einmal in deinem Mund waren.
 
 Zum Schluss lass dir noch das Wichtigste aus dem Übungsgespräch zusammenfassen: Welche drei Sätze haben am besten funktioniert, und wo hast du dich entschuldigt, ohne dass jemand etwas verlangt hätte.
 
+## Warum du dich um dein Geld kümmern solltest
+
+Viele Frauen erzählen, dass sich um das Geld irgendjemand anderes kümmert: der Partner, der Vater, die Steuerberaterin der Familie. Das fühlt sich bequem an, bis eine Pause kommt. Wer in Teilzeit arbeitet, Kinder betreut oder Eltern pflegt, hat oft weniger Spielraum zum Zurücklegen, und gerade dann hilft es, die eigenen Zahlen zu kennen. Ein Gehalt, das du nicht einordnen kannst, verhandelst du schlechter. Eine Trennung, eine Kündigung oder eine kaputte Waschmaschine sind einfacher, wenn du weißt, was du hast und was du brauchst. Es geht um deinen Überblick und um Entscheidungen, die du selbst triffst. Dafür musst du kein Finanzprofi werden. Eine Viertelstunde im Monat mit deinen Zahlen schlägt jedes schlechte Gewissen.
+
 ## Geld und Kopf: Die Sätze, die du von früher mitschleppst
 
 Ein Konto ist eine Zahl. Ein Gefühl zu Geld ist eine Geschichte, die oft älter ist als du. „Geld ist schwer zu verdienen.“ „Ich bin nicht gut mit Zahlen.“ „Geld verdirbt den Charakter.“ „Ich darf nicht mehr verdienen als mein Partner.“ Viele Frauen erzählen, dass sie solche Sätze in ihrer Kindheit am Küchentisch gehört haben, zwischen Suppe und Schweigen.
 
-Solche Glaubenssätze arbeiten wie ein Betriebssystem im Hintergrund. Du merkst sie nur, wenn etwas hängt, zum Beispiel wenn du bei einer Gehaltsfrage plötzlich den Raum verlassen möchtest.
+Solche Glaubenssätze arbeiten wie ein Betriebssystem im Hintergrund. Du merkst sie nur, wenn etwas hängt, zum Beispiel wenn du bei einer Gehaltsfrage plötzlich den Raum verlassen möchtest. Oder wenn du den Satz „Ich bin nicht gut mit Zahlen“ sagst, während du im Job täglich Termine, Budgets und Fristen jonglierst.
 
 **Drei Fragen für den Zettel neben deinem Kaffee:**
 
@@ -114,11 +120,11 @@ Solche Glaubenssätze arbeiten wie ein Betriebssystem im Hintergrund. Du merkst 
 - Wann habe ich mich zuletzt finanziell kleiner gemacht, als es nötig war?
 - Wie viel darf eine Frau mit meiner Erfahrung verdienen, und woher kommt diese Zahl?
 
-**Die Umdeutungs-Übung:** Schreib die Sätze auf, die dich ausbremsen. Frag dich bei jedem, ob er belegbar ist oder nur vertraut klingt. Dann formulierst du eine Variante, die dir hilft, aber auch zu dir passt. Aus „Geld ist schwer zu verdienen“ wird zum Beispiel „Ich verdiene mein Geld mit Fähigkeiten, die gefragt sind.“ Den Satz musst du nicht glauben, bevor du ihn aufschreibst. Er muss nur glaubwürdiger klingen als der alte.
+**Die Umdeutungsübung:** Schreib die Sätze auf, die dich ausbremsen. Frag dich bei jedem, ob er belegbar ist oder nur vertraut klingt. Dann formulierst du eine Variante, die dir hilft, aber auch zu dir passt. Aus „Geld ist schwer zu verdienen“ wird zum Beispiel „Ich verdiene mein Geld mit Fähigkeiten, die gefragt sind.“ Den Satz musst du nicht glauben, bevor du ihn aufschreibst. Er muss nur glaubwürdiger klingen als der alte.
 
 **Prompt:**
 
-> Ich habe diese Überzeugungen über Geld: [deine Sätze]. Bitte stell mir drei Fragen, mit denen ich herausfinde, woher sie kommen. Dann schlag mir zu jedem Satz eine realistische Alternative vor, die ich ohne Augenrollen aussprechen kann. Keine Affirmationen mit Glitzer.
+> Ich habe diese Überzeugungen über Geld: „Über Geld spricht man nicht.“ „Ich kann nicht mit Geld umgehen.“ „Reich werden nur die anderen.“ Bitte stell mir drei Fragen, mit denen ich herausfinde, woher sie kommen. Dann schlag mir zu jedem Satz eine realistische Alternative vor, die ich ohne Augenrollen aussprechen kann. Keine Affirmationen mit Glitzer.
 
 Du bekommst Sätze, die du dir auf einen Zettel schreiben kannst, ohne dass dein innerer Kritiker mit den Augen rollt.
 
@@ -130,7 +136,9 @@ Die Idee ist einfach und deshalb gut: Dein Einkommen wird beim Eintreffen auf dr
 
 **2. Spaß-Konto (etwa 20 Prozent).** Restaurant, Kino, Wochenendtrip, Kleidung, der Kurs, den du schon ewig machen wolltest. Eine eigene Karte dafür hilft. Ist das Geld weg, ist es weg, und du gibst es trotzdem mit gutem Gewissen aus, weil es genau dafür da war.
 
-**3. Spar-Konto (etwa 10 Prozent).** Notgroschen, Rücklagen für große Ziele wie Weiterbildung oder Sabbatical und, wenn du das möchtest, langfristige Geldanlage. Überweise gleich am Monatsanfang. Was nicht auf dem Konto liegt, gibst du nicht aus.
+**3. Spar-Konto (etwa 10 Prozent).** Notgroschen, Rücklagen für große Ziele wie Weiterbildung oder Sabbatical. Überweise gleich am Monatsanfang. Was nicht auf dem Konto liegt, gibst du nicht aus.
+
+**Zum Notgroschen:** Das ist dein Puffer für Dinge, die nie im Plan stehen: die Waschmaschine, die ausgerechnet vor dem Urlaub aufgibt, die Zahnarztrechnung, ein paar Monate zwischen zwei Jobs. Eine gängige Faustregel nennt drei Monatsausgaben als Ziel. Das klingt nach einem Berg, deshalb fang klein an. Das erste Etappenziel ist ein Betrag, der die nächste Reparatur abfedert, damit du nicht den Dispo oder die Familie fragen musst. Danach wächst der Puffer mit jedem Dauerauftrag von allein.
 
 ### Rechenbeispiel für zwei Einkommen
 
@@ -143,7 +151,7 @@ Bei 2.200 Euro ist der Raum eng, und die 70 Prozent sind schnell ausgeschöpft. 
 
 **Prompt:**
 
-> Ich verdiene [Betrag] Euro netto im Monat. Meine Fixkosten sind ungefähr [Betrag]. Erstelle mir einen Plan nach dem Drei-Konten-Modell mit der Aufteilung 70, 20 und 10 Prozent und zeig mir, wo meine Zahlen davon abweichen. Schlag mir eine realistische Aufteilung vor und gib mir eine Tabelle, die ich in Excel übernehmen kann.
+> Ich verdiene 2.400 Euro netto im Monat. Meine Fixkosten sind ungefähr 1.500 Euro. Erstelle mir einen Plan nach dem Drei-Konten-Modell mit der Aufteilung 70, 20 und 10 Prozent und zeig mir, wo meine Zahlen davon abweichen. Schlag mir eine realistische Aufteilung vor und gib mir eine Tabelle, die ich in Excel übernehmen kann.
 
 Das Ergebnis ist ein Plan mit deinen Zahlen aus deinem Leben.
 
@@ -151,9 +159,15 @@ Fürs Aufspüren von Fixkosten hilft Finanzguru. Die deutsche Budget-App erkennt
 
 **Prompt:**
 
-> Hier ist die Liste meiner monatlichen Fixkosten: [Liste]. Welche davon lassen sich realistisch senken, kündigen oder wechseln, ohne dass sich mein Alltag schlechter anfühlt? Sortiere nach Sparpotenzial und schreib mir für den größten Posten einen Kündigungs- oder Verhandlungstext.
+> Hier ist die Liste meiner monatlichen Fixkosten: Miete 850 Euro, Strom 70 Euro, Handy 35 Euro, Fitnessstudio 40 Euro, zwei Streamingdienste 25 Euro, Autoversicherung 60 Euro, Zeitschriftenabo 15 Euro. Welche davon lassen sich realistisch senken, kündigen oder wechseln, ohne dass sich mein Alltag schlechter anfühlt? Sortiere nach Sparpotenzial und schreib mir für den größten Posten einen Kündigungs- oder Verhandlungstext.
 
 Du bekommst eine Rangliste und einen fertigen Text für die größte Baustelle.
+
+**Prompt für deinen Notgroschen:**
+
+> Mein Monatsnetto beträgt 2.400 Euro, meine Fixkosten liegen bei 1.500 Euro. Ich möchte einen Notgroschen aufbauen. Rechne mir drei Monatsausgaben als Ziel aus, schlage mir einen ersten kleinen Meilenstein vor und sag mir, wie viele Monate ich bei 150 Euro pro Monat brauche. Keine Produkte, nur Rechnung.
+
+Das Ergebnis ist eine Zahl für das Ziel und eine für den Anfang.
 
 > **Hinweis zum Thema Geld:** Dieses Buch gibt keine Anlageberatung und ersetzt keine Beratung durch Fachleute. Die Beispiele zeigen Strukturen und Denkweisen, keine Empfehlungen für bestimmte Produkte. Bevor du Geld langfristig anlegst, lass dich von einer unabhängigen Finanz- oder Verbraucherberatung informieren. Gib deinem Assistenten keine Kontonummern, Passwörter oder vollständigen Kontoauszüge.
 

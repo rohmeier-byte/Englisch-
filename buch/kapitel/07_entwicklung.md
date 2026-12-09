@@ -24,6 +24,8 @@ Die letzte Frage ist die wichtigste. Ein Punkt reicht, der große Umbruch kann w
 
 Du lernst dich besser kennen: deine Stärken, deine Muster, die Stellen, an denen du dir selbst ein Bein stellst. Dazu gehört, in schwierigen Phasen nicht auseinanderzufallen. Und du baust dir ein Leben, das nach dir aussieht, auch wenn Schwiegermutter, Chef und Instagram andere Pläne haben.
 
+Der Alltag läuft dabei gern auf Autopilot: Du fährst den gleichen Weg zur Arbeit, bestellst die gleiche Pizza und führst die gleichen Diskussionen über die Spülmaschine. Das spart Kraft, und irgendwann merkst du, dass du seit Monaten nichts Neues über dich erfahren hast.
+
 Das passiert selten auf Wochenendseminaren. Es passiert in kleinen Momenten. Warum triggert mich diese E-Mail so? Weshalb sage ich ja zum dritten Kuchenbasar, obwohl ich Kuchenbasare hasse? Wieso mache ich mich klein, obwohl ich längst groß denken könnte?
 
 Wer sich solche Fragen stellt, hört auf, sich selbst zu übergehen. Du wirst dir wichtig, setzt eine Grenze und stellst fest, dass die Welt trotzdem weiterdreht. Meistens klingt der erste Satz dafür ungefähr so: „Das schaffe ich diese Woche leider nicht.“
@@ -34,7 +36,7 @@ Wo stehst du, und wo willst du hin? Fang mit einem sehr kleinen Zielbild an.
 
 **Übung: Dein Zukunfts-Ich.** Du wachst eines Tages auf, und alles fühlt sich leichter und ruhiger an. Du sitzt mit dem Kaffee am Fenster, die Sonne fällt auf deinen Schoß, und du denkst: Irgendwas ist anders. Welche Dinge hast du in den letzten Wochen anders gemacht, damit du genau hier sitzen kannst?
 
-Schreib die Antwort auf, am besten in drei bis fünf Sätzen. Es sind fast immer kleine Dinge: früher ins Bett, ein Gespräch geführt, ein Termin abgesagt. Du hinterlässt damit deinem früheren Ich eine Notiz mit dem Inhalt „Hey, das hat funktioniert“. Und dann machst du genau das öfter.
+Schreib die Antwort auf, am besten in drei bis fünf Sätzen. Es sind fast immer kleine Dinge: früher ins Bett, ein Gespräch geführt, ein Termin abgesagt. Du hinterlässt damit deinem früheren Ich eine Notiz mit dem Inhalt „Hey, das hat funktioniert“. Und dann machst du genau das öfter. Hilfreich ist, die Notiz an einen Ort zu legen, an dem du ohnehin vorbeikommst, etwa auf den Kühlschrank oder in die Notizen-App neben die Einkaufsliste.
 
 ## Kommunikation: Wie du ankommst
 
@@ -42,7 +44,7 @@ Wer sich besser versteht, spricht anders. Deine Grenzen werden hörbar, und Gesp
 
 Manche Menschen ziehen andere mühelos in ihren Bann. Andere reden lauter, wiederholen sich und verpuffen trotzdem. Den Unterschied macht die Verbindung, die durch die Worte entsteht, mit dem Argument hat das selten zu tun. Drei Prinzipien bringen dich erstaunlich weit.
 
-**Erstens: Sprich aus dir heraus.** Beschreib, was bei dir passiert, und lass die Analyse deines Gegenübers bleiben. „Ich merke gerade, dass ich innerlich zumache“ lässt sich schwer widerlegen. „Du bist schon wieder so abweisend“ dagegen löst zuverlässig eine Diskussion über den Tonfall aus. Wenn du bei dir bleibst, bist du greifbar und trotzdem schwer anzugreifen.
+**Erstens: Sprich aus dir heraus.** Beschreib, was bei dir passiert, und lass die Analyse deines Gegenübers bleiben. „Ich merke gerade, dass ich innerlich zumache“ lässt sich schwer widerlegen. „Du bist schon wieder so abweisend“ dagegen löst zuverlässig eine Diskussion über den Tonfall aus. Wenn du bei dir bleibst, bist du greifbar und trotzdem schwer anzugreifen. Im Alltag heißt das: Aus „Du räumst nie die Spülmaschine ein“ wird „Ich bin abends so müde, dass mich die volle Maschine ärgert, können wir das aufteilen?“ Der erste Satz startet ein Verhör, der zweite ein Gespräch.
 
 **Zweitens: Hör zu, um zu verstehen.** Die meisten hören bis zu der Stelle, an der ihnen selbst etwas einfällt. Probier „Erzähl mir mehr, was hat das mit dir gemacht?“ Das schlägt „Ich kenn das“ um Längen. Wer so zuhört, wird zu der Person, der man Dinge erzählt.
 
@@ -52,7 +54,7 @@ Manche Menschen ziehen andere mühelos in ihren Bann. Andere reden lauter, wiede
 
 Du kennst diese innere Stimme, die genau dann auftaucht, wenn du etwas Neues wagen willst. „Das schaffst du eh nicht.“ „Andere sind viel besser.“ „Du bist einfach nicht der Typ dafür.“
 
-Das sind Glaubenssätze. Sie entstehen durch Erfahrungen, Prägungen und Sätze, die vor langer Zeit jemand beiläufig gesagt hat, zum Beispiel beim Mittagessen oder im Zeugnis. Oft stimmen sie nicht einmal, wirken aber wie ein Drehbuch, nach dem du jeden Tag spielst. Gute Nachricht: Du kannst es umschreiben.
+Das sind Glaubenssätze. Sie entstehen durch Erfahrungen, Prägungen und Sätze, die vor langer Zeit jemand beiläufig gesagt hat, zum Beispiel beim Mittagessen oder im Zeugnis. Typisch ist „Mathe lag mir nie“, ein Urteil aus der siebten Klasse, das mit sechsunddreißig noch die Steuererklärung blockiert. Oft stimmen solche Sätze nicht einmal, wirken aber wie ein Drehbuch, nach dem du jeden Tag spielst. Gute Nachricht: Du kannst es umschreiben.
 
 **Übung: Glaubenssätze verwandeln.**
 
@@ -60,7 +62,7 @@ Das sind Glaubenssätze. Sie entstehen durch Erfahrungen, Prägungen und Sätze,
 2. Frag dich, woher er kommt und ob er überhaupt stimmt. Gibt es Beweise dagegen? (Spoiler: meistens ja.)
 3. Formuliere eine neue Version, die für dich glaubhaft klingt. Ein Satz, der zu groß ist, kauft dir sowieso keiner ab, auch du nicht.
 
-Aus „Ich bin nicht gut genug“ wird zum Beispiel: „Ich lerne schnell, und meine Fähigkeiten sind wertvoll.“ Sag ihn laut, bis er sich nicht mehr nach Theater anfühlt.
+Hilfreich ist eine kleine Beweisliste: Schreib drei Dinge auf, die du in diesem Jahr gut hinbekommen hast, auch wenn sie dir banal vorkommen. Das Kita-Fest zu retten zählt. Aus „Ich bin nicht gut genug“ wird zum Beispiel: „Ich lerne schnell, und meine Fähigkeiten sind wertvoll.“ Sag ihn laut, bis er sich nicht mehr nach Theater anfühlt.
 
 ## Dein Assistent als Sparringspartnerin
 
@@ -69,6 +71,8 @@ Ein Coach, der dich erinnert, Fragen stellt und nachhakt, war früher teuer und 
 Stark ist das Gedächtnis. ChatGPT, Claude und Gemini können sich Dinge über dich merken, wenn du es erlaubst (die Speicherfunktion steckt in den Einstellungen, nachsehen und löschen kannst du jederzeit). Wenn du ihm einmal erzählst, was du dir vornimmst, fragt er zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ Das ist eine Sparringspartnerin, die deine Vorsätze nicht vergisst, anders als du.
 
 Für größere Themen lohnt sich ein eigenes Projekt. Leg eines an, nenn es „Mein Weg“ und erzähl ihm am Anfang, wer du bist, was du erreichen willst und wo du feststeckst. Mit NotebookLM machst du aus einem Buch zur Persönlichkeitsentwicklung einen Podcast auf Deutsch für den Spaziergang.
+
+Auch Lernen läuft so leichter. Such dir ein Thema, das dich gerade interessiert, und lass dir pro Woche einen kleinen Happen erklären: ein Kapitel, ein Begriff, ein Beispiel aus deinem Alltag. Zehn Minuten am Küchentisch schlagen den Stapel ungelesener Bücher auf dem Nachttisch.
 
 ### Tipp: Gedanken sortieren im Chat
 
@@ -84,19 +88,19 @@ Dann bitte deinen Assistenten, Fragen zu stellen wie eine gute Freundin. Er sort
 
 Das Ergebnis ist ein Interview, das tiefer geht als jeder Persönlichkeitstest aus dem Wartezimmer.
 
-**Prompt:** Ich möchte [Ziel, zum Beispiel: im Beruf selbstbewusster auftreten]. Merk dir das. Frag mich jeden Sonntag, was ich in dieser Woche dafür getan habe, und hilf mir, den nächsten kleinen Schritt festzulegen.
+**Prompt:** Ich möchte im Beruf selbstbewusster auftreten. Merk dir das. Frag mich jeden Sonntag, was ich in dieser Woche dafür getan habe, und hilf mir, den nächsten kleinen Schritt festzulegen.
 
 Dein Assistent wird zur Erinnerung, die dich liebevoll nervt. Als geplante Aufgabe aus Kapitel 1 kommt die Frage ohne dein Zutun.
 
-**Prompt:** Du bist Kommunikationstrainerin. Ich muss [Situation, zum Beispiel: ein Gespräch mit meiner Kollegin über die Aufgabenverteilung] führen. Gib mir fünf Formulierungen, die klar und freundlich sind, und spiel die Kollegin, damit ich üben kann.
+**Prompt:** Du bist Kommunikationstrainerin. Ich muss mit meiner Kollegin über die Aufgabenverteilung sprechen, weil die lästigen Aufgaben seit Monaten bei mir landen. Gib mir fünf Formulierungen, die klar und freundlich sind, und spiel die Kollegin, damit ich üben kann.
 
 Du übst das schwierige Gespräch vorher und gehst mit Sätzen hinein, die schon einmal gesprochen wurden.
 
-**Prompt:** Mein Glaubenssatz lautet: [Satz]. Hilf mir zu prüfen, ob er stimmt. Stell mir Fragen, finde Gegenbeispiele aus meinem Leben und schlag drei neue Formulierungen vor, die ich mir glauben könnte.
+**Prompt:** Mein Glaubenssatz lautet: „Ich bin einfach nicht kreativ.“ Hilf mir zu prüfen, ob er stimmt. Stell mir Fragen, finde Gegenbeispiele aus meinem Leben und schlag drei neue Formulierungen vor, die ich mir glauben könnte.
 
 Am Ende steht ein neuer Satz, der zu dir passt und den kein Küchenkalender je gedruckt hat.
 
-**Prompt:** Welche Stärken könnte ich haben, wenn ich dir von meinen Interessen erzähle: [Interessen]? Zeig mir, wie ich daraus etwas aufbauen kann.
+**Prompt:** Welche Stärken könnte ich haben, wenn ich dir von meinen Interessen erzähle: Ich fotografiere gern, organisiere jedes Familienfest und erkläre Freundinnen ständig ihre Handys? Zeig mir, wie ich daraus etwas aufbauen kann.
 
 Du erhältst eine Liste von Stärken mit konkreten nächsten Schritten.
 

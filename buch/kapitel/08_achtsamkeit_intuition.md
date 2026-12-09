@@ -33,11 +33,19 @@ Viele Frauen erzählen, dass genau dieser Moment alles verändert. Du reagierst 
 
 Wer sich dabei spirituell fühlen möchte, kann das tun, und wer einfach nur schlafen will, auch. Manche erleben diese Stille als Verbindung mit etwas Größerem, andere als schlichte Erholung für den Kopf. Beides ist in Ordnung, und beides funktioniert ohne Eintrittskarte.
 
+## Stress im Alltag: Der Körper merkt es zuerst
+
+Stress kündigt sich selten mit Fanfare an. Meist beginnt er mit Kleinigkeiten. Du liest dieselbe Mail dreimal, trinkst den Kaffee kalt und schimpfst mit der Spülmaschine, weil sie nicht von allein ausräumt. Kiefer, Nacken und Magen melden sich oft früher als der Kopf, der behauptet, alles sei im Griff.
+
+Genau dort setzen kleine Stellschrauben an. Ein Atemzug, der länger ausgeht als er einkommt, bevor du den Meetingraum betrittst. Ein Glas Wasser, bevor du die gereizte Nachricht beantwortest. Der Blick aus dem Fenster zwischen zwei Terminen, bevor der nächste Tab aufgeht. Und ein Satz, den viele Frauen als Erleichterung erleben: „Ich melde mich heute Nachmittag.“ Er verschafft dir Luft, und niemand muss beleidigt sein.
+
 ## Intuition: Der Bauch war schneller
 
 Du kennst das. Du lernst jemanden kennen, und noch bevor er seinen Namen fertig gesagt hat, denkt etwas in dir: „Hm.“ Später stellt sich heraus, dass dieses Hm recht hatte. Oder du hast einen Job angenommen, der auf dem Papier perfekt war und dich nach drei Wochen leer gemacht hat. Der Bauch hatte längst gesprochen, aber der Kopf hatte die Moderation übernommen.
 
 Intuition ist gespeicherte Erfahrung, die schneller arbeitet, als du sie erklären kannst. Dein Gehirn erkennt Muster, bevor du sie in Worte fassen kannst, und dein Körper meldet das über Spannung, Unruhe oder ein plötzliches Aufatmen. Das Gefühl liefert einen Hinweis, und der Kopf darf ihn danach gegenprüfen. Die Reihenfolge macht den Unterschied: erst spüren, dann rechnen.
+
+Nicht jedes Bauchgefühl ist Intuition. Hunger, Müdigkeit und Angst reden gern im selben Tonfall mit. Wer nach einer durchwachten Nacht die Kündigung formulieren will, hört eher Schlafmangel als Weitblick. Ein Gefühl, das ruhig bleibt und auch nach einer Nacht Schlaf noch da ist, verdient Gehör. Ein Gefühl, das drängelt und sofort eine Entscheidung will, hat meist andere Absichten. Intuition hat selten Eile, Panik schon.
 
 Zwischen deinem Bauchgefühl und einer KI besteht ein klarer Arbeitsunterschied. Die Maschine erkennt Muster in Unmengen von Daten, aber sie weiß nicht, wie sich Dienstagabend für dich anfühlt. Dein Auto schlägt dir vielleicht pünktlich den Weg zum Pilatesstudio vor. Ob du heute wirklich hinwillst, weißt nur du. Der Assistent liefert die Landkarte, du entscheidest, ob du dort überhaupt hinwillst.
 
@@ -47,7 +55,7 @@ Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen 
 
 **1. Eine Stunde ohne Bildschirm.** Einmal am Tag Handy in die Schublade, raus an die frische Luft, Tee in der Hand. Die erste Viertelstunde fühlt sich an wie Entzug, die zweite wie Urlaub.
 
-**2. Fünf Minuten Stille.** Hinsetzen, atmen, nichts optimieren. Wenn dir mittendrin einfällt, dass du noch Zahnpasta kaufen musst, ist das normal. Gedanken notieren, weiteratmen.
+**2. Fünf Minuten Stille.** Hinsetzen, atmen, nichts optimieren. Wenn dir mittendrin einfällt, dass du noch Zahnpasta kaufen musst, ist das normal. Gedanken notieren, weiteratmen. Viele Frauen erzählen, dass die ersten Tage holprig sind und sich der Kopf wie ein Hund an der Leine verhält, der jedes Eichhörnchen kommentiert. Das gibt sich, wenn du täglich zur selben Zeit sitzt, etwa mit dem ersten Kaffee oder nach dem Zähneputzen.
 
 **3. Aufschreiben, was kreist.** Welche Themen kommen immer wieder? Welcher Gedanke bleibt auch nach dem dritten Kaffee noch da? Auf Papier sortiert sich das schneller als im Kopf.
 
@@ -56,6 +64,8 @@ Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen 
 ## Digital Detox im Alltag
 
 Zwischen Meeting und Abendessen findet niemand eine freie Stunde, also bau Stille in Wege ein, die du ohnehin gehst. Das Handy bleibt im Flugmodus, solange du im Aufzug stehst, auf die Bahn wartest oder die Spülmaschine ausräumst. Beim Zähneputzen schaust du aus dem Fenster und lässt den Bildschirm im Schrank. Nach dem Mittagessen drehst du eine Runde um den Block, ohne Kopfhörer, dafür mit offenen Ohren für die Vögel, den Lieferwagen und den Nachbarn, der schon wieder mit seinem Laubbläser kämpft.
+
+Die größte Stellschraube steckt im Handy selbst. Schalte Benachrichtigungen für alles aus, was keine Menschen sind: Shopping-Apps, Push-Meldungen der Nachrichtenportale, das Spiel, das dich angeblich vermisst. Lade das Gerät nachts außerhalb des Betts und besorg dir einen kleinen Wecker, der dich nicht gleich in den Feed zieht. Ein bildschirmfreier Sonntagvormittag mit Frühstück, Spaziergang und Zeitung aus Papier klingt nach 1995, funktioniert aber erstaunlich gut.
 
 Wer kleine Pausen sammelt, hat nach einer Woche mehr Stille als jemand, der sich ein Wochenende im Kloster vornimmt und dann doch absagt. Dein Assistent kann dir dabei helfen, die Pausen in deinen Kalender zu setzen, an Stellen, die machbar sind. Frag ihn, wo in deiner Woche am wenigsten los ist, und trag dort drei Mal zehn Minuten Nichtstun ein.
 
@@ -80,7 +90,7 @@ Du bekommst jeden Morgen eine Frage, die dich begleitet, bevor die erste Mail di
 
 **Prompt:**
 
-> Ich muss mich zwischen [Option A] und [Option B] entscheiden. Stell mir sieben Fragen, die mir helfen, meine Gefühle dazu zu spüren. Gib mir keine Empfehlung und keine Bewertung.
+> Ich muss mich zwischen einem Umzug aufs Land und meiner Wohnung in der Stadt entscheiden. Stell mir sieben Fragen, die mir helfen, meine Gefühle dazu zu spüren. Gib mir keine Empfehlung und keine Bewertung.
 
 Du merkst bei den Fragen, welche Antwort dir leichtfällt und bei welcher du zögerst. Dort liegt oft die Antwort.
 
@@ -92,13 +102,19 @@ Der Assistent hält dir einen Spiegel hin, in dem manchmal dein Handy neben dem 
 
 **Prompt:**
 
+> Ich bin gerade gestresst, weil der Elternabend, ein Abgabetermin und der Geburtstag meiner Schwiegermutter in dieselbe Woche fallen. Stell mir drei Fragen, die mir helfen zu erkennen, was davon heute wirklich dringend ist und was bis morgen warten kann. Gib mir danach einen einzigen kleinen nächsten Schritt.
+
+Du bekommst Ordnung in den Knoten, ohne dass jemand deinen Tag für dich umbaut. Den Schritt führst du selbst aus.
+
+**Prompt:**
+
 > Führe mich durch eine fünfminütige Atemübung für einen stressigen Nachmittag. Sprich in kurzen Sätzen und mit langen Pausen.
 
 Du bekommst eine Anleitung zum Vorlesen oder Mitsprechen. Wer lieber zuhört, nutzt den Sprachmodus.
 
 **Prompt:**
 
-> Ich habe heute aus dem Bauch entschieden: [Entscheidung]. Hilf mir, das Gefühl dahinter in Worte zu fassen und anschließend sachlich zu prüfen, ob es Fakten gibt, die dagegensprechen.
+> Ich habe heute aus dem Bauch entschieden, die Einladung zum Firmenwochenende abzusagen. Hilf mir, das Gefühl dahinter in Worte zu fassen und anschließend sachlich zu prüfen, ob es Fakten gibt, die dagegensprechen.
 
 So triffst du Entscheidungen mit beidem, Gefühl und Verstand, ohne dass eines das andere niederbrüllt.
 

@@ -34,7 +34,7 @@ Dein Assistent kann dir daraus eine Routine bauen, die in dein Leben passt, mit 
 
 **Prompt:**
 
-> Ich gehe meist um [Uhrzeit] ins Bett, stehe um [Uhrzeit] auf und habe abends [Besonderheit, zum Beispiel zwei Kinder oder Schichtdienst]. Bau mir eine Abendroutine, die höchstens 20 Minuten dauert und zu meinem Alltag passt. Gib mir eine Version für normale Abende und eine für Abende, an denen ich völlig fertig bin.
+> Ich gehe meist gegen 23 Uhr ins Bett, stehe um 6:30 Uhr auf und habe abends zwei Kinder, die um 20 Uhr noch Hausaufgaben entdecken. Bau mir eine Abendroutine, die höchstens 20 Minuten dauert und zu meinem Alltag passt. Gib mir eine Version für normale Abende und eine für Abende, an denen ich völlig fertig bin.
 
 Heraus kommt ein Ablauf mit zwei Varianten, die du direkt ausprobieren kannst, auch an Tagen, an denen du dich vor dem Zähneputzen drücken willst.
 
@@ -66,7 +66,7 @@ Für den Spaziergang in der Mittagspause hilft ein Plan, der Wetter und Termine 
 
 **Prompt:**
 
-> Ich habe in meiner Mittagspause etwa [Minuten] Zeit und sitze sonst den ganzen Tag. Mach mir drei Spaziergang-Varianten für schönes Wetter, Regen und Tage mit vollem Kalender. Dazu eine Idee, wie ich den ersten Spaziergang morgen wirklich antreten kann, wenn mir um 12 Uhr die Lust fehlt.
+> Ich habe in meiner Mittagspause etwa 30 Minuten Zeit und sitze sonst den ganzen Tag. Mach mir drei Spaziergang-Varianten für schönes Wetter, Regen und Tage mit vollem Kalender. Dazu eine Idee, wie ich den ersten Spaziergang morgen wirklich antreten kann, wenn mir um 12 Uhr die Lust fehlt.
 
 Heraus kommen drei Routen für drei Stimmungen, dazu ein Trick, der dich vom Stuhl holt.
 
@@ -93,7 +93,7 @@ Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefer
 
 **Prompt:**
 
-> Plane mir fünf Abendessen für [Anzahl] Personen, jeweils unter 30 Minuten, mit Eiweiß und mindestens einer Portion Gemüse. Berücksichtige: [Allergien, Abneigungen, Vorräte]. Schreib dazu eine Einkaufsliste, nach Supermarktabteilungen sortiert.
+> Plane mir fünf Abendessen für vier Personen, jeweils unter 30 Minuten, mit Eiweiß und mindestens einer Portion Gemüse. Meine Tochter verträgt keine Nüsse, mein Mann hasst Rosenkohl, und im Vorrat liegen Linsen, Reis und Tomaten aus der Dose. Schreib dazu eine Einkaufsliste, nach Supermarktabteilungen sortiert.
 
 Du bekommst fünf Gerichte und eine Einkaufsliste, damit du am Donnerstag nicht wieder vor dem offenen Kühlschrank stehst und auf Inspiration wartest.
 
@@ -109,7 +109,7 @@ Für geführte Meditationen und Einschlafhilfen auf Deutsch lohnt sich Insight T
 
 **Prompt:**
 
-> Ich bin gerade gestresst, weil [Situation]. Gib mir drei Methoden, mit denen ich innerhalb von fünf Minuten runterkomme und meine Gedanken ordne. Erkläre jede in zwei Sätzen, damit ich sie sofort machen kann.
+> Ich bin gerade gestresst, weil ich morgen präsentiere und die Folien noch nicht fertig sind. Gib mir drei Methoden, mit denen ich innerhalb von fünf Minuten runterkomme und meine Gedanken ordne. Erkläre jede in zwei Sätzen, damit ich sie sofort machen kann.
 
 Du bekommst drei Mini-Übungen für den Moment, in dem du am liebsten die Tür zuknallen würdest.
 
@@ -117,7 +117,7 @@ Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan 
 
 **Prompt:**
 
-> Ich möchte einmal pro Woche einen Abend ohne Handy und Bildschirme verbringen. Mein Alltag: [kurz beschreiben]. Schlage mir drei Abendideen vor, die ohne Bildschirm Spaß machen, und was ich mache, wenn mich um 20 Uhr die Entzugserscheinungen packen.
+> Ich möchte einmal pro Woche einen Abend ohne Handy und Bildschirme verbringen. Ich arbeite Vollzeit, lebe mit meinem Partner zusammen, und abends läuft meistens nebenbei eine Serie. Schlage mir drei Abendideen vor, die ohne Bildschirm Spaß machen, und was ich mache, wenn mich um 20 Uhr die Entzugserscheinungen packen.
 
 Heraus kommen drei Abendideen und eine Notfallliste für schwache Momente, damit der Abend nicht nach zwanzig Minuten endet.
 

@@ -24,6 +24,8 @@ Wer bei mehr als zwei Fragen schmunzeln musste, ist in bester Gesellschaft. Du w
 
 Dein Zuhause begleitet dich jeden Tag, ob du willst oder nicht. Es ist die Kulisse für dein Frühstück, deine Telefonate, deine Streits und dein Sofa mit den Füßen hoch. Wenn diese Kulisse ständig Aufgaben anzeigt, arbeitet ein Teil von dir immer mit. Das ist wie ein Browserfenster, das im Hintergrund Musik spielt, und du findest nicht heraus, in welchem Tab.
 
+Warum Unordnung so müde macht, lässt sich im Alltag gut beobachten. Jeder Haufen ist eine offene Schleife: Die Post will beantwortet werden, die Jeans will zurück in den Schrank, das Paket will zur Retoure. Dein Blick streift das alles im Vorbeigehen, und dein Kopf bucht jedes Mal einen kleinen Termin dazu. Dazu kommen die Mini-Entscheidungen. Wohin mit dem Ladekabel, dem Schlüssel, dem Kinderfoto, das gerade aus der Schule kam? Wo kein fester Platz existiert, musst du jedes Mal neu entscheiden, und abends fehlt dir dafür der Akku. Viele Frauen erzählen, dass sie in einer aufgeräumten Küche plötzlich Lust zum Kochen haben, obwohl sich am Kühlschrankinhalt nichts geändert hat.
+
 Drei Dinge machen aus einer Wohnung einen Ort, der dich auflädt.
 
 **Geborgenheit.** Du kommst abends heim und kannst abschalten. Du hast einen Rückzugsort, und sei es nur die Ecke mit der Decke. Dafür helfen kleine Dinge: warmes Licht am Abend, ein Duft, den du magst, und eine Trennung zwischen dem Platz, an dem du arbeitest, und dem, an dem du dich erholst. Der Laptop gehört nicht neben das Kopfkissen, auch wenn er dort so schön warm wird.
@@ -32,23 +34,25 @@ Drei Dinge machen aus einer Wohnung einen Ort, der dich auflädt.
 
 **Menschen.** Ein Ort wird lebendig, wenn Menschen darin vorkommen. Kennst du deine Nachbarn mit Vornamen? Gibt es ein Café, in dem dich jemand grüßt? Ein Lächeln im Treppenhaus kostet nichts und verändert erstaunlich viel. Dein Assistent kann dir außerdem Veranstaltungen, Kurse und Gruppen in deiner Umgebung heraussuchen, wenn du ihm sagst, was dich interessiert.
 
+Auftanken geht am besten mit einem festen Ritual. Kaum ein Mensch kommt von der Arbeit durch die Tür und ist sofort entspannt, vor allem nicht mit einem Kind, das schon im Flur Neuigkeiten verkündet. Hilfreich ist ein kleiner Übergang, der immer gleich abläuft: Schuhe aus, Jacke an den Haken, Handy an die Ladestation im Flur, Wasser trinken und zwei Minuten auf den Sessel setzen. Danach darf der Abend losgehen. Dein Körper lernt schnell, dass an dieser Stelle Feierabend ist.
+
 ## KI im Einsatz: Dein Raum auf dem Prüfstand
 
 **Prompt:**
 
-> Ich zeige dir gleich per Kamera meinen [Raum, z. B. Wohnzimmer]. Sag mir danach, was du siehst, und gib mir fünf konkrete, günstige Ideen, wie der Raum gemütlicher und besser strukturiert wird. Mein Stil ist [z. B. hell und skandinavisch], und ich habe [z. B. zwei Stunden am Wochenende] Zeit.
+> Ich zeige dir gleich per Kamera mein Wohnzimmer. Sag mir danach, was du siehst, und gib mir fünf konkrete, günstige Ideen, wie der Raum gemütlicher und besser strukturiert wird. Ich mag es hell und skandinavisch, und ich habe am Wochenende zwei Stunden Zeit.
 
 Heraus kommt eine Einschätzung, die direkter ausfällt als die deiner Schwiegermutter, und dazu eine kurze Liste für den Samstag. Die Kamerafunktion gibt es in der App von ChatGPT, Claude und Gemini. Wer lieber Fotos hochlädt, bekommt dasselbe Ergebnis.
 
 **Prompt:**
 
-> Welche Umgebung passt zu meiner Persönlichkeit? Ich bin [eher introvertiert / eher extrovertiert] und liebe [z. B. Natur, Kunst, Nachtleben]. Stell mir fünf Fragen, bevor du etwas empfiehlst.
+> Welche Umgebung passt zu meiner Persönlichkeit? Ich bin eher introvertiert, liebe Natur und kleine Cafés und brauche keine Clubs vor der Haustür. Stell mir fünf Fragen, bevor du etwas empfiehlst.
 
 Du bekommst eine Antwort, die zu dir passt, auch wenn sie in keinem Wohnmagazin vorkommt.
 
 **Prompt:**
 
-> Formuliere mir eine sympathische, überzeugende Bewerbung für eine Wohnung in [Stadtviertel]. Kurz, freundlich, mit Beruf [Beruf], Einkommen [grobe Angabe] und dem Wunsch nach langfristigem Wohnen.
+> Formuliere mir eine sympathische, überzeugende Bewerbung für eine Wohnung in Hamburg Eimsbüttel. Kurz, freundlich, mit meinem Beruf als Grundschullehrerin, einem sicheren Einkommen und dem Wunsch nach langfristigem Wohnen.
 
 Dabei entsteht ein Text, den Vermieter tatsächlich zu Ende lesen. Gib hier keine Kontonummern und keine Ausweisdaten ein.
 
@@ -72,9 +76,13 @@ Eine Aufräumaktion am Wochenende endet bei den meisten damit, dass am Sonntagab
 
 **Prompt:**
 
-> Plane für mich eine 30-Tage-Challenge zum Entrümpeln meiner Wohnung. Ich wohne in [Wohnungsgröße, z. B. 3 Zimmer] und habe pro Tag höchstens [z. B. 15 Minuten]. Schick mir jeden Abend um [z. B. 18:30 Uhr] die Aufgabe des Tages, eine einzige, klar und machbar. Fang mit der einfachsten Ecke an, danach Schublade für Schublade, später Kleiderschrank, Papierkram, Küche, Deko und digitale Dateien. Frag mich am nächsten Tag kurz, wie es lief.
+> Plane für mich eine 30-Tage-Challenge zum Entrümpeln meiner Wohnung. Ich wohne in drei Zimmern und habe pro Tag höchstens 15 Minuten. Schick mir jeden Abend um 18:30 Uhr die Aufgabe des Tages, eine einzige, klar und machbar. Fang mit der einfachsten Ecke an, danach Schublade für Schublade, später Kleiderschrank, Papierkram, Küche, Deko und digitale Dateien. Frag mich am nächsten Tag kurz, wie es lief.
 
 Danach bekommst du an jedem Abend eine Aufgabe, die in eine Viertelstunde passt. Der Stuhl mit den Klamotten steht übrigens an Tag drei auf dem Plan, falls du ihn nicht schon vorher aus Trotz aufgeräumt hast.
+
+### Ordnung halten, ohne zur Hausverwaltung zu werden
+
+Aussortieren ist der leichtere Teil, die Kunst liegt im Halten. Ein paar kleine Regeln tragen weiter als jeder Großputz. Die Abendrunde dauert fünf Minuten und räumt alles zurück an seinen Platz, am besten mit Musik und dem Handy außer Reichweite. Für die Post gibt es genau einen Korb, und einmal pro Woche wird er geleert, auch wenn das Öffnen kein Spaß macht. Kommt etwas Neues ins Haus, dann geht etwas anderes hinaus, bei Pullovern ebenso wie bei Küchengeräten, die du genau einmal benutzt hast. Dazu hilft es, Flächen frei zu lassen, denn auf einer leeren Tischplatte landet nicht gleich alles. Wer den Haushalt teilt, teilt auch das Aufräumen, und ein Zettel mit „Wer macht was“ bringt mehr als drei seufzende Blicke.
 
 ## Digitaler Minimalismus
 
@@ -82,7 +90,7 @@ Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem St
 
 **Prompt:**
 
-> Ich verbringe zu viel Zeit am Handy. Hilf mir, meine Bildschirmzeit zu reduzieren, ohne etwas Wichtiges zu verpassen. Meine größten Zeitfresser sind [z. B. Instagram, E-Mails, Nachrichten]. Mach mir einen Plan für eine Woche.
+> Ich verbringe zu viel Zeit am Handy. Hilf mir, meine Bildschirmzeit zu reduzieren, ohne etwas Wichtiges zu verpassen. Meine größten Zeitfresser sind Instagram, E-Mails am Abend und Nachrichtenseiten. Mach mir einen Plan für eine Woche.
 
 Heraus kommt ein Wochenplan mit handyfreien Zeiten, einem Vorschlag, welche Benachrichtigungen du abschalten kannst, und kleinen Ersatzhandlungen für das Scrollen. Die Bildschirmzeit findest du in den Einstellungen deines Handys, dort siehst du schwarz auf weiß, wie viele Stunden dein Daumen schon geleistet hat.
 

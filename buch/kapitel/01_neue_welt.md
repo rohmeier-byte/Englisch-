@@ -65,9 +65,19 @@ Probier es so:
 
 Jetzt weiß die Küche, was auf den Teller soll. Mit deinem Assistenten läuft es genauso. Sag ihm, was du brauchst, für wen, in welchem Ton und wie lang es sein darf. Gib ihm eine Rolle („Du bist meine Ernährungsberaterin“), nenn ein Beispiel für das, was du magst, und schreib dazu, was er auf keinen Fall tun soll. Wenn die erste Antwort nicht passt, bestellst du nach: „Kürzer“, „frecher“, „mit Zahlen“. Niemand schickt im Restaurant den ganzen Teller zurück, ohne ein Wort zu sagen. Du sagst „mehr Walnüsse“, und es gibt mehr Walnüsse.
 
+Ein Beispiel aus dem Alltag. „Schreib mir eine Mail an die Hausverwaltung“ liefert höfliche Watte. „Schreib eine Mail an die Hausverwaltung, dass die Heizung im Kinderzimmer seit Montag kalt bleibt. Ich will bis Freitag einen Termin, der Ton ist freundlich und bestimmt, höchstens sechs Sätze“ liefert eine Mail, die du nur noch abschicken musst. Fünf Zutaten reichen meist: Was ist das Ziel, was muss er über die Lage wissen, welche Rolle soll er spielen, in welcher Form willst du die Antwort und was soll er lassen. Und wenn du selbst nicht genau weißt, was du willst, lass ihn fragen:
+
+**Prompt:**
+
+> Ich möchte meinen 40. Geburtstag feiern, ohne dass die Planung an mir hängen bleibt. Stell mir erst drei Rückfragen, die du für ein gutes Ergebnis brauchst, und leg erst danach los.
+
+Der Assistent holt sich damit die Angaben, die du sonst vergessen hättest.
+
+Übrigens: Die Prompts in diesem Buch sind mit Beispielen ausgefüllt, mit Uhrzeiten, Namen und Wünschen von irgendwem. Tausch sie einfach gegen deine eigenen aus. Wer um Mitternacht ins Bett geht, schreibt eben Mitternacht.
+
 ## Was dein Assistent außerdem kann
 
-**Sprechen statt tippen.** Alle drei Assistenten haben einen Sprachmodus, in dem du einfach redest. Noch bequemer wird es mit Wispr Flow, einer eigenen App, die je nach Umfang gratis oder mit Abo läuft. Das Programm schreibt, was du sagst, in jede App, in Mails, Chats und Notizen. Dabei glättet es den Text und streicht die Ähms und Füllwörter. Du diktierst Mails, Ideen und Notizen aus Gesprächen beim Spazierengehen, im geparkten Auto oder auf dem Sofa mit hochgelegten Füßen. Dein Daumen wird es dir danken.
+**Sprechen und Diktieren.** Alle drei Assistenten haben einen Sprachmodus, in dem du einfach redest. Noch bequemer wird es mit Wispr Flow, einer eigenen App, die je nach Umfang gratis oder mit Abo läuft. Das Programm schreibt, was du sagst, in jede App, in Mails, Chats und Notizen. Dabei glättet es den Text und streicht die Ähms und Füllwörter. Du diktierst Mails, Ideen und Notizen aus Gesprächen beim Spazierengehen, im geparkten Auto oder auf dem Sofa mit hochgelegten Füßen. Dein Daumen wird es dir danken.
 
 **Fotos zeigen.** Du fotografierst den Kühlschrank, den Kleiderschrank, das Wohnzimmer oder den Brief vom Amt, den du schon dreimal gelesen und nicht verstanden hast. Der Assistent sieht hin und antwortet. Aus zwei Eiern, einem halben Brokkoli und einem Stück Feta macht er ein Abendessen, ohne dabei zu kichern.
 
@@ -82,6 +92,10 @@ Jetzt weiß die Küche, was auf den Teller soll. Mit deinem Assistenten läuft e
 **Listen für alles.** Einkauf, Packliste, Geschenkideen für Menschen, die angeblich schon alles haben. Du sprichst alles ungeordnet ins Handy, und der Assistent sortiert es nach Supermarktabteilung, Reihenfolge oder Dringlichkeit. Das spart dir die Zettel, die du ohnehin zu Hause liegen lässt. In Kapitel 5 und 6 begegnen dir Listen wieder, zum Beispiel für kleine Gesten und fürs Ausmisten.
 
 Auch Kleinkram geht. Frag deinen Assistenten morgens, ob du einen Schirm brauchst, und er sagt es dir, ohne vorwurfsvoll auf deine Wolkenapp zu blicken. Kleine Fragen wie diese sind der beste Einstieg, weil du sofort merkst, ob die Antwort stimmt.
+
+## Wo dein Assistent glänzt und wo er aussteigt
+
+Stark ist er bei allem, was mit Sprache und Sortieren zu tun hat: formulieren, zusammenfassen, übersetzen, Ideen sammeln, Kompliziertes erklären, aus einem Zettelhaufen einen Plan machen. Eine Mail an die Schule, ein Elternbrief, der Wochenplan für fünf Menschen mit sechs Terminen, das alles dauert bei ihm Sekunden. Schwach wird er dort, wo er dein Leben nicht kennt oder die Welt von heute nachschlagen müsste. Dass dein Sohn donnerstags Fußball hat und die Oma nur dienstags Zeit, weiß er nur, wenn du es ihm sagst. Öffnungszeiten, Preise und Fahrpläne prüfst du sicherheitshalber selbst, und bei Rechnungen mit vielen Zahlen rechnest du kurz nach. Gefühle teilt er nicht, er beschreibt sie nur sehr gut. Als Faustregel gilt: Bei Fragen, die ein Mensch mit einem Blick in dein Leben beantworten würde, braucht er Hintergrund von dir. Bei Fragen, die ein Nachschlagewerk beantwortet, braucht er einen Faktencheck von dir.
 
 ## Wenn der Kopf zum Schreibtisch wird
 
@@ -127,7 +141,7 @@ Hier sind zehn Bereiche, in denen dein Assistent dir sofort etwas abnimmt. Kopie
 
 **Prompt:**
 
-> Du bist meine Ernährungsberaterin. Erstelle mir eine Einkaufsliste für die Woche mit einfachen, gesunden Rezepten für [Anzahl] Personen. Berücksichtige, dass [Besonderheit, z. B. vegetarisch oder keine Pilze] gilt, und sortiere die Liste nach Supermarktabteilung.
+> Du bist meine Ernährungsberaterin. Erstelle mir eine Einkaufsliste für die Woche mit einfachen, gesunden Rezepten für drei Personen. Berücksichtige, dass wir vegetarisch essen und mein Sohn keine Pilze anrührt, und sortiere die Liste nach Supermarktabteilung.
 
 Heraus kommen ein Wochenplan und eine Liste, die du im Laden von oben nach unten abarbeitest.
 
@@ -135,7 +149,7 @@ Heraus kommen ein Wochenplan und eine Liste, die du im Laden von oben nach unten
 
 **Prompt:**
 
-> Schlag mir zehn Geschenke für [Person, z. B. meine beste Freundin] vor. Sie mag [Interessen, z. B. Bücher, Reisen, Musik], mein Budget liegt bei [Betrag], und es soll nichts sein, was sie schon hat.
+> Schlag mir zehn Geschenke für meine beste Freundin vor. Sie liest Krimis, reist gern allein und hört Podcasts beim Kochen, mein Budget liegt bei 50 Euro, und es soll nichts sein, was sie schon hat.
 
 Du bekommst Ideen, die persönlicher sind als der Gutschein, der wieder an der Kasse hängen bleibt.
 
@@ -143,7 +157,7 @@ Du bekommst Ideen, die persönlicher sind als der Gutschein, der wieder an der K
 
 **Prompt:**
 
-> Gib mir fünf einfache Strategien, wie ich im Alltag Geld sparen kann, ohne mich eingeschränkt zu fühlen. Meine groben Ausgaben pro Monat: [Wohnen, Lebensmittel, Abos, Freizeit]. Fasse alles in einer Tabelle zusammen, die ich in Excel oder Google Tabellen übernehmen kann.
+> Gib mir fünf einfache Strategien, wie ich im Alltag Geld sparen kann, ohne mich eingeschränkt zu fühlen. Meine groben Ausgaben pro Monat: Wohnen 950 Euro, Lebensmittel 400 Euro, Abos 60 Euro, Freizeit 250 Euro. Fasse alles in einer Tabelle zusammen, die ich in Excel oder Google Tabellen übernehmen kann.
 
 Dabei entsteht eine übersichtliche Tabelle mit konkreten Sparideen. Das Buch gibt dir keine Anlageberatung, und mehr dazu steht in Kapitel 4.
 
@@ -151,7 +165,7 @@ Dabei entsteht eine übersichtliche Tabelle mit konkreten Sparideen. Das Buch gi
 
 **Prompt:**
 
-> Erkläre mir [Thema, z. B. wie eine Wärmepumpe funktioniert] in einfachen Worten, mit einem Beispiel aus dem Alltag. Stell mir danach drei Fragen, damit ich prüfen kann, ob ich es verstanden habe.
+> Erkläre mir, wie eine Wärmepumpe funktioniert, in einfachen Worten, mit einem Beispiel aus dem Alltag. Stell mir danach drei Fragen, damit ich prüfen kann, ob ich es verstanden habe.
 
 Du lernst wie im Gespräch mit jemandem, der Geduld hat. Eine Fremdsprache übst du genauso, einfach im Dialog.
 
@@ -159,7 +173,7 @@ Du lernst wie im Gespräch mit jemandem, der Geduld hat. Eine Fremdsprache übst
 
 **Prompt:**
 
-> Wie kann ich mit [Person, z. B. meiner Schwester] ein tiefes Gespräch führen, das nicht an der Oberfläche bleibt? Gib mir fünf Fragen, die zu unserer Situation passen: [kurze Beschreibung].
+> Wie kann ich mit meiner Schwester ein tiefes Gespräch führen, das nicht an der Oberfläche bleibt? Gib mir fünf Fragen, die zu unserer Situation passen: Wir telefonieren jede Woche, reden aber nur über die Kinder und Mamas Knie.
 
 Du hast fünf Gesprächsanfänge, die weiter tragen als „Und sonst so?“.
 
@@ -167,7 +181,7 @@ Du hast fünf Gesprächsanfänge, die weiter tragen als „Und sonst so?“.
 
 **Prompt:**
 
-> Ich schlafe so: [Zeiten, Einschlafdauer, Handy im Bett ja oder nein, Koffein, Abendroutine]. Gib mir drei konkrete Tipps, wie ich schneller einschlafen und erholter aufwachen kann.
+> Ich gehe gegen 23:30 Uhr ins Bett, brauche eine halbe Stunde zum Einschlafen, scrolle vorher auf dem Handy und trinke meinen letzten Kaffee um 16 Uhr. Gib mir drei konkrete Tipps, wie ich schneller einschlafen und erholter aufwachen kann.
 
 Das Ergebnis sind drei Änderungen, die du heute Abend ausprobieren kannst. Bei anhaltenden Schlafproblemen gehört die Frage in die Arztpraxis.
 
@@ -175,7 +189,7 @@ Das Ergebnis sind drei Änderungen, die du heute Abend ausprobieren kannst. Bei 
 
 **Prompt:**
 
-> Hilf mir bei einer Entscheidung zwischen [Option A] und [Option B]. Stell mir erst drei Fragen zu dem, was mir wichtig ist, und leg dann Vor- und Nachteile auf kurze und lange Sicht gegenüber.
+> Hilf mir bei einer Entscheidung zwischen einem Jobangebot mit mehr Gehalt und meiner jetzigen Stelle mit dem netten Team. Stell mir erst drei Fragen zu dem, was mir wichtig ist, und leg dann Vor- und Nachteile auf kurze und lange Sicht gegenüber.
 
 Du siehst schwarz auf weiß, was du eigentlich schon wusstest.
 
@@ -183,7 +197,7 @@ Du siehst schwarz auf weiß, was du eigentlich schon wusstest.
 
 **Prompt:**
 
-> Gib mir ein Fünf-Minuten-Workout für morgens, das den Kreislauf anwirft, ohne dass ich ins Schwitzen komme. Ich habe [Einschränkungen, z. B. Knie, wenig Platz] und keine Geräte.
+> Gib mir ein Fünf-Minuten-Workout für morgens, das den Kreislauf anwirft, ohne dass ich ins Schwitzen komme. Mein Knie zickt manchmal, ich habe wenig Platz und keine Geräte.
 
 Du bekommst fünf Minuten, die auch im Schlafanzug klappen. Bei Beschwerden oder Vorerkrankungen sprichst du vorher mit deiner Ärztin.
 
@@ -191,7 +205,7 @@ Du bekommst fünf Minuten, die auch im Schlafanzug klappen. Bei Beschwerden oder
 
 **Prompt:**
 
-> Nenn mir fünf kleine Veränderungen, die ich heute umsetzen kann, damit mein Alltag umweltfreundlicher wird. Ich wohne [Wohnsituation] und habe [Zeit pro Woche] Zeit.
+> Nenn mir fünf kleine Veränderungen, die ich heute umsetzen kann, damit mein Alltag umweltfreundlicher wird. Ich wohne zur Miete in einer Dreizimmerwohnung in der Stadt und habe pro Woche etwa eine Stunde Zeit.
 
 Das Ergebnis sind fünf Ideen im Maßstab deines echten Lebens, ohne dass du morgen deine Möbel verbrennst.
 
@@ -199,7 +213,7 @@ Das Ergebnis sind fünf Ideen im Maßstab deines echten Lebens, ohne dass du mor
 
 **Prompt:**
 
-> Ich will in [Situation, z. B. Meetings, Elterngesprächen] souveräner auftreten. Spiel [Person, z. B. meinen Chef] und lass mich einen Satz üben. Gib mir danach Rückmeldung, wie er bei dir angekommen ist.
+> Ich will in Meetings souveräner auftreten. Spiel meinen Chef und lass mich einen Satz üben. Gib mir danach Rückmeldung, wie er bei dir angekommen ist.
 
 Du übst den Satz mit einem Gegenüber, das nicht beleidigt ist, wenn du ihn viermal von vorn beginnst.
 

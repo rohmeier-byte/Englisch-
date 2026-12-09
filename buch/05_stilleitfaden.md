@@ -41,6 +41,10 @@ Was diese Stellen gemeinsam haben: Man sieht ein Bild vor sich und kennt das Det
 9. **Keine Jahreszahlen** und kein „neu“ im Fließtext. Ausnahme: Impressum und Copyright bleiben unverändert.
 10. **Jeder Prompt funktioniert in ChatGPT, Claude und Gemini.** Platzhalter in eckigen Klammern.
 
+- Kontext geht vor Kürze. Jeder Bereich erklärt das Warum, die typische Alltagsfalle und kleine Stellschrauben mit Beispielen. Kapitel 3 ist das Muster.
+
+- Prompts ohne Platzhalter wie [Uhrzeit] oder [Anzahl]. Jeder Prompt ist mit einem konkreten Beispiel ausgefüllt, das die Leserin selbst austauscht.
+
 ## Verbotsliste
 
 Diese Muster erkennen Leserinnen als Text von KI. Der Prüfagent zählt sie in jedem Kapitel.
