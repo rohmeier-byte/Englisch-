@@ -85,9 +85,9 @@ Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu d
 
 **Prompt:**
 
-> Hey KI, das ist ein Foto meines Kühlschrank-Inhalts. Zeig mir, was du draufhast, und kreiere daraus spontan ein leckeres Abendessen. Gerne easy, aber mit Wow-Effekt!
+> Hey KI, das ist ein Foto meines Kühlschrank-Inhalts. Zeig mir, was du draufhast, und kreiere daraus spontan ein leckeres Abendessen. Gerne einfach, und ein Wow-Effekt wäre schön!
 
-Heraus kommt ein Rezept aus dem, was da ist, auch wenn es nur zwei Eier, ein halber Brokkoli und der Rest Feta sind. Wenn du magst, ergänze „vegetarisch“ oder „in 15 Minuten“. Wer Allergien hat oder etwas nicht verträgt, schreibt das dazu, denn dein Assistent kann zwar Brokkoli erkennen, aber keine Gedanken lesen.
+Heraus kommt ein Rezept aus dem, was da ist, auch wenn es nur zwei Eier, ein halber Brokkoli und der Rest Feta sind. Wenn du magst, ergänze „vegetarisch“ oder „in 15 Minuten“. Wer Allergien hat oder etwas nicht verträgt, schreibt das dazu, denn Gedanken liest dein Assistent nicht.
 
 Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefert.
 

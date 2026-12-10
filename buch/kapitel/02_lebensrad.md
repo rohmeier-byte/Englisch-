@@ -6,11 +6,11 @@ Drück dein Leben kurz auf Pause und schau von oben drauf, so wie aus dem Flugze
 
 Meistens läuft es ungleich. Im Job rollt es, aber der Rücken meldet sich mit einer Beschwerde, die klingt wie ein Kündigungsschreiben. Das Konto sieht ordentlich aus, doch Freundinnen hörst du nur noch als Sprachnachricht, die du auf 1,5-facher Geschwindigkeit abspielst. Oder die Wohnung ist ein Traum, nur du bist selten drin.
 
-Genau dafür gibt es das Lebensrad. Es ist ein Kreis mit sechs Bereichen, und du gibst jedem Bereich eine Zahl. Das war es schon. Niemand prüft das, niemand wertet es aus, und die Schulnote bekommst du auch nicht. Du brauchst einen Stift und fünf Minuten.
+Genau dafür gibt es das Lebensrad. Es sieht aus wie eine Blüte mit sechs Blütenblättern, und du gibst jedem Blatt eine Zahl. Das war es schon. Niemand prüft das, niemand wertet es aus, und die Schulnote bekommst du auch nicht. Du brauchst einen Stift und fünf Minuten.
 
 ## Die sechs Bereiche
 
-Unser Lebensrad sieht aus wie eine Blüte mit sechs Blütenblättern. Bleibt ein Blatt mickrig, hängt die ganze Blüte schief. Deshalb schauen wir uns alle sechs an, und zwar in genau der Reihenfolge, in der sie in diesem Buch drankommen.
+Jedes Blütenblatt steht für einen Lebensbereich. Bleibt ein Blatt mickrig, hängt die ganze Blüte schief. Deshalb schauen wir uns alle sechs an, und zwar in der Reihenfolge, in der sie in diesem Buch drankommen.
 
 **1. Gesundheit und Energie** (Kapitel 3). Schlaf, Bewegung, Essen und der Zustand deines Akkus um 15 Uhr. Dieser Bereich ist der Boden, auf dem der Rest steht.
 
@@ -22,9 +22,11 @@ Unser Lebensrad sieht aus wie eine Blüte mit sechs Blütenblättern. Bleibt ein
 
 **5. Persönliche Entwicklung** (Kapitel 7). Was du lernen, ändern oder endlich anfangen willst, und die Vorsätze, die du seit Januar mit dir herumträgst.
 
-**6. Achtsamkeit, Intuition und Manifestation** (Kapitel 8 und 9). Das ist die spirituelle Seite: Ruhe, Bauchgefühl und die Frage, wohin du eigentlich willst. Wie viel davon du daraus machst, entscheidest du selbst.
+**6. Achtsamkeit, Intuition und Manifestation** (Kapitel 8 und 9). Das ist die spirituelle Seite mit Ruhe, Bauchgefühl und der Frage, wohin du eigentlich willst. Wie viel davon in dein Leben darf, entscheidest du selbst.
 
-Kapitel 10 (Weiblichkeit, Werte und Wirkung) hat kein eigenes Blütenblatt. Es sitzt in der Mitte und hält alle sechs zusammen. Dort geht es darum, wofür du stehst und## Deine Blüte
+Kapitel 10 (Weiblichkeit, Werte und Wirkung) hat kein eigenes Blütenblatt. Es sitzt in der Mitte der Grafik, wo „DU“ steht, und hält alle sechs Blätter zusammen. Dort geht es darum, wofür du stehst und was du ausstrahlst.
+
+## Deine Blüte
 
 ![Dein Lebensrad als Blüte mit sechs Blütenblättern](../grafik/lebensrad_bluete.png)
 
@@ -43,9 +45,7 @@ Dann kommt der eigentliche Trick. Schreib zu jedem Bereich den kleinsten Schritt
 | Persönliche Entwicklung | |
 | Achtsamkeit, Intuition und Manifestation | |
 
-Gesucht ist der kleinste Schritt, mehr braucht es hier nicht. Bei Schlaf kann das heißen: Handy abends in die Küche legen. Bei Beziehungen: Mama anrufen, bevor sie fragt, ob du noch lebst. Für einen Punkt mehr brauchst du kein neues Leben, eine einzige Handlung reicht.
-
-Leben, eine einzige Handlung reicht.
+Gesucht ist der kleinste Schritt. Bei Schlaf kann das heißen: Handy abends in die Küche legen. Bei Beziehungen: Mama anrufen, bevor sie fragt, ob du noch lebst. Ein Punkt mehr kostet dich eine einzige Handlung, und die passt in jeden Dienstagabend.
 
 ## KI im Einsatz
 
@@ -61,4 +61,4 @@ Du musst dem Vorschlag nicht folgen. Wenn dein Gefühl sagt, dass Zuhause vor Ge
 
 ## Und jetzt
 
-Ab Kapitel 3 kannst du entweder der Reihe nach lesen oder direkt bei deinem niedrigsten Wert einsteigen. Wir beginnen in der Reihenfolge des Rades, mit dem Bereich, der alles andere trägt. Los geht es mit deiner Gesundheit.
+Ab Kapitel 3 kannst du entweder der Reihe nach lesen oder direkt bei deinem niedrigsten Wert einsteigen. Wir beginnen in der Reihenfolge der Blütenblätter, mit dem Bereich, der alles andere trägt. Los geht es mit deiner Gesundheit.

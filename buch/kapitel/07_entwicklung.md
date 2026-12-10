@@ -1,5 +1,5 @@
-*Du musst niemand anderes werden.
-Aufhören, dich zu verstecken, reicht völlig.*
+*Du bist schon da.
+Es fehlt nur der Mut, dich zu zeigen.*
 
 # Kapitel 7: Persönliche Entwicklung
 
@@ -24,7 +24,7 @@ Die letzte Frage ist die wichtigste. Ein Punkt reicht, der große Umbruch kann w
 
 Du lernst dich besser kennen: deine Stärken, deine Muster, die Stellen, an denen du dir selbst ein Bein stellst. Dazu gehört, in schwierigen Phasen nicht auseinanderzufallen. Und du baust dir ein Leben, das nach dir aussieht, auch wenn Schwiegermutter, Chef und Instagram andere Pläne haben.
 
-Der Alltag läuft dabei gern auf Autopilot: Du fährst den gleichen Weg zur Arbeit, bestellst die gleiche Pizza und führst die gleichen Diskussionen über die Spülmaschine. Das spart Kraft, und irgendwann merkst du, dass du seit Monaten nichts Neues über dich erfahren hast.
+Der Alltag läuft dabei gern auf Autopilot. Du fährst den gleichen Weg zur Arbeit, bestellst die gleiche Pizza und führst die gleichen Diskussionen über die Spülmaschine. Das spart Kraft, und irgendwann merkst du, dass du seit Monaten nichts Neues über dich erfahren hast.
 
 Das passiert selten auf Wochenendseminaren. Es passiert in kleinen Momenten. Warum triggert mich diese E-Mail so? Weshalb sage ich ja zum dritten Kuchenbasar, obwohl ich Kuchenbasare hasse? Wieso mache ich mich klein, obwohl ich längst groß denken könnte?
 
@@ -36,13 +36,13 @@ Wo stehst du, und wo willst du hin? Fang mit einem sehr kleinen Zielbild an.
 
 **Übung: Dein Zukunfts-Ich.** Du wachst eines Tages auf, und alles fühlt sich leichter und ruhiger an. Du sitzt mit dem Kaffee am Fenster, die Sonne fällt auf deinen Schoß, und du denkst: Irgendwas ist anders. Welche Dinge hast du in den letzten Wochen anders gemacht, damit du genau hier sitzen kannst?
 
-Schreib die Antwort auf, am besten in drei bis fünf Sätzen. Es sind fast immer kleine Dinge: früher ins Bett, ein Gespräch geführt, ein Termin abgesagt. Du hinterlässt damit deinem früheren Ich eine Notiz mit dem Inhalt „Hey, das hat funktioniert“. Und dann machst du genau das öfter. Hilfreich ist, die Notiz an einen Ort zu legen, an dem du ohnehin vorbeikommst, etwa auf den Kühlschrank oder in die Notizen-App neben die Einkaufsliste.
+Schreib die Antwort auf, am besten in drei bis fünf Sätzen. Es sind fast immer kleine Dinge, zum Beispiel früher ins Bett gegangen, ein Gespräch geführt, einen Termin abgesagt. Du hinterlässt damit deinem früheren Ich eine Notiz mit dem Inhalt „Hey, das hat funktioniert“. Und dann machst du genau das öfter. Hilfreich ist, die Notiz an einen Ort zu legen, an dem du ohnehin vorbeikommst, etwa auf den Kühlschrank oder in die Notizen-App neben die Einkaufsliste.
 
 ## Kommunikation: Wie du ankommst
 
 Wer sich besser versteht, spricht anders. Deine Grenzen werden hörbar, und Gespräche, vor denen du dich drei Wochen gedrückt hast, dauern plötzlich zwei Minuten. Das wirkt im Job, in der Partnerschaft und beim Telefonat mit der Handwerkerfirma, die seit Monaten „nächste Woche“ sagt.
 
-Manche Menschen ziehen andere mühelos in ihren Bann. Andere reden lauter, wiederholen sich und verpuffen trotzdem. Den Unterschied macht die Verbindung, die durch die Worte entsteht, mit dem Argument hat das selten zu tun. Drei Prinzipien bringen dich erstaunlich weit.
+Manche Menschen ziehen andere mühelos in ihren Bann. Andere reden lauter, wiederholen sich und verpuffen trotzdem. Den Unterschied macht die Verbindung, die durch die Worte entsteht. Drei Prinzipien bringen dich erstaunlich weit.
 
 **Erstens: Sprich aus dir heraus.** Beschreib, was bei dir passiert, und lass die Analyse deines Gegenübers bleiben. „Ich merke gerade, dass ich innerlich zumache“ lässt sich schwer widerlegen. „Du bist schon wieder so abweisend“ dagegen löst zuverlässig eine Diskussion über den Tonfall aus. Wenn du bei dir bleibst, bist du greifbar und trotzdem schwer anzugreifen. Im Alltag heißt das: Aus „Du räumst nie die Spülmaschine ein“ wird „Ich bin abends so müde, dass mich die volle Maschine ärgert, können wir das aufteilen?“ Der erste Satz startet ein Verhör, der zweite ein Gespräch.
 
@@ -54,7 +54,7 @@ Manche Menschen ziehen andere mühelos in ihren Bann. Andere reden lauter, wiede
 
 Du kennst diese innere Stimme, die genau dann auftaucht, wenn du etwas Neues wagen willst. „Das schaffst du eh nicht.“ „Andere sind viel besser.“ „Du bist einfach nicht der Typ dafür.“
 
-Das sind Glaubenssätze. Sie entstehen durch Erfahrungen, Prägungen und Sätze, die vor langer Zeit jemand beiläufig gesagt hat, zum Beispiel beim Mittagessen oder im Zeugnis. Typisch ist „Mathe lag mir nie“, ein Urteil aus der siebten Klasse, das mit sechsunddreißig noch die Steuererklärung blockiert. Oft stimmen solche Sätze nicht einmal, wirken aber wie ein Drehbuch, nach dem du jeden Tag spielst. Gute Nachricht: Du kannst es umschreiben.
+Das sind Glaubenssätze. Sie entstehen durch Erfahrungen, Prägungen und Sätze, die vor langer Zeit jemand beiläufig gesagt hat, zum Beispiel beim Mittagessen oder im Zeugnis. Typisch ist „Mathe lag mir nie“, ein Urteil aus der siebten Klasse, das mit sechsunddreißig noch die Steuererklärung blockiert. Oft stimmen solche Sätze nicht einmal, wirken aber wie ein Drehbuch, nach dem du jeden Tag spielst. Die gute Nachricht ist, dass du es umschreiben kannst.
 
 **Übung: Glaubenssätze verwandeln.**
 
@@ -68,11 +68,11 @@ Hilfreich ist eine kleine Beweisliste: Schreib drei Dinge auf, die du in diesem 
 
 Ein Coach, der dich erinnert, Fragen stellt und nachhakt, war früher teuer und musste in den Kalender. Heute übernimmt dein KI-Assistent diese Rolle und hört geduldig zu, auch beim vierten Mal Hin und Her.
 
-Stark ist das Gedächtnis. ChatGPT, Claude und Gemini können sich Dinge über dich merken, wenn du es erlaubst (die Speicherfunktion steckt in den Einstellungen, nachsehen und löschen kannst du jederzeit). Wenn du ihm einmal erzählst, was du dir vornimmst, fragt er zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ Das ist eine Sparringspartnerin, die deine Vorsätze nicht vergisst, anders als du.
+Stark ist das Gedächtnis. ChatGPT, Claude und Gemini können sich Dinge über dich merken, wenn du es erlaubst (die Speicherfunktion steckt in den Einstellungen, nachsehen und löschen kannst du jederzeit). Wenn du ihm einmal erzählst, was du dir vornimmst, fragt er zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ Das ist eine Sparringspartnerin, die deine Vorsätze nicht vergisst, im Gegensatz zu dir um 23 Uhr.
 
 Für größere Themen lohnt sich ein eigenes Projekt. Leg eines an, nenn es „Mein Weg“ und erzähl ihm am Anfang, wer du bist, was du erreichen willst und wo du feststeckst. Mit NotebookLM machst du aus einem Buch zur Persönlichkeitsentwicklung einen Podcast auf Deutsch für den Spaziergang.
 
-Auch Lernen läuft so leichter. Such dir ein Thema, das dich gerade interessiert, und lass dir pro Woche einen kleinen Happen erklären: ein Kapitel, ein Begriff, ein Beispiel aus deinem Alltag. Zehn Minuten am Küchentisch schlagen den Stapel ungelesener Bücher auf dem Nachttisch.
+Auch Lernen läuft so leichter. Such dir ein Thema, das dich gerade interessiert, und lass dir pro Woche einen kleinen Happen erklären, etwa ein Kapitel, einen Begriff oder ein Beispiel aus deinem Alltag. Zehn Minuten am Küchentisch schlagen den Stapel ungelesener Bücher auf dem Nachttisch.
 
 ### Tipp: Gedanken sortieren im Chat
 
@@ -80,7 +80,7 @@ Manche Abende sind laut im Kopf. Die Besprechung läuft in Dauerschleife, du has
 
 Dann bitte deinen Assistenten, Fragen zu stellen wie eine gute Freundin. Er sortiert, fragt nach, spiegelt dir Muster zurück und hat um 23 Uhr noch Zeit, wenn die menschliche Freundin längst schläft oder ihre eigenen Kinder ins Bett bringt. Danach schläfst du meistens besser, weil das Karussell nicht mehr nur im Kopf läuft.
 
-> **Wichtig:** Ein Chat kann Gedanken sortieren, behandeln kann er nichts. Wenn es dir richtig schlecht geht, du dauerhaft niedergeschlagen bist, nicht mehr schlafen kannst oder an dir selbst zweifelst: Sprich mit deiner Ärztin oder einer Therapeutin. Die Telefonseelsorge ist kostenlos und rund um die Uhr erreichbar unter **0800 111 0 111**.
+> **Wichtig:** Ein Chat hilft dir beim Sortieren deiner Gedanken. Für Diagnose und Behandlung sind Fachleute zuständig. Wenn es dir richtig schlecht geht, du dauerhaft niedergeschlagen bist, nicht mehr schlafen kannst oder an dir selbst zweifelst: Sprich mit deiner Ärztin oder einer Therapeutin. Die Telefonseelsorge ist kostenlos und rund um die Uhr erreichbar unter **0800 111 0 111**.
 
 ## KI im Einsatz
 
