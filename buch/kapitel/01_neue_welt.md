@@ -5,7 +5,7 @@ Wer „Salat“ sagt, bekommt eben irgendeinen.*
 
 Du stehst im Flur, in der einen Hand den Autoschlüssel, in der anderen das Handy, und fragst dich, ob du die Mülltonne rausgestellt hast. Die Antwort steht nirgends. Im Kalender steht dafür, dass heute Zahnarzt ist. Seit zwanzig Minuten schon. Du erinnerst dich dunkel, dass dein Kopf dich gestern Abend noch daran erinnern wollte, aber der hatte offenbar schon Feierabend.
 
-Genau für diese Momente gibt es KI-Assistenten. Sie sind keine Zauberei und auch kein Roboter mit Blinklicht, der dir nachts das Handy aufladet. Sie sind Programme, mit denen du schreiben oder sprechen kannst wie mit einer sehr belesenen Kollegin, die nie genervt die Augen verdreht. Du fragst, sie antwortet. Du bittest, sie erledigt. Und wenn du dich unklar ausdrückst, rät sie, was du meinen könntest, und liegt dabei erstaunlich oft richtig.
+Genau für diese Momente gibt es KI-Assistenten. Sie sind Programme, mit denen du schreiben oder sprechen kannst wie mit einer sehr belesenen Kollegin, die nie genervt die Augen verdreht. Blinklicht und Roboterarme gibt es dabei keine, und das Handy lädt sich nachts weiterhin nur über dein Kabel. Du fragst, sie antwortet. Du bittest, sie erledigt. Und wenn du dich unklar ausdrückst, rät sie, was du meinen könntest, und liegt dabei erstaunlich oft richtig.
 
 Bevor wir ins Erklären kommen, richtest du dir als Erstes die Morgennachricht aus der Einleitung ein. Das dauert etwa fünf Minuten, und danach hast du schon mehr geschafft als so mancher Montag.
 
@@ -37,7 +37,7 @@ Du bekommst damit jeden Morgen einen kleinen Denkanstoß, bevor die Welt ihre W�
 
 **Schritt 6: Einmal testen.** Bitte den Assistenten, die Aufgabe jetzt sofort einmal auszuführen. Passt der Ton nicht, sagst du ihm einfach, was anders sein soll: kürzer, frecher, ohne Smileys. Er merkt sich das für die nächsten Tage.
 
-Und falls dein Anbieter geplante Aufgaben nur gegen Abo anbietet, das du gerade nicht hast, hilft ein Trick. Leg dir eine feste Erinnerung im Handy an, die dich um 6:45 Uhr daran erinnert, deinem Assistenten drei Wörter zu schreiben: „Mein Tag, bitte.“ Das ist unglamouröser, liefert dir aber dieselbe Nachricht, nur mit einem Handgriff extra.
+Und falls dein Anbieter geplante Aufgaben nur gegen Abo anbietet, das du gerade nicht hast, hilft ein Trick. Leg dir eine feste Erinnerung im Handy an, die dich um 6:45 Uhr daran erinnert, deinem Assistenten drei Wörter zu schreiben: „Mein Tag, bitte.“ Das ist unglamourös und liefert dir dieselbe Nachricht, mit einem Handgriff extra.
 
 ## Die drei Assistenten im Vergleich
 
@@ -49,7 +49,7 @@ Du musst dich nicht für ein Leben lang entscheiden. Probier einen aus, und wenn
 
 **Gemini** arbeitet mit Gmail, Kalender, Fotos und Maps zusammen und erzeugt auch Videos. Wer seine halbe Existenz bei Google gespeichert hat, spart sich hier das Hin- und Herkopieren. Auch hier gibt es eine kostenlose Version mit Grenzen.
 
-**Copilot** lohnt sich für alle, die den Arbeitstag in Word und Outlook verbringen. **Meta AI** steckt schon in WhatsApp, du musst also nur eine neue Unterhaltung anfangen.
+**Copilot** lohnt sich für alle, die den Arbeitstag in Word und Outlook verbringen. **Meta AI** steckt je nach Version schon in WhatsApp, dort startest du einfach ein Gespräch mit ihr.
 
 ## Prompts: Bestellen wie im Restaurant
 
@@ -89,13 +89,13 @@ Der Assistent holt sich damit die Angaben, die du sonst vergessen hättest.
 
 **Bilder erzeugen.** Eine Geburtstagskarte mit dem Hund im Ballonkleid, eine Einladung zum Mädelsabend, ein Vision Board für Kapitel 9. Du beschreibst, was du dir vorstellst, und der Assistent malt es. Gemini erzeugt auf Wunsch auch kurze Videos. Sollen Freundinnen oder Kinder auf dem Bild zu sehen sein, fragst du vorher kurz nach, ob das für sie in Ordnung ist.
 
-**Listen für alles.** Einkauf, Packliste, Geschenkideen für Menschen, die angeblich schon alles haben. Du sprichst alles ungeordnet ins Handy, und der Assistent sortiert es nach Supermarktabteilung, Reihenfolge oder Dringlichkeit. Das spart dir die Zettel, die du ohnehin zu Hause liegen lässt. In Kapitel 5 und 6 begegnen dir Listen wieder, zum Beispiel für kleine Gesten und fürs Ausmisten.
+**Listen für alles.** Einkauf, Packliste, Geschenkideen für Menschen, die angeblich schon alles haben. Du sprichst alles ungeordnet mit Wispr Flow in den Chat, und der Assistent sortiert es nach Supermarktabteilung, Reihenfolge oder Dringlichkeit. Das spart dir die Zettel, die du ohnehin zu Hause liegen lässt. In Kapitel 5 und 6 begegnen dir Listen wieder, zum Beispiel für kleine Gesten und fürs Ausmisten.
 
 Auch Kleinkram geht. Frag deinen Assistenten morgens, ob du einen Schirm brauchst, und er sagt es dir, ohne vorwurfsvoll auf deine Wolkenapp zu blicken. Kleine Fragen wie diese sind der beste Einstieg, weil du sofort merkst, ob die Antwort stimmt.
 
 ## Wo dein Assistent glänzt und wo er aussteigt
 
-Stark ist er bei allem, was mit Sprache und Sortieren zu tun hat: formulieren, zusammenfassen, übersetzen, Ideen sammeln, Kompliziertes erklären, aus einem Zettelhaufen einen Plan machen. Eine Mail an die Schule, ein Elternbrief, der Wochenplan für fünf Menschen mit sechs Terminen, das alles dauert bei ihm Sekunden. Schwach wird er dort, wo er dein Leben nicht kennt oder die Welt von heute nachschlagen müsste. Dass dein Sohn donnerstags Fußball hat und die Oma nur dienstags Zeit, weiß er nur, wenn du es ihm sagst. Öffnungszeiten, Preise und Fahrpläne prüfst du sicherheitshalber selbst, und bei Rechnungen mit vielen Zahlen rechnest du kurz nach. Gefühle teilt er nicht, er beschreibt sie nur sehr gut. Als Faustregel gilt: Bei Fragen, die ein Mensch mit einem Blick in dein Leben beantworten würde, braucht er Hintergrund von dir. Bei Fragen, die ein Nachschlagewerk beantwortet, braucht er einen Faktencheck von dir.
+Stark ist er bei allem, was mit Sprache und Sortieren zu tun hat: formulieren, zusammenfassen, übersetzen, Ideen sammeln, Kompliziertes erklären, aus einem Zettelhaufen einen Plan machen. Eine Mail an die Schule, ein Elternbrief, der Wochenplan für fünf Menschen mit sechs Terminen, das alles dauert bei ihm Sekunden. Schwach wird er dort, wo er dein Leben nicht kennt oder die Welt von heute nachschlagen müsste. Dass dein Sohn donnerstags Fußball hat und die Oma nur dienstags Zeit, weiß er nur, wenn du es ihm sagst. Öffnungszeiten, Preise und Fahrpläne prüfst du sicherheitshalber selbst, und bei Rechnungen mit vielen Zahlen rechnest du kurz nach. Gefühle kennt er nur vom Beschreiben, und das kann er erstaunlich gut. Als Faustregel gilt: Bei Fragen, die ein Mensch mit einem Blick in dein Leben beantworten würde, braucht er Hintergrund von dir. Bei Fragen, die ein Nachschlagewerk beantwortet, braucht er einen Faktencheck von dir.
 
 ## Wenn der Kopf zum Schreibtisch wird
 
@@ -135,7 +135,7 @@ Alles, was du einem Assistenten schreibst, liegt auf den Servern eines Unternehm
 
 ## Zehn Einsatzbereiche mit Prompts
 
-Hier sind zehn Bereiche, in denen dein Assistent dir sofort etwas abnimmt. Kopiere die Prompts, ersetze die Platzhalter in eckigen Klammern durch deine Angaben, und schau, was passiert.
+Hier sind zehn Bereiche, in denen dein Assistent dir sofort etwas abnimmt. Kopiere die Prompts, tausche die Beispielangaben gegen deine eigenen aus, und schau, was passiert.
 
 **1. Einkaufsplanung**
 
@@ -213,7 +213,7 @@ Das Ergebnis sind fünf Ideen im Maßstab deines echten Lebens, ohne dass du mor
 
 **Prompt:**
 
-> Ich will in Meetings souveräner auftreten. Spiel meinen Chef und lass mich einen Satz üben. Gib mir danach Rückmeldung, wie er bei dir angekommen ist.
+> Ich will in Meetings souveräner auftreten, zum Beispiel wenn ich meinem Chef sagen muss, dass der Termin so nicht zu halten ist. Spiel meinen Chef und lass mich diesen einen Satz üben. Gib mir danach Rückmeldung, wie er bei dir angekommen ist.
 
 Du übst den Satz mit einem Gegenüber, das nicht beleidigt ist, wenn du ihn viermal von vorn beginnst.
 
