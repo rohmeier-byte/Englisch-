@@ -2,9 +2,9 @@
 
 # Kapitel 10: Weiblichkeit, Werte und Wirkung
 
-Dienstag, 9:40 Uhr, Meeting. Du hast einen Gedanken, und er ist gut. Du holst Luft, öffnest den Mund und hörst dich sagen: „Ich weiß nicht, ob das jetzt passt, aber vielleicht könnte man eventuell …“ Drei Sekunden später sagt der Kollege von gegenüber exakt deinen Gedanken, nur mit mehr Selbstbewusstsein und weniger Konjunktiv. Alle nicken. Jemand sagt „Super Idee“. Du nickst auch, denn was bleibt dir übrig.
+Dienstag, 9:40 Uhr, Meeting. Du hast einen Gedanken, und er ist gut. Du holst Luft, öffnest den Mund und hörst dich sagen: „Ich weiß nicht, ob das jetzt passt, aber vielleicht könnte man eventuell …“ Drei Sekunden später sagt der Kollege von gegenüber exakt deinen Gedanken, nur im Indikativ und mit Ausrufezeichen in der Stimme. Alle nicken. Jemand sagt „Super Idee“. Du nickst auch, denn was bleibt dir übrig.
 
-Viele Frauen kennen diese Szene in Varianten. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Das Muster dahinter kommt aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, nicht zu laut, nicht zu viel. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dich dabei selbst verlierst.
+Viele Frauen kennen diese Szene in Varianten. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Bei vielen stammt das Muster dahinter aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, nicht zu laut, nicht zu viel. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dich dabei selbst verlierst.
 
 Deine Persönlichkeit darfst du behalten, sie ist bereits ziemlich gut. Dieses Kapitel zeigt dir, wie du mit deinem Assistenten übst, bis der Satz sitzt, den du sagen willst. Und wie du ihn dann sagst, ohne vorher um Erlaubnis zu fragen.
 
@@ -51,7 +51,7 @@ Er will dich schützen, und das ist nett gemeint. Nur hält er dich dabei an der
 
 Im Alltag sieht er harmlos aus. Die Einladung zum Geburtstag wartet seit Tagen im Entwurf, weil die Formulierung „Kommt gern vorbei“ plötzlich zu beiläufig wirkt. Die Präsentation ist fertig, aber um 23 Uhr probierst du noch die dritte Schriftart aus. Die Mail an die Schulleitung hast du viermal umgestellt, und die Information darin war schon beim ersten Mal vollständig.
 
-Ein praktischer Trick: Gib dem Perfektionismus eine Frist. Du darfst einen Text, eine Mail oder ein Angebot genau eine Runde lang polieren. Danach geht es raus, auch wenn das Komma in Zeile vier verdächtig aussieht.
+Ein praktischer Trick ist eine Frist für den Perfektionismus. Du darfst einen Text, eine Mail oder ein Angebot genau eine Runde lang polieren. Danach geht es raus, auch wenn das Komma in Zeile vier verdächtig aussieht.
 
 **Prompt:**
 
@@ -81,9 +81,9 @@ Lange wurde Technik dafür gebaut, Prozesse schneller und profitabler zu machen.
 
 Ein KI-Assistent spiegelt, was du ihm gibst. Gibst du ihm Chaos, kommt sortiertes Chaos zurück. Gibst du ihm deine Fragen, bekommst du Fragen zurück, die dich weiterbringen. Er kann dir Ordnung in den Kopf bringen und Raum im Kalender freischaufeln. Dafür musst du aber wissen, wohin du willst und warum. Sonst hast du am Ende einen sehr effizienten Tag, der dich nicht interessiert.
 
-Ein Beispiel aus dem Alltag: Du bittest den Assistenten, deine Woche nach deinen Werten zu sortieren, und lässt die Frage nach noch mehr in weniger Zeit ausnahmsweise weg. Er zeigt dir dann schwarz auf weiß, dass der Termin mit deiner besten Freundin dreimal verschoben wurde und die Tabellenpflege am Freitagabend nie. Das ist unbequem und deshalb nützlich. Datenschutz bleibt dabei dein Job: Namen anderer Menschen und sensible Details lässt du weg, wie in Kapitel 1 beschrieben.
+Im Alltag läuft das so ab: Du bittest den Assistenten, deine Woche nach deinen Werten zu sortieren, und fragst ausnahmsweise nicht nach dem Tag mit den meisten Haken. Er zeigt dir dann schwarz auf weiß, dass der Termin mit deiner besten Freundin dreimal verschoben wurde und die Tabellenpflege am Freitagabend nie. Das ist unbequem und deshalb nützlich. Datenschutz bleibt dabei dein Job. Namen anderer Menschen und sensible Details lässt du weg, wie in Kapitel 1 beschrieben.
 
-Zwei Fragen, die du heute stellen kannst: Was brauche ich, damit ich abends alles erledigt habe und mich außerdem gut fühle? Und welche drei Gedanken halten mich klein, und wie würde ich denken, wenn ich mir vertraue?
+Zwei Fragen kannst du heute stellen. Was brauche ich, damit ich abends alles erledigt habe und mich außerdem gut fühle? Und welche drei Gedanken halten mich klein, und wie würde ich denken, wenn ich mir vertraue?
 
 ## Werte: dein persönlicher Algorithmus des Guten
 
@@ -107,7 +107,7 @@ Freundlichkeit hat ein Imageproblem. Viele halten sie für „nett, aber nicht w
 
 Freundlichkeit lässt sich üben, wie ein Muskel, der nach drei Wochen Büro-Sofa-Kombination ein bisschen eingerostet ist. Eine liebevolle Nachricht an Menschen, die damit nicht rechnen. Ein Kompliment, das du ernst meinst. Zuhören, bis die andere ausgeredet hat, und erst dann die Antwort sortieren. Dankbarkeit als Standardeinstellung.
 
-Dein Assistent kann dabei helfen, Worte zu finden, wenn dir gerade keine einfallen. Die Regel: Du formst das Ergebnis so um, dass du dich in jedem Satz wiedererkennst. Es soll nach dir klingen, der Textbaustein bleibt draußen.
+Dein Assistent kann dabei helfen, Worte zu finden, wenn dir gerade keine einfallen. Die Regel lautet, dass du das Ergebnis so umformst, dass du dich in jedem Satz wiedererkennst. Es soll nach dir klingen, der Textbaustein bleibt draußen.
 
 **Prompt:**
 
@@ -127,7 +127,7 @@ Viele Frauen erzählen, dass sie in Gesprächen Zusammenhänge erfassen, bevor a
 
 Auftreten besteht aus Kleinigkeiten, an denen du sofort drehen kannst. Beginne die Mail mit deiner Bitte, die drei Sätze Vorrede kannst du streichen. Lass deine Stimme am Satzende unten, wo sie bei einer Aussage hingehört. Sag „Ich schlage vor“ und lass „eigentlich“ und „vielleicht“ im Schrank. Bitte im Team um eine Meinung, bevor du deine nennst, wenn du merkst, dass du sonst über die Köpfe hinweg entscheidest. Das lässt sich alles üben, am besten zuerst im Chat.
 
-Wer technisches Verständnis mit Mitgefühl verbindet, plant strategisch und handelt menschlich. Ein Beispiel: Du lässt den Assistenten die Protokolle und Terminlisten sortieren und nutzt die gewonnene Viertelstunde für das Gespräch mit der Kollegin, der es gerade nicht gut geht. Das Motto dazu: Ich nehme das Leben ernst und mich selbst nur in Maßen.
+Zum Beispiel lässt du den Assistenten Protokolle und Terminlisten sortieren und nutzt die gewonnene Viertelstunde für das Gespräch mit der Kollegin, der es gerade nicht gut geht. Das Motto dazu lautet „Ich nehme das Leben ernst und mich selbst nur in Maßen“.
 
 ## Alltagsgeschichte: Nina und die Grußkarten
 
@@ -135,7 +135,7 @@ Nina ist zweifache Mutter und arbeitet in Teilzeit im Büro. Sie fühlte sich of
 
 Als sie anfing, ChatGPT auszuprobieren, wollte sie eigentlich nur eine Geburtstagskarte für ihre Schwester gestalten. Es wurde eine mit Wortwitz, selbst gemalter Illustration und einem Spruch, über den die halbe Verwandtschaft lachte. Danach kamen weitere. Der Assistent half ihr, Ideen zu sortieren, Texte zu verfeinern und den Mut zu fassen, die Karten tatsächlich zu zeigen.
 
-Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, mit dem Titel „Karten“, dienstags von 20 bis 21 Uhr, mit Alarm und allem, wie einen Zahnarzttermin. Ein To-do, das hinter der Wäsche verschwindet, war es nicht. Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Atemlänge passte. An einem Dienstag um 9:40 Uhr sagte sie ihn laut, ohne „vielleicht“ und ohne „nur kurz“: „Ich schlage vor, wir stellen das Projekt auf Donnerstag um.“ Es wurde kurz still, dann nickte die Runde, und niemand fragte, ob sie sich das auch wirklich überlegt habe. Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Und ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
+Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, mit dem Titel „Karten“, dienstags von 20 bis 21 Uhr, mit Alarm und allem, wie einen Zahnarzttermin. Der Termin hat seitdem Vorrang vor der Wäsche. Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Atemlänge passte. An einem Dienstag um 9:40 Uhr sagte sie ihn laut, ohne „vielleicht“ und ohne „nur kurz“: „Ich schlage vor, wir stellen das Projekt auf Donnerstag um.“ Es wurde kurz still, dann nickte die Runde, und niemand fragte, ob sie sich das auch wirklich überlegt habe. Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Und ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
 
 ## Mini-Action: dein 7-Tage-Glow-up
 

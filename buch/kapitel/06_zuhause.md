@@ -6,7 +6,7 @@ Es ist 6:50 Uhr. Du schlägst die Augen auf, und das Erste, was du siehst, ist d
 
 Bevor du den ersten Kaffee getrunken hast, hat dein Gehirn schon fünf Baustellen gezählt. Du bist noch nicht aufgestanden und fühlst dich bereits wie eine Hausverwaltung im Rückstand.
 
-Dann gibt es den anderen Morgen. Du siehst ein leeres Fensterbrett mit einer Pflanze, die überlebt hat, eine freie Tischplatte und einen Stuhl, auf dem tatsächlich nur ein Stuhl steht. Mit Disziplin hat der Unterschied wenig zu tun. Es kommt darauf an, was dein Blick den ganzen Tag über auffängt, und das sind bei den meisten Menschen mehrere hundert Dinge, die leise „Erledige mich“ rufen.
+Dann gibt es den anderen Morgen. Du siehst ein leeres Fensterbrett mit einer Pflanze, die überlebt hat, eine freie Tischplatte und einen Stuhl, auf dem tatsächlich nur ein Stuhl steht. Den Unterschied macht dein Blick, der den ganzen Tag über Dinge auffängt, die leise „Erledige mich“ rufen.
 
 ## Selbstcheck: Wie sieht es bei dir aus?
 
@@ -24,13 +24,13 @@ Wer bei mehr als zwei Fragen schmunzeln musste, ist in bester Gesellschaft. Du w
 
 Dein Zuhause begleitet dich jeden Tag, ob du willst oder nicht. Es ist die Kulisse für dein Frühstück, deine Telefonate, deine Streits und dein Sofa mit den Füßen hoch. Wenn diese Kulisse ständig Aufgaben anzeigt, arbeitet ein Teil von dir immer mit. Das ist wie ein Browserfenster, das im Hintergrund Musik spielt, und du findest nicht heraus, in welchem Tab.
 
-Warum Unordnung so müde macht, lässt sich im Alltag gut beobachten. Jeder Haufen ist eine offene Schleife: Die Post will beantwortet werden, die Jeans will zurück in den Schrank, das Paket will zur Retoure. Dein Blick streift das alles im Vorbeigehen, und dein Kopf bucht jedes Mal einen kleinen Termin dazu. Dazu kommen die Mini-Entscheidungen. Wohin mit dem Ladekabel, dem Schlüssel, dem Kinderfoto, das gerade aus der Schule kam? Wo kein fester Platz existiert, musst du jedes Mal neu entscheiden, und abends fehlt dir dafür der Akku. Viele Frauen erzählen, dass sie in einer aufgeräumten Küche plötzlich Lust zum Kochen haben, obwohl sich am Kühlschrankinhalt nichts geändert hat.
+Warum Unordnung so müde macht, lässt sich im Alltag gut beobachten. Jeder Haufen ist eine offene Schleife. Die Post will beantwortet werden, die Jeans will zurück in den Schrank, das Paket will zur Retoure. Dein Blick streift das alles im Vorbeigehen, und dein Kopf bucht jedes Mal einen kleinen Termin dazu. Dazu kommen die Mini-Entscheidungen. Wohin mit dem Ladekabel, dem Schlüssel, dem Kinderfoto, das gerade aus der Schule kam? Wo kein fester Platz existiert, musst du jedes Mal neu entscheiden, und abends fehlt dir dafür der Akku. Viele Frauen erzählen, dass sie in einer aufgeräumten Küche plötzlich Lust zum Kochen haben, obwohl sich am Kühlschrankinhalt nichts geändert hat.
 
 Drei Dinge machen aus einer Wohnung einen Ort, der dich auflädt.
 
-**Geborgenheit.** Du kommst abends heim und kannst abschalten. Du hast einen Rückzugsort, und sei es nur die Ecke mit der Decke. Dafür helfen kleine Dinge: warmes Licht am Abend, ein Duft, den du magst, und eine Trennung zwischen dem Platz, an dem du arbeitest, und dem, an dem du dich erholst. Der Laptop gehört nicht neben das Kopfkissen, auch wenn er dort so schön warm wird.
+**Geborgenheit.** Du kommst abends heim und kannst abschalten. Du hast einen Rückzugsort, und sei es nur die Ecke mit der Decke. Dafür helfen kleine Dinge wie warmes Licht am Abend, ein Duft, den du magst, und eine Trennung zwischen dem Platz, an dem du arbeitest, und dem, an dem du dich erholst. Der Laptop gehört nicht neben das Kopfkissen, auch wenn er dort so schön warm wird.
 
-**Inspiration.** Dein Zuhause darf dich wach machen. Manche Frauen brauchen dafür Pflanzen, andere ein Regal mit Büchern, wieder andere eine einzige schöne Wand. Ein paar Kerzen, eine Decke und ein umgestelltes Sofa reichen oft aus, damit ein Raum wieder frisch wirkt. Frag dich auch, ob du in der richtigen Umgebung lebst: Brauchst du das Brummen der Stadt, oder tut dir Weite gut?
+**Inspiration.** Dein Zuhause darf dich wach machen. Manche Frauen brauchen dafür Pflanzen, andere ein Regal mit Büchern, wieder andere eine einzige schöne Wand. Ein paar Kerzen, eine Decke und ein umgestelltes Sofa reichen oft aus, damit ein Raum wieder frisch wirkt. Frag dich auch, ob du in der richtigen Umgebung lebst. Brauchst du das Brummen der Stadt, oder tut dir Weite gut?
 
 **Menschen.** Ein Ort wird lebendig, wenn Menschen darin vorkommen. Kennst du deine Nachbarn mit Vornamen? Gibt es ein Café, in dem dich jemand grüßt? Ein Lächeln im Treppenhaus kostet nichts und verändert erstaunlich viel. Dein Assistent kann dir außerdem Veranstaltungen, Kurse und Gruppen in deiner Umgebung heraussuchen, wenn du ihm sagst, was dich interessiert.
 
@@ -66,23 +66,23 @@ Drei Schritte reichen für den Anfang:
 
 1. Sortiere aus, was du weder benutzt noch liebst.
 2. Gib jedem Ding, das bleibt, einen festen Platz.
-3. Kaufe künftig überlegter ein, lieber ein gutes Stück als drei Schnäppchen.
+3. Kaufe künftig überlegter ein, am besten ein gutes Stück, das Jahre hält.
 
-Die Frage „Brauche ich das irgendwann?“ kannst du streichen, denn die beantwortet jeder Gegenstand mit Ja. Die bessere Frage lautet: Freut er mich heute, oder entlastet er mich? Was in keine der beiden Kategorien fällt, darf gehen, auch das Hochzeitsgeschenk von der Tante.
+Bei „Brauche ich das irgendwann?“ antwortet jeder Gegenstand mit Ja. Probier diese Frage: Freut er mich heute, oder entlastet er mich? Was in keine der beiden Kategorien fällt, darf gehen, auch das Hochzeitsgeschenk von der Tante.
 
 ### Die 30-Tage-Challenge als geplante Aufgabe
 
-Eine Aufräumaktion am Wochenende endet bei den meisten damit, dass am Sonntagabend das ganze Wohnzimmer voller Kisten steht und alle schlechte Laune haben. Besser ist ein kleiner Schritt pro Tag. Dein Assistent kann dir diese Schritte schicken, jeden Tag zur selben Uhrzeit, als geplante Aufgabe (je nach Anbieter gibt es das nur mit Abo).
+Eine Aufräumaktion am Wochenende endet bei den meisten damit, dass am Sonntagabend das ganze Wohnzimmer voller Kisten steht und alle schlechte Laune haben. Ein kleiner Schritt pro Tag hält die Stimmung im Haus deutlich besser. Dein Assistent kann dir diese Schritte schicken, jeden Tag zur selben Uhrzeit, als geplante Aufgabe (je nach Anbieter gibt es das nur mit Abo).
 
 **Prompt:**
 
 > Plane für mich eine 30-Tage-Challenge zum Entrümpeln meiner Wohnung. Ich wohne in drei Zimmern und habe pro Tag höchstens 15 Minuten. Schick mir jeden Abend um 18:30 Uhr die Aufgabe des Tages, eine einzige, klar und machbar. Fang mit der einfachsten Ecke an, danach Schublade für Schublade, später Kleiderschrank, Papierkram, Küche, Deko und digitale Dateien. Frag mich am nächsten Tag kurz, wie es lief.
 
-Danach bekommst du an jedem Abend eine Aufgabe, die in eine Viertelstunde passt. Der Stuhl mit den Klamotten steht übrigens an Tag drei auf dem Plan, falls du ihn nicht schon vorher aus Trotz aufgeräumt hast.
+Der Stuhl mit den Klamotten dürfte früh auf der Liste auftauchen, falls du ihn nicht vorher aus Trotz aufgeräumt hast.
 
 ### Ordnung halten, ohne zur Hausverwaltung zu werden
 
-Aussortieren ist der leichtere Teil, die Kunst liegt im Halten. Ein paar kleine Regeln tragen weiter als jeder Großputz. Die Abendrunde dauert fünf Minuten und räumt alles zurück an seinen Platz, am besten mit Musik und dem Handy außer Reichweite. Für die Post gibt es genau einen Korb, und einmal pro Woche wird er geleert, auch wenn das Öffnen kein Spaß macht. Kommt etwas Neues ins Haus, dann geht etwas anderes hinaus, bei Pullovern ebenso wie bei Küchengeräten, die du genau einmal benutzt hast. Dazu hilft es, Flächen frei zu lassen, denn auf einer leeren Tischplatte landet nicht gleich alles. Wer den Haushalt teilt, teilt auch das Aufräumen, und ein Zettel mit „Wer macht was“ bringt mehr als drei seufzende Blicke.
+Das Halten fällt schwerer als das Aussortieren. Ein paar kleine Regeln tragen weiter als jeder Großputz. Die Abendrunde dauert fünf Minuten und räumt alles zurück an seinen Platz, am besten mit Musik und dem Handy außer Reichweite. Für die Post gibt es genau einen Korb, und einmal pro Woche wird er geleert, auch wenn das Öffnen kein Spaß macht. Kommt etwas Neues ins Haus, dann geht etwas anderes hinaus, bei Pullovern ebenso wie bei Küchengeräten, die du genau einmal benutzt hast. Dazu hilft es, Flächen frei zu lassen, denn auf einer leeren Tischplatte landet nicht gleich alles. Wer den Haushalt teilt, teilt auch das Aufräumen, und ein Zettel mit „Wer macht was“ bringt mehr als drei seufzende Blicke.
 
 ## Digitaler Minimalismus
 
@@ -96,7 +96,7 @@ Heraus kommt ein Wochenplan mit handyfreien Zeiten, einem Vorschlag, welche Bena
 
 ## Alltagsgeschichte: Sabine und die Kommode
 
-Sabine ist 42, alleinerziehend, und kam eines Abends nach Hause und fing beinahe an zu weinen. Jeder Schrank quoll über, der Esstisch war voll, und überall lagen Dinge, die sie irgendwann „später“ sortieren wollte. „Mein Zuhause war kein Rückzugsort mehr. Es war ein Mahnmal für alles, was ich nicht im Griff hatte.“
+Sabine ist 42, alleinerziehend, und kam eines Abends nach Hause und fing beinahe an zu weinen. Jeder Schrank quoll über, der Esstisch war voll, und überall lagen Dinge, die sie irgendwann „später“ sortieren wollte. „Mein Zuhause war ein Mahnmal für alles, was ich nicht im Griff hatte.“
 
 Sie wollte radikal werden, hatte aber weder Zeit noch Kraft. Also fragte sie ihren Assistenten:
 
@@ -124,7 +124,7 @@ Wer das Buch nicht lesen will, lässt es sich zusammenfassen:
 
 > Fasse „Magic Cleaning“ in fünf Punkten zusammen und gib mir eine praktische Übung für heute Abend, die höchstens zwanzig Minuten dauert.
 
-Das ergibt fünf Kernideen und eine Übung, mit der du am Abend schon Erfolge siehst.
+Das ergibt fünf Kernideen und eine Übung für heute Abend.
 
 ## Dein Glow-up-Level
 

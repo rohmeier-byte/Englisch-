@@ -30,7 +30,7 @@ Zusammen hält Beziehungen der Kuss am Morgen, der nach Lust schmeckt. Dazu komm
 
 Die Stellschrauben dafür sind winzig. Leg das Handy beim Essen in die Küche, bevor der Teller auf dem Tisch steht. Begrüß den anderen an der Tür mit zwei Minuten Aufmerksamkeit, bevor du die Post sortierst. Sag abends einen Satz darüber, was du heute an ihm gut fandest, und sei es nur, dass er die Spülmaschine ausgeräumt hat, ohne dass du fragen musstest. Einmal pro Woche reden, zehn Minuten lang, mit Terminverbot. Das klingt nach Kleinkram und übersteht dafür sogar eine Woche mit Magen-Darm und Quartalsabschluss.
 
-Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt es dauerhaft, spürst du es. Frag dich in einer ruhigen Minute, ob du dich gesehen fühlst. Und ob du selbst jemand bist, der sieht. Eine Beziehung, in der beide wachsen, lernt gemeinsam Neues und redet über die Zukunft, gern auch über den Italienischkurs für Anfänger oder den Gedanken an ein Haus am Wasser. Aus Lebensabschnittspartnern werden dann Entwicklungspartner, ein Wort mit Seminargeruch, hinter dem ein ziemlich schöner Alltag steckt.
+Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt es dauerhaft, spürst du es. Frag dich in einer ruhigen Minute, ob du dich gesehen fühlst und ob du selbst jemand bist, der sieht. Eine Beziehung, in der beide wachsen, lernt gemeinsam Neues und redet über die Zukunft, gern auch über den Italienischkurs für Anfänger oder den Gedanken an ein Haus am Wasser. Aus Lebensabschnittspartnern werden dann Entwicklungspartner, ein Wort mit Seminargeruch, hinter dem ein ziemlich schöner Alltag steckt.
 
 ## KI im Einsatz: Dein Assistent als Erinnerungsdienst für Herzensdinge
 

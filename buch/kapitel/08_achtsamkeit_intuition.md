@@ -25,9 +25,9 @@ Wenn du bei zwei oder mehr Fragen innerlich geseufzt hast, bist du in guter Gese
 
 ## Was Achtsamkeit ist (und was nicht verlangt wird)
 
-Viele Frauen erleben Achtsamkeit zuerst als weitere Aufgabe. Noch ein Punkt auf der Liste, noch ein Ort, an dem man scheitern kann. Du sollst weder Räucherstäbchen anzünden noch auf Zeichen des Universums warten, es sei denn, du hast Lust darauf. Dann nur zu.
+Viele Frauen erleben Achtsamkeit zuerst als weitere Aufgabe. Noch ein Punkt auf der Liste, noch ein Ort, an dem man scheitern kann. Räucherstäbchen und Zeichen des Universums sind freiwillig, und wer Lust darauf hat, darf sie gern dazunehmen. Alle anderen fangen mit einem Atemzug an.
 
-Achtsamkeit heißt zunächst, kurz anzuhalten und zu merken, was gerade da ist. Der Kiefer ist angespannt. Die Schultern wohnen neben den Ohren. Du bist gereizt, weil du seit sieben Stunden nichts getrunken hast. Dein Kollege atmet einfach nur. Aus dem Autopiloten wird für einen Moment ein Mensch mit Steuer.
+Achtsamkeit heißt zunächst, kurz anzuhalten und zu merken, was gerade da ist. Der Kiefer ist angespannt. Die Schultern wohnen neben den Ohren. Du bist gereizt, weil du seit sieben Stunden nichts getrunken hast. Dein Atem sitzt seit dem Frühstück flach im Brustkorb, ohne dass du es bemerkt hast. Aus dem Autopiloten wird für einen Moment ein Mensch mit Steuer.
 
 Viele Frauen erzählen, dass genau dieser Moment alles verändert. Du reagierst seltener auf Zuruf und entscheidest öfter selbst, was du sagst oder lässt. Du fragst dich, was du gerade brauchst, und stellst fest, dass die Antwort selten „noch ein Tab“ lautet.
 
@@ -43,11 +43,11 @@ Genau dort setzen kleine Stellschrauben an. Ein Atemzug, der länger ausgeht als
 
 Du kennst das. Du lernst jemanden kennen, und noch bevor er seinen Namen fertig gesagt hat, denkt etwas in dir: „Hm.“ Später stellt sich heraus, dass dieses Hm recht hatte. Oder du hast einen Job angenommen, der auf dem Papier perfekt war und dich nach drei Wochen leer gemacht hat. Der Bauch hatte längst gesprochen, aber der Kopf hatte die Moderation übernommen.
 
-Intuition ist gespeicherte Erfahrung, die schneller arbeitet, als du sie erklären kannst. Dein Gehirn erkennt Muster, bevor du sie in Worte fassen kannst, und dein Körper meldet das über Spannung, Unruhe oder ein plötzliches Aufatmen. Das Gefühl liefert einen Hinweis, und der Kopf darf ihn danach gegenprüfen. Die Reihenfolge macht den Unterschied: erst spüren, dann rechnen.
+Intuition ist gespeicherte Erfahrung, die schneller arbeitet, als du sie erklären kannst. Dein Gehirn erkennt Muster, bevor du sie in Worte fassen kannst, und dein Körper meldet das über Spannung, Unruhe oder ein plötzliches Aufatmen. Das Gefühl liefert einen Hinweis, und der Kopf darf ihn danach gegenprüfen. Erst spüren, dann rechnen, in dieser Reihenfolge.
 
 Nicht jedes Bauchgefühl ist Intuition. Hunger, Müdigkeit und Angst reden gern im selben Tonfall mit. Wer nach einer durchwachten Nacht die Kündigung formulieren will, hört eher Schlafmangel als Weitblick. Ein Gefühl, das ruhig bleibt und auch nach einer Nacht Schlaf noch da ist, verdient Gehör. Ein Gefühl, das drängelt und sofort eine Entscheidung will, hat meist andere Absichten. Intuition hat selten Eile, Panik schon.
 
-Zwischen deinem Bauchgefühl und einer KI besteht ein klarer Arbeitsunterschied. Die Maschine erkennt Muster in Unmengen von Daten, aber sie weiß nicht, wie sich Dienstagabend für dich anfühlt. Dein Auto schlägt dir vielleicht pünktlich den Weg zum Pilatesstudio vor. Ob du heute wirklich hinwillst, weißt nur du. Der Assistent liefert die Landkarte, du entscheidest, ob du dort überhaupt hinwillst.
+Zwischen deinem Bauchgefühl und einer KI besteht ein klarer Arbeitsunterschied. Die Maschine erkennt Muster in Unmengen von Daten, aber sie weiß nicht, wie sich Dienstagabend für dich anfühlt. Dein Auto schlägt dir vielleicht pünktlich den Weg zum Pilatesstudio vor. Ob du heute wirklich hinwillst, weißt nur du. Der Assistent liefert die Landkarte, den Weg gehst du selbst.
 
 ## Vier Wege, die leise Stimme wieder zu hören
 
@@ -67,7 +67,7 @@ Zwischen Meeting und Abendessen findet niemand eine freie Stunde, also bau Still
 
 Die größte Stellschraube steckt im Handy selbst. Schalte Benachrichtigungen für alles aus, was keine Menschen sind: Shopping-Apps, Push-Meldungen der Nachrichtenportale, das Spiel, das dich angeblich vermisst. Lade das Gerät nachts außerhalb des Betts und besorg dir einen kleinen Wecker, der dich nicht gleich in den Feed zieht. Ein bildschirmfreier Sonntagvormittag mit Frühstück, Spaziergang und Zeitung aus Papier klingt nach 1995, funktioniert aber erstaunlich gut.
 
-Wer kleine Pausen sammelt, hat nach einer Woche mehr Stille als jemand, der sich ein Wochenende im Kloster vornimmt und dann doch absagt. Dein Assistent kann dir dabei helfen, die Pausen in deinen Kalender zu setzen, an Stellen, die machbar sind. Frag ihn, wo in deiner Woche am wenigsten los ist, und trag dort drei Mal zehn Minuten Nichtstun ein.
+Wer kleine Pausen sammelt, hat nach einer Woche mehr Stille als jemand, der sich ein Wochenende im Kloster vornimmt und dann doch absagt. Dein Assistent kann dir dabei helfen, die Pausen in deinen Kalender zu setzen, an Stellen, die machbar sind. Frag ihn, wo in deiner Woche am wenigsten los ist, und trag dort dreimal zehn Minuten Nichtstun ein.
 
 ## Reflexionsübung: Fünf Minuten mit dir
 
@@ -96,7 +96,7 @@ Du merkst bei den Fragen, welche Antwort dir leichtfällt und bei welcher du zö
 
 **Prompt:**
 
-> Welche meiner Gewohnheiten rauben mir leise, aber ständig meine Ruhe? Stell mir zehn Fragen zu meinem Alltag und fasse danach zusammen, was dir auffällt.
+> Welche meiner Gewohnheiten rauben mir leise, aber ständig meine Ruhe? Ich schaue morgens zuerst aufs Handy und abends im Bett noch einmal. Stell mir zehn Fragen zu meinem Alltag und fasse danach zusammen, was dir auffällt.
 
 Der Assistent hält dir einen Spiegel hin, in dem manchmal dein Handy neben dem Kopfkissen auftaucht.
 
@@ -138,7 +138,7 @@ Dann zog ihr Körper die Reißleine. Sie schlief schlecht, hatte ständig Kopfsc
 
 Lenas erster Schritt war winzig. Sie nahm sich fünf Minuten Stille am Morgen vor, noch vor dem Handy. Ein KI-Assistent kam ins Spiel, als sie sich jeden Morgen eine Reflexionsfrage schicken ließ. Dazu installierte sie Insight Timer und hörte kurze Meditationen, meistens im Bus. Bevor sie die Nachrichten öffnete, schrieb sie drei Dinge auf, für die sie dankbar war. Anfangs war das „Kaffee, Kaffee, Kaffee“.
 
-Nach drei Monaten war sie kein Zen-Mönch geworden. Sie rannte nicht mehr durch den Tag, und wenn sie Ja sagte, war es wieder ihr eigenes Ja. Zu ihrer Schwester sagte sie: „Ich dachte früher, Achtsamkeit sei etwas für Leute mit viel Zeit. Inzwischen weiß ich, dass es mir Zeit gibt.“
+Nach drei Monaten war sie immer noch Lena und hatte weder Kutte noch Räucherwerk im Schrank. Sie rannte nicht mehr durch den Tag, und wenn sie Ja sagte, war es wieder ihr eigenes Ja. Zu ihrer Schwester sagte sie: „Ich dachte früher, Achtsamkeit sei etwas für Leute mit viel Zeit. Inzwischen weiß ich, dass es mir Zeit gibt.“
 
 ## Mini-Action für heute
 
