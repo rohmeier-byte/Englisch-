@@ -138,7 +138,7 @@ Dann zog ihr Körper die Reißleine. Sie schlief schlecht, hatte ständig Kopfsc
 
 Lenas erster Schritt war winzig. Sie nahm sich fünf Minuten Stille am Morgen vor, noch vor dem Handy. Ein KI-Assistent kam ins Spiel, als sie sich jeden Morgen eine Reflexionsfrage schicken ließ. Dazu installierte sie Insight Timer und hörte kurze Meditationen, meistens im Bus. Bevor sie die Nachrichten öffnete, schrieb sie drei Dinge auf, für die sie dankbar war. Anfangs war das „Kaffee, Kaffee, Kaffee“.
 
-Nach drei Monaten war sie immer noch Lena und hatte weder Kutte noch Räucherwerk im Schrank. Sie rannte nicht mehr durch den Tag, und wenn sie Ja sagte, war es wieder ihr eigenes Ja. Zu ihrer Schwester sagte sie: „Ich dachte früher, Achtsamkeit sei etwas für Leute mit viel Zeit. Inzwischen weiß ich, dass es mir Zeit gibt.“
+Nach drei Monaten war sie immer noch Lena, und im Schrank hing keine Kutte. Sie rannte nicht mehr durch den Tag, und wenn sie Ja sagte, war es wieder ihr eigenes Ja. Zu ihrer Schwester sagte sie: „Ich dachte früher, Achtsamkeit sei etwas für Leute mit viel Zeit. Inzwischen weiß ich, dass es mir Zeit gibt.“
 
 ## Mini-Action für heute
 
