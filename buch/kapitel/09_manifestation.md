@@ -7,7 +7,7 @@ Es ist 23:40 Uhr, du liegst im Bett und scrollst dich durch fremde Traumleben. E
 
 Dann merkst du, dass du dich nicht einmal genau erinnerst, was du eigentlich wolltest. Nur dass es sich anders anfühlen sollte als gerade.
 
-Dieses Kapitel ist für diese Minute. Du brauchst keine Esoterikausbildung und keinen Kristall auf dem Nachttisch (er darf trotzdem bleiben). Am Ende hast du Wünsche, die du so klar formulierst, dass sie dich selbst überraschen, ein Vision Board mit Stil und einen Assistenten, der dir dabei die richtigen Fragen stellt.
+Dieses Kapitel ist für diese Minute. Eine Esoterikausbildung verlangt hier niemand, und der Kristall auf dem Nachttisch darf bleiben. Am Ende hast du Wünsche, die du so klar formulierst, dass sie dich selbst überraschen, ein Vision Board mit Stil und einen Assistenten, der dir dabei die richtigen Fragen stellt.
 
 ## Selbstcheck
 
@@ -29,7 +29,7 @@ Falls bei dir bisher nichts passiert ist, kann es an einem Wunsch liegen, der ga
 
 ## Wünsche so formulieren, dass sie ziehen
 
-Sätze wie „Ich will schlank sein“ sagen dem Kopf wenig und dem Gefühl noch weniger. Eine kleine Szene aus deinem Wunschleben packt beide, mit Ich, Gegenwart und einem Gefühl.
+Sätze wie „Ich will schlank sein“ bleiben für Kopf und Gefühl gleichermaßen vage. Eine kleine Szene aus deinem Wunschleben packt beide, mit Ich, Gegenwart und einem Gefühl.
 
 Aus „Ich will schlank sein“ wird zum Beispiel: „Ich fühle mich wohl in meinem Körper, ziehe an, was mir gefällt, und mein Spiegelbild zeigt mir die Frau, die ich sein möchte.“
 
@@ -81,17 +81,17 @@ Dabei entsteht ein Plan, der aus dem Traum eine Wochenliste macht.
 
 ## Carla und der Satz im Chat
 
-Carla war 41, Projektleiterin und seit Monaten mit dem Gefühl unterwegs, dass ihr Leben ein sehr gut organisiertes Wartezimmer ist. Sie wollte mehr Sinn, mehr Freiheit und weniger Folien über Quartalszahlen. Nur was genau, konnte sie nicht sagen.
+Carla war 41, Projektleiterin und seit Monaten mit dem Gefühl unterwegs, dass ihr Leben ein sehr gut organisiertes Wartezimmer ist. Sie wollte Sinn, Freiheit und höchstens eine Folie pro Woche über Quartalszahlen. Nur was genau, konnte sie nicht sagen.
 
 An einem Sonntagabend tippte sie ihrem Assistenten ihren Frust ins Textfeld. Der fragte zurück: „Was brauchst du wirklich?“ Carla starrte auf den Satz, schrieb drei Absätze und fand mitten im dritten die Antwort. Sie wollte Menschen begleiten, die beruflich an einem Wendepunkt stehen. Als Coachin für berufliche Neuorientierung.
 
-Sie schrieb den Satz auf einen Zettel und klebte ihn an den Badezimmerspiegel. Dann ließ sie sich eine Vision beschreiben, las sie laut vor (der Mann fragte nur, ob sie telefoniert) und buchte am gleichen Abend die Infoveranstaltung für eine Coachingausbildung. Heute hat sie einen Plan, zwei Probekundinnen im Freundeskreis und noch immer die Quartalsfolien. Es hat eine Richtung und einen Termin im Kalender, und für den Anfang reicht das.
+Sie schrieb den Satz auf einen Zettel und klebte ihn an den Badezimmerspiegel. Dann ließ sie sich eine Vision beschreiben, las sie laut vor (der Mann fragte nur, ob sie telefoniert) und buchte am gleichen Abend die Infoveranstaltung für eine Coachingausbildung. Heute hat sie einen Plan, zwei Probekundinnen im Freundeskreis und noch immer die Quartalsfolien. Dafür hat sie eine Richtung und einen Termin im Kalender, und für den Anfang reicht das.
 
 ## Dein Vision Board
 
 Ein Vision Board ist eine Collage mit Auftrag. Es zeigt dir, wohin du dich gerade ausrichtest, und wirkt am besten, wenn du es beim Anschauen auch fühlst. Frag dich dabei: Erlaube ich mir, das zu empfangen? Oder glaube ich insgeheim, dass es für andere gedacht ist?
 
-Für die Bilder brauchst du keine Zeitschriften mehr. Du kannst sie in ChatGPT oder Gemini mit dem Bildgenerator erstellen lassen oder in Canva zusammenbauen. Das geht in zehn Minuten. Der Bildgenerator ist in der kostenlosen Version je nach Anbieter begrenzt. Claude schreibt dir auf Wunsch die Bildbeschreibung, die du in Gemini, ChatGPT oder Canva einfügst. Das fertige Board darf anschließend dein Handyhintergrund werden.
+Für die Bilder reicht dein Handy. Du kannst sie in ChatGPT oder Gemini mit dem Bildgenerator erstellen lassen oder in Canva zusammenbauen. Das geht in zehn Minuten. Der Bildgenerator ist in der kostenlosen Version je nach Anbieter begrenzt. Claude schreibt dir auf Wunsch die Bildbeschreibung, die du in Gemini, ChatGPT oder Canva einfügst. Das fertige Board darf anschließend dein Handyhintergrund werden.
 
 **Prompt:**
 
@@ -107,7 +107,7 @@ Heraus kommt das Gerüst für dein Board, bevor du in Canva die erste Vorlage ö
 
 ## Wunschleben als Gewohnheit
 
-Manifestation lebt von einer Handvoll kleiner Gewohnheiten, ein Wochenendworkshop allein macht noch keinen Dienstag besser. Meditation, Journaling, Dankbarkeit und Bewegung bringen dich in die Stimmung, in der du dein Wunschleben überhaupt wahrnimmst. Insight Timer hat dafür viele kostenlose Meditationen auf Deutsch. Und dein Assistent schreibt dir auf Wunsch eine Minimeditation:
+Manifestation lebt von einer Handvoll kleiner Gewohnheiten, die auch an einem verregneten Dienstag funktionieren. Meditation, Journaling, Dankbarkeit und Bewegung bringen dich in die Stimmung, in der du dein Wunschleben überhaupt wahrnimmst. Insight Timer hat dafür viele kostenlose Meditationen auf Deutsch. Und dein Assistent schreibt dir auf Wunsch eine Minimeditation:
 
 **Prompt:**
 

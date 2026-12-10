@@ -68,7 +68,7 @@ Hilfreich ist eine kleine Beweisliste: Schreib drei Dinge auf, die du in diesem 
 
 Ein Coach, der dich erinnert, Fragen stellt und nachhakt, war früher teuer und musste in den Kalender. Heute übernimmt dein KI-Assistent diese Rolle und hört geduldig zu, auch beim vierten Mal Hin und Her.
 
-Stark ist das Gedächtnis. ChatGPT, Claude und Gemini können sich Dinge über dich merken, wenn du es erlaubst (die Speicherfunktion steckt in den Einstellungen, nachsehen und löschen kannst du jederzeit). Wenn du ihm einmal erzählst, was du dir vornimmst, fragt er zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ Das ist eine Sparringspartnerin, die deine Vorsätze nicht vergisst, im Gegensatz zu dir um 23 Uhr.
+Stark ist das Gedächtnis. ChatGPT, Claude und Gemini können sich Dinge über dich merken, wenn du es erlaubst (die Speicherfunktion steckt in den Einstellungen, nachsehen und löschen kannst du jederzeit). Wenn du ihm einmal erzählst, was du dir vornimmst, fragt er zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ Das ist eine Sparringspartnerin, die deine Vorsätze nicht vergisst, auch wenn du sie schon vergessen hast.
 
 Für größere Themen lohnt sich ein eigenes Projekt. Leg eines an, nenn es „Mein Weg“ und erzähl ihm am Anfang, wer du bist, was du erreichen willst und wo du feststeckst. Mit NotebookLM machst du aus einem Buch zur Persönlichkeitsentwicklung einen Podcast auf Deutsch für den Spaziergang.
 

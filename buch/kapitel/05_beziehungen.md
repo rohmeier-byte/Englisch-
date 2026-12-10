@@ -4,7 +4,7 @@
 
 Es ist 20:40 Uhr. Ihr sitzt auf dem Sofa, jeder mit eigenem Handy, dazwischen die Fernbedienung als neutrale Zone. Er scrollt durch Fußballergebnisse, du durch Reels von Menschen, die im Urlaub glücklicher aussehen als du. Irgendwann fragt einer von euch: „Was wollen wir schauen?“ Der andere sagt: „Keine Ahnung, du?“ Zwanzig Minuten später läuft die dritte Folge einer Serie, die keinen von euch interessiert.
 
-Böse Absicht war keine im Spiel, es ist einfach nichts passiert, und genau das schleicht sich an. Die Finanzen laufen, der Job läuft, der Haushalt läuft irgendwie. Nur die Beziehung läuft so nebenher mit, wie das Radio in der Küche.
+Böse Absicht steckte nicht dahinter, es ist schlicht nichts passiert, und so etwas schleicht sich an. Die Finanzen laufen, der Job läuft, der Haushalt läuft irgendwie. Nur die Beziehung läuft so nebenher mit, wie das Radio in der Küche.
 
 ## Selbstcheck: Wie nah ist nah?
 
@@ -24,17 +24,17 @@ Mit 90 blickst du zurück, und die Steuererklärung, die du um 23:57 Uhr abgesch
 
 Trotzdem geben wir ausgerechnet dafür die schlechtesten Zeiten her. Das Abendessen kann schön sein oder zur Nebensache werden, wenn beide aufs Handy schauen und mit dem Kopf in der Mail von 16 Uhr stecken. Nähe verabschiedet sich ohne Knall und ohne Abschiedsbrief, so leise wie der Akku bei 3 Prozent, wenn man das Ladekabel nicht findet.
 
-Warum verstaubt es ausgerechnet bei den Menschen, die dir am wichtigsten sind? Weil sie nicht weglaufen. Der Chef bekommt die pünktliche Mail, die Kita die Unterschrift, und der Partner bekommt den Rest vom Tag, wenn überhaupt. Gespräche schrumpfen zu Logistik: Wer holt ab, wer kauft ein, wann kommt der Handwerker. Das muss geklärt werden und ist trotzdem kein Gespräch, in dem man einander kennenlernt.
+Warum verstaubt es ausgerechnet bei den Menschen, die dir am wichtigsten sind? Weil sie nicht weglaufen. Der Chef bekommt die pünktliche Mail, die Kita die Unterschrift, und der Partner bekommt den Rest vom Tag, wenn überhaupt. Gespräche bestehen dann aus Zuständigkeiten, also aus der Frage, wer abholt, wer einkauft und wann der Handwerker kommt. Das gehört geklärt, und danach ist der Abend trotzdem vorbei, ohne dass du erfahren hast, was ihn gerade beschäftigt.
 
-Zusammen hält Beziehungen der Kuss am Morgen, der nach Lust schmeckt. Dazu die Hand im Vorbeigehen und ein Blick, der sagt: Ich sehe dich. Die Weltreise darfst du trotzdem buchen. Der größte Beziehungskiller heißt übrigens Gleichgültigkeit, und Streit ist dagegen fast ein Lebenszeichen. Wenn keine Fragen mehr kommen und keine Träume, bleibt nur die To-do-Liste mit zwei Namen drauf.
+Zusammen hält Beziehungen der Kuss am Morgen, der nach Lust schmeckt. Dazu kommen die Hand im Vorbeigehen und ein Blick, der „Ich sehe dich“ sagt. Die Weltreise darfst du gern zusätzlich buchen. Der größte Beziehungskiller heißt übrigens Gleichgültigkeit, und Streit ist dagegen fast ein Lebenszeichen. Wenn keine Fragen mehr kommen und keine Träume, bleibt nur die To-do-Liste mit zwei Namen drauf.
 
-Die Stellschrauben dafür sind winzig. Leg das Handy beim Essen in die Küche, bevor der Teller auf dem Tisch steht. Begrüß den anderen an der Tür mit zwei Minuten Aufmerksamkeit, bevor du die Post sortierst. Sag abends einen Satz darüber, was du heute an ihm gut fandest, und sei es nur, dass er die Spülmaschine ausgeräumt hat, ohne dass du fragen musstest. Einmal pro Woche reden, zehn Minuten lang, mit Terminverbot. Das klingt nach Kleinkram, und genau deshalb hält es auch eine Woche mit Magen-Darm und Quartalsabschluss aus.
+Die Stellschrauben dafür sind winzig. Leg das Handy beim Essen in die Küche, bevor der Teller auf dem Tisch steht. Begrüß den anderen an der Tür mit zwei Minuten Aufmerksamkeit, bevor du die Post sortierst. Sag abends einen Satz darüber, was du heute an ihm gut fandest, und sei es nur, dass er die Spülmaschine ausgeräumt hat, ohne dass du fragen musstest. Einmal pro Woche reden, zehn Minuten lang, mit Terminverbot. Das klingt nach Kleinkram und übersteht dafür sogar eine Woche mit Magen-Darm und Quartalsabschluss.
 
-Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt es dauerhaft, spürst du es. Frag dich in einer ruhigen Minute: Fühle ich mich gesehen? Und bin ich selbst jemand, der sieht? Eine Beziehung, in der beide wachsen, lernt gemeinsam Neues und redet über die Zukunft und gern auch mal über etwas anderes als den Wochenplan. Aus Lebensabschnittspartnern werden dann Entwicklungspartner, und das klingt nach Seminar, fühlt sich aber nach Urlaub an.
+Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt es dauerhaft, spürst du es. Frag dich in einer ruhigen Minute, ob du dich gesehen fühlst. Und ob du selbst jemand bist, der sieht. Eine Beziehung, in der beide wachsen, lernt gemeinsam Neues und redet über die Zukunft, gern auch über den Italienischkurs für Anfänger oder den Gedanken an ein Haus am Wasser. Aus Lebensabschnittspartnern werden dann Entwicklungspartner, ein Wort mit Seminargeruch, hinter dem ein ziemlich schöner Alltag steckt.
 
 ## KI im Einsatz: Dein Assistent als Erinnerungsdienst für Herzensdinge
 
-Küssen musst du schon selbst, aber erinnern kann dich dein Assistent zuverlässiger als dein Kopf daran, dass du eigentlich mal wieder etwas Schönes tun wolltest. Wie oft hast du gedacht „Ich müsste mal …“, und dann war Monatsende?
+Dein Assistent erinnert dich zuverlässiger als dein Kopf daran, dass du eigentlich mal wieder etwas Schönes tun wolltest. Wie oft hast du gedacht „Ich müsste mal …“, und dann war Monatsende?
 
 **Tipp 1: Liebevolle Gesten als geplante Aufgabe.** Wie die Morgennachricht aus der Einleitung richtest du das einmal ein (Schritte stehen in Kapitel 1). Danach liefert dein Assistent zuverlässig, auch wenn du gerade nicht an Romantik denkst. Geplante Aufgaben gibt es je nach Anbieter nur mit Abo. Ohne sie fragst du den Prompt eben jeden Sonntag selbst ab.
 
@@ -48,7 +48,7 @@ Heraus kommt ein wöchentlicher Anstoß, der mal den Lieblingskuchen vorschlägt
 
 **Prompt:**
 
-> Gib mir sieben Fragen für ein Gespräch mit meinem Partner, die über Alltag und Organisation hinausgehen. Wir sind seit zwölf Jahren zusammen. Mische leichte Fragen mit solchen, die ein bisschen mutig sind. Keine Fragen zu Geld oder Schwiegereltern.
+> Gib mir sieben Fragen für ein Gespräch mit meinem Partner, die über Alltag und Organisation hinausgehen. Wir sind seit neun Jahren zusammen. Mische leichte Fragen mit solchen, die ein bisschen mutig sind. Keine Fragen zu Geld oder Schwiegereltern.
 
 Du bekommst Fragen wie „Was würdest du gern noch mit mir erleben, bevor wir alt und schrumpelig sind?“ oder „Was sehen andere an mir, das ich selbst nicht sehe?“ Das ist wie ein Kartenspiel mit Tiefgang, nur dass dein Assistent unendlich viele Karten hat.
 
@@ -66,7 +66,7 @@ Du bekommst einen Fahrplan für einen Abend, an dem ihr beide mehr lacht als son
 
 > Schlage mir drei Ideen für einen Abend zu zweit vor. Wohnort: Hamburg. Wetter heute: zwölf Grad und Nieselregen. Wir mögen gutes Essen, Livemusik und Spaziergänge am Wasser, haben bis 23 Uhr Zeit und möchten höchstens 60 Euro ausgeben. Eine Idee darf überraschend sein.
 
-Heraus kommen drei konkrete Vorschläge, zum Beispiel Open-Air-Kino bei gutem Wetter, aus denen ihr nur noch wählen müsst. Das ist die Variante für Menschen, die sonst den Abend mit der Streamingauswahl verbringen.
+Heraus kommen drei konkrete Vorschläge, zum Beispiel Livemusik in einer kleinen Bar an der Elbe mit Fischbrötchen vorweg, aus denen ihr nur noch wählen müsst. Das ist die Variante für Menschen, die sonst den Abend mit der Streamingauswahl verbringen.
 
 **Tipp 5: Geschenkideen für Menschen, die angeblich schon alles haben.** Jeder kennt jemanden, bei dem Wünsche mit „Ich brauch nichts“ beantwortet werden. Dann hilft eine Liste, die du über Wochen füllst. Sprich einfach in dein Handy (Wispr Flow macht daraus sauberen Text, mehr dazu in Kapitel 1), sobald dir etwas auffällt: „Er hat vom Werkzeugkasten seines Vaters erzählt“ oder „Sie guckt seit Monaten ständig nach Pflanzen“.
 
@@ -104,9 +104,9 @@ Heraus kommen Fragen, die auch Menschen zum Erzählen bringen, die sonst nur „
 
 ## Alltagsgeschichte: Julia, Tobias und der Thermobecher
 
-Julia und Tobias waren seit zwölf Jahren verheiratet. Dann kam der Alltag. Ihre Gespräche drehten sich um Rechnungen, Termine und „Hast du schon …?“, und die Spülmaschine war mehr als einmal Verhandlungsthema.
+Julia und Tobias waren seit zwölf Jahren verheiratet, und dann kam der Alltag. Ihre Gespräche drehten sich um Rechnungen, Termine und „Hast du schon …?“, und die Spülmaschine war mehr als einmal Verhandlungsthema.
 
-Julia spürte, dass etwas fehlte. Aufs Wunder von allein wollte sie nicht warten und tippte in ihren Assistenten: „Gib mir fünf tiefgehende Fragen für meinen Partner, um unsere Beziehung wieder zu vertiefen.“ Beim Abendessen stellte sie die erste. Tobias schaute sie an, als hätte sie gefragt, ob er ihr die Steuer erklärt. Dann antwortete er, und zwar lange. Er sprach über Dinge, die er seit Jahren nicht mehr gesagt hatte.
+Julia spürte, dass etwas fehlte. Aufs Wunder von allein wollte sie nicht warten und tippte in ihren Assistenten: „Gib mir fünf tiefgehende Fragen für meinen Partner, um unsere Beziehung wieder zu vertiefen.“ Beim Abendessen stellte sie die erste. Tobias schaute sie an, als hätte sie gefragt, ob er ihr die Steuererklärung macht. Dann antwortete er, und zwar lange. Er sprach über Dinge, die er seit Jahren nicht mehr gesagt hatte.
 
 Ein paar Tage später bat sie ihren Assistenten um Date-Ideen für Eltern mit wenig Zeit. Eine Woche später saßen die beiden um sieben Uhr morgens mit einem Thermobecher Kaffee im Park, ohne Handy und ohne Programm. Das war ein kleiner Anfang, und Tobias bestellte danach von sich aus den nächsten Termin.
 

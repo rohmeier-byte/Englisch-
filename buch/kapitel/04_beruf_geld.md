@@ -32,11 +32,11 @@ Du bekommst eine Liste mit Stärken in Sätzen, die nach dir klingen und nach Ar
 
 ## KI im Büro: Schluss mit der Zettelwirtschaft
 
-In vielen Teams bleibt eine Sorte Arbeit an denen hängen, die zuverlässig sind: das Protokoll, die Terminumfrage, der Statusbericht, die Folien für den Chef. Sie zählt selten als Leistung, frisst aber die Stunden, in denen du etwas Sichtbares hättest tun können. Zurückgeholte Zeit bringt dir noch keine Beförderung. Wer aber in der Runde sagt „Das ist Freitag fertig, hier ist die Übersicht“, wird gesehen, und wer mit sauberen Zahlen und ordentlichen Folien kommt, wird zum nächsten Termin eingeladen. Die folgenden Abschnitte nehmen dir genau diese Fleißarbeit ab.
+In vielen Teams bleibt eine Sorte Arbeit an denen hängen, die zuverlässig sind: das Protokoll, die Terminumfrage, der Statusbericht, die Folien für den Chef. Sie zählt selten als Leistung, frisst aber die Stunden, in denen du etwas Sichtbares hättest tun können. Zurückgeholte Zeit allein befördert niemanden. Sichtbar wirst du, wenn du in der Runde sagst „Das ist Freitag fertig, hier ist die Übersicht“, und wer mit sauberen Zahlen und ordentlichen Folien kommt, wird zum nächsten Termin eingeladen. Die folgenden Abschnitte nehmen dir genau diese Fleißarbeit ab.
 
 ### Das Dashboard gegen die Zettelwirtschaft
 
-Früher hingen Post-its am Bildschirmrand. Gelbe für dringend, rosa für „irgendwann“, und ein vergilbter mit dem Wort „Angebot???“, dessen Bedeutung niemand mehr kennt. Heute lässt du dir stattdessen ein Dashboard bauen, eine einzige Übersicht für Projekte, Termine und Aufgaben. Ein Blick am Morgen, und du weißt, wo es brennt. Und wenn die Chefin um 16:45 Uhr fragt, wie der Stand beim Kundenprojekt ist, antwortest du in zehn Sekunden und musst nicht erst „Ich schau kurz nach“ murmeln.
+Früher hingen Post-its am Bildschirmrand. Gelbe für dringend, rosa für „irgendwann“, und ein vergilbter mit dem Wort „Angebot???“, dessen Bedeutung niemand mehr kennt. Heute lässt du dir ein Dashboard bauen, eine einzige Übersicht für Projekte, Termine und Aufgaben. Ein Blick am Morgen, und du weißt, wo es brennt. Und wenn die Chefin um 16:45 Uhr fragt, wie der Stand beim Kundenprojekt ist, antwortest du in zehn Sekunden, ohne vorher „Ich schau kurz nach“ zu murmeln.
 
 Das klingt nach IT-Abteilung, geht aber so: Du kippst deine ganze Wochenlage in den Chat, am schnellsten per Sprache mit Wispr Flow, und lässt sortieren.
 
@@ -58,7 +58,7 @@ Du bekommst eine Anleitung in normalem Deutsch, die du neben das Excel-Fenster l
 
 ### Präsentationen in einer Viertelstunde
 
-Du hast eine Stunde Zeit, brauchst zwölf Folien, und die Vorlage der Firma sieht aus wie ein Behördenbescheid aus den Neunzigern. Mit deinem Assistenten oder mit Gamma ist das in rund fünfzehn Minuten erledigt. Du gibst Thema, Zielgruppe und Kernaussagen vor, das Tool baut Gliederung, Texte und Layout, und du kürzt, was zu viel ist. Folien sind im Büro eine Bühne, und wer sie baut, steht vorne. Eine Stellschraube, die viel bringt: Gib jeder Folie als Titel eine ganze Aussage wie „Der Umsatz wächst im Süden“ und kein einzelnes Wort wie „Umsatz“.
+Du hast eine Stunde Zeit, brauchst zwölf Folien, und die Vorlage der Firma sieht aus wie ein Behördenbescheid aus den Neunzigern. Mit deinem Assistenten oder mit Gamma ist das in rund fünfzehn Minuten erledigt. Du gibst Thema, Zielgruppe und Kernaussagen vor, das Tool baut Gliederung, Texte und Layout, und du kürzt, was zu viel ist. Folien sind im Büro eine Bühne, und wer sie baut, steht vorne. Eine Stellschraube, die viel bringt: Gib jeder Folie als Titel eine ganze Aussage wie „Der Umsatz wächst im Süden“. Das Einzelwort „Umsatz“ sagt dem Publikum nichts.
 
 **Prompt:**
 
@@ -147,11 +147,11 @@ Die Idee ist einfach und deshalb gut: Dein Einkommen wird beim Eintreffen auf dr
 | 2.200 € | 1.540 € | 440 € | 220 € |
 | 3.500 € | 2.450 € | 700 € | 350 € |
 
-Bei 2.200 Euro ist der Raum eng, und die 70 Prozent sind schnell ausgeschöpft. Dann könnte die Verteilung zum Beispiel 75, 15 und 10 lauten. Bei 3.500 Euro darf das Sparkonto wachsen, etwa auf 15 Prozent, weil die Fixkosten selten im gleichen Tempo steigen wie das Gehalt. Dein Assistent rechnet dir das in Sekunden durch, du musst ihm nur sagen, was dein Leben kostet.
+Bei 2.200 Euro ist der Raum eng, und die 70 Prozent sind schnell ausgeschöpft. Mit den 1.500 Euro Fixkosten aus den Prompts unten liegst du bei rund 68 Prozent. Dann könnte die Verteilung zum Beispiel 75, 15 und 10 lauten. Bei 3.500 Euro darf das Sparkonto wachsen, etwa auf 15 Prozent, weil die Fixkosten selten im gleichen Tempo steigen wie das Gehalt. Dein Assistent rechnet dir das in Sekunden durch, du musst ihm nur sagen, was dein Leben kostet.
 
 **Prompt:**
 
-> Ich verdiene 2.400 Euro netto im Monat. Meine Fixkosten sind ungefähr 1.500 Euro. Erstelle mir einen Plan nach dem Drei-Konten-Modell mit der Aufteilung 70, 20 und 10 Prozent und zeig mir, wo meine Zahlen davon abweichen. Schlag mir eine realistische Aufteilung vor und gib mir eine Tabelle, die ich in Excel übernehmen kann.
+> Ich verdiene 2.200 Euro netto im Monat. Meine Fixkosten sind ungefähr 1.500 Euro. Erstelle mir einen Plan nach dem Drei-Konten-Modell mit der Aufteilung 70, 20 und 10 Prozent und zeig mir, wo meine Zahlen davon abweichen. Schlag mir eine realistische Aufteilung vor und gib mir eine Tabelle, die ich in Excel übernehmen kann.
 
 Das Ergebnis ist ein Plan mit deinen Zahlen aus deinem Leben.
 
@@ -159,17 +159,17 @@ Fürs Aufspüren von Fixkosten hilft Finanzguru. Die deutsche Budget-App erkennt
 
 **Prompt:**
 
-> Hier ist die Liste meiner monatlichen Fixkosten: Miete 850 Euro, Strom 70 Euro, Handy 35 Euro, Fitnessstudio 40 Euro, zwei Streamingdienste 25 Euro, Autoversicherung 60 Euro, Zeitschriftenabo 15 Euro. Welche davon lassen sich realistisch senken, kündigen oder wechseln, ohne dass sich mein Alltag schlechter anfühlt? Sortiere nach Sparpotenzial und schreib mir für den größten Posten einen Kündigungs- oder Verhandlungstext.
+> Ich verdiene 2.200 Euro netto, und das sind meine monatlichen Fixkosten: Miete 850 Euro, Strom 70 Euro, Internet 35 Euro, Handy 35 Euro, Fitnessstudio 40 Euro, zwei Streamingdienste 25 Euro, Autoversicherung 60 Euro, Haftpflicht und Hausrat 50 Euro, Zeitschriftenabo 15 Euro und Lebensmittel 320 Euro, zusammen 1.500 Euro. Welche davon lassen sich realistisch senken, kündigen oder wechseln, ohne dass sich mein Alltag schlechter anfühlt? Sortiere nach Sparpotenzial und schreib mir für den größten Posten einen Kündigungs- oder Verhandlungstext.
 
 Du bekommst eine Rangliste und einen fertigen Text für die größte Baustelle.
 
 **Prompt für deinen Notgroschen:**
 
-> Mein Monatsnetto beträgt 2.400 Euro, meine Fixkosten liegen bei 1.500 Euro. Ich möchte einen Notgroschen aufbauen. Rechne mir drei Monatsausgaben als Ziel aus, schlage mir einen ersten kleinen Meilenstein vor und sag mir, wie viele Monate ich bei 150 Euro pro Monat brauche. Keine Produkte, nur Rechnung.
+> Mein Monatsnetto beträgt 2.200 Euro, meine Fixkosten liegen bei 1.500 Euro. Ich möchte einen Notgroschen aufbauen. Rechne mir drei Monatsausgaben auf Basis der Fixkosten als Ziel aus, schlage mir einen ersten kleinen Meilenstein vor und sag mir, wie viele Monate ich bei 150 Euro pro Monat brauche. Keine Produkte, nur Rechnung.
 
 Das Ergebnis ist eine Zahl für das Ziel und eine für den Anfang.
 
-> **Hinweis zum Thema Geld:** Dieses Buch gibt keine Anlageberatung und ersetzt keine Beratung durch Fachleute. Die Beispiele zeigen Strukturen und Denkweisen, keine Empfehlungen für bestimmte Produkte. Bevor du Geld langfristig anlegst, lass dich von einer unabhängigen Finanz- oder Verbraucherberatung informieren. Gib deinem Assistenten keine Kontonummern, Passwörter oder vollständigen Kontoauszüge.
+> **Hinweis zum Thema Geld:** Dieses Buch gibt keine Anlageberatung, und für persönliche Fragen sind Fachleute zuständig. Die Beispiele zeigen Strukturen und Denkweisen. Produkte nennt dieses Buch nicht. Bevor du Geld langfristig anlegst, lass dich von einer unabhängigen Finanz- oder Verbraucherberatung informieren. Gib deinem Assistenten keine Kontonummern, Passwörter oder vollständigen Kontoauszüge.
 
 ## Deine Geld-Routine in fünf Minuten
 
