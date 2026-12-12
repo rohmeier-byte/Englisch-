@@ -2,11 +2,15 @@
 
 # Kapitel 10: Weiblichkeit, Werte und Wirkung
 
+Jetzt steigen wir in den letzten Lebensbereich ein, in Weiblichkeit, Werte und Wirkung, und verschaffen auch ihm mit KI einen Glow-up. Er ist die Mitte der Blüte, das „DU“, das alle Blätter zusammenhält. Wer sich vorher mit Manifestation beschäftigt hat, weiß ja schon: Ein Wunsch trägt nur, wenn die Frau dahinter zu ihm steht.
+
 Dienstag, 9:40 Uhr, Meeting. Du hast einen Gedanken, und er ist gut. Du holst Luft, öffnest den Mund und hörst dich sagen: „Ich weiß nicht, ob das jetzt passt, aber vielleicht könnte man eventuell …“ Drei Sekunden später sagt der Kollege von gegenüber exakt deinen Gedanken, nur im Indikativ und mit Ausrufezeichen in der Stimme. Alle nicken. Jemand sagt „Super Idee“. Du nickst auch, denn was bleibt dir übrig.
 
-Viele Frauen kennen diese Szene in Varianten. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Bei vielen stammt das Muster dahinter aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, nicht zu laut, nicht zu viel. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dich dabei selbst verlierst.
+Kennst du das Gefühl, an dem vorbeizuleben, was dich eigentlich ausmacht? Du funktionierst, erfüllst Erwartungen, machst deinen Job, und trotzdem bleibt etwas auf der Strecke: du. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Bei vielen stammt das Muster aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, charmant, fleißig, aber bitte nicht zu laut. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dich dabei selbst verlierst.
 
-Deine Persönlichkeit darfst du behalten, sie ist bereits ziemlich gut. Dieses Kapitel zeigt dir, wie du mit deinem Assistenten übst, bis der Satz sitzt, den du sagen willst. Und wie du ihn dann sagst, ohne vorher um Erlaubnis zu fragen.
+Wonach du dich sehnst, ist meistens klein und konkret. Du willst nein sagen, wo du dich sonst kleinmachst. Du willst deiner Kreativität wieder Platz geben, auch wenn sie in keiner Kennzahl auftaucht. Du willst im Meeting sagen, was du denkst, und nicht nur das, was bestellt wurde. Selbstverwirklichung klingt groß, im Alltag ist sie ein Satz, der endlich ohne Entschuldigung herauskommt.
+
+Dein Alltag beginnt sich zu verändern, wenn du nicht länger in eine Form passen willst, die dir nicht entspricht. Hier hilft dir die Technik. Dein Assistent nimmt dir Sortierarbeit ab, hört dir beim Üben zu und gibt dir Ideen, damit du mehr Platz für das hast, was dich erfüllt. Deine Persönlichkeit darfst du behalten, sie ist bereits ziemlich gut.
 
 ## Selbstcheck
 

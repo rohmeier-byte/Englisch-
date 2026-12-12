@@ -3,11 +3,15 @@ Was davon zu dir passt, sagt dir nur dein Bauchgefühl.*
 
 # Kapitel 9: Manifestation: Vom Wunsch zur Realität
 
+Mit deiner Achtsamkeit und deinem Bauchgefühl hast du jetzt ein feines Gespür dafür, was in dir los ist. Damit steigen wir in den nächsten Lebensbereich ein, in die Manifestation, und verschaffen auch ihm mit KI einen Glow-up. Es geht um die Frage, was du dir eigentlich wünschst.
+
 Es ist 23:40 Uhr, du liegst im Bett und scrollst dich durch fremde Traumleben. Eine Frau in Leinenhose trinkt Kaffee auf einer Terrasse, ein Hund liegt malerisch im Gras, und niemand hat Marmelade auf dem Shirt. Du legst das Handy weg und denkst: „Bei mir hängt das Traumleben wohl noch im Paralleluniversum fest.“
 
-Dann merkst du, dass du dich nicht einmal genau erinnerst, was du eigentlich wolltest. Nur dass es sich anders anfühlen sollte als gerade.
+Vielleicht hängt an deiner Wand sogar ein Vision Board, und du entdeckst Zeichen, wo andere nur Zufall sehen. Vielleicht hast du es auch einmal probiert, und es ist beim Probieren geblieben. Beides ist in Ordnung. Dann merkst du, dass du dich nicht einmal genau erinnerst, was du eigentlich wolltest. Nur dass es sich anders anfühlen sollte als gerade.
 
-Dieses Kapitel ist für diese Minute. Eine Esoterikausbildung verlangt hier niemand, und der Kristall auf dem Nachttisch darf bleiben. Am Ende hast du Wünsche, die du so klar formulierst, dass sie dich selbst überraschen, ein Vision Board mit Stil und einen Assistenten, der dir dabei die richtigen Fragen stellt.
+Dabei kennst du das Bild sicher, wenn du es dir einen Moment ausmalst. Du wachst auf und spürst, dass dein Leben sich nach dir anfühlt. Dein Job inspiriert dich und lässt dir Raum. Dein Zuhause ist so eingerichtet, dass du aufatmest, sobald du zur Tür hereinkommst. Du fühlst dich mit deinem Körper verbunden, und deine Beziehungen sind lebendig und warm. Das ist eine Richtung, auf die du dich zubewegen kannst, und niemand muss dafür Esoterik studiert haben. Der Kristall auf dem Nachttisch darf trotzdem bleiben.
+
+Manifestation ist deshalb mehr als ein Wunschzettel. Sie besteht aus drei Schritten. Du wirst dir klar, was du willst. Du spürst, wie du dich damit fühlen möchtest. Und du fängst an, ein Stück weit so zu leben, bevor es von außen sichtbar ist. Am Ende dieses Kapitels hast du Wünsche, die du so klar formulierst, dass sie dich selbst überraschen, ein Vision Board mit Stil und einen Assistenten, der dir dabei die richtigen Fragen stellt.
 
 ## Selbstcheck
 
@@ -33,7 +37,7 @@ Sätze wie „Ich will schlank sein“ bleiben für Kopf und Gefühl gleicherma�
 
 Aus „Ich will schlank sein“ wird zum Beispiel: „Ich fühle mich wohl in meinem Körper, ziehe an, was mir gefällt, und mein Spiegelbild zeigt mir die Frau, die ich sein möchte.“
 
-Aus „Ich will reich sein“ wird: „Ich bin bereit, mehr Geld zu empfangen, treffe kluge Entscheidungen und gehe entspannt damit um.“ (Eine Anlageberatung ist das übrigens nicht, dieses Buch gibt keine.)
+Aus „Ich will reich sein“ wird: „Ich bin bereit, mehr Geld zu empfangen, treffe kluge Entscheidungen und gehe entspannt damit um.“ Eine Anlageberatung ist das übrigens nicht, dieses Buch gibt keine.
 
 Aus „Ich will geliebt werden“ wird: „Ich öffne mich für Nähe, sage aus, was ich brauche, und setze gesunde Grenzen.“
 
@@ -45,7 +49,9 @@ Danach übersetzt du den Satz in einen Schritt, der unter zehn Minuten dauert. A
 
 ## KI im Einsatz
 
-Dein Assistent ist gut darin, aus Gefühlsnebel Sätze zu machen. Er stellt Fragen, die du dir um Mitternacht nicht stellen würdest, und er kennt keine Peinlichkeit. Alle Prompts funktionieren in ChatGPT, Claude und Gemini.
+Dein Assistent ist gut darin, aus Gefühlsnebel Sätze zu machen. Er stellt Fragen, die du dir um Mitternacht nicht stellen würdest, und er kennt keine Peinlichkeit. Mit jedem klaren Satz wird dein Wunschleben ein Stück greifbarer, und genau das ist hier der Glow-up. Alle Prompts funktionieren in ChatGPT genauso wie in jeder anderen KI.
+
+Zuerst brauchst du eine Bestandsaufnahme, denn ohne die weißt du nicht, wohin du dich ausrichtest.
 
 **Prompt:**
 
@@ -53,11 +59,15 @@ Dein Assistent ist gut darin, aus Gefühlsnebel Sätze zu machen. Er stellt Frag
 
 Heraus kommt eine Wunschliste, die nach dir klingt und Poesiealbumsprüchen aus dem Weg geht.
 
+Dieser Prompt prüft, ob ein Wunsch wirklich deiner ist, und ein fremder Wunsch trägt dich nicht weit.
+
 **Prompt:**
 
 > Hier ist mein Wunsch: Ich will mit 45 ein eigenes Haus mit Garten haben. Prüfe ihn auf Fremdbestimmung. Welche Teile könnten aus Vergleichen, Erwartungen anderer oder Gewohnheit stammen? Stell mir drei Fragen, an denen ich merke, ob er meiner ist.
 
 Dabei zeigt sich oft schnell, ob der Wunsch dir gehört, und falls nicht, steht es hier in Klartext.
+
+Glaubenssätze arbeiten im Hintergrund gegen deine Wünsche, und wer sie hinterfragt, nimmt ihnen Macht.
 
 **Prompt:**
 
@@ -65,13 +75,15 @@ Dabei zeigt sich oft schnell, ob der Wunsch dir gehört, und falls nicht, steht 
 
 Du bekommst Sätze, die du dir wirklich zumuten kannst, zum Beispiel „Ich bin offen für mehr Möglichkeiten beim Geld“. Glaubenssätze erkennst du daran, dass sie bei einem Wunsch sofort ein „aber“ hinterherschicken: „Ich würde gern mehr verdienen, aber Frauen in meiner Familie haben nie …“. Schreib diesen Nachsatz auf, er ist der Kandidat für den Prompt.
 
-**Hinweis:** Wenn Geldsorgen, Krankheit oder eine tiefe Niedergeschlagenheit dein Wunschleben gerade ausbremsen, sind Ärztin, Therapeutin oder eine Schuldnerberatung die richtigen Adressen. Die Telefonseelsorge ist kostenlos und rund um die Uhr erreichbar: 0800 111 0 111.
+Aus einem Wunsch wird ein Plan, sobald er prüfbar ist und in den Kalender passt.
 
 **Prompt:**
 
 > Hier ist mein Wunsch: Ich möchte mehr Zeit für mich. Mach ihn überprüfbar: Woran würde ich in einer normalen Woche merken, dass er wahr ist? Zerlege ihn dann in fünf Schritte, jeder unter zehn Minuten, und nenne bei jedem, wann ich ihn in meinem Kalender unterbringen könnte.
 
 Heraus kommt eine Liste, die du direkt in den Kalender übertragen kannst.
+
+Mit dem Traumtag verbindest du Gefühl und Alltag, damit aus dem Wunsch eine Wochenliste wird.
 
 **Prompt:**
 
@@ -91,13 +103,17 @@ Sie schrieb den Satz auf einen Zettel und klebte ihn an den Badezimmerspiegel. D
 
 Ein Vision Board ist eine Collage mit Auftrag. Es zeigt dir, wohin du dich gerade ausrichtest, und wirkt am besten, wenn du es beim Anschauen auch fühlst. Frag dich dabei: Erlaube ich mir, das zu empfangen? Oder glaube ich insgeheim, dass es für andere gedacht ist?
 
-Für die Bilder reicht dein Handy. Du kannst sie in ChatGPT oder Gemini mit dem Bildgenerator erstellen lassen oder in Canva zusammenbauen. Das geht in zehn Minuten. Der Bildgenerator ist in der kostenlosen Version je nach Anbieter begrenzt. Claude schreibt dir auf Wunsch die Bildbeschreibung, die du in Gemini, ChatGPT oder Canva einfügst. Das fertige Board darf anschließend dein Handyhintergrund werden.
+Für die Bilder reicht dein Handy. Dein Assistent kann sie mit seiner Bildfunktion erstellen, und in Canva setzt du sie in zehn Minuten zu einem Board zusammen. Je nach Anbieter ist die Bildfunktion in der kostenlosen Version begrenzt, und dann schreibt dir dein Assistent auf Wunsch die Bildbeschreibung. Das fertige Board darf anschließend dein Handyhintergrund werden, damit dein Wunschleben dich täglich anschaut.
+
+Ein Bild von dir in deiner Wunschrolle macht aus dem Gedanken etwas, das du anschauen kannst.
 
 **Prompt:**
 
 > Erstelle ein Bild für mein Vision Board. Es zeigt eine Frau Mitte 40 als Coachin in einem lichtdurchfluteten Raum mit einer Klientin, Stimmung warm, ruhig und selbstbewusst, im Stil einer hellen Fotografie, ohne Text im Bild.
 
 Du erhältst ein Motiv, das du direkt in dein Board setzen kannst.
+
+Aus deinem Text entsteht das Gerüst, das dein Board zusammenhält.
 
 **Prompt:**
 
@@ -107,7 +123,7 @@ Heraus kommt das Gerüst für dein Board, bevor du in Canva die erste Vorlage ö
 
 ## Wunschleben als Gewohnheit
 
-Manifestation lebt von einer Handvoll kleiner Gewohnheiten, die auch an einem verregneten Dienstag funktionieren. Meditation, Journaling, Dankbarkeit und Bewegung bringen dich in die Stimmung, in der du dein Wunschleben überhaupt wahrnimmst. Insight Timer hat dafür viele kostenlose Meditationen auf Deutsch. Und dein Assistent schreibt dir auf Wunsch eine Minimeditation:
+Manifestation lebt von einer Handvoll kleiner Gewohnheiten, die auch an einem verregneten Dienstag funktionieren. Meditation, Journaling, Dankbarkeit und Bewegung bringen dich in die Stimmung, in der du dein Wunschleben überhaupt wahrnimmst. Dein Assistent schreibt dir dafür auf Wunsch eine Minimeditation, die dich in genau diese Stimmung bringt.
 
 **Prompt:**
 
@@ -119,7 +135,7 @@ Als tägliche Übung reicht eine Minute: Stell dir dein Leben vor, als wäre es 
 
 ## Mini-Action
 
-Setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch in Wispr Flow diktieren, wenn dir das Tippen zu brav wird. Das Foto davon darf auf dein Handy.
+Setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. Das Foto davon darf auf dein Handy. Dieser Rohstoff hilft dir später bei jedem Prompt in diesem Kapitel, weil dein Assistent dann mit deinen eigenen Worten arbeitet.
 
 ## Buchtipp
 
@@ -129,8 +145,8 @@ Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Geda
 
 ## Dein Glow-up-Level
 
-- [ ] Ich habe meine Wünsche aufgeschrieben und mindestens einen davon in der Gegenwartsform formuliert.
-- [ ] Ich habe ein Vision Board erstellt, mit Canva oder dem Bildgenerator eines Assistenten.
-- [ ] Ich habe einen Glaubenssatz hinterfragt und durch eine glaubwürdige Variante ersetzt.
+<!-- GLOWUP 90 -->
 
-Wer sich ein Wunschleben ausmalt, erkennt oft schnell, wie sehr es an Rollen hängt, die man spielt: Tochter, Kollegin, Mutter, Projektleiterin. Im nächsten Kapitel schauen wir uns an, wer unter diesen Rollen steckt, wie du Werte lebst und was ein Satz im Meeting mit Wirkung zu tun hat. Weiblichkeit, Werte und Wirkung warten schon.
+Du hast deine Wünsche aufgeschrieben und auf Fremdbestimmung geprüft, einen Glaubenssatz hinterfragt, ein Vision Board gebaut und aus dem Traumtag einen Dreimonatsplan gemacht. Damit hat dein Wunschleben endlich Szenen, Termine und ein Bild auf dem Handy.
+
+Wer sich ein Wunschleben ausmalt, merkt schnell, wie sehr es an den Rollen hängt, die man spielt: Tochter, Kollegin, Mutter, Projektleiterin. Dein Wunschleben braucht auch eine Frau, die darin wohnt. Im nächsten Lebensbereich schauen wir deshalb, wer unter diesen Rollen steckt, wie du Werte lebst und was ein Satz im Meeting mit Wirkung zu tun hat. Weiblichkeit, Werte und Wirkung warten schon.
