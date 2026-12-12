@@ -40,7 +40,7 @@ Auftanken geht am besten mit einem festen Ritual. Kaum jemand kommt von der Arbe
 
 ## KI im Einsatz: Dein Raum auf dem Prüfstand
 
-Ein Blick von außen entdeckt, was du seit Jahren übersiehst. Deine KI bietet dir den, ohne dass du vorher aufräumen musst. Die Foto- oder Kamerafunktion in der App zeigt ihr den Raum, und du bekommst Vorschläge, die auf dein Wohnzimmer passen und nicht auf eine Katalogwohnung.
+Ein Blick von außen entdeckt, was du seit Jahren übersiehst. Deine KI bietet dir den, per Kamera oder Foto, ohne dass du vorher aufräumen musst.
 
 **Prompt:**
 
@@ -56,7 +56,7 @@ Auch der Ort selbst darf zu dir passen. Mit diesem Prompt klärst du, welche Umg
 
 Du bekommst eine Antwort, die zu dir passt, auch wenn sie in keinem Wohnmagazin vorkommt.
 
-Und falls du merkst, dass du etwas Neues brauchst, spart dir dein Assistent den Kampf mit dem leeren Blatt. Eine gute Wohnungsbewerbung entscheidet oft darüber, wer zur Besichtigung eingeladen wird.
+Und falls du merkst, dass du etwas Neues brauchst, spart dir dein Assistent den Kampf mit dem leeren Blatt bei der Wohnungsbewerbung.
 
 **Prompt:**
 
@@ -132,7 +132,6 @@ Wer das Buch nicht lesen will, lässt es sich zusammenfassen:
 
 > Fasse „Magic Cleaning“ in fünf Punkten zusammen und gib mir eine praktische Übung für heute Abend, die höchstens zwanzig Minuten dauert.
 
-Das ergibt fünf Kernideen und eine Übung für heute Abend.
 
 ## Dein Glow-up-Level
 

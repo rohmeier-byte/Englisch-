@@ -8,7 +8,7 @@ Es ist 15:12 Uhr. Du sitzt vor einer Tabelle, die dir seit zehn Minuten dieselbe
 
 Morgens schlägt der Tag schon beim Aufwachen zu. Du drückst die Schlummertaste, einmal, zweimal, und dein Kopf läuft im Autopilot, bevor du überhaupt aus dem Bett gestiegen bist. Du startest motiviert, spürst aber spätestens am Nachmittag, wie die Kraft nachlässt, und abends bist du so erschöpft, dass selbst die Fernbedienung schwer wirkt. Der Vorsatz, später noch eine Runde Yoga zu machen, sinkt mit dir aufs Sofa. Später ist ein Ort, an dem du bisher nie angekommen bist.
 
-Gesundheit bedeutet mehr, als keine Krankheit zu haben. Es geht um Lebensfreude, um das gute Gefühl im eigenen Körper und um die Freiheit, aktiv durchs Leben zu gehen, ohne ständig hinterherzuhinken. Wie fühlst du dich gerade, eher wie eine Powerfrau oder wie ein Handy mit zehn Prozent Akku? Dein Körper spricht dauernd mit dir, und manchmal reicht ein einziger tiefer Atemzug, um zu hören, was er sagt. Seit Monaten schreibt er dir Nachrichten, und du hast sie alle auf „später lesen“ gestellt.
+Gesundheit bedeutet mehr, als keine Krankheit zu haben. Dazu gehören Lebensfreude und das gute Gefühl im eigenen Körper. Wie fühlst du dich gerade, eher wie eine Powerfrau oder wie ein Handy mit zehn Prozent Akku? Dein Körper spricht dauernd mit dir, und manchmal reicht ein einziger tiefer Atemzug, um zu hören, was er sagt. Seit Monaten schreibt er dir Nachrichten, und du hast sie alle auf „später lesen“ gestellt.
 
 ## Selbstcheck
 
@@ -30,7 +30,7 @@ Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert läng
 
 Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. Noch eine Folge, noch ein Video, noch ein Blick aufs Handy, das praktischerweise direkt neben dem Kopfkissen liegt. Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet.
 
-Viele Frauen erzählen, dass abends keine Zeit für Rituale bleibt. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war. Auch ein eher kühles, dunkles Zimmer und etwas weniger Koffein am Nachmittag helfen vielen.
+Viele Frauen erzählen, dass abends keine Zeit für Rituale bleibt. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war. Etwas weniger Koffein am Nachmittag hilft vielen.
 
 Eine Routine hält nur, wenn sie zu deinem Leben passt, und genau dafür ist deine KI gut. Sie kennt Wäscheberge und Elternabende, und die Yogalehrerin auf Bali darf draußen bleiben.
 
@@ -40,7 +40,7 @@ Eine Routine hält nur, wenn sie zu deinem Leben passt, und genau dafür ist dei
 
 Heraus kommt ein Ablauf mit zwei Varianten, die du direkt ausprobieren kannst, auch an Tagen, an denen du dich vor dem Zähneputzen drücken willst.
 
-Das Handy im Schlafzimmer ist für viele die härteste Nuss. Ein Plan in Mini-Schritten nimmt ihr die Schale ab, weil du dich nicht gleich von deinem Wecker, Fotoalbum und Nachrichtendienst auf einmal trennen musst.
+Das Handy im Schlafzimmer ist für viele die härteste Nuss. Ein Plan in Mini-Schritten knackt sie, ohne dass du dich auf einen Schlag von deinem Wecker trennen musst.
 
 **Prompt:**
 
@@ -48,7 +48,7 @@ Das Handy im Schlafzimmer ist für viele die härteste Nuss. Ein Plan in Mini-Sc
 
 Du bekommst einen Wochenplan mit Mini-Schritten, bei dem du allenfalls Handy-Mönchin in Teilzeit wirst.
 
-Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App oft ein KI-Coach. Er zeigt dir, wie lange du geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst, als Befund taugt es nicht. Symptome deutet dein Assistent hier übrigens nie, denn dafür gibt es Ärztinnen.
+Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App oft ein KI-Coach. Er zeigt dir, wie lange du geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst.
 
 ### Bewegung
 
@@ -85,7 +85,7 @@ Ein paar kleine Stellschrauben, die sich im Alltag bewährt haben:
 - **Weniger Verarbeitetes.** Wirf beim Einkauf einen Blick auf die Zutatenliste. Je kürzer sie ist und je mehr du davon aussprechen kannst, desto besser.
 - **Wasser.** Eine gefüllte Flasche auf dem Schreibtisch erinnert dich öfter als jede App. Hinter manchem Nachmittagstief steckt schlicht Durst.
 
-Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu denken. Die Antwort auf „Was gibt es heute?“ lautet dann meistens Toast, und das Gemüsefach starrt dich vorwurfsvoll an. Hier hilft ein Foto. Du machst ein Bild von deinem Kühlschrank, schickst es ab und lässt dir ein Abendessen bauen. Das spart dir die Entscheidung, und Entscheidungen sind um diese Uhrzeit der teuerste Posten.
+Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu denken. Die Antwort auf „Was gibt es heute?“ lautet dann meistens Toast, und das Gemüsefach starrt dich vorwurfsvoll an. Hier hilft ein Foto. Du machst ein Bild von deinem Kühlschrank, schickst es ab und lässt dir ein Abendessen bauen.
 
 **Prompt:**
 
@@ -93,7 +93,7 @@ Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu d
 
 Heraus kommt ein Rezept aus dem, was da ist, auch wenn es nur zwei Eier, ein halber Brokkoli und der Rest Feta sind. Wenn du magst, ergänze „vegetarisch“ oder „in 15 Minuten“. Wer Allergien hat oder etwas nicht verträgt, schreibt das dazu, denn Gedanken liest dein Assistent nicht.
 
-Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefert. Wer einmal sonntags plant, muss unter der Woche nicht mehr improvisieren.
+Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefert.
 
 **Prompt:**
 
@@ -123,7 +123,7 @@ Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan 
 
 Heraus kommen drei Abendideen und eine Notfallliste für schwache Momente, damit der Abend nicht nach zwanzig Minuten endet.
 
-Zum Schluss bündelt ein Wochenplan alles, was bisher einzeln stand. Er verteilt Essen, Bewegung und Pausen auf Zeiten, die du wirklich hast, und darf ruhig realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt. Bei vielen ist das der Mittwoch.
+Zum Schluss bündelt ein Wochenplan alles, was bisher einzeln stand. Er verteilt Essen, Bewegung und Pausen auf Zeiten, die du hast, und darf realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt. Bei vielen ist das der Mittwoch.
 
 **Prompt:**
 

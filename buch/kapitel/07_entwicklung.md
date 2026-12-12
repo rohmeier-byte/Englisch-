@@ -7,11 +7,11 @@ Dein Zuhause ist aufgeräumt, dein Umfeld gibt dir Rückenwind, und der Küchent
 
 Sonntag, 21:40 Uhr. Die Wäsche liegt (ungefähr) im Schrank, und du sitzt auf dem Sofa mit dem Gefühl, dass irgendwas fehlt. Im Kühlschrank liegt es nicht, im Terminkalender auch nicht. Es fehlt in der Rubrik „Ich“.
 
-Vielleicht gehörst du zu denen, die sagen: „Persönliche Entwicklung? Klingt anstrengend. Ich bleibe einfach, wie ich bin.“ Oder du denkst: „Ich will wachsen, Neues lernen, mutiger werden, meine Träume verwirklichen. Aber wo fange ich an?“ Vor drei Jahren hast du dir vorgenommen, mehr aus deinen Talenten zu machen. Seither setzt du sie vor allem für Wäscheberge, Elternabende und das Weiterleiten fremder Probleme ein. Dein Vorsatz liegt irgendwo zwischen dem Fitnessstudio-Vertrag und dem Spanischkurs.
+Vielleicht gehörst du zu denen, die sagen: „Persönliche Entwicklung? Klingt anstrengend. Ich bleibe einfach, wie ich bin.“ Oder du denkst: „Ich will wachsen, Neues lernen, mutiger werden, meine Träume verwirklichen. Aber wo fange ich an?“ Vor drei Jahren hast du dir vorgenommen, mehr aus deinen Talenten zu machen. Seither setzt du sie vor allem für Wäscheberge, Elternabende und das Weiterleiten fremder Probleme ein. Dein Vorsatz liegt irgendwo zwischen Fitnessstudio-Vertrag und Spanischkurs.
 
-Persönliche Entwicklung klingt nach Seminar im Tagungshotel, nach Räucherstäbchen und Menschen, die „Ich bin im Fluss“ sagen. Dabei gehört sie nicht den Vorstandsvorsitzenden und Selfmade-Millionärinnen, sondern jeder, die sich ein Leben mit Freude und Selbstvertrauen wünscht. Du musst weder den Job kündigen noch barfuß über Kohlen laufen und dich auch nicht dauernd optimieren. Es reicht, das Steuer in die Hand zu nehmen und ab und zu die Frage zu stellen, die dein Alltag sonst übertönt: Was will ich eigentlich?
+Persönliche Entwicklung klingt nach Seminar im Tagungshotel, nach Räucherstäbchen und Menschen, die „Ich bin im Fluss“ sagen. Dabei gehört sie jeder, die sich ein Leben mit Freude und Selbstvertrauen wünscht, auch ohne Vorstandsposten. Du musst weder den Job kündigen noch barfuß über Kohlen laufen. Es reicht, ab und zu die Frage zu stellen, die dein Alltag sonst übertönt: Was will ich eigentlich?
 
-Der Alltag sieht oft anders aus als das Bild im Spiegel, in dem jemand steht, die genau weiß, was sie will. Die Tage gleichen sich, die Wünsche bleiben Ideen, und manchmal fehlt schlicht die Motivation, überhaupt etwas zu verändern. Am Ende willst du nicht zurückblicken und denken: „Hätte ich doch.“ Kennst du dieses Gefühl? Dann ist jetzt dein Moment, und mit KI wird er deutlich leichter.
+Im Spiegel steht manchmal jemand, die genau weiß, was sie will. Meistens gleichen sich die Tage, und die Wünsche bleiben Ideen. Am Ende willst du nicht zurückblicken und denken: „Hätte ich doch.“ Dann ist jetzt dein Moment, und mit KI wird er deutlich leichter.
 
 ## Selbstcheck: Wie weit bist du mit dir?
 
@@ -28,7 +28,7 @@ Die letzte Frage ist die wichtigste. 1 heißt, du fühlst dich fremdgesteuert un
 
 Du lernst dich besser kennen: deine Stärken, deine Muster, die Stellen, an denen du dir selbst ein Bein stellst. Dazu gehört, in schwierigen Phasen nicht auseinanderzufallen. Und du baust dir ein Leben, das nach dir aussieht, auch wenn Schwiegermutter, Chef und Instagram andere Pläne haben.
 
-Der Alltag läuft dabei gern auf Autopilot. Du fährst den gleichen Weg zur Arbeit, bestellst die gleiche Pizza und führst die gleichen Diskussionen über die Spülmaschine. Das spart Kraft, und irgendwann merkst du, dass du seit Monaten nichts Neues über dich erfahren hast. Der Alltag ist laut, mit To-dos, Erwartungen und Rollen, und irgendwann verlierst du das Gefühl dafür, was eigentlich deins ist.
+Der Alltag läuft dabei gern auf Autopilot. Du fährst den gleichen Weg zur Arbeit, bestellst die gleiche Pizza und führst die gleichen Diskussionen über die Spülmaschine. Irgendwann merkst du, dass du seit Monaten nichts Neues über dich erfahren hast.
 
 Das ändert sich selten auf Wochenendseminaren. Es ändert sich in kleinen Momenten. Warum triggert mich diese E-Mail so? Weshalb sage ich ja zum dritten Kuchenbasar, obwohl ich Kuchenbasare hasse? Wieso mache ich mich klein, obwohl ich längst groß denken könnte? Wie kann ich meine Fähigkeiten ausleben?
 
@@ -54,7 +54,7 @@ Du bekommst Fragen, die an den Stellen bohren, an denen du sonst „passt schon�
 
 Wer sich besser versteht, spricht anders. Deine Grenzen werden hörbar, und Gespräche, vor denen du dich drei Wochen gedrückt hast, dauern plötzlich zwei Minuten. Das wirkt im Job, in der Partnerschaft und beim Telefonat mit der Handwerkerfirma, die seit Monaten „nächste Woche“ sagt.
 
-Manche Menschen ziehen andere mühelos in ihren Bann. Andere reden lauter, wiederholen sich und verpuffen trotzdem. Den Unterschied macht die Verbindung, die durch die Worte entsteht. Drei Prinzipien bringen dich erstaunlich weit.
+Manche Menschen ziehen andere mühelos in ihren Bann, andere reden lauter und verpuffen trotzdem. Drei Prinzipien bringen dich erstaunlich weit.
 
 **Erstens: Sprich aus dir heraus.** Beschreib, was bei dir passiert, und lass die Analyse deines Gegenübers bleiben. „Ich merke gerade, dass ich innerlich zumache“ lässt sich schwer widerlegen. „Du bist schon wieder so abweisend“ dagegen löst zuverlässig eine Diskussion über den Tonfall aus. Wenn du bei dir bleibst, bist du greifbar und trotzdem schwer anzugreifen. Im Alltag heißt das: Aus „Du räumst nie die Spülmaschine ein“ wird „Ich bin abends so müde, dass mich die volle Maschine ärgert, können wir das aufteilen?“ Der erste Satz startet ein Verhör, der zweite ein Gespräch.
 
@@ -66,7 +66,7 @@ Manche Menschen ziehen andere mühelos in ihren Bann. Andere reden lauter, wiede
 
 Du kennst diese innere Stimme, die genau dann auftaucht, wenn du etwas Neues wagen willst. „Das schaffst du eh nicht.“ „Andere sind viel besser.“ „Du bist einfach nicht der Typ dafür.“
 
-Das sind Glaubenssätze. Sie entstehen durch Erfahrungen, Prägungen und Sätze, die vor langer Zeit jemand beiläufig gesagt hat, zum Beispiel beim Mittagessen oder im Zeugnis. Typisch ist „Mathe lag mir nie“, ein Urteil aus der siebten Klasse, das mit sechsunddreißig noch die Steuererklärung blockiert. Oft stimmen solche Sätze nicht einmal, wirken aber wie ein Drehbuch, nach dem du jeden Tag spielst. Die gute Nachricht ist, dass du es umschreiben kannst.
+Das sind Glaubenssätze. Sie entstehen aus Sätzen, die vor langer Zeit jemand beiläufig gesagt hat, beim Mittagessen oder im Zeugnis. Typisch ist „Mathe lag mir nie“, ein Urteil aus der siebten Klasse, das mit sechsunddreißig noch die Steuererklärung blockiert. Oft stimmen solche Sätze nicht einmal, wirken aber wie ein Drehbuch, nach dem du jeden Tag spielst. Die gute Nachricht ist, dass du es umschreiben kannst.
 
 **Übung: Glaubenssätze verwandeln.**
 
@@ -78,23 +78,21 @@ Hilfreich ist eine kleine Beweisliste: Schreib drei Dinge auf, die du in diesem 
 
 ## Dein Assistent als Sparringspartnerin
 
-Ein Coach, der dich erinnert, Fragen stellt und nachhakt, war früher teuer und musste in den Kalender. Heute übernimmt dein KI-Assistent diese Rolle und hört geduldig zu, auch beim vierten Mal Hin und Her. Das trainiert dein Selbstbild, so wie ein Spaziergang die Beine trainiert: nicht mit einem Kraftakt, sondern mit Wiederholung.
+Ein Coach, der dich erinnert, Fragen stellt und nachhakt, war früher teuer und musste in den Kalender. Heute übernimmt dein KI-Assistent diese Rolle und hört geduldig zu, auch beim vierten Mal Hin und Her. Das trainiert dein Selbstbild, so wie ein Spaziergang die Beine trainiert.
 
 Stark ist das Gedächtnis. Wenn du es erlaubst, merkt sich dein Assistent, was du dir vornimmst, und fragt zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ Das ist eine Sparringspartnerin, die deine Vorsätze nicht vergisst, auch wenn du sie schon vergessen hast. Sie kennt dein Zukunfts-Ich, deine Ziele und die Sätze, die dich bremsen, und deshalb wird sie mit jedem Gespräch treffsicherer.
 
-Für größere Themen lohnt sich ein eigenes Projekt. Leg eines an, nenn es „Mein Weg“ und erzähl am Anfang, wer du bist, was du erreichen willst und wo du feststeckst. Auch Lernen läuft so leichter. Such dir ein Thema, das dich gerade interessiert, und lass dir pro Woche einen kleinen Happen erklären, etwa ein Kapitel, einen Begriff oder ein Beispiel aus deinem Alltag. Zehn Minuten am Küchentisch schlagen den Stapel ungelesener Bücher auf dem Nachttisch.
+Für größere Themen lohnt sich ein eigenes Projekt. Leg eines an, nenn es „Mein Weg“ und erzähl am Anfang, wer du bist, was du erreichen willst und wo du feststeckst.
 
 ### Tipp: Gedanken sortieren im Chat
 
 Manche Abende sind laut im Kopf. Die Besprechung läuft in Dauerschleife, du hast mit der Schwester gestritten, und irgendwas zwickt, das du nicht benennen kannst. Sprich oder schreib alles auf, was rumort. Ungeordnet, ohne Rechtschreibung, am besten per Spracheingabe, während du mit dem Handy auf dem Sofa liegst.
 
-Dann bitte deinen Assistenten, Fragen zu stellen wie eine gute Freundin. Er sortiert, fragt nach, spiegelt dir Muster zurück und hat um 23 Uhr noch Zeit, wenn die menschliche Freundin längst schläft oder ihre eigenen Kinder ins Bett bringt. Danach schläfst du meistens besser, weil das Karussell nicht mehr nur im Kopf läuft.
+Dann bitte deinen Assistenten, Fragen zu stellen wie eine gute Freundin. Er sortiert, fragt nach, spiegelt dir Muster zurück und hat um 23 Uhr noch Zeit, wenn die menschliche Freundin längst schläft oder ihre eigenen Kinder ins Bett bringt.
 
 ## KI im Einsatz
 
-Jeder dieser Prompts macht aus einer guten Absicht ein Gespräch. Die Beispiele zeigen, wie es klingt, und du tauschst sie gegen dein Leben aus.
-
-Das erste Interview geht tiefer als jeder Persönlichkeitstest aus dem Wartezimmer. Es hilft dir, deine Wünsche zu sortieren, bevor du dich für irgendeinen Umbau entscheidest.
+Das erste Interview geht tiefer als jeder Persönlichkeitstest aus dem Wartezimmer und sortiert deine Wünsche, bevor du dich für irgendeinen Umbau entscheidest.
 
 **Prompt:**
 
@@ -125,14 +123,6 @@ Beim vierten Prompt geht es um den inneren Kritiker. Er prüft deinen Glaubenssa
 > Mein Glaubenssatz lautet: „Ich bin einfach nicht kreativ.“ Hilf mir zu prüfen, ob er stimmt. Stell mir Fragen, finde Gegenbeispiele aus meinem Leben und schlag drei neue Formulierungen vor, die ich mir glauben könnte.
 
 Am Ende steht ein neuer Satz, der zu dir passt und den kein Küchenkalender je gedruckt hat.
-
-Der letzte Prompt sucht Stärken, die du für selbstverständlich hältst. Daraus entsteht ein Plan, der zu deinem Alltag passt und nicht zu dem einer Unternehmensberaterin.
-
-**Prompt:**
-
-> Welche Stärken könnte ich haben, wenn ich dir von meinen Interessen erzähle: Ich fotografiere gern, organisiere jedes Familienfest und erkläre Freundinnen ständig ihre Handys? Zeig mir, wie ich daraus etwas aufbauen kann.
-
-Du erhältst eine Liste von Stärken mit konkreten nächsten Schritten.
 
 ## Alltagsgeschichte: Miriam und der Traum von den Häusern
 

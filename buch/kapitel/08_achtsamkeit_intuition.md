@@ -11,7 +11,7 @@ Du liegst auf dem Sofa, der Laptop auf den Knien, das Handy in der Hand, der Fer
 
 Irgendwo zwischen der vierten Benachrichtigung und dem dritten Tab über Schlafhygiene meldet sich etwas in dir. Leise, ungefähr so laut wie ein Kühlschrank im Nebenzimmer. Es sagt: „Eigentlich will ich diese Zusage morgen nicht abschicken.“ Du scrollst weiter. Der Kopf hat bessere Argumente, schönere Listen und eine deutlich lautere Stimme.
 
-Was bringt dir das aufgeräumteste Zuhause, der durchstrukturierte Kalender oder ein perfekter Finanzplan, wenn du dich innerlich rastlos, unsicher oder unerfüllt fühlst? Viele Frauen balancieren zwischen Alltag, Verantwortung und dem eigenen Anspruch und merken erst spät, dass sie dabei sich selbst aus den Augen verloren haben. Du bist mehr als deine To-do-Listen, die Erwartungen anderer und dein Output.
+Was bringt dir das aufgeräumteste Zuhause, der durchstrukturierte Kalender oder ein perfekter Finanzplan, wenn du dich innerlich rastlos, unsicher oder unerfüllt fühlst? Viele Frauen balancieren zwischen Alltag, Verantwortung und dem eigenen Anspruch und verlieren dabei sich selbst aus den Augen. Du bist mehr als deine To-do-Listen, die Erwartungen anderer und dein Output.
 
 Vielleicht sehnst du dich danach, den Tag mit einem Atemzug zu beginnen und nicht mit dem Handy. Statt „Was muss ich heute schaffen?“ möchtest du fragen: „Was will ich heute erschaffen?“ und „Was fühlt sich für mein Herz richtig an, nicht nur für meinen Kopf?“ Das nennt sich Selbstführung, und es ist die Königsdisziplin eines Glow-ups. Dein KI-Assistent hilft dir dabei, die Bildschirme leiser zu stellen und die richtigen Fragen zu stellen. Antworten bekommst du nur von dir selbst.
 
@@ -35,7 +35,7 @@ Achtsamkeit heißt zunächst, kurz anzuhalten und zu merken, was gerade da ist. 
 
 Viele Frauen erzählen, dass genau dieser Moment alles verändert. Du reagierst seltener auf Zuruf und entscheidest öfter selbst, was du sagst oder lässt. Du fragst dich, was du gerade brauchst, und stellst fest, dass die Antwort selten „noch ein Tab“ lautet.
 
-Wer sich dabei spirituell fühlen möchte, kann das tun, und wer einfach nur schlafen will, auch. Manche erleben diese Stille als Verbindung mit etwas Größerem, andere als schlichte Erholung für den Kopf. Beides ist in Ordnung, und beides funktioniert ohne Eintrittskarte.
+Manche erleben diese Stille als Verbindung mit etwas Größerem, andere als schlichte Erholung für den Kopf. Beides ist in Ordnung, und beides funktioniert ohne Eintrittskarte.
 
 ## Stress im Alltag: Der Körper merkt es zuerst
 
@@ -59,7 +59,7 @@ Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen 
 
 **1. Eine Stunde ohne Bildschirm.** Einmal am Tag Handy in die Schublade, raus an die frische Luft, Tee in der Hand. Die erste Viertelstunde fühlt sich an wie Entzug, die zweite wie Urlaub.
 
-**2. Fünf Minuten Stille.** Hinsetzen, atmen, nichts optimieren. Wenn dir mittendrin einfällt, dass du noch Zahnpasta kaufen musst, ist das normal. Gedanken notieren, weiteratmen. Viele Frauen erzählen, dass die ersten Tage holprig sind und sich der Kopf wie ein Hund an der Leine verhält, der jedes Eichhörnchen kommentiert. Das gibt sich, wenn du täglich zur selben Zeit sitzt, etwa mit dem ersten Kaffee oder nach dem Zähneputzen.
+**2. Fünf Minuten Stille.** Hinsetzen, atmen, nichts optimieren. Wenn dir mittendrin einfällt, dass du noch Zahnpasta kaufen musst, ist das normal. Gedanken notieren, weiteratmen. Viele Frauen erzählen, dass die ersten Tage holprig sind und sich der Kopf wie ein Hund an der Leine verhält, der jedes Eichhörnchen kommentiert. Das gibt sich, wenn du täglich zur selben Zeit sitzt, etwa mit dem ersten Kaffee.
 
 **3. Aufschreiben, was kreist.** Welche Themen kommen immer wieder? Welcher Gedanke bleibt auch nach dem dritten Kaffee noch da? Auf Papier sortiert sich das schneller als im Kopf.
 
@@ -69,9 +69,9 @@ Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen 
 
 Zwischen Meeting und Abendessen findet niemand eine freie Stunde, also bau Stille in Wege ein, die du ohnehin gehst. Das Handy bleibt im Flugmodus, solange du im Aufzug stehst, auf die Bahn wartest oder die Spülmaschine ausräumst. Beim Zähneputzen schaust du aus dem Fenster und lässt den Bildschirm im Schrank. Nach dem Mittagessen drehst du eine Runde um den Block, ohne Kopfhörer, dafür mit offenen Ohren für die Vögel, den Lieferwagen und den Nachbarn, der schon wieder mit seinem Laubbläser kämpft.
 
-Die größte Stellschraube steckt im Handy selbst. Schalte Benachrichtigungen für alles aus, was keine Menschen sind: Shopping-Apps, Push-Meldungen der Nachrichtenportale, das Spiel, das dich angeblich vermisst. Lade das Gerät nachts außerhalb des Betts und besorg dir einen kleinen Wecker, der dich nicht gleich in den Feed zieht. Ein bildschirmfreier Sonntagvormittag mit Frühstück, Spaziergang und Zeitung aus Papier klingt nach 1995, funktioniert aber erstaunlich gut.
+Die größte Stellschraube steckt im Handy selbst. Schalte Benachrichtigungen für alles aus, was keine Menschen sind: Shopping-Apps, Push-Meldungen der Nachrichtenportale, das Spiel, das dich angeblich vermisst. Lade das Gerät nachts außerhalb des Betts und besorg dir einen kleinen Wecker, der dich nicht gleich in den Feed zieht. Ein bildschirmfreier Sonntagvormittag klingt nach 1995, funktioniert aber erstaunlich gut.
 
-Wer kleine Pausen sammelt, hat nach einer Woche mehr Stille als jemand, der sich ein Wochenende im Kloster vornimmt und dann doch absagt. Damit die Pausen nicht im Kalenderchaos untergehen, hilft dein Assistent. Frag ihn, wo in deiner Woche am wenigsten los ist, und trag dort dreimal zehn Minuten Nichtstun ein.
+Wer kleine Pausen sammelt, hat nach einer Woche mehr Stille als jemand, der sich ein Wochenende im Kloster vornimmt und dann doch absagt. Dein Assistent hilft, damit die Pausen nicht untergehen. Frag ihn, wo in deiner Woche am wenigsten los ist, und trag dort dreimal zehn Minuten Nichtstun ein.
 
 ## Reflexionsübung: Fünf Minuten mit dir
 
@@ -84,7 +84,7 @@ Diese Übung gibt deinem Glow-up eine Richtung, weil du dir selbst zuhörst, bev
 
 ## KI im Einsatz
 
-Der Assistent ist hier eine Taschenlampe. Er leuchtet in Ecken, du entscheidest, wohin du gehst. Er kann dir Fragen stellen, dich zum Innehalten einladen und deine Gedanken sortieren. Deine Intuition ersetzt er damit trotzdem nicht.
+Der Assistent ist hier eine Taschenlampe. Du entscheidest, wohin du leuchtest. Er stellt Fragen und sortiert Gedanken, deine Intuition ersetzt er nicht.
 
 Eine tägliche Frage trainiert dein Mindset, so wie ein Spaziergang die Beine. Wer morgens zuerst nach innen schaut, startet anders in den Tag.
 
@@ -100,9 +100,9 @@ Bei großen Entscheidungen sortiert der Kopf gern zu schnell. Mit diesem Prompt 
 
 > Ich muss mich zwischen einem Umzug aufs Land und meiner Wohnung in der Stadt entscheiden. Stell mir sieben Fragen, die mir helfen, meine Gefühle dazu zu spüren. Gib mir keine Empfehlung und keine Bewertung.
 
-Du merkst bei den Fragen, welche Antwort dir leichtfällt und bei welcher du zögerst. Dort liegt oft die Antwort.
+Du merkst, bei welcher Frage du zögerst. Dort liegt oft die Antwort.
 
-Viele Ruhekiller sind Gewohnheiten, die du längst nicht mehr bemerkst. Ein Blick von außen macht sie sichtbar, und das ist der erste Schritt, sie zu ändern.
+Viele Ruhekiller sind Gewohnheiten, die du längst nicht mehr bemerkst. Ein Blick von außen macht sie sichtbar.
 
 **Prompt:**
 
@@ -110,7 +110,7 @@ Viele Ruhekiller sind Gewohnheiten, die du längst nicht mehr bemerkst. Ein Blic
 
 Der Assistent hält dir einen Spiegel hin, in dem manchmal dein Handy neben dem Kopfkissen auftaucht.
 
-Wenn alles gleichzeitig dringend wirkt, hilft es, den Knoten Faden für Faden aufzudröseln. So holst du dir Überblick zurück, bevor der Stress entscheidet.
+Wenn alles gleichzeitig dringend wirkt, holst du dir mit diesem Prompt den Überblick zurück, bevor der Stress entscheidet.
 
 **Prompt:**
 
@@ -118,15 +118,15 @@ Wenn alles gleichzeitig dringend wirkt, hilft es, den Knoten Faden für Faden au
 
 Du bekommst Ordnung in den Knoten, ohne dass jemand deinen Tag für dich umbaut. Den Schritt führst du selbst aus.
 
-Atmen kannst du üben wie jeden anderen Muskel. Eine geführte Übung nimmt dir das Nachdenken ab, wann ein und wann aus.
+Atmen kannst du üben wie jeden anderen Muskel, und eine geführte Übung nimmt dir das Mitzählen ab.
 
 **Prompt:**
 
 > Führe mich durch eine fünfminütige Atemübung für einen stressigen Nachmittag. Sprich in kurzen Sätzen und mit langen Pausen.
 
-Du bekommst eine Anleitung zum Vorlesen oder Mitsprechen. Wer lieber zuhört, nutzt den Sprachmodus.
+Du bekommst eine Anleitung zum Vorlesen oder Mitsprechen. Zuhören geht auch im Sprachmodus.
 
-Dieser Prompt verbindet beides, Gefühl und Verstand, und genau diese Mischung macht Entscheidungen belastbar.
+Dieser Prompt verbindet Bauch und Kopf und macht Entscheidungen belastbar.
 
 **Prompt:**
 
@@ -134,7 +134,7 @@ Dieser Prompt verbindet beides, Gefühl und Verstand, und genau diese Mischung m
 
 So triffst du Entscheidungen mit beidem, Gefühl und Verstand, ohne dass eines das andere niederbrüllt.
 
-Zum Journaling eignet sich dein Assistent ebenfalls. Du schreibst oder sprichst deine Gedanken ein, und er stellt Fragen wie eine Freundin, die um 23 Uhr noch wach ist und nicht gähnt. Mit der Erinnerungsfunktion von ChatGPT merkt er sich außerdem, was dir wichtig ist und wohin du dich entwickeln willst, und fragt beim nächsten Mal genauer nach.
+Zum Journaling eignet sich dein Assistent ebenfalls. Du schreibst oder sprichst deine Gedanken ein, und er stellt Fragen wie eine Freundin, die um 23 Uhr noch wach ist und nicht gähnt. Die Erinnerungsfunktion von ChatGPT merkt sich außerdem, was dir wichtig ist und wohin du dich entwickeln willst.
 
 ## Alltagsgeschichte: Wie Lena ihre innere Ruhe fand
 
