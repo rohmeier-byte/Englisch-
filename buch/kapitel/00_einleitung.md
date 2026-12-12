@@ -25,11 +25,11 @@ Mit einem Marmeladenbrot in der Hand hetzt du los. Natürlich landet die Marmela
 
 ## Heute: willkommen in der neuen Zeit
 
-Derselbe Montag, anderer Start. Ab halb sieben füllt ein Licht langsam dein Schlafzimmer, wie ein Sonnenaufgang mit Zeitschaltuhr. Auf dem Handy wartet eine Nachricht von ChatGPT, deiner Begleiterin durch dieses Buch, mit einer Stimme wie Motivation im Morgenmantel:
+Derselbe Montag, anderer Start. Ab halb sieben füllt ein Licht langsam dein Schlafzimmer, wie ein Sonnenaufgang mit Zeitschaltuhr. Auf dem Handy wartet eine Nachricht von deiner KI, der Begleiterin durch dieses Buch, mit einer Stimme wie Motivation im Morgenmantel:
 
 > Guten Morgen, du wundervolles Wesen! Heute ist Montag, also gönn dir beim Kaffee ruhig einen Extraschuss Kakao. Ich habe deine Mails überflogen: eine nette Nachricht von deiner Kollegin, sonst nichts Dramatisches. Soll ich sie dir vorlesen, während du langsam wach wirst? Deine Top-3-To-do-Liste für heute liegt bereit, passend zu deinen Prioritäten. Deine Präsentation um 10 Uhr ist fertig und poliert. Und das zähe Meeting am Nachmittag habe ich für dich abgesagt, eine kurze, charmante Mail reicht völlig.
 
-Du nimmst den ersten Schluck Kaffee, und hey, er schmeckt nach Kaffee und nicht nach Krisenbewältigung. Du hast einen Moment Ruhe und den Überblick, ganz ohne hektisches Suchen. Um halb acht wirft dir ChatGPT ganz nonchalant deine Life-Changer-Frage zu:
+Du nimmst den ersten Schluck Kaffee, und hey, er schmeckt nach Kaffee und nicht nach Krisenbewältigung. Du hast einen Moment Ruhe und den Überblick, ganz ohne hektisches Suchen. Um halb acht wirft dir dein Assistent ganz nonchalant deine Life-Changer-Frage zu:
 
 > Welche kleine Entscheidung kannst du heute treffen, auf die du in einem Jahr stolz zurückblickst?
 
@@ -41,7 +41,7 @@ Das klingt nach Zukunft, ist aber schon heute möglich. Wie das geht, zeigen wir
 
 Stell dir dein Leben als Blüte mit sechs Blütenblättern vor. Jedes Blütenblatt ist ein Lebensbereich, zum Beispiel Gesundheit, Beziehungen oder Zuhause. Bei den meisten Frauen ist die Blüte ein wenig schief. Ein Blatt ist prall und glänzt, weil der Job läuft. Ein anderes hängt schlapp, weil dafür seit Monaten keine Zeit war, und du weißt genau, welches.
 
-Mit ChatGPT bringst du einen Bereich nach dem anderen auf ein neues Level. Für jeden Bereich steigt dein Glow-up-Level, und wenn alle Blütenblätter leuchten, steht am Ende die 100 Prozent. ChatGPT begleitet dich dabei wie eine Freundin, die immer Zeit hat, auch um 23 Uhr, wenn der Kopf nicht abschaltet. Du kannst der Reihe nach lesen oder direkt dorthin springen, wo es gerade am meisten zwickt.
+Mit KI bringst du einen Bereich nach dem anderen auf ein neues Level. Für jeden Bereich steigt dein Glow-up-Level, und wenn alle Blütenblätter leuchten, steht am Ende die 100 Prozent. Dein Assistent begleitet dich dabei wie eine Freundin, die immer Zeit hat, auch um 23 Uhr, wenn der Kopf nicht abschaltet. Du kannst der Reihe nach lesen oder direkt dorthin springen, wo es gerade am meisten zwickt.
 
 ## Was du nach diesem Buch garantiert mitnimmst
 
@@ -55,7 +55,7 @@ Und warum dein früheres Ich sich wünschen wird, es schon viel eher gelesen zu 
 
 **Tiefere Beziehungen.** Du spürst, wer dir guttut und wer nur da ist, weil du dich nicht traust, Stille auszuhalten. Small Talk mit „Hasi“ war gestern. Du suchst Nähe, die sich leicht anfühlt, und Gespräche, bei denen du nicht aufpassen musst, was du sagst.
 
-**KI plus Intuition ist dein Dreamteam.** Dein Bauchgefühl bleibt, und du trainierst es sogar. ChatGPT spielt dort mit, wo es dir hilft, Dinge zu klären, wie eine schlaue Assistentin, die mitdenkt und dich nicht überstimmt. Herz und Verstand arbeiten wieder zusammen, und deine Entscheidungen fühlen sich an wie ein klares „Ja, genau das“.
+**KI plus Intuition ist dein Dreamteam.** Dein Bauchgefühl bleibt, und du trainierst es sogar. Die KI spielt dort mit, wo es dir hilft, Dinge zu klären, wie eine schlaue Assistentin, die mitdenkt und dich nicht überstimmt. Herz und Verstand arbeiten wieder zusammen, und deine Entscheidungen fühlen sich an wie ein klares „Ja, genau das“.
 
 **Dein Mindset ist abgelevelt.** Du gestaltest deinen Tag und läufst nicht mehr auf Autopilot. Dein innerer Antrieb bekommt ein Upgrade und wird fokussierter, ruhiger und viel näher bei dir.
 
@@ -64,15 +64,13 @@ Und warum dein früheres Ich sich wünschen wird, es schon viel eher gelesen zu 
 Zuerst lernst du ChatGPT ohne Eile und ohne Vorkenntnisse kennen, danach schaust du mit dem Lebensrad, wo du gerade stehst. Dann gehen wir einen Lebensbereich nach dem anderen durch. In jedem Bereich findest du:
 
 - einen **Selbstcheck** mit ein paar Fragen, die ein bisschen piksen
-- **Prompts** zum Ausprobieren. So heißen die Anweisungen, die du ChatGPT gibst. Sie sind mit Beispielen ausgefüllt, die du gegen deine eigenen Angaben austauschst.
+- **Prompts** zum Ausprobieren. So heißen die Anweisungen, die du deiner KI gibst. Sie sind mit Beispielen ausgefüllt, die du gegen deine eigenen Angaben austauschst.
 - die **Alltagsgeschichte** einer Frau, die es ausprobiert hat
 - eine **Mini-Action** für heute
 - einen **Buchtipp**, falls du tiefer einsteigen willst
 - dein **Glow-up-Level**, das ein Stück weiter steigt
 
 Leg dir einen Stift neben das Buch. Am Ende ist Platz für deine Notizen.
-
-Eine Sache noch: Alles, was du ChatGPT schreibst, landet auf den Servern eines Unternehmens. Gesundheitsdaten, Kontonummern und die vollen Namen anderer Menschen haben dort nichts zu suchen. Wie du einstellst, dass deine Chats nicht zum Training der KI verwendet werden, zeigen wir dir gleich zu Beginn.
 
 ## Los geht’s
 
