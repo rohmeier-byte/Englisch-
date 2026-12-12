@@ -44,6 +44,9 @@ def kapitel_md(name):
     # Bildpfad und Breite
     rumpf = rumpf.replace("](../grafik/", "](" + str(GRAFIK) + "/")
     rumpf = re.sub(r"(!\[[^\]]*\]\([^)]*\))", r"\1{width=4.2in}", rumpf)
+    # Glow-up-Balken nach dem Breitensatz einsetzen, ohne Bildunterschrift
+    rumpf = re.sub(r"<!--\s*GLOWUP\s+(\d+)\s*-->",
+                   lambda mm: div("GlowUp", f"![Glow-up-Level {mm.group(1)} Prozent]({GRAFIK}/glowup_{int(mm.group(1)):03d}.png){{width=3.4in}}\\ "), rumpf)
     teile = [div("Kicker", kicker)]
     if nummer:
         teile.append(div("Kapitelnummer", nummer))
@@ -128,6 +131,7 @@ def styles_xml(orig):
         "Leerseite": pstyle("Leerseite", "Leerseite", '<w:pageBreakBefore/>', rpr(sz=2)),
         "Abschnittsende": pstyle("Abschnittsende", "Abschnittsende", "", rpr(sz=2)),
         "ImageCaption": pstyle("ImageCaption", "Image Caption", '<w:spacing w:before="60" w:after="200"/><w:jc w:val="center"/>', rpr(sz=15, italic=True, color="777777")),
+        "GlowUp": pstyle("GlowUp", "GlowUp", '<w:keepNext/><w:spacing w:before="120" w:after="200"/><w:jc w:val="left"/>', ""),
         "CaptionedFigure": pstyle("CaptionedFigure", "Captioned Figure", '<w:keepNext/><w:spacing w:before="120" w:after="60"/><w:jc w:val="center"/>', ""),
         "Figure": pstyle("Figure", "Figure", '<w:spacing w:before="120" w:after="120"/><w:jc w:val="center"/>', ""),
     }

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150">
+<style>@font-face{font-family:I;src:url("file:///home/user/Englisch-/buch/satz/fonts/Inter-Bold.ttf")} text{font-family:I,Arial,sans-serif}</style>
+<rect width="900" height="150" fill="white"/>
+<rect x="40" y="68.0" width="640" height="20" rx="10.0" fill="#E4E4E4"/>
+<rect x="40" y="68.0" width="640.0" height="20" rx="10.0" fill="#3A3A3A"/>
+<circle cx="104.0" cy="78" r="2.6" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="168.0" cy="78" r="2.6" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="232.0" cy="78" r="2.6" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="296.0" cy="78" r="2.6" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="360.0" cy="78" r="2.6" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="424.0" cy="78" r="2.6" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="488.0" cy="78" r="2.6" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="552.0" cy="78" r="2.6" fill="#FFFFFF" opacity="0.55"/>
+<circle cx="616.0" cy="78" r="2.6" fill="#FFFFFF" opacity="0.55"/>
+<polygon points="680.0,44.0 688.2,66.7 712.3,67.5 693.3,82.3 700.0,105.5 680.0,92.0 660.0,105.5 666.7,82.3 647.7,67.5 671.8,66.7" fill="#111111" stroke="white" stroke-width="5" stroke-linejoin="round"/>
+<text x="860" y="95" text-anchor="end" font-size="46" font-weight="700" fill="#111111">100 %</text>
+</svg>

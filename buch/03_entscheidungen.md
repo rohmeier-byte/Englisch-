@@ -33,3 +33,7 @@
 - **Warum statt Frage aus dem Off:** Jede Übung und jeder Prompt bekommt einen Satz, wozu er dient. Beispiel: Die Erinnerungen von ChatGPT merken sich auch, wer du bist und wohin du dich entwickeln willst. Die Morgenfrage trainiert das Mindset.
 - **Ruhiger Text:** Keine Verweise wie „(Kapitel 5)“ und möglichst wenige Klammern im Fließtext.
 - **Keine Dauerwarnungen:** Die Telefonseelsorge und Hinweise auf Fachleute stehen höchstens einmal im Buch an einer zentralen Stelle. Keine Wiederholung in jedem Kapitel.
+- **Antworten aus dem Interview (12.12.2026):**
+  - Kapitel 1 erklärt ChatGPT sanft: Alltagsszene, was ChatGPT ist, erste einfache Fragen, Erinnerungsfunktion. Die Morgennachricht als geplante Aufgabe wandert als Bonus in den Schluss.
+  - Glow-up-Level als wachsender Balken wie im alten Buch, modern und schwarzweiß, 10 Prozent pro Kapitel (Kapitel 1 = 10, Kapitel 10 = 100). Darunter Rückblick in einem Satz und Überleitung zum nächsten Bereich. Im Markdown steht dafür `<!-- GLOWUP 40 -->`, der Satz setzt daraus die Grafik.
+  - Vorgehen: Erst Einleitung, Kapitel 1 und Kapitel 4 als Probe umbauen, dann die übrigen Kapitel.
