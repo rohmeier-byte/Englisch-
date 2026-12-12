@@ -5,83 +5,75 @@ Was du damit anstellst, geht niemanden etwas an.*
 
 Kurze Frage zum Aufwärmen: Wie viele Tabs hast du gerade offen? Im Browser und im Kopf? Wenn die Antwort „zu viele“ lautet und du dabei leise lachst, bist du hier richtig.
 
-Dieses Buch nimmt dich mit in einen Alltag, in dem dir ein KI-Assistent die nervigen Sachen abnimmt. Die Packliste, die Steuerunterlagen, die dritte Erinnerungsmail an den Handwerker. Damit mehr Zeit bleibt für alles, worauf du Lust hast.
+Dieses Buch ist kein technisches Handbuch. Es ist eine Einladung, dein Leben ein bisschen leichter, bunter und vielleicht sogar etwas magischer zu gestalten, mit Hilfe von KI. Die nimmt dir die nervigen Sachen ab, die Packliste, die Steuerunterlagen, die dritte Erinnerungsmail an den Handwerker, damit mehr Zeit bleibt für alles, worauf du Lust hast.
 
 Die Technik rast gerade so schnell, dass man sich fühlt wie in einer Pferdekutsche auf der Autobahn. Sieht charmant aus, aber alle hupen. Höchste Zeit, umzusteigen.
 
-## Montagmorgen, Version eins
+Keine Sorge, du musst dafür kein Technikprofi sein. Wer WhatsApp bedienen kann, kann auch mit ChatGPT schreiben. Du tippst oder sprichst einfach so, wie du mit einer Freundin reden würdest, und bekommst Antworten, mit denen du im Alltag wirklich etwas anfangen kannst.
 
-Der Wecker reißt dich mit seinem schrillen Määääääääh! aus dem Schlaf, als hätte jemand heimlich eine wütende Ziege in dein Schlafzimmer geschmuggelt. Du tastest blind nach der Schlummertaste und erwischst das Wasserglas. Zack, das Bett ist nass. Das erklärst du heute besser niemandem.
+## Damals: der klassische Morgen
 
-Verschlafen springst du raus, direkt auf das Ladekabel. Autsch. USB-Fußmassage, gratis und ungefragt.
+Der Wecker reißt dich mit seinem schrillen Määääääääh! aus dem Schlaf, als hätte jemand heimlich eine wütende Ziege in dein Schlafzimmer geschmuggelt. Du tastest blind nach der Schlummertaste und erwischst das Wasserglas. Zack, das Bett ist nass. Ein guter Start? Eher ein kleines, feuchtes Drama.
 
-Im Kleiderschrank sieht alles aus, als hätte es die Nacht auf einer Party in der Waschmaschine verbracht. Ohne dich, versteht sich. In der Küche dann das bittere Erwachen: Der Kaffee ist alle. Dein Hirn schaltet in den Energiesparmodus, Akku bei 10 Prozent, Laune bei minus drei.
+Verschlafen springst du raus, direkt auf das Ladekabel. Autsch. Der Klassiker: USB-Fußmassage, gratis und ungefragt.
 
-Ping. Die erste Nachricht des Tages, natürlich vom Chef: „Hast du die Präsentation schon rumgeschickt?“ Du wirfst einen Blick in den Kalender. Mist. Heute, 10 Uhr.
+Im Kleiderschrank sieht alles aus, als hätte es die Nacht auf einer wilden Party in der Waschmaschine verbracht. Ohne dich, versteht sich. In der Küche dann das bittere Erwachen: Der Kaffee ist alle. Dein Hirn schaltet in den Überlebensmodus, Akku bei 10 Prozent, Laune bei minus drei.
 
-Mit einem Marmeladenbrot in der Hand hetzt du los. Natürlich landet die Marmeladenseite drei Sekunden später auf deinem weißen Shirt. Die Bahn fährt dir vor der Nase weg, und drinnen sitzt der Kollege, der dich gestern im Meeting dreimal unterbrochen hat. Er winkt.
+Ping. Die erste Nachricht des Tages, natürlich vom Chef: „Hast du die Präsentation schon rumgeschickt?“ Dein Herz stolpert. Präsentation? Welche Präsentation? Ein Blick in den Kalender. Mist. Heute, 10 Uhr. Dieses Gefühl aus Panik und „Warum bin ich eigentlich so verpeilt?“ kennen wir alle.
 
-## Montagmorgen, Version zwei
+Mit einem Marmeladenbrot in der Hand hetzt du los. Natürlich landet die Marmeladenseite drei Sekunden später auf deinem weißen Shirt. Die Bahn fährt dir vor der Nase weg. Klar, ist Montag.
 
-Derselbe Montag, anderer Start. Dein Wecker ist eine Lampe, die das Schlafzimmer ab halb sieben langsam hell werden lässt, wie ein Sonnenaufgang mit Zeitschaltuhr. Auf dem Handy wartet eine Nachricht von deinem KI-Assistenten. Er schickt sie dir jeden Morgen um 6:45 Uhr, weil du ihn einmal darum gebeten hast:
+## Heute: willkommen in der neuen Zeit
 
-> Guten Morgen! Um 10 Uhr ist dein Termin mit dem Kunden, die Präsentation liegt fertig in deinem Ordner. In deinen Mails ist nichts Dringendes, nur eine liebe Nachricht von Anke. Und weil du gestern Abend gesagt hast, dass der Kaffee fast alle ist: Er steht jetzt auf deiner Einkaufsliste.
+Derselbe Montag, anderer Start. Statt der wütenden Ziege füllt ab halb sieben ein Licht langsam dein Schlafzimmer, wie ein Sonnenaufgang mit Zeitschaltuhr. Auf dem Handy wartet eine Nachricht von ChatGPT, deiner Begleiterin durch dieses Buch, mit einer Stimme wie Motivation im Morgenmantel:
 
-Die Präsentation hast du am Freitag in einer Viertelstunde gebaut, während die anderen noch über die Folienvorlage diskutiert haben. Das zähe Meeting um 14 Uhr, in dem sowieso immer nur einer redet, hast du gestern Abend abgesagt. Höflich, charmant, zwei Sätze. Den Entwurf hat dein Assistent geschrieben. Du hast nur noch den bissigsten Satz rausgenommen.
+> Guten Morgen, du wundervolles Wesen! Heute ist Montag, also gönn dir beim Kaffee ruhig einen Extraschuss Kakao. Ich habe deine Mails überflogen: keine Dramen, nur eine nette Nachricht von deiner Kollegin. Soll ich sie dir vorlesen, während du langsam wach wirst? Hier ist deine Top-3-To-do-Liste für heute, passend zu deinen Prioritäten. Deine Präsentation um 10 Uhr ist fertig und poliert. Und das zähe Meeting am Nachmittag habe ich für dich abgesagt, eine kurze, charmante Mail reicht völlig.
 
-Um halb acht kommt die Frage, die du dir für jeden Morgen gewünscht hast:
+Du nimmst den ersten Schluck Kaffee, und hey, er schmeckt nach Kaffee und nicht nach Krisenbewältigung. Statt Stress ein Moment Ruhe. Kein hektisches Suchen, einfach Überblick. Um halb acht wirft dir ChatGPT ganz nonchalant deine Life-Changer-Frage zu:
 
-> Welche kleine Entscheidung kannst du heute treffen, auf die du in einem Jahr stolz bist?
+> Welche kleine Entscheidung kannst du heute treffen, auf die du in einem Jahr stolz zurückblickst?
 
-Du stehst mit dem letzten Kaffee aus der Dose am Fenster und denkst darüber nach. Das Marmeladenbrot isst du heute im Sitzen. Das weiße Shirt bleibt weiß. Und der Kollege aus der Bahn kann dich mal unterbrechen, wenn er dich einholt.
+Gute Frage, denkst du und lehnst dich lächelnd zurück. Das Marmeladenbrot isst du heute im Sitzen, das weiße Shirt bleibt weiß, und dein Morgen fühlt sich plötzlich nach Gestalten an statt nach Hetze.
 
-## Klingt nach Zukunft, geht aber schon heute
+Klingt nach Zukunft? Solche Alltagshelfer sind schon heute möglich. Wie das geht, zeigen wir dir am Ende des Buchs. Du musst dafür nichts einrichten, bevor du loslegst. Du fängst ganz gemütlich an, mit einer Frage an ChatGPT, und siehst, wohin dich das trägt. Das Tempo bestimmst du, und niemand schaut dir dabei über die Schulter.
 
-Das meiste aus Version zwei kannst du heute einrichten. Du brauchst dafür einen KI-Assistenten wie ChatGPT, Claude oder Gemini und einen Lichtwecker aus dem Elektromarkt. Vieles klappt in der kostenlosen Version. Geplante Aufgaben und der Zugriff auf Kalender und Mails gibt es je nach Anbieter nur mit Abo.
+## Der rote Faden: ein Lebensrad in voller Blüte
 
-Die Nachricht um 6:45 Uhr und die Frage um halb acht sind zwei geplante Aufgaben. Du richtest sie einmal ein, und ab dann kommen sie jeden Tag von selbst. Damit dein Assistent in Kalender, Mails und Ordner schauen kann, verbindest du ihn mit deinem Konto. Am einfachsten geht das bei Gemini, wenn du sowieso Gmail und Google Drive nutzt. Wer im Büro mit Outlook arbeitet, schaut sich zusätzlich Copilot an.
+Stell dir dein Leben als Blüte mit sechs Blütenblättern vor. Jedes Blütenblatt ist ein Lebensbereich, zum Beispiel Gesundheit, Beziehungen oder Zuhause. Bei den meisten Frauen ist die Blüte ein wenig schief. Ein Blatt ist prall und glänzt, weil der Job läuft. Ein anderes hängt schlapp, weil dafür seit Monaten keine Zeit war, und du weißt genau, welches.
 
-Wie das alles funktioniert, zeigen wir dir in Kapitel 1. Schritt für Schritt und ohne Fachchinesisch.
+Mit ChatGPT bringst du einen Bereich nach dem anderen auf ein neues Level. Für jeden Bereich steigt dein Glow-up-Level, und wenn alle Blütenblätter leuchten, steht am Ende die 100 Prozent. ChatGPT begleitet dich dabei wie eine Freundin, die immer Zeit hat, auch um 23 Uhr, wenn der Kopf nicht abschaltet. Du kannst der Reihe nach lesen oder direkt dorthin springen, wo es gerade am meisten zwickt.
 
-## Jeder Lebensbereich bekommt ein Upgrade
+## Was du nach diesem Buch garantiert mitnimmst
 
-KI kann viel mehr als Büro. In diesem Buch gehen wir mit dir durch alle Bereiche deines Lebens, und überall wartet ein Upgrade.
+Und warum dein früheres Ich sich wünschen wird, es schon viel eher gelesen zu haben.
 
-**Gesundheit.** Du fotografierst deinen Kühlschrank, und dein Assistent macht ein Abendessen daraus. Auch wenn da nur noch zwei Eier, ein halber Brokkoli und ein Stück Feta liegen.
+**Der Glow kommt nicht aus der Drogerie.** Du wirst merken, wie sich in dir etwas neu sortiert. Nicht von heute auf morgen, aber mit jedem Schritt wächst dein Flow. Du findest deinen Fokus wieder, und die Technik wird zu deinem smarten Sidekick. Sie hilft dir, den Überblick zu behalten und Dinge zu vereinfachen.
 
-**Beruf und Geld.** Du gehst vorbereitet in die Gehaltsverhandlung, mit Zahlen, Argumenten und einem Gespräch, das du vorher geübt hast. Mit einer KI, die den knausrigen Chef erschreckend überzeugend spielt.
+**Geld? Läuft.** Dein Money-Mindset ist kein Chaos mit Kontoauszügen mehr. Du denkst in Möglichkeiten, du planst, ohne dich einzuengen, und du schaffst dir Luft für Freiheit, für schöne Dinge, für dich.
 
-**Beziehungen.** Du bekommst Fragen für den Abend zu zweit, nach denen es endlich mal um etwas anderes geht als darum, wer zuletzt die Spülmaschine ausgeräumt hat. (Er war es nicht.)
+**Entscheidungen mit Klarheit.** Du hörst auf, Entscheidungen nach dem Zufallsprinzip zu treffen. Statt „Mal schauen, was sich ergibt“ denkst du: „Ich weiß, was ich will, und ich weiß, warum.“ Im Job, in Beziehungen und in deinen täglichen Abläufen entscheidest du in deinem Tempo.
 
-**Zuhause.** Du zeigst der KI per Kamera dein Wohnzimmer, und sie sagt dir freundlich, aber bestimmt, was weg kann. Den Stuhl mit den Klamotten sieht sie übrigens auch.
+**Tiefere Beziehungen.** Du spürst, wer dir guttut und wer nur da ist, weil du dich nicht traust, Stille auszuhalten. Small Talk mit „Hasi“ war gestern. Du suchst Nähe, die sich leicht anfühlt, und Gespräche, bei denen du nicht aufpassen musst, was du sagst.
 
-**Persönliche Entwicklung.** Du hast eine Sparringspartnerin, die sich deine Vorsätze merkt, wenn du sie ihr einmal erzählst, und nachhakt, bevor du sie elegant vergisst.
+**KI plus Intuition ist dein neues Dreamteam.** Dein Bauchgefühl bleibt, und du trainierst es sogar. ChatGPT spielt dort mit, wo es dir hilft, Dinge zu klären, wie eine schlaue Assistentin, die mitdenkt und dich nicht überstimmt. Herz und Verstand arbeiten wieder zusammen, und deine Entscheidungen fühlen sich an wie ein klares „Ja, genau das“.
 
-**Achtsamkeit und Intuition.** Fünf Minuten Ruhe am Morgen und eine Frage, die den ganzen Tag mitläuft. Dein Bauchgefühl bekommt endlich wieder Sendezeit.
-
-**Manifestation.** Ein Vision Board mit Stil, gebaut in zehn Minuten, und Wünsche, die du so klar formulierst, dass sie dich selbst überraschen.
-
-**Weiblichkeit, Werte und Wirkung.** Du übst den Satz, den du im nächsten Meeting sagen willst, bis er sitzt. Und dann sagst du ihn, ohne vorher um Erlaubnis zu fragen.
+**Dein Mindset ist abgelevelt.** Du gestaltest deinen Tag und läufst nicht mehr auf Autopilot. Dein innerer Antrieb bekommt ein Upgrade und wird fokussierter, ruhiger und viel näher bei dir.
 
 ## So liest du dieses Buch
 
-Kapitel 1 erklärt dir die Grundlagen. In Kapitel 2 schaust du mit dem Lebensrad, wo du gerade stehst. Danach gehen wir einen Lebensbereich nach dem anderen durch. Du kannst der Reihe nach lesen oder direkt dorthin springen, wo es gerade am meisten zwickt.
-
-Ab Kapitel 3 findest du in jedem Kapitel:
+Zuerst lernst du ChatGPT in Ruhe kennen, danach schaust du mit dem Lebensrad, wo du gerade stehst. Dann gehen wir einen Lebensbereich nach dem anderen durch. In jedem Bereich findest du:
 
 - einen **Selbstcheck** mit ein paar Fragen, die ein bisschen piksen
-- **Prompts** zum Ausprobieren. So heißen die Anweisungen, die du deinem Assistenten gibst. Sie funktionieren in ChatGPT, Claude und Gemini. Sie sind mit Beispielen ausgefüllt, die du gegen deine eigenen Angaben austauschst.
+- **Prompts** zum Ausprobieren. So heißen die Anweisungen, die du ChatGPT gibst. Sie sind mit Beispielen ausgefüllt, die du gegen deine eigenen Angaben austauschst.
 - die **Alltagsgeschichte** einer Frau, die es ausprobiert hat
 - eine **Mini-Action** für heute
 - einen **Buchtipp**, falls du tiefer einsteigen willst
-- dein **Glow-up-Level** zum Abhaken
+- dein **Glow-up-Level**, das ein Stück weiter steigt
 
 Leg dir einen Stift neben das Buch. Am Ende ist Platz für deine Notizen.
 
-Eine Sache noch, bevor es losgeht: Alles, was du einem KI-Assistenten schreibst, landet auf den Servern eines Unternehmens. Gesundheitsdaten, Kontonummern und die vollen Namen anderer Menschen haben dort nichts zu suchen. In Kapitel 1 zeigen wir dir, wo du einstellst, dass deine Chats nicht zum Training der KI verwendet werden.
+Eine Sache noch: Alles, was du ChatGPT schreibst, landet auf den Servern eines Unternehmens. Gesundheitsdaten, Kontonummern und die vollen Namen anderer Menschen haben dort nichts zu suchen. Wie du einstellst, dass deine Chats nicht zum Training der KI verwendet werden, zeigen wir dir gleich zu Beginn.
 
 ## Los geht’s
 
-Blättere um zu Kapitel 1. Dort richtest du als Erstes deine eigene Morgennachricht ein. Das dauert ungefähr fünf Minuten, also weniger, als dein Partner für „Ich komm gleich“ braucht.
-
-Wir freuen uns, dass du dabei bist.
+Du weißt jetzt, wie dein Morgen aussehen kann und wie die Blüte wächst. Also schnall dich an, denn die beste Version von dir hat gerade erst angefangen. Wir freuen uns, dass du dabei bist.
