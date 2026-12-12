@@ -3,7 +3,7 @@ Es fehlt nur der Mut, dich zu zeigen.*
 
 # Kapitel 7: Persönliche Entwicklung
 
-Dein Zuhause ist aufgeräumt, dein Umfeld gibt dir Rückenwind, und der Küchentisch sieht aus wie ein Möbelstück statt wie ein Archiv. Jetzt steigen wir in den nächsten Lebensbereich ein, in deine persönliche Entwicklung. Auch ihr verschaffen wir mit KI einen Glow-up, denn das schönste Zuhause nützt wenig, wenn du dich selbst noch im Karton mit der Aufschrift „Irgendwann“ verstaut hast.
+Dein Zuhause ist aufgeräumt, dein Umfeld gibt dir Rückenwind, und der Küchentisch sieht endlich aus wie ein Möbelstück. Jetzt steigen wir in den nächsten Lebensbereich ein, in deine persönliche Entwicklung. Auch ihr verschaffen wir mit KI einen Glow-up, denn das schönste Zuhause nützt wenig, wenn du dich selbst noch im Karton mit der Aufschrift „Irgendwann“ verstaut hast.
 
 Sonntag, 21:40 Uhr. Die Wäsche liegt (ungefähr) im Schrank, und du sitzt auf dem Sofa mit dem Gefühl, dass irgendwas fehlt. Im Kühlschrank liegt es nicht, im Terminkalender auch nicht. Es fehlt in der Rubrik „Ich“.
 
@@ -30,13 +30,13 @@ Du lernst dich besser kennen: deine Stärken, deine Muster, die Stellen, an dene
 
 Der Alltag läuft dabei gern auf Autopilot. Du fährst den gleichen Weg zur Arbeit, bestellst die gleiche Pizza und führst die gleichen Diskussionen über die Spülmaschine. Irgendwann merkst du, dass du seit Monaten nichts Neues über dich erfahren hast.
 
-Das ändert sich selten auf Wochenendseminaren. Es ändert sich in kleinen Momenten. Warum triggert mich diese E-Mail so? Weshalb sage ich ja zum dritten Kuchenbasar, obwohl ich Kuchenbasare hasse? Wieso mache ich mich klein, obwohl ich längst groß denken könnte? Wie kann ich meine Fähigkeiten ausleben?
+Veränderung entsteht in kleinen Momenten. Warum triggert mich diese E-Mail so? Weshalb sage ich ja zum dritten Kuchenbasar, obwohl ich Kuchenbasare hasse? Wieso mache ich mich klein, obwohl ich längst groß denken könnte? Wie kann ich meine Fähigkeiten ausleben?
 
 Wer sich solche Fragen stellt, hört auf, sich selbst zu übergehen. Du wirst dir wichtig, setzt eine Grenze und stellst fest, dass die Welt trotzdem weiterdreht. Meistens klingt der erste Satz dafür ungefähr so: „Das schaffe ich diese Woche leider nicht.“
 
 ## Das Zukunfts-Ich
 
-Wo stehst du, und wo willst du hin? Fang mit einem sehr kleinen Zielbild an. Die Übung dient dazu, dass du dein Zukunfts-Ich einmal als Person vor dir siehst, mit der du verhandeln kannst, statt sie als vage Hoffnung mit dir herumzutragen.
+Wo stehst du, und wo willst du hin? Fang mit einem sehr kleinen Zielbild an. Die Übung dient dazu, dass du dein Zukunfts-Ich einmal als Person vor dir siehst, mit der du verhandeln kannst.
 
 **Übung: Dein Zukunfts-Ich.** Du wachst eines Tages auf, und alles fühlt sich leichter und ruhiger an. Nicht perfekt, aber mehr du. Du sitzt mit dem Kaffee am Fenster, die Sonne fällt auf deinen Schoß, und du denkst: Irgendwas ist anders. Welche Dinge hast du in den letzten Wochen anders gemacht, damit du genau hier sitzen kannst?
 
@@ -78,7 +78,7 @@ Hilfreich ist eine kleine Beweisliste: Schreib drei Dinge auf, die du in diesem 
 
 ## Dein Assistent als Sparringspartnerin
 
-Ein Coach, der dich erinnert, Fragen stellt und nachhakt, war früher teuer und musste in den Kalender. Heute übernimmt dein KI-Assistent diese Rolle und hört geduldig zu, auch beim vierten Mal Hin und Her. Das trainiert dein Selbstbild, so wie ein Spaziergang die Beine trainiert.
+Ein Coach, der dich erinnert, Fragen stellt und nachhakt, war früher teuer und musste in den Kalender. Heute übernimmt dein KI-Assistent diese Rolle und hört geduldig zu, auch beim vierten Mal Hin und Her. Das trainiert dein Selbstbild, so wie Dehnen am Morgen die Schultern lockert.
 
 Stark ist das Gedächtnis. Wenn du es erlaubst, merkt sich dein Assistent, was du dir vornimmst, und fragt zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ Das ist eine Sparringspartnerin, die deine Vorsätze nicht vergisst, auch wenn du sie schon vergessen hast. Sie kennt dein Zukunfts-Ich, deine Ziele und die Sätze, die dich bremsen, und deshalb wird sie mit jedem Gespräch treffsicherer.
 

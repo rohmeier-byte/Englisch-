@@ -8,7 +8,7 @@ Es ist 6:50 Uhr. Du schlägst die Augen auf, und das Erste, was du siehst, ist d
 
 Dann gibt es den anderen Morgen. Die Sonne fällt aufs Fensterbrett, die Pflanze hat überlebt, die Tischplatte ist frei, und auf dem Stuhl steht tatsächlich nur ein Stuhl. Du atmest tief ein und fühlst dich einfach wohl. Den Unterschied macht dein Blick, der den ganzen Tag über Dinge auffängt, die leise „Erledige mich“ rufen.
 
-Dein Umfeld wirkt auf dich, jeden Tag und jede Minute. Es kann dich inspirieren oder ausbremsen, dir Kraft geben oder welche abziehen. Dein Zuhause sollte dich abends empfangen wie ein guter Freund, mit Ruhe, Geborgenheit und einem tiefen Atemzug, der sagt: Hier bist du richtig. Stattdessen schiebst du Besuch lieber auf, weil du vorher noch drei Dinge in den Flur räumen müsstest. Egal, ob du gerade zwischen Wäscheberg und Papierchaos dein Sofa suchst oder dein Zuhause schon ein kleiner Tempel ist: Du kannst dein Umfeld gestalten, und deine KI hilft dir dabei.
+Dein Umfeld wirkt auf dich, jeden Tag und jede Minute. Es kann dich inspirieren oder ausbremsen, dir Kraft geben oder welche abziehen. Dein Zuhause sollte dich abends empfangen wie ein guter Freund, mit Ruhe, Geborgenheit und einem tiefen Atemzug, der sagt: Hier bist du richtig. Tatsächlich schiebst du Besuch lieber auf, weil du vorher noch drei Dinge in den Flur räumen müsstest. Egal, ob du gerade zwischen Wäscheberg und Papierchaos dein Sofa suchst oder dein Zuhause schon ein kleiner Tempel ist: Du kannst dein Umfeld gestalten, und deine KI hilft dir dabei.
 
 ## Selbstcheck: Wie sieht es bei dir aus?
 
@@ -30,7 +30,7 @@ Warum Unordnung so müde macht, lässt sich im Alltag gut beobachten. Jeder Hauf
 
 Drei Dinge machen aus einer Wohnung einen Ort, der dich auflädt.
 
-**Sicherheit und Geborgenheit.** Du kommst abends heim und kannst abschalten. Du hast einen Rückzugsort, und sei es nur die Ecke mit der Decke. Dafür helfen kleine Dinge wie warmes Licht am Abend, ein Duft, den du magst (Lavendel beruhigt viele, Zitrus macht munter), und eine Trennung zwischen dem Platz, an dem du arbeitest, und dem, an dem du dich erholst. Der Laptop gehört nicht neben das Kopfkissen, auch wenn er dort so schön warm wird.
+**Sicherheit und Geborgenheit.** Du kommst abends heim und kannst abschalten. Du hast einen Rückzugsort, und sei es nur die Ecke mit der Decke. Dafür helfen kleine Dinge wie warmes Licht am Abend, ein Duft, den du magst, und eine Trennung zwischen dem Platz, an dem du arbeitest, und dem, an dem du dich erholst. Der Laptop gehört nicht neben das Kopfkissen, auch wenn er dort so schön warm wird.
 
 **Energie und Inspiration.** Manche Orte machen dich wach und lebendig, andere wirken erdrückend und träge. Dein Zuhause darf dich inspirieren. Manche Frauen brauchen dafür Pflanzen, andere ein Regal mit Büchern, wieder andere eine einzige schöne Wand. Ein paar Kerzen, eine Decke und ein umgestelltes Sofa reichen oft aus, damit ein Raum frisch wirkt. Frag dich auch, ob du in der richtigen Umgebung lebst. Brauchst du das Brummen der Stadt, oder tut dir Weite gut?
 
@@ -94,7 +94,7 @@ Das Halten fällt schwerer als das Aussortieren. Ein paar kleine Regeln tragen w
 
 ## Digitaler Minimalismus
 
-Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem Stuhl. Tausende ungelesene Mails, eine Fotomediathek mit 14 Versionen desselben Sonnenuntergangs und ein Feed, der dich um 23 Uhr noch einmal schnell „was nachsehen“ lässt, bis es 23:50 Uhr ist. Die Bildschirmzeit findest du in den Einstellungen deines Handys, dort siehst du schwarz auf weiß, wie viele Stunden dein Daumen schon geleistet hat. Mit dieser Zahl im Gepäck bekommst du von deiner KI einen Plan, der zu deinen Zeitfressern passt, statt allgemeiner Ratschläge.
+Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem Stuhl. Tausende ungelesene Mails, eine Fotomediathek mit 14 Versionen desselben Sonnenuntergangs und ein Feed, der dich um 23 Uhr noch einmal schnell „was nachsehen“ lässt, bis es 23:50 Uhr ist. Die Bildschirmzeit findest du in den Einstellungen deines Handys, dort siehst du schwarz auf weiß, wie viele Stunden dein Daumen schon geleistet hat. Mit dieser Zahl im Gepäck bekommst du von deiner KI einen Plan, der zu deinen Zeitfressern passt.
 
 **Prompt:**
 
