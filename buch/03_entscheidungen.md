@@ -37,3 +37,9 @@
   - Kapitel 1 erklärt ChatGPT sanft: Alltagsszene, was ChatGPT ist, erste einfache Fragen, Erinnerungsfunktion. Die Morgennachricht als geplante Aufgabe wandert als Bonus in den Schluss.
   - Glow-up-Level als wachsender Balken wie im alten Buch, modern und schwarzweiß, 10 Prozent pro Kapitel (Kapitel 1 = 10, Kapitel 10 = 100). Darunter Rückblick in einem Satz und Überleitung zum nächsten Bereich. Im Markdown steht dafür `<!-- GLOWUP 40 -->`, der Satz setzt daraus die Grafik.
   - Vorgehen: Erst Einleitung, Kapitel 1 und Kapitel 4 als Probe umbauen, dann die übrigen Kapitel.
+
+## 19. Korrektur nach der Probe Runde 3 (dauerhafte Regeln, 12.12.2026)
+- ChatGPT ist nur das Einstiegsbeispiel in Einleitung und Kapitel 1. Danach heißt es meist „deine KI“ oder „dein Assistent“, weil jede KI funktioniert. Das Wort ChatGPT sparsam verwenden, höchstens ein- bis zweimal pro Kapitel. Andere Anbieter weiterhin nicht aufzählen.
+- Datenschutz wird einmal kurz erwähnt (Kapitel 1). In den anderen Kapiteln keine Datenschutzabsätze, höchstens ein halber Satz, wo ein Prompt sonst zu Leichtsinn verleiten würde.
+- Struktur jedes Lebensbereichs: Am Anfang steht klar, dass wir jetzt in den nächsten Lebensbereich einsteigen, um ihm mit KI einen Glow-up zu verschaffen. Ein Bild der Blüte ist dafür nicht nötig. Danach folgt die Alltagsszene mit Kontext aus dem alten Buch. Die Reihenfolge der Kapitel bleibt.
+- Die Probe (Einleitung, Kapitel 1 und 4) ist im Ton freigegeben. Die übrigen Kapitel werden nach demselben Muster umgebaut.

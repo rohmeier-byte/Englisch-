@@ -45,7 +45,8 @@ Was diese Stellen gemeinsam haben: Man sieht ein Bild vor sich und kennt das Det
 
 - Prompts ohne Platzhalter wie [Uhrzeit] oder [Anzahl]. Jeder Prompt ist mit einem konkreten Beispiel ausgefüllt, das die Leserin selbst austauscht.
 
-- ChatGPT ist das Haupttool. Andere Anbieter höchstens einmal nennen.
+- ChatGPT nur als Einstiegsbeispiel. Danach meist „deine KI“ oder „dein Assistent“. Andere Anbieter nicht aufzählen.
+- Datenschutz nur einmal im Buch kurz erwähnen.
 - Keine Kapitelverweise in Klammern und wenige Klammern im Fließtext.
 - Jeder Prompt und jede Übung bekommt einen Satz, wozu sie gut ist.
 - Telefonseelsorge und Fachleute nur einmal im Buch erwähnen.
