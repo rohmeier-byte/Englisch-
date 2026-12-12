@@ -21,7 +21,7 @@ Beantworte die Fragen schnell und ohne Publikum.
 - Bei welcher Entscheidung weißt du eigentlich längst, was du willst, fragst aber trotzdem noch drei Leute?
 - Was würdest du heute anders machen, wenn du dir selbst mehr vertraust als den Erwartungen anderer?
 
-Hast du bei zwei Fragen innerlich genickt, ist dieses Kapitel für dich gebaut.
+Hast du bei zwei Fragen genickt, ist dieses Kapitel für dich gebaut.
 
 ## Selbstverwirklichung: das Leben, das zu dir passt
 
@@ -41,7 +41,7 @@ Ein Satz sitzt erst, wenn er einmal laut durch deinen Mund gegangen ist. Deshalb
 
 > Ich möchte in einem Meeting am Donnerstag ansprechen, dass das Projekt seit drei Wochen ohne klare Zuständigkeiten läuft, und die Leitung für den Kundenteil übernehmen. Mein Problem: Ich entschuldige mich und benutze Konjunktive. Formuliere mir drei Versionen eines klaren Satzes, kurz genug für eine Atemlänge. Spiel danach den Kollegen, der mir widerspricht, und sag mir nach jeder Runde, wo ich mich wieder kleingemacht habe.
 
-Dabei entstehen drei Satzvarianten und ein Probelauf mit einem Gegenüber, das dich nicht ausbremst. Sprich den Prompt und deine Antworten ruhig laut ein, auf dem Sofa, im Auto oder in der Küche, wenn niemand zuhört.
+Du bekommst drei Satzvarianten und ein Gegenüber, das dich nicht ausbremst. Sprich den Prompt und deine Antworten ruhig laut ein, auf dem Sofa, im Auto oder in der Küche, wenn niemand zuhört.
 
 Deine KI kann sich merken, wer du bist und was dir wichtig ist, und sie kennt dich nur so gut, wie du ihr von dir erzählst. Mit dieser Frage bekommst du den Blick von außen, den dir sonst nur die beste Freundin gibt.
 
@@ -55,7 +55,7 @@ Du bekommst ein Bild von dir, das schmeichelhafter ausfällt als dein Selbstbild
 
 Sobald du anfängst, deinen eigenen Weg zu gehen, steht er in der Tür: der Perfektionismus. Er trägt Blazer, hat eine Checkliste dabei und wirkt hilfsbereit. Er sagt Dinge wie „Das muss noch mal überarbeitet werden“ oder „Warte lieber, bis du es ganz sicher weißt“. Oft steckt Angst in schönem Gewand dahinter: Angst, nicht zu genügen, Fehler zu machen, gesehen zu werden und nicht zu gefallen.
 
-Er will dich schützen, und das ist nett gemeint. Nur hält er dich dabei an der Garderobe fest, während drinnen die Party läuft. Den perfekten Plan gibt es nicht, also gehst du mit zittrigen Knien los und wirst unterwegs besser. Viele Erwartungen, die dich bremsen, hast du nie unterschrieben.
+Er will dich schützen, hält dich dabei aber an der Garderobe fest, während drinnen die Party läuft. Den perfekten Plan gibt es nicht, also gehst du mit zittrigen Knien los und wirst unterwegs besser.
 
 Im Alltag sieht er harmlos aus. Die Einladung zum Geburtstag wartet seit Tagen im Entwurf, weil „Kommt gern vorbei“ plötzlich zu beiläufig wirkt. Die Mail an die Schulleitung hast du viermal umgestellt, und die Information darin war schon beim ersten Mal vollständig.
 
@@ -81,7 +81,7 @@ Dein Assistent hilft dir, deine eigene Stimme zu hören, weil er dich nie unterb
 
 > Ich muss meiner Chefin absagen, die mich gebeten hat, zusätzlich zu meinem Projekt die Weihnachtsfeier zu organisieren. Schreib mir drei Versionen eines Neins mit höchstens drei Sätzen: eine sachlich, eine herzlich, eine kurz und bestimmt. Streich alle Entschuldigungen raus, die ich nicht brauche.
 
-Du bekommst drei Absagen zur Auswahl. Nimm die, bei der dein Magen am ruhigsten bleibt, und schick sie ab, bevor du es dir wieder anders überlegst.
+Nimm die Absage, bei der dein Magen am ruhigsten bleibt, und schick sie ab, bevor du es dir anders überlegst.
 
 Das ist Training für den Ernstfall. Du übst das Nein erst im Chat, dann beim Abendessen und irgendwann im Meeting. Mit jeder Runde wird der Satz kürzer und die Pause danach weniger peinlich. Die Pause gehört dazu. Wer nach einem klaren Satz zwei Sekunden Stille aushält, wirkt sicherer, als er sich fühlt.
 
@@ -97,9 +97,9 @@ Solche Fragen holen dich zu dir zurück, weil sie dich nach dem Warum fragen und
 
 **Prompt:**
 
-> Frag mich nicht, was ich schaffen muss, sondern was ich erschaffen möchte. Stell mir drei Fragen, eine nach der anderen. Danach beschreibst du mir einen Tag, an dem ich abends alles Wichtige erledigt habe und mich auch gut fühle. Zum Schluss nennst du drei Gedanken, die mich klein halten, und wie ich denken würde, wenn ich mir vertraue.
+> Stell mir drei Fragen, eine nach der anderen, und frag dabei nach dem, was ich erschaffen möchte. Danach beschreibst du mir einen Tag, an dem ich abends alles Wichtige erledigt habe und mich auch gut fühle. Zum Schluss nennst du drei Gedanken, die mich klein halten, und wie ich denken würde, wenn ich mir vertraue.
 
-Du bekommst einen Tag, den du dir wirklich wünschst, und drei Gedanken, die du ab sofort misstrauisch beäugen kannst.
+Du bekommst einen Tag, den du dir wünschst, und drei Gedanken, die du ab sofort misstrauisch beäugen kannst.
 
 ## Werte: dein persönlicher Algorithmus des Guten
 
@@ -111,13 +111,13 @@ Werte werden im Alltag an Kleinigkeiten sichtbar. Wer Verlässlichkeit hoch hän
 
 Welche drei Werte sind dir so wichtig, dass du sie auch in schwierigen Situationen nicht aus den Augen verlieren willst? Lebst du im Alltag danach? Oder gibt es Momente, in denen du dagegen handelst, weil es gerade bequemer ist?
 
-Werte sind der Kompass für Entscheidungen, und die meisten von uns haben ihn noch nie bewusst aufgeklappt. Das geht im Gespräch am leichtesten, weil dein Assistent so lange fragt, bis die Antwort nach dir klingt.
+Werte sind der Kompass für Entscheidungen, und die meisten haben ihn noch nie aufgeklappt. Im Gespräch geht das am leichtesten, weil dein Assistent so lange fragt, bis die Antwort nach dir klingt.
 
 **Prompt:**
 
 > Führe mich durch eine Übung, mit der ich meine drei wichtigsten Werte herausfinde. Stell mir eine Frage nach der anderen und warte jeweils auf meine Antwort. Am Ende fasst du die Werte zusammen und schlägst mir pro Wert eine konkrete Handlung für diese Woche vor.
 
-Du bekommst eine Übung im Gesprächsformat, bei der am Ende drei Werte und drei Handlungen auf dem Tisch liegen.
+Am Ende liegen drei Werte und drei Handlungen auf dem Tisch.
 
 ## Freundlichkeit: unterschätzt und unbequem effektiv
 
@@ -125,7 +125,7 @@ Freundlichkeit hat ein Imageproblem. Viele halten sie für „nett, aber nicht w
 
 Freundlichkeit lässt sich üben, wie ein Muskel, der nach drei Wochen Büro-Sofa-Kombination eingerostet ist. Eine liebevolle Nachricht an Menschen, die damit nicht rechnen. Ein Kompliment, das du ernst meinst. Zuhören, bis die andere ausgeredet hat, und erst dann die Antwort sortieren.
 
-Dein Assistent hilft dir, Worte zu finden, wenn dir gerade keine einfallen. Die Regel lautet, dass du das Ergebnis so umformst, dass du dich in jedem Satz wiedererkennst. Es soll nach dir klingen, der Textbaustein bleibt draußen. Eine Mail, die Wärme zeigt, ist Freundlichkeit im Praxistest.
+Dein Assistent hilft dir, Worte zu finden, wenn dir gerade keine einfallen. Die Regel lautet, dass du das Ergebnis so umformst, dass du dich in jedem Satz wiedererkennst. Es soll nach dir klingen, der Textbaustein bleibt draußen. 
 
 **Prompt:**
 
@@ -133,13 +133,13 @@ Dein Assistent hilft dir, Worte zu finden, wenn dir gerade keine einfallen. Die 
 
 Dabei entsteht ein Text, der nach dir klingt, weil dein Detail darin steckt.
 
-Auch Führung bekommt so einen menschlichen Ton. Ein Briefing, das Zahlen und Zusammenhalt zusammenbringt, ist schnell geschrieben und wirkt lange.
+Auch Führung bekommt so einen menschlichen Ton, und das Briefing ist schnell geschrieben.
 
 **Prompt:**
 
 > Formuliere ein Wochenbriefing für mein Team, das Leistung und Menschlichkeit zusammenbringt. Inhalt der Woche: Abgabe des Angebots am Mittwoch, zwei Krankmeldungen im Team, Lob vom Kunden für den letzten Entwurf, Teamfrühstück am Freitag. Ton: warm, direkt, ohne Floskeln.
 
-Du bekommst einen Entwurf, den du in fünf Minuten in deine Worte bringst. Das leere Dokument bleibt dir erspart.
+Du bekommst einen Entwurf, den du in fünf Minuten in deine Worte bringst.
 
 ## Führen mit Herz und Strategie
 
@@ -153,13 +153,13 @@ Lass den Assistenten Protokolle und Terminlisten sortieren und nutze die gewonne
 
 Nina ist zweifache Mutter und arbeitet in Teilzeit im Büro. Sie fühlte sich zerrissen zwischen Familie, Job und dem leisen Wunsch, wieder sie selbst zu sein. Ihr Kalender kannte jeden Zahnarzttermin der Kinder, aber keinen für sie.
 
-Als sie anfing, die KI auszuprobieren, wollte sie eigentlich nur eine Geburtstagskarte für ihre Schwester gestalten. Es wurde eine mit Wortwitz, selbst gemalter Illustration und einem Spruch, über den die halbe Verwandtschaft lachte. Danach kamen weitere. Der Assistent half ihr, Ideen zu sortieren, Texte zu verfeinern und den Mut zu fassen, die Karten tatsächlich zu zeigen.
+Als sie anfing, die KI auszuprobieren, wollte sie eigentlich nur eine Geburtstagskarte für ihre Schwester gestalten. Es wurde eine mit Wortwitz, selbst gemalter Illustration und einem Spruch, über den die halbe Verwandtschaft lachte. Danach kamen weitere. Der Assistent half ihr, Ideen zu sortieren, Texte zu feilen und den Mut zu fassen, die Karten zu zeigen.
 
-Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, mit dem Titel „Karten“, dienstags von 20 bis 21 Uhr, mit Alarm und allem, wie einen Zahnarzttermin. Der Termin hat seitdem Vorrang vor der Wäsche. Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Atemlänge passte. An einem Dienstag um 9:40 Uhr sagte sie ihn laut, ohne „vielleicht“ und ohne „nur kurz“: „Ich schlage vor, wir stellen das Projekt auf Donnerstag um.“ Es wurde kurz still, dann nickte die Runde, und niemand fragte, ob sie sich das auch wirklich überlegt habe. Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
+Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, Titel „Karten“, dienstags von 20 bis 21 Uhr, mit Alarm wie ein Zahnarzttermin. Der Termin hat seitdem Vorrang vor der Wäsche. Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Atemlänge passte. An einem Dienstag um 9:40 Uhr sagte sie ihn laut, ohne „vielleicht“ und ohne „nur kurz“: „Ich schlage vor, wir stellen das Projekt auf Donnerstag um.“ Es wurde kurz still, dann nickte die Runde, und niemand fragte, ob sie sich das auch wirklich überlegt habe. Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
 
 ## Mini-Action: dein 7-Tage-Glow-up
 
-Heute nur eine Sache. Eine Woche mit kleinen Aufgaben macht aus guten Vorsätzen eine Gewohnheit, und zehn Minuten am Tag passen auch in einen vollen Kalender. Gib deinem Assistenten diesen Prompt:
+Heute nur eine Sache. Zehn Minuten am Tag passen auch in einen vollen Kalender und machen aus guten Vorsätzen eine Gewohnheit. Gib deinem Assistenten diesen Prompt:
 
 **Prompt:**
 
