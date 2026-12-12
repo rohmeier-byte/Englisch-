@@ -1,3 +1,4 @@
+import os
 """Baut das ganze Buch als Word Datei im Format 6,125 x 9,25 Zoll mit eingebetteter Schrift Inter.
 
 Ablauf: Kapitel aufbereiten -> pandoc mit eigener Vorlage -> Abschnitte, Fußzeile und Schriften
@@ -16,6 +17,9 @@ OUT.mkdir(exist_ok=True); TMP.mkdir(exist_ok=True)
 DATEIEN = ["00_einleitung", "01_neue_welt", "02_lebensrad", "03_gesundheit", "04_beruf_geld",
            "05_beziehungen", "06_zuhause", "07_entwicklung", "08_achtsamkeit_intuition",
            "09_manifestation", "10_weiblichkeit_werte"]
+# Teilausgabe zum Lesen: AUSWAHL="00_einleitung,01_neue_welt" NAME="Probe"
+if os.environ.get("AUSWAHL"):
+    DATEIEN = os.environ["AUSWAHL"].split(",")
 
 TITEL = "High Tech, High Vibes, Happy Life"
 UNTERTITEL = "Glow-up für dein Leben mit Köpfchen und KI"
@@ -291,7 +295,7 @@ def bauen(toc_seiten=None):
     roh = TMP / "roh.docx"
     subprocess.run(["pandoc", str(TMP / "buch.md"), "-f", "markdown+task_lists", "-o", str(roh),
                     "--reference-doc", str(vorlage_bauen())], check=True)
-    ziel = OUT / "High_Tech_High_Vibes_Happy_Life_Stand_2026.docx"
+    ziel = OUT / (os.environ.get("NAME", "High_Tech_High_Vibes_Happy_Life_Stand_2026") + ".docx")
     nachbearbeiten(roh, ziel)
     return ziel, eintraege
 

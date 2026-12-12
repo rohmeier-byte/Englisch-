@@ -52,7 +52,7 @@ Heraus kommt eine Übersicht, die du in Excel weiterpflegst oder als Seite in ei
 
 ### Excel: Zahlen auf Bestellung
 
-Auswertungen in Excel fühlten sich lange an wie ein Vortrag auf Finnisch. Man nickt, versteht ein Wort („Tabelle“) und hofft, dass niemand Fragen stellt. Die Wende kam mit der Idee, die Auswertung einfach zu bestellen wie einen Salat im Restaurant. Du beschreibst, was du sehen willst, und ChatGPT sagt dir, was du anklicken musst. Wer im Meeting erklären kann, warum der Umsatz im März eingebrochen ist, wird in der nächsten Runde gefragt. Dir bringt es Luft, weil aus einem Nachmittag mit Formeln ein Kaffee mit Anleitung wird.
+Auswertungen in Excel fühlten sich lange an wie ein Vortrag auf Finnisch. Man nickt, versteht ein Wort („Tabelle“) und hofft, dass niemand Fragen stellt. Die Wende kam mit der Idee, die Auswertung einfach zu bestellen wie einen Salat im Restaurant. Du beschreibst, was du sehen willst, und ChatGPT sagt dir, was du anklicken musst. Wer im Meeting erklären kann, warum der Umsatz im März eingebrochen ist, wird in der nächsten Runde gefragt. Du sparst dabei Nerven, weil aus einem Nachmittag mit Formeln ein Kaffee mit Anleitung wird.
 
 **Prompt:**
 
@@ -62,7 +62,7 @@ Du bekommst eine Anleitung, die du neben das Excel-Fenster legst.
 
 ### Präsentationen in einer Viertelstunde
 
-Du hast eine Stunde Zeit, brauchst zwölf Folien, und die Vorlage der Firma sieht aus wie ein Behördenbescheid aus den Neunzigern. ChatGPT baut dir in wenigen Minuten die Gliederung samt Texten für jede Folie, und du kürzt, was zu viel ist. Das verschafft dir Luft, weil die leere erste Folie das Schlimmste an jeder Präsentation ist, und die hast du dann nie mehr. Eine Stellschraube, die viel bringt: Gib jeder Folie als Titel eine ganze Aussage wie „Der Umsatz wächst im Süden“. Das Einzelwort „Umsatz“ sagt dem Publikum nichts.
+Du hast eine Stunde Zeit, brauchst zwölf Folien, und die Vorlage der Firma sieht aus wie ein Behördenbescheid aus den Neunzigern. ChatGPT baut dir in wenigen Minuten die Gliederung samt Texten für jede Folie, und du kürzt, was zu viel ist. Das nimmt Druck raus, weil die leere erste Folie das Schlimmste an jeder Präsentation ist, und die hast du dann nie mehr. Eine Stellschraube, die viel bringt: Gib jeder Folie als Titel eine ganze Aussage wie „Der Umsatz wächst im Süden“. Das Einzelwort „Umsatz“ sagt dem Publikum nichts.
 
 **Prompt:**
 
@@ -72,7 +72,7 @@ Die Gliederung übernimmst du in die Präsentationssoftware deiner Firma, und ku
 
 ### Recherche: Die Kollegin, die nie Mittagspause macht
 
-Ein KI-Agent erledigt Schritte selbst und liefert mehr als eine Antwort. Er recherchiert, vergleicht Quellen und legt dir am Ende ein Ergebnis hin, etwa vor einem Kundengespräch. Das verschafft dir Luft, weil die Vorbereitung auf eine halbe Stunde schrumpft.
+Ein KI-Agent erledigt Schritte selbst und liefert mehr als eine Antwort. Er recherchiert, vergleicht Quellen und legt dir am Ende ein Ergebnis hin, etwa vor einem Kundengespräch. So schrumpft die Vorbereitung auf eine halbe Stunde.
 
 **Prompt:**
 
@@ -82,9 +82,9 @@ Das Ergebnis ist ein Steckbrief mit Gesprächsansätzen. Prüfe die Quellen kurz
 
 ### Meeting-Notizen und englische Mails
 
-Mitschreiben ist die Disziplin, in der man gleichzeitig zuhören, tippen und klug aussehen soll. Lass es. Sprich direkt nach dem Termin drei Minuten lang auf, was beschlossen wurde, und ChatGPT macht daraus Protokoll und To-do-Liste mit Namen. Das schenkt dir Luft, weil du im Meeting zuhören kannst und das Protokoll fertig ist, bevor die anderen ihren Kaffee ausgetrunken haben. Frag vorher alle Beteiligten, ob eine Aufnahme okay ist, und lass keine vertraulichen Kundendaten in den Chat wandern.
+Mitschreiben ist die Disziplin, in der man gleichzeitig zuhören, tippen und klug aussehen soll. Lass es. Sprich direkt nach dem Termin drei Minuten lang auf, was beschlossen wurde, und ChatGPT macht daraus Protokoll und To-do-Liste mit Namen. Dadurch kannst du im Meeting zuhören, und das Protokoll ist fertig, bevor die anderen ihren Kaffee ausgetrunken haben. Frag vorher alle Beteiligten, ob eine Aufnahme okay ist, und lass keine vertraulichen Kundendaten in den Chat wandern.
 
-Auch für Mails und Konzepte auf Englisch hilft dir ChatGPT. Du schreibst auf Deutsch, was du sagen willst, und bekommst eine Fassung, die klingt wie von jemandem, der den Konjunktiv beherrscht. Die Mail an den Kunden in London ist so in zwei Minuten fertig statt in zwanzig.
+Auch für Mails und Konzepte auf Englisch hilft dir ChatGPT. Du schreibst auf Deutsch, was du sagen willst, und bekommst eine Fassung, die klingt wie von jemandem, der den Konjunktiv beherrscht. Die Mail an den Kunden in London ist so in zwei Minuten fertig, früher hat das zwanzig gedauert.
 
 **Prompt:**
 
@@ -94,7 +94,7 @@ Du bekommst ein Protokoll, eine Aufgabenliste und eine Mail, die du nur noch abs
 
 ### Dein Karriere-Check am Monatsende
 
-Gönn dir deshalb einmal im Monat zwanzig Minuten mit ChatGPT, am besten samstags mit Kaffee und ohne Posteingang. Das verschafft dir Luft, weil du beim Jahresgespräch nicht erst überlegen musst, was du eigentlich erreicht hast.
+Gönn dir einmal im Monat zwanzig Minuten mit ChatGPT, am besten samstags mit Kaffee und ohne Posteingang. Das gibt dir Rückhalt, weil du beim Jahresgespräch nicht erst überlegen musst, was du eigentlich erreicht hast.
 
 **Prompt:**
 
@@ -104,7 +104,7 @@ Du bekommst eine Vorlage, die du in ein Projekt legst, damit ChatGPT nächsten M
 
 ## Gehaltsverhandlung: Üben mit dem knausrigen Chef
 
-Hier macht KI den größten Unterschied. Die meisten Frauen haben das Gespräch hundertmal im Kopf geführt, unter der Dusche, immer mit besserem Ende als in echt. ChatGPT spielt jetzt den Chef, der sich blöd stellt, auf das Budget verweist und „Da muss ich erst Rücksprache halten“ sagt. Das trainiert deine Gelassenheit, so wie Treppensteigen die Waden trainiert. Du übst, bis dein Puls ruhig bleibt.
+Hier macht KI den größten Unterschied. Viele Frauen haben das Gespräch hundertmal im Kopf geführt, unter der Dusche, immer mit besserem Ende als in echt. ChatGPT spielt jetzt den Chef, der sich blöd stellt, auf das Budget verweist und „Da muss ich erst Rücksprache halten“ sagt. Das trainiert deine Gelassenheit, so wie Treppensteigen die Waden trainiert. Du übst, bis dein Puls ruhig bleibt.
 
 **Prompt:**
 
@@ -116,7 +116,7 @@ Zum Schluss lass dir das Wichtigste aus dem Übungsgespräch zusammenfassen. Wel
 
 ## Geld als Werkzeug für Freiheit
 
-Geld ist mehr als eine Zahl auf deinem Konto. Es beeinflusst, wie sicher du dich fühlst, welche Entscheidungen du treffen kannst und wie viel Freiheit du im Alltag erlebst. Viele Frauen verdienen ordentlich und haben trotzdem nie gelernt, mit Geld auf gutem Fuß zu stehen. Das liegt selten an den Zahlen. Es liegt an den Sätzen, die sie über Geld im Kopf mitschleppen.
+Geld ist mehr als eine Zahl auf deinem Konto. Es beeinflusst, wie sicher du dich fühlst, welche Entscheidungen du treffen kannst und wie viel Freiheit du im Alltag erlebst. Viele Frauen verdienen ordentlich und haben trotzdem nie gelernt, mit Geld auf gutem Fuß zu stehen. Meistens bremsen sie die Sätze, die sie über Geld im Kopf mitschleppen.
 
 Ist dein Konto ein Ruhepol, oder gleicht es eher einer Spardose mit Loch? Wer sich nach Freiheit, Sicherheit und ein bisschen Luxus sehnt, nimmt sich selbst ernst. In diesem Teil geht es um Mindset und Struktur. Geld wird dabei zum Werkzeug, mit dem du dir Freiheit baust, und ChatGPT rechnet, sortiert und formuliert mit.
 
@@ -144,7 +144,7 @@ ChatGPT erkennt Muster in deinen Sätzen, die du selbst nach dem dritten Kaffee 
 
 > Ich habe diese Überzeugungen über Geld: „Über Geld spricht man nicht.“ „Ich kann nicht mit Geld umgehen.“ „Reich werden nur die anderen.“ Bitte stell mir drei Fragen, mit denen ich herausfinde, woher sie kommen. Dann schlag mir zu jedem Satz eine realistische Alternative vor, die ich ohne Augenrollen aussprechen kann. Keine Affirmationen mit Glitzer.
 
-Du bekommst Sätze, die du dir auf einen Zettel schreiben kannst, ohne dass dein innerer Kritiker mit den Augen rollt.
+Du bekommst Sätze, die du dir auf einen Zettel schreiben kannst, ohne dass dein innerer Kritiker die Stirn runzelt.
 
 ## Das Drei-Konten-Modell: 70, 20, 10
 
@@ -154,7 +154,7 @@ Die Idee ist einfach und deshalb gut. Dein Einkommen wird beim Eintreffen auf dr
 
 **2. Spaß-Konto (etwa 20 Prozent).** Restaurant, Kino, Wochenendtrip, Kleidung, der Kurs, den du schon ewig machen wolltest. Eine eigene Karte dafür hilft. Ist das Geld weg, ist es weg, und du gibst es trotzdem mit gutem Gewissen aus, weil es genau dafür da war.
 
-**3. Spar-Konto (etwa 10 Prozent).** Notgroschen und Rücklagen für große Ziele wie Weiterbildung oder Sabbatical. Überweise gleich am Monatsanfang. Was nicht auf dem Konto liegt, gibst du nicht aus.
+**3. Spar-Konto (etwa 10 Prozent).** Notgroschen und Rücklagen für große Ziele wie Weiterbildung oder Sabbatical. Überweise gleich am Monatsanfang. Was gar nicht erst auf dem Girokonto liegt, gibst du nicht aus.
 
 **Zum Notgroschen:** Das ist dein Puffer für Dinge, die nie im Plan stehen: die Waschmaschine, die ausgerechnet vor dem Urlaub aufgibt, die Zahnarztrechnung, ein paar Monate zwischen zwei Jobs. Eine gängige Faustregel nennt drei Monatsausgaben als Ziel. Das klingt nach einem Berg, deshalb fang klein an. Das erste Etappenziel ist ein Betrag, der die nächste Reparatur abfedert, damit du nicht den Dispo oder die Familie fragen musst. Danach wächst der Puffer mit jedem Dauerauftrag von allein.
 
@@ -185,7 +185,7 @@ Mit einer Zahl fürs Ziel und einer für den Anfang fällt dir der Notgroschen l
 
 **Prompt für deinen Notgroschen:**
 
-> Mein Monatsnetto beträgt 2.200 Euro, meine Fixkosten liegen bei 1.500 Euro. Ich möchte einen Notgroschen aufbauen. Rechne mir drei Monatsausgaben auf Basis der Fixkosten als Ziel aus, schlage mir einen ersten kleinen Meilenstein vor und sag mir, wie viele Monate ich bei 150 Euro pro Monat brauche. Keine Produkte, nur Rechnung.
+> Mein Monatsnetto beträgt 2.200 Euro, meine Fixkosten liegen bei 1.500 Euro. Ich möchte einen Notgroschen aufbauen. Rechne mir drei Monatsausgaben auf Basis der Fixkosten als Ziel aus, schlage mir einen ersten kleinen Meilenstein vor und sag mir, wie viele Monate ich bei 150 Euro pro Monat brauche. Bitte ohne Produktempfehlungen.
 
 Das Ergebnis ist eine Zahl für das Ziel und eine für den Anfang.
 
@@ -199,7 +199,7 @@ Jeden Morgen, wenn der Kaffee durchläuft, kannst du diese kleine Routine einbau
 2. **Triff eine Geldentscheidung,** und zwar eine, die du aussprichst: kaufen, ablehnen, zur Seite legen.
 3. **Lies abends drei Minuten** etwas über Finanzen, am besten im Buchtipp unten.
 
-Wenn dir das zu viel Disziplin am Morgen ist, lass dir den Gedanken des Tages von ChatGPT schicken. Die Frage lässt sich auch als geplante Aufgabe einrichten, dann steht der Impuls morgens von allein auf dem Handy.
+Wenn dir das zu viel Disziplin am Morgen ist, lass dir den Gedanken des Tages von ChatGPT schicken. Die Frage lässt sich auch als geplante Aufgabe einrichten, dann steht der Impuls morgens von allein auf dem Handy. Wie das geht, steht als Bonus am Ende des Buchs.
 
 **Prompt:**
 
@@ -215,11 +215,11 @@ An einem Sonntagabend diktierte sie ChatGPT per Sprachnachricht alles, was sie i
 
 In derselben Woche richtete sie das Drei-Konten-Modell ein und ließ ihre Abbuchungen sortieren. Es waren elf Abos. Drei davon kannte sie nicht einmal. Die Kündigungen schrieb ChatGPT, sie schickte sie ab, und der Monat hatte plötzlich 80 Euro mehr Luft.
 
-Dann kam die Gehaltsverhandlung. Sarah übte dreimal mit der KI als knausrigem Chef, der bei jeder ihrer Forderungen auf das Budget verwies. Beim dritten Mal hörte sie auf, sich zu entschuldigen, bevor sie etwas sagte. Im Gespräch bekam sie eine Erhöhung (etwas unter ihrer Wunschzahl) und die Zusage, in einem halben Jahr über eine neue Rolle zu sprechen. Der Termin dafür steht im Kalender. Er ist rot markiert.
+Dann kam die Gehaltsverhandlung. Sarah übte dreimal mit der KI als knausrigem Chef, der bei jeder ihrer Forderungen auf das Budget verwies. Beim dritten Mal hörte sie auf, sich zu entschuldigen, bevor sie etwas sagte. Im Gespräch bekam sie eine Erhöhung, etwas unter ihrer Wunschzahl, und die Zusage, in einem halben Jahr über eine neue Rolle zu sprechen. Der Termin dafür steht im Kalender. Er ist rot markiert.
 
 ## Mini-Action für heute
 
-Frag ChatGPT, welche Aufgabe in deinem Job dir am meisten Kraft raubt und wie du sie vereinfachen, abgeben oder automatisieren kannst. Sprich die Antwort auf die Frage ruhig ein, mit allen Details. Wer danach noch Lust hat, bittet um eine No-Budget-Challenge für die nächste Woche und schaut, wie kreativ der Montag ohne Spontankäufe wird. Mehr ist heute nicht nötig.
+Frag ChatGPT, welche Aufgabe in deinem Job dir am meisten Kraft raubt und wie du sie vereinfachen, abgeben oder automatisieren kannst. Sprich deine Antwort ruhig ein, mit allen Details. Wer danach noch Lust hat, bittet um eine No-Budget-Challenge für die nächste Woche und schaut, wie kreativ der Montag ohne Spontankäufe wird. Mehr ist heute nicht nötig.
 
 ## Buchtipp
 

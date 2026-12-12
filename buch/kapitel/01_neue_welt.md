@@ -7,7 +7,7 @@ Du stehst im Flur, in der einen Hand den Autoschlüssel, in der anderen das Hand
 
 Willkommen im 21. Jahrhundert, in dem dein Handy klüger ist als dein Mathelehrer und dein Kühlschrank dich besser kennt als deine Mutter. Technik ist längst in deinem Alltag angekommen, still und ohne großen Auftritt. Künstliche Intelligenz klingt nach einem großen Wort, aber im Kern hat sie eine ganz einfache Aufgabe. Sie hält dir den Rücken frei. Sie vereinfacht das Komplizierte und ordnet das Zeitraubende, damit du Luft zum Denken hast und zum Atmen.
 
-Es gibt diese Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Du brauchst dann kein Coachingprogramm mit zehn Punkten. Du brauchst eine Idee, einen kleinen Impuls, der die innere Tür einen Spalt weit öffnet. Genau dafür gibt es ChatGPT. Du schreibst oder sprichst mit einem Programm wie mit einer sehr belesenen Kollegin, die nie genervt die Augen verdreht. Blinklicht und Roboterarme gibt es dabei keine, und das Handy lädt sich nachts weiterhin nur über dein Kabel.
+Es gibt diese Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Dann hilft dir eine Idee, ein kleiner Impuls, der die innere Tür einen Spalt weit öffnet. Genau dafür gibt es ChatGPT. Du schreibst oder sprichst mit einem Programm wie mit einer sehr belesenen Kollegin, die nie genervt die Augen verdreht. Blinklicht und Roboterarme gibt es dabei keine, und das Handy lädt sich nachts weiterhin nur über dein Kabel.
 
 In diesem Buch bringst du mit ChatGPT einen Lebensbereich nach dem anderen auf ein neues Level. Jeder Bereich ist ein Blütenblatt deines Lebensrads, und am Ende jedes Kapitels blüht deine Blume ein Stück weiter auf. Der erste Schritt ist der kleinste. Du lernst ChatGPT kennen.
 
@@ -17,7 +17,7 @@ ChatGPT ist ein Programm, mit dem du chatten kannst, getippt oder gesprochen. Du
 
 Im Alltag heißt das zum Beispiel: Du lässt dir eine Mail an die Hausverwaltung formulieren, einen Wochenplan für fünf Menschen mit sechs Terminen sortieren oder erklären, was der Brief vom Amt eigentlich von dir will. Du fotografierst den Kühlschrank, und aus zwei Eiern, einem halben Brokkoli und einem Stück Feta wird ein Abendessen, ohne dass ChatGPT dabei kichert. Du bekommst Geschenkideen, Packlisten und eine zweite Sicht auf eine knifflige Entscheidung. Auf Wunsch malt es dir sogar eine Geburtstagskarte mit dem Hund im Ballonkleid.
 
-Dein Humor, deine Haltung und dein Bauchgefühl bleiben bei dir. Der Kleinkram wandert zu ChatGPT, damit du Platz hast für den Teil des Lebens, der Applaus verdient.
+Der Kleinkram wandert zu ChatGPT, damit du Platz hast für den Teil des Lebens, der Applaus verdient.
 
 ## Wie du ChatGPT bekommst
 
@@ -29,7 +29,7 @@ Noch bequemer wird es mit Wispr Flow, einer App, die aufschreibt, was du sagst, 
 
 ## Die ersten Fragen: ganz klein anfangen
 
-Der beste Einstieg ist eine kleine Frage, bei der du sofort merkst, ob die Antwort stimmt. Frag morgens, ob du heute einen Schirm brauchst. Frag, was du mit einem halben Sack Kartoffeln anstellen kannst, oder wie lange ein hartgekochtes Ei wirklich braucht. ChatGPT beantwortet das, ohne vorwurfsvoll auf deine Wolkenapp zu blicken.
+Der beste Einstieg ist eine kleine Frage, bei der du sofort merkst, ob die Antwort stimmt. Frag morgens, ob du heute einen Schirm brauchst. Frag, was du mit einem halben Sack Kartoffeln anstellen kannst, oder wie lange ein hartgekochtes Ei wirklich braucht. ChatGPT beantwortet das, ohne vorwurfsvoll auf deine Wetter-App zu blicken.
 
 Probier danach eine Frage, die ein bisschen mehr verlangt. An vollen Tagen hilft sie dir, den Kopf zu sortieren, und genau darum geht es in diesem Buch. Du bekommst damit in zwei Minuten einen Atemrhythmus und eine Frage, die dir den Faden zurückgibt.
 
@@ -85,7 +85,7 @@ Du kannst sie dir beim Kaffee selbst stellen oder ChatGPT darum bitten:
 
 > Stell mir eine einzige Frage, über die ich beim Kaffee nachdenken kann. Sie soll mich zu einer kleinen Entscheidung für heute bringen, auf die ich in einem Jahr stolz sein werde. Jeden Tag eine andere Frage.
 
-Statt dich morgens durch Nachrichten zu scrollen, die dir das Herz schwer machen, startest du mit einem Gedanken, der dir gehört. Dabei bekommst du Rückfragen statt To-dos, zum Beispiel „Was würde dir heute gut tun?“ Kein Tschakka, kein Druck, nur die Einladung, bei dir anzukommen. Wer will, kann daraus später eine feste Morgennachricht machen, die ChatGPT jeden Tag von selbst schickt. Wie das geht, steht als Bonus am Ende des Buchs.
+Du startest mit einem Gedanken, der dir gehört, bevor dir die Nachrichten das Herz schwer machen. Dabei bekommst du Rückfragen, zum Beispiel „Was würde dir heute gut tun?“ Das gibt dir einen Impuls ohne Tschakka und ohne Druck, eine Einladung, bei dir anzukommen. Wer will, kann daraus später eine feste Morgennachricht machen, die ChatGPT jeden Tag von selbst schickt. Wie das geht, steht als Bonus am Ende des Buchs.
 
 ## Wo ChatGPT glänzt und wo es aussteigt
 
@@ -109,7 +109,7 @@ Vielleicht hast du Sorge, dass KI zu viel kann, zu schnell und zu reibungslos. D
 
 ChatGPT ist die Lichttechnikerin hinter der Bühne. Sie justiert Scheinwerfer, sortiert Kabel und sagt Bescheid, wenn der Auftritt in zehn Minuten beginnt. Was gespielt wird, entscheidest du. Sie schlägt vor, du streichst durch. Du fragst: „Wie kann ich mit dieser Entscheidung umgehen?“, und bekommst eine andere Sicht, die weder richtig noch falsch ist. Das ist oft alles, was es braucht, um eine Entscheidung wieder anzufassen. Die Richtung gibst weiter du vor, und ChatGPT leuchtet nur aus, was auf dem Weg liegt.
 
-Keine KI der Welt kann spüren, wie es in dir aussieht. Aber sie kann dir helfen, dich wieder an dein Gefühl zu erinnern, wenn du dich im Außen verlierst. Und irgendwann, wenn du zwischen Terminen und Alltagskleinkram kurz innehältst und denkst „Eigentlich hätte ich gern jemanden, der mir den Überblick sortiert“, hast du ihn längst. Kein Mensch, aber ein Werkzeug, das leise hilft.
+Keine KI der Welt kann spüren, wie es in dir aussieht. Aber sie kann dir helfen, dich wieder an dein Gefühl zu erinnern, wenn du dich im Außen verlierst. Und irgendwann, wenn du zwischen Terminen und Alltagskleinkram kurz innehältst und denkst „Eigentlich hätte ich gern jemanden, der mir den Überblick sortiert“, hast du ihn längst, auch wenn es ein Werkzeug ist, das leise hilft.
 
 ## Zehn Einsatzbereiche mit Prompts
 
