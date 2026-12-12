@@ -142,7 +142,7 @@ Die Idee ist einfach und deshalb gut: Dein Einkommen wird beim Eintreffen auf dr
 
 ### Rechenbeispiel für zwei Einkommen
 
-| Netto im Monat | Fixkosten (70 %) | Spaß (20 %) | Sparen (10 %) |
+| Netto im Monat | Fixkosten (70 %) | Spaß (20 %) | Sparen (10 %) |
 |---|---|---|---|
 | 2.200 € | 1.540 € | 440 € | 220 € |
 | 3.500 € | 2.450 € | 700 € | 350 € |
