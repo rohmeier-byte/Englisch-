@@ -10,7 +10,7 @@ Kennst du das Gefühl, an dem vorbeizuleben, was dich eigentlich ausmacht? Du fu
 
 Wonach du dich sehnst, ist meistens klein und konkret. Du willst nein sagen, wo du dich sonst kleinmachst. Du willst deiner Kreativität wieder Platz geben, auch wenn sie in keiner Kennzahl auftaucht. Du willst im Meeting sagen, was du denkst, und nicht nur das, was bestellt wurde. Selbstverwirklichung klingt groß, im Alltag ist sie ein Satz, der endlich ohne Entschuldigung herauskommt.
 
-Dein Alltag beginnt sich zu verändern, wenn du nicht länger in eine Form passen willst, die dir nicht entspricht. Hier hilft dir die Technik. Dein Assistent nimmt dir Sortierarbeit ab, hört dir beim Üben zu und gibt dir Ideen, damit du mehr Platz für das hast, was dich erfüllt. Deine Persönlichkeit darfst du behalten, sie ist bereits ziemlich gut.
+Dein Assistent nimmt dir Sortierarbeit ab, hört dir beim Üben zu und gibt dir Ideen, damit du mehr Platz hast für das, was dich erfüllt. Deine Persönlichkeit darfst du behalten, sie ist bereits ziemlich gut.
 
 ## Selbstcheck
 
@@ -35,11 +35,11 @@ Hier kommt dein Assistent ins Spiel. Er hat keinen Chef, den er beeindrucken mus
 
 ## KI im Einsatz: den Satz üben
 
-Ein Satz sitzt erst, wenn er einmal laut durch deinen Mund gegangen ist. Deshalb übst du ihn mit deinem Assistenten, bevor es ernst wird, so wie man vor dem Vorstellungsgespräch die Anfahrt abfährt.
+Ein Satz sitzt erst, wenn er einmal laut durch deinen Mund gegangen ist. Deshalb übst du ihn vorher mit deinem Assistenten, so wie man vor dem Vorstellungsgespräch die Anfahrt abfährt.
 
 **Prompt:**
 
-> Ich möchte in einem Meeting am Donnerstag folgenden Punkt ansprechen: Das Projekt läuft seit drei Wochen ohne klare Zuständigkeiten. Ich möchte die Leitung für den Kundenteil übernehmen. Meine Gesprächspartner sind mein Teamleiter und zwei Kollegen. Mein Problem: Ich neige dazu, mich zu entschuldigen und Konjunktive zu benutzen. Formuliere mir drei Versionen eines klaren Satzes, kurz genug für eine Atemlänge. Spiel danach den Kollegen, der mir widerspricht, und gib mir nach jeder Runde eine Rückmeldung, wo ich mich wieder kleingemacht habe.
+> Ich möchte in einem Meeting am Donnerstag ansprechen, dass das Projekt seit drei Wochen ohne klare Zuständigkeiten läuft, und die Leitung für den Kundenteil übernehmen. Mein Problem: Ich entschuldige mich und benutze Konjunktive. Formuliere mir drei Versionen eines klaren Satzes, kurz genug für eine Atemlänge. Spiel danach den Kollegen, der mir widerspricht, und sag mir nach jeder Runde, wo ich mich wieder kleingemacht habe.
 
 Dabei entstehen drei Satzvarianten und ein Probelauf mit einem Gegenüber, das dich nicht ausbremst. Sprich den Prompt und deine Antworten ruhig laut ein, auf dem Sofa, im Auto oder in der Küche, wenn niemand zuhört.
 
@@ -73,13 +73,13 @@ Du bekommst jeden Morgen eine kleine Erlaubnis in den Posteingang. Wie geplante 
 
 Empowerment ist die tägliche Entscheidung, nicht leiser zu werden, wenn du dir sicher bist. Es besteht aus kleinen Handgriffen, eine Instagram-Kachel brauchst du dafür nicht.
 
-Du vertraust dir, auch wenn niemand klatscht. Schreib heute drei Dinge auf, auf die du stolz bist, ganz ohne Publikum und ohne Story. Du setzt eine Grenze aus Respekt vor dir selbst, ganz ohne Türenknallen. Formuliere heute ein klares, freundliches Nein. Du sprichst aus, was du sonst runtergeschluckt hättest. Sag heute einen einzigen Satz, der sonst im Hals stecken geblieben wäre.
+Du vertraust dir, auch wenn niemand klatscht. Schreib heute drei Dinge auf, auf die du stolz bist, ohne Publikum und ohne Story. Du setzt eine Grenze aus Respekt vor dir selbst, ohne Türenknallen. Formuliere heute ein klares, freundliches Nein. Und sag einen Satz, der sonst im Hals stecken geblieben wäre.
 
 Dein Assistent hilft dir, deine eigene Stimme zu hören, weil er dich nie unterbricht. Das Nein ist die beste Übung dafür, denn hier bekommst du Formulierungen zum Ausprobieren, ohne dass jemand die Stirn runzelt.
 
 **Prompt:**
 
-> Ich muss meiner Chefin absagen: Sie hat mich gebeten, zusätzlich zu meinem Projekt die Weihnachtsfeier zu organisieren. Schreib mir drei Versionen eines Neins, jeweils höchstens drei Sätze. Version eins ist sachlich, Version zwei herzlich, Version drei kurz und bestimmt. Streich alle Entschuldigungen raus, die ich nicht brauche, und lass eine freundliche Alternative drin, falls es eine gibt.
+> Ich muss meiner Chefin absagen, die mich gebeten hat, zusätzlich zu meinem Projekt die Weihnachtsfeier zu organisieren. Schreib mir drei Versionen eines Neins mit höchstens drei Sätzen: eine sachlich, eine herzlich, eine kurz und bestimmt. Streich alle Entschuldigungen raus, die ich nicht brauche.
 
 Du bekommst drei Absagen zur Auswahl. Nimm die, bei der dein Magen am ruhigsten bleibt, und schick sie ab, bevor du es dir wieder anders überlegst.
 
@@ -103,7 +103,7 @@ Du bekommst einen Tag, den du dir wirklich wünschst, und drei Gedanken, die du 
 
 ## Werte: dein persönlicher Algorithmus des Guten
 
-Erfolg wurde lange daran gemessen, was du kannst und wie viel du schaffst. Schnell und ausdauernd sind Maschinen inzwischen auch. Interessant wird deshalb, wofür du stehst.
+Erfolg wurde lange daran gemessen, was du kannst und wie viel du schaffst. Schnell und ausdauernd sind Maschinen auch. Interessant wird deshalb, wofür du stehst.
 
 Viele Frauen, die wir als Vorbild nehmen, haben eine erkennbare Haltung. Sie wissen, was sie wollen und was nicht. Sie bleiben bei ihren Werten, auch wenn das unbequem wird, und nutzen Technologie, ohne sich zu verbiegen. Ihre Beziehungen tragen, weil man sich auf sie verlassen kann.
 
@@ -137,7 +137,7 @@ Auch Führung bekommt so einen menschlichen Ton. Ein Briefing, das Zahlen und Zu
 
 **Prompt:**
 
-> Formuliere ein Wochenbriefing für mein Team, das Leistung und Menschlichkeit zusammenbringt. Es soll motivieren, klare Prioritäten nennen und das Gefühl von Zusammenhalt vermitteln. Inhalt der Woche: Abgabe des Angebots am Mittwoch, zwei Krankmeldungen im Team, Lob vom Kunden für den letzten Entwurf, Teamfrühstück am Freitag. Ton: warm, direkt, ohne Floskeln.
+> Formuliere ein Wochenbriefing für mein Team, das Leistung und Menschlichkeit zusammenbringt. Inhalt der Woche: Abgabe des Angebots am Mittwoch, zwei Krankmeldungen im Team, Lob vom Kunden für den letzten Entwurf, Teamfrühstück am Freitag. Ton: warm, direkt, ohne Floskeln.
 
 Du bekommst einen Entwurf, den du in fünf Minuten in deine Worte bringst. Das leere Dokument bleibt dir erspart.
 
@@ -168,16 +168,16 @@ Heute nur eine Sache. Eine Woche mit kleinen Aufgaben macht aus guten Vorsätzen
 Das hat uns dein Assistent vorgeschlagen, und wir lassen es hier stehen:
 
 - **Tag 1:** Nenne drei Dinge, die dich glücklich machen. Kaffee zählt nur, wenn er richtig gut ist.
-- **Tag 2:** Tausche einen Glaubenssatz, der dich bremst, gegen eine freche Affirmation aus.
+- **Tag 2:** Tausche einen bremsenden Glaubenssatz gegen eine freche Affirmation aus.
 - **Tag 3:** Tu etwas, das du sonst vermeidest, und feier dich dafür.
-- **Tag 4:** Schreib fünf Dinge auf, für die du heute dankbar bist.
+- **Tag 4:** Schreib fünf Dinge auf, für die du dankbar bist.
 - **Tag 5:** Plane 30 Minuten für dich, ohne Handy.
 - **Tag 6:** Sag einem Menschen, warum er dir wichtig ist.
-- **Tag 7:** Gönn dir etwas Schönes, ohne vorher irgendetwas dafür geleistet zu haben.
+- **Tag 7:** Gönn dir etwas Schönes, ohne vorher etwas dafür geleistet zu haben.
 
 ## Buchtipp
 
-**Tara Brach: „Radical Acceptance“** (Bantam, 2003). Titel, Verlag und Erscheinungsjahr der deutschen Ausgabe [prüfen]. Ein Buch über Mitgefühl mit dir selbst und mit anderen. Es zeigt, wie Veränderung durch liebevolle Zuwendung entsteht, und kommt ganz ohne Selbstoptimierung aus.
+**Tara Brach: „Radical Acceptance“** (Bantam, 2003). Titel, Verlag und Erscheinungsjahr der deutschen Ausgabe [prüfen]. Ein Buch über Mitgefühl mit dir selbst und mit anderen. Es zeigt, wie Veränderung durch liebevolle Zuwendung entsteht.
 
 Mit einer kurzen Zusammenfassung entscheidest du, bevor du bestellst, ob das Buch zu dir passt.
 
