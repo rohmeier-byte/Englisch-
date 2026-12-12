@@ -70,7 +70,7 @@ Kapitel 1 erklärt dir die Grundlagen. In Kapitel 2 schaust du mit dem Lebensrad
 Ab Kapitel 3 findest du in jedem Kapitel:
 
 - einen **Selbstcheck** mit ein paar Fragen, die ein bisschen piksen
-- **Prompts** zum Ausprobieren. So heißen die Anweisungen, die du deinem Assistenten gibst. Sie funktionieren in ChatGPT, Claude und Gemini. Was in eckigen Klammern steht, ersetzt du durch deine eigenen Angaben.
+- **Prompts** zum Ausprobieren. So heißen die Anweisungen, die du deinem Assistenten gibst. Sie funktionieren in ChatGPT, Claude und Gemini. Sie sind mit Beispielen ausgefüllt, die du gegen deine eigenen Angaben austauschst.
 - die **Alltagsgeschichte** einer Frau, die es ausprobiert hat
 - eine **Mini-Action** für heute
 - einen **Buchtipp**, falls du tiefer einsteigen willst
