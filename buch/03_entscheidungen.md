@@ -24,3 +24,12 @@
 - Titel wie Cover und Amazon: „High-Tech, High Vibes, Happy Life“.
 - Amazon zeigt 165 Seiten, das alte PDF hat 164. Ziel bleibt 164, Spinebreite vor dem Upload mit dem KDP Rechner prüfen.
 - Amazon Beschreibung muss neu: Sie enthält Gedankenstriche, „ehrlich“, Kontrastformeln, den Hinweis auf „Unperfektheiten“ im Satz und den Bonus GPT Coachin (Lou). Autorinnenname auf Amazon hat einen Tippfehler („Becker- Rohmeier“).
+
+## 18. Korrektur nach dem ersten Lesen des ganzen Buchs (dauerhafte Regeln, 12.12.2026)
+- **Sanfter Einstieg:** Das Buch startet nicht mit der Einrichtung eines Assistenten oder geplanter Aufgaben. Viele Leserinnen sind älter und brauchen das am Anfang nicht. Technische Einrichtung kommt später und freiwillig.
+- **Ein Tool:** ChatGPT ist das Haupttool im ganzen Buch. Andere Anbieter höchstens einmal kurz erwähnen. Keine Tool-Vergleiche, keine Listen vieler KI-Tools, das überfordert.
+- **Jeder Lebensbereich beginnt mit einer klaren Einleitung und Kontext:** Szene aus dem Alltag, warum der Bereich zählt, Fragen zum Nachdenken. Die Einleitungstexte halten sich eng an das alte Buch (quelle/alt_2025.txt), sprachlich nach Stilleitfaden bereinigt.
+- **Roter Faden und Übergänge:** Die Kapitel gehen ineinander über. Am Ende jedes Kapitels steht „Dein Glow-up-Level“ mit Fortschritt und einer Überleitung zum nächsten Lebensbereich, wie im alten Buch. Die Geschichte: Mit KI bekommt jeder Lebensbereich der Blüte ein Upgrade, und das Level steigt Kapitel für Kapitel, weil die Leserin Prompts und Ideen anwendet.
+- **Warum statt Frage aus dem Off:** Jede Übung und jeder Prompt bekommt einen Satz, wozu er dient. Beispiel: Die Erinnerungen von ChatGPT merken sich auch, wer du bist und wohin du dich entwickeln willst. Die Morgenfrage trainiert das Mindset.
+- **Ruhiger Text:** Keine Verweise wie „(Kapitel 5)“ und möglichst wenige Klammern im Fließtext.
+- **Keine Dauerwarnungen:** Die Telefonseelsorge und Hinweise auf Fachleute stehen höchstens einmal im Buch an einer zentralen Stelle. Keine Wiederholung in jedem Kapitel.
