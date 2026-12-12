@@ -70,7 +70,7 @@ Zuerst lernst du ChatGPT ohne Eile und ohne Vorkenntnisse kennen, danach schaust
 - einen **Buchtipp**, falls du tiefer einsteigen willst
 - dein **Glow-up-Level**, das ein Stück weiter steigt
 
-Leg dir einen Stift neben das Buch. Am Ende ist Platz für deine Notizen.
+Leg dir einen Stift neben das Buch. Am Ende ist Platz für deine Notizen und für alles, was dir beim Lesen einfällt.
 
 ## Los geht’s
 

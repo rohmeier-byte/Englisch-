@@ -25,11 +25,11 @@ Lade dir die ChatGPT-App aufs Smartphone oder öffne die Website im Browser, gan
 
 Du musst dafür kein Technikprofi sein, ein bisschen Neugier genügt. Tippe deine Frage einfach ein, oder tippe auf das Mikrofon und sprich sie hinein. Wer beim Kochen, im geparkten Auto oder auf dem Sofa mit hochgelegten Füßen lieber redet als tippt, wird den Sprachmodus lieben. Dein Daumen wird es dir danken.
 
-Noch bequemer wird es mit Wispr Flow, einer App, die aufschreibt, was du sagst, in Mails, Chats und Notizen. Sie glättet den Text und streicht die Ähms und Füllwörter. Du diktierst Ideen beim Spazierengehen, und dein Assistent sortiert sie später für dich. Auch Fotos kannst du deiner KI zeigen, etwa den Kleiderschrank, das Wohnzimmer oder den Brief, den du schon dreimal gelesen und nicht verstanden hast. Es sieht hin und antwortet.
+Noch bequemer wird es mit Wispr Flow, einer App, die aufschreibt, was du sagst, in Mails, Chats und Notizen. Sie glättet den Text und streicht die Ähms und Füllwörter. Du diktierst Ideen beim Spazierengehen, und dein Assistent sortiert sie später für dich. Auch Fotos kannst du deiner KI zeigen, etwa den Kleiderschrank, das Wohnzimmer oder den Brief, den du schon dreimal gelesen und nicht verstanden hast. Sie sieht hin und antwortet.
 
 ## Die ersten Fragen: ganz klein anfangen
 
-Der beste Einstieg ist eine kleine Frage, bei der du sofort merkst, ob die Antwort stimmt. Frag morgens, ob du heute einen Schirm brauchst. Frag, was du mit einem halben Sack Kartoffeln anstellen kannst, oder wie lange ein hartgekochtes Ei wirklich braucht. Die Antwort kommt prompt und ohne vorwurfsvollen auf deine Wetter-App zu blicken.
+Der beste Einstieg ist eine kleine Frage, bei der du sofort merkst, ob die Antwort stimmt. Frag morgens, ob du heute einen Schirm brauchst. Frag, was du mit einem halben Sack Kartoffeln anstellen kannst, oder wie lange ein hartgekochtes Ei wirklich braucht. Die Antwort kommt prompt, ohne dass die KI vorwurfsvoll auf deine Wetter-App blickt.
 
 Probier danach eine Frage, die ein bisschen mehr verlangt. An vollen Tagen hilft sie dir, den Kopf zu sortieren, und genau darum geht es in diesem Buch. Du bekommst damit in zwei Minuten einen Atemrhythmus und eine Frage, die dir den Faden zurückgibt.
 
@@ -63,13 +63,13 @@ So holt sich die KI die Angaben, die du sonst vergessen hättest. Übrigens sind
 
 Bisher hat die KI dich nicht gekannt. Jedes Gespräch war für sie ein erstes Date. Das ändert sich mit der Erinnerungsfunktion. Sie kann sich merken, wer du bist, was dir wichtig ist, welche Ziele du hast und wie du angesprochen werden möchtest. Du musst nicht jedes Mal neu erklären, dass du vegetarisch isst, einen Hund hast und Montagnachmittage hasst.
 
-Warum das für dein Glow-up zählt? Weil deine KI mit deiner Persönlichkeit mitwächst. Sie begleitet dich durch alle Lebensbereiche dieses Buchs, durch Gesundheit, Geld, Beziehungen und alles andere, und seine Vorschläge passen mit jedem Gespräch besser zu dir. Eine Freundin, die dich seit Jahren kennt, rät dir auch anders als die Kassiererin im Supermarkt. Erzähl ChatGPT deshalb einmal ein paar Dinge über dich:
+Warum das für dein Glow-up zählt? Weil deine KI mit deiner Persönlichkeit mitwächst. Sie begleitet dich durch alle Lebensbereiche dieses Buchs, durch Gesundheit, Geld, Beziehungen und alles andere, und ihre Vorschläge passen mit jedem Gespräch besser zu dir. Eine Freundin, die dich seit Jahren kennt, rät dir auch anders als die Kassiererin im Supermarkt. Erzähl ChatGPT deshalb einmal ein paar Dinge über dich:
 
 **Prompt:**
 
 > Merk dir bitte ein paar Dinge über mich, damit du mich besser kennenlernst. Ich heiße Petra, bin 47 und arbeite halbtags im Büro. Ich wohne mit meinem Mann und unserem Sohn zusammen, wir haben einen Hund. Mir ist wichtig, dass ich mehr Zeit für mich habe und abends nicht mehr völlig erschöpft aufs Sofa falle. Sprich mich bitte mit Du an, kurz und freundlich, und gern mit einem Augenzwinkern.
 
-Die KI bestätigt dir meist, was es sich gemerkt hat. Später sagst du jederzeit „Merk dir auch noch, dass ich montags frei habe“ oder „Vergiss das mit dem Hund“. Wenn du es lieber auf Nummer sicher gehst, wirf einen Blick in die Einstellungen, denn dort siehst du alle Erinnerungen und kannst sie einzeln löschen. Je nach Version findest du die Funktion dort unter „Personalisierung“.
+Die KI bestätigt dir meist, was sie sich gemerkt hat. Später sagst du jederzeit „Merk dir auch noch, dass ich montags frei habe“ oder „Vergiss das mit dem Hund“. Wenn du es lieber auf Nummer sicher gehst, wirf einen Blick in die Einstellungen, denn dort siehst du alle Erinnerungen und kannst sie einzeln löschen. Je nach Version findest du die Funktion dort unter „Personalisierung“.
 
 Sensible Daten wie Gesundheitsdaten, Kontonummern und Passwörter bleiben draußen, ganz egal, wie vertraut sich das Gespräch anfühlt. Auch vollständige Namen anderer Menschen brauchst du nicht. Für Anna aus der Buchhaltung reicht „eine Kollegin“. In den Datenschutzeinstellungen kannst du außerdem abschalten, dass deine Chats zum Training der KI genutzt werden. Für heikle Fragen gibt es den temporären Chat, der nicht im Verlauf auftaucht und nichts im Gedächtnis hinterlässt.
 
@@ -89,7 +89,7 @@ Du startest mit einem Gedanken, der dir gehört, bevor dir die Nachrichten das H
 
 ## Wo die KI glänzt und wo sie aussteigt
 
-Stark ist die KI bei allem, was mit Sprache und Sortieren zu tun hat: formulieren, zusammenfassen, übersetzen, Ideen sammeln, Kompliziertes erklären, aus einem Zettelhaufen einen Plan machen. Das dauert bei ihm Sekunden. Schwach wird sie dort, wo sie dein Leben nicht kennt oder die Welt von heute nachschlagen müsste. Dass dein Sohn donnerstags Fußball hat und die Oma nur dienstags Zeit, weiß sie nur, wenn du es sagst. Öffnungszeiten, Preise und Fahrpläne prüfst du sicherheitshalber selbst, und bei Rechnungen mit vielen Zahlen rechnest du kurz nach.
+Stark ist die KI bei allem, was mit Sprache und Sortieren zu tun hat: formulieren, zusammenfassen, übersetzen, Ideen sammeln, Kompliziertes erklären, aus einem Zettelhaufen einen Plan machen. Das dauert bei ihr Sekunden. Schwach wird sie dort, wo sie dein Leben nicht kennt oder die Welt von heute nachschlagen müsste. Dass dein Sohn donnerstags Fußball hat und die Oma nur dienstags Zeit, weiß sie nur, wenn du es sagst. Öffnungszeiten, Preise und Fahrpläne prüfst du sicherheitshalber selbst, und bei Rechnungen mit vielen Zahlen rechnest du kurz nach.
 
 Als Faustregel gilt: Bei Fragen, die ein Mensch mit einem Blick in dein Leben beantworten würde, braucht die KI Hintergrund von dir. Bei Fragen, die ein Nachschlagewerk beantwortet, braucht sie einen Faktencheck von dir.
 

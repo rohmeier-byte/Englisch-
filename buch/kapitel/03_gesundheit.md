@@ -2,15 +2,17 @@
 
 # Kapitel 3: Gesundheit und Energie
 
+Jetzt steigen wir in den ersten Lebensbereich ein, um ihm mit KI einen Glow-up zu verschaffen: deinem Körper. Die Standortbestimmung mit der Blüte liegt hinter dir, und bei dem Blütenblatt für Gesundheit hast du vielleicht kurz geschluckt. Genau da fangen wir an, weil alles andere leichter wird, wenn der Akku nicht dauernd im roten Bereich steht.
+
 Es ist 15:12 Uhr. Du sitzt vor einer Tabelle, die dir seit zehn Minuten dieselbe Zeile zeigt. Dein Kopf fühlt sich an wie Watte mit Schnupfen. Auf dem Schreibtisch steht der dritte Kaffee, kalt, daneben liegt die halbe Packung Kekse, die „nur für Notfälle“ da war. Dieser Notfall hat einen Namen: Nachmittagstief, Dienstag, Edition Mittagessen im Stehen.
 
-Abends sinkst du aufs Sofa mit dem festen Vorsatz, später noch eine Runde Yoga zu machen. Später ist ein Ort, an dem du bisher nie angekommen bist. Gegen 22 Uhr scrollst du durch dein Handy, mit der Energie einer Zimmerpflanze, die zwei Wochen keiner gegossen hat.
+Morgens schlägt der Tag schon beim Aufwachen zu. Du drückst die Schlummertaste, einmal, zweimal, und dein Kopf läuft im Autopilot, bevor du überhaupt aus dem Bett gestiegen bist. Du startest motiviert, spürst aber spätestens am Nachmittag, wie die Kraft nachlässt, und abends bist du so erschöpft, dass selbst die Fernbedienung schwer wirkt. Der Vorsatz, später noch eine Runde Yoga zu machen, sinkt mit dir aufs Sofa. Später ist ein Ort, an dem du bisher nie angekommen bist.
 
-Falls du dich wiedererkennst: Willkommen. Dein Körper schreibt dir seit Monaten Nachrichten, und du hast sie alle auf „später lesen“ gestellt.
+Gesundheit bedeutet mehr, als keine Krankheit zu haben. Es geht um Lebensfreude, um das gute Gefühl im eigenen Körper und um die Freiheit, aktiv durchs Leben zu gehen, ohne ständig hinterherzuhinken. Wie fühlst du dich gerade, eher wie eine Powerfrau oder wie ein Handy mit zehn Prozent Akku? Dein Körper spricht dauernd mit dir, und manchmal reicht ein einziger tiefer Atemzug, um zu hören, was er sagt. Seit Monaten schreibt er dir Nachrichten, und du hast sie alle auf „später lesen“ gestellt.
 
 ## Selbstcheck
 
-Beantworte die Fragen für dich, ohne Publikum und ohne Ausreden (die kennst du ohnehin alle auswendig):
+Beantworte die Fragen für dich, ohne Publikum und ohne Ausreden, die kennst du ohnehin alle auswendig:
 
 - Wie oft drückst du morgens die Schlummertaste, bis der Wecker aufgibt?
 - Wann hast du zuletzt einen Spaziergang gemacht, bei dem du kein Telefonat geführt hast?
@@ -20,7 +22,7 @@ Beantworte die Fragen für dich, ohne Publikum und ohne Ausreden (die kennst du 
 
 ## Vier Stellschrauben, ein Körper
 
-Schlaf, Bewegung, Ernährung und Kopf hängen zusammen wie die Kabel hinter dem Fernseher. Zieht man an einem, wackeln die anderen. Du musst nicht alle vier auf einmal reparieren. Such dir die aus, die gerade am lautesten quietscht.
+Schlaf, Bewegung, Ernährung und Kopf hängen zusammen wie die Kabel hinter dem Fernseher. Zieht man an einem, wackeln die anderen. Du musst nicht alle vier auf einmal reparieren. Such dir die aus, die gerade am lautesten quietscht, und lass dir von deinem Assistenten helfen, zum Beispiel von ChatGPT.
 
 ### Schlaf
 
@@ -28,9 +30,9 @@ Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert läng
 
 Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. Noch eine Folge, noch ein Video, noch ein Blick aufs Handy, das praktischerweise direkt neben dem Kopfkissen liegt. Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet.
 
-Viele Frauen erzählen, dass abends keine Zeit für Rituale bleibt. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war. Wer es genauer mag, stellt das Ladekabel in den Flur und kauft einen schlichten Wecker, der nichts kann außer klingeln. Auch ein eher kühles, dunkles Zimmer und etwas weniger Koffein am Nachmittag helfen vielen.
+Viele Frauen erzählen, dass abends keine Zeit für Rituale bleibt. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war. Auch ein eher kühles, dunkles Zimmer und etwas weniger Koffein am Nachmittag helfen vielen.
 
-Dein Assistent kann dir daraus eine Routine bauen, die in dein Leben passt, mit Wäschebergen und Elternabend. Die Yogalehrerin auf Bali darf draußen bleiben.
+Eine Routine hält nur, wenn sie zu deinem Leben passt, und genau dafür ist deine KI gut. Sie kennt Wäscheberge und Elternabende, und die Yogalehrerin auf Bali darf draußen bleiben.
 
 **Prompt:**
 
@@ -38,7 +40,7 @@ Dein Assistent kann dir daraus eine Routine bauen, die in dein Leben passt, mit 
 
 Heraus kommt ein Ablauf mit zwei Varianten, die du direkt ausprobieren kannst, auch an Tagen, an denen du dich vor dem Zähneputzen drücken willst.
 
-Das Handy im Schlafzimmer ist für viele die härteste Nuss, deshalb lohnt sich ein zweiter Prompt dafür.
+Das Handy im Schlafzimmer ist für viele die härteste Nuss. Ein Plan in Mini-Schritten nimmt ihr die Schale ab, weil du dich nicht gleich von deinem Wecker, Fotoalbum und Nachrichtendienst auf einmal trennen musst.
 
 **Prompt:**
 
@@ -46,7 +48,7 @@ Das Handy im Schlafzimmer ist für viele die härteste Nuss, deshalb lohnt sich 
 
 Du bekommst einen Wochenplan mit Mini-Schritten, bei dem du allenfalls Handy-Mönchin in Teilzeit wirst.
 
-Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App inzwischen oft ein KI-Coach. Er zeigt dir, wie lange du wirklich geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst. Als Befund taugt es nicht, dazu unten im Hinweiskasten mehr. Symptome deutet dein Assistent hier übrigens nie, denn dafür gibt es Ärztinnen.
+Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App oft ein KI-Coach. Er zeigt dir, wie lange du geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst, als Befund taugt es nicht. Symptome deutet dein Assistent hier übrigens nie, denn dafür gibt es Ärztinnen.
 
 ### Bewegung
 
@@ -54,7 +56,9 @@ Niemand verlangt, dass du morgen einen Halbmarathon läufst. Dein Körper wurde 
 
 Im Alltag läuft es meistens so: Du nimmst dir vor, montags um 18 Uhr zum Sport zu gehen. Dann kommt ein Meeting, das überzieht, die Kita ruft an oder das Sofa hat einen besseren Auftritt. Aus dem Plan für eine Stunde Sport wird kein Sport, und das schlechte Gewissen läuft gratis mit. Kleine Dinge funktionieren hier besser, weil sie in die Lücken passen: zehn Minuten Spaziergang in der Mittagspause, Telefonate im Gehen, die Treppe, wenn der Aufzug lockt, fünf Minuten Dehnen neben dem Wasserkocher oder ein Song, zu dem du in der Küche tanzt, während die Nudeln kochen. Die Nudeln sehen es dir nach.
 
-Die App deiner Uhr kann dir je nach Modell kurze Einheiten vorschlagen und merkt, wann du dich ewig nicht bewegt hast. Sie tippt dir dann aufs Handgelenk, mit der Sanftheit eines Paketboten, der zum dritten Mal klingelt. Dein Assistent hilft beim Rest, zum Beispiel mit einem Plan, der deinen Terminkalender kennt.
+Die App deiner Uhr kann dir je nach Modell kurze Einheiten vorschlagen und merkt, wann du dich ewig nicht bewegt hast. Sie tippt dir dann aufs Handgelenk, mit der Sanftheit eines Paketboten, der zum dritten Mal klingelt. Deine KI hilft beim Rest, zum Beispiel mit einem Plan, der deinen Terminkalender kennt.
+
+Wer den ganzen Tag sitzt, braucht Bewegung, die ohne Umziehen funktioniert. Kurze Übungen am Platz sind der schnellste Weg, weil keine Ausrede mehr übrig bleibt.
 
 **Prompt:**
 
@@ -62,7 +66,7 @@ Die App deiner Uhr kann dir je nach Modell kurze Einheiten vorschlagen und merkt
 
 Du bekommst fünf Mini-Übungen, die auch im Büro funktionieren, ohne dass jemand fragt, was du da machst.
 
-Für den Spaziergang in der Mittagspause hilft ein Plan, der Wetter und Termine kennt.
+Der Spaziergang in der Mittagspause scheitert selten an den Beinen, sondern am Wetter, am Kalender und an der Lust um 12 Uhr. Ein Plan mit Varianten räumt diese Ausreden vorab ab.
 
 **Prompt:**
 
@@ -81,7 +85,7 @@ Ein paar kleine Stellschrauben, die sich im Alltag bewährt haben:
 - **Weniger Verarbeitetes.** Wirf beim Einkauf einen Blick auf die Zutatenliste. Je kürzer sie ist und je mehr du davon aussprechen kannst, desto besser.
 - **Wasser.** Eine gefüllte Flasche auf dem Schreibtisch erinnert dich öfter als jede App. Hinter manchem Nachmittagstief steckt schlicht Durst.
 
-Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu denken. Die Antwort auf „Was gibt es heute?“ lautet dann meistens Toast, und das Gemüsefach starrt dich vorwurfsvoll an. Hier hilft dein Assistent, und zwar mit einem Foto. Du machst ein Bild von deinem Kühlschrank, schickst es ab und lässt dir ein Abendessen bauen.
+Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu denken. Die Antwort auf „Was gibt es heute?“ lautet dann meistens Toast, und das Gemüsefach starrt dich vorwurfsvoll an. Hier hilft ein Foto. Du machst ein Bild von deinem Kühlschrank, schickst es ab und lässt dir ein Abendessen bauen. Das spart dir die Entscheidung, und Entscheidungen sind um diese Uhrzeit der teuerste Posten.
 
 **Prompt:**
 
@@ -89,7 +93,7 @@ Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu d
 
 Heraus kommt ein Rezept aus dem, was da ist, auch wenn es nur zwei Eier, ein halber Brokkoli und der Rest Feta sind. Wenn du magst, ergänze „vegetarisch“ oder „in 15 Minuten“. Wer Allergien hat oder etwas nicht verträgt, schreibt das dazu, denn Gedanken liest dein Assistent nicht.
 
-Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefert.
+Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefert. Wer einmal sonntags plant, muss unter der Woche nicht mehr improvisieren.
 
 **Prompt:**
 
@@ -97,15 +101,13 @@ Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefer
 
 Du bekommst fünf Gerichte und eine Einkaufsliste, damit du am Donnerstag nicht wieder vor dem offenen Kühlschrank stehst und auf Inspiration wartest.
 
-Wer genauer hinschauen will, was auf dem Teller landet, kann Yazio ausprobieren. Die deutsche App lässt sich kostenlos nutzen (manche Funktionen gibt es nur mit Abo) und zeigt dir, ob dein Mittagessen aus Nährstoffen besteht oder nur aus Hoffnung.
-
 ### Kopf
 
 Der gesündeste Smoothie bringt wenig, wenn dein Kopf im Dauerstress hängt. Dauerstress sitzt selten nur im Kopf: Er drückt auf den Schlaf, macht Lust auf Süßes und lässt die Schultern Richtung Ohren wandern. Im Alltag sieht das so aus, dass du beim Zähneputzen Mails liest, beim Kochen Nachrichten beantwortest und dich abends wunderst, warum im Kopf noch Licht brennt. Das Handy ist dabei der Dauergast, der nie nach Hause geht.
 
 Kleine Pausen helfen mehr, als man denkt. Probiere fünf Minuten Dankbarkeit am Morgen, noch vor der ersten Mail: drei Dinge aufschreiben, die gut waren, und wenn es nur der Kaffee ist. Probiere die 4-7-8-Atmung, bei der du vier Sekunden einatmest, sieben hältst und acht ausatmest. Wenn dir dabei schwindelig wird, atme einfach normal weiter und lass die Zahlen kleiner. Und gönn dir einen Abend pro Woche als Digital Detox, an dem das Handy im Flur schläft und dein Partner lernt, dass Gespräche auch ohne Streamingdienst funktionieren.
 
-Für geführte Meditationen und Einschlafhilfen auf Deutsch lohnt sich Insight Timer. Du findest dort eine riesige Sammlung, viele Übungen kosten nichts, und du darfst so lange stöbern, bis eine Stimme dabei ist, die du nicht nervig findest.
+Stress trifft meist im ungünstigsten Moment ein, kurz vor dem Termin oder der Präsentation. Für genau diesen Moment lohnt sich eine kleine Notfallkiste an Methoden, die deine KI dir zusammenstellt.
 
 **Prompt:**
 
@@ -113,7 +115,7 @@ Für geführte Meditationen und Einschlafhilfen auf Deutsch lohnt sich Insight T
 
 Du bekommst drei Mini-Übungen für den Moment, in dem du am liebsten die Tür zuknallen würdest.
 
-Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan B.
+Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan B, denn gegen die Gewohnheit, abends zu scrollen, gewinnt nur eine bessere Idee.
 
 **Prompt:**
 
@@ -121,17 +123,17 @@ Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan 
 
 Heraus kommen drei Abendideen und eine Notfallliste für schwache Momente, damit der Abend nicht nach zwanzig Minuten endet.
 
-Wenn du magst, bitte deinen Assistenten zusätzlich um einen Wochenplan mit festen Zeiten für Essen, Bewegung und Pausen. Er darf ruhig realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt. Bei vielen ist das der Mittwoch.
+Zum Schluss bündelt ein Wochenplan alles, was bisher einzeln stand. Er verteilt Essen, Bewegung und Pausen auf Zeiten, die du wirklich hast, und darf ruhig realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt. Bei vielen ist das der Mittwoch.
 
-## Hinweis Gesundheit
+**Prompt:**
+
+> Erstelle mir einen Wochenplan mit festen Zeiten für Essen, Bewegung und kleine Pausen. Ich arbeite Montag bis Freitag von 8 bis 17 Uhr, habe zweimal pro Woche Termine am Abend und möchte am Wochenende nicht verplant sein. Plane an jedem Tag einen Puffer ein.
+
+Du bekommst einen Plan, der Luft lässt und deshalb eine Chance hat, die erste Woche zu überleben.
 
 > **Wann Fachleute gefragt sind**
 >
-> Ein KI-Assistent stellt keine Diagnose, und die Werte deiner Uhr sind keine Befunde. Wenn du Brustschmerzen, Atemnot, Ohnmacht oder plötzliche Lähmungen hast, wähle den Notruf 112. Geh zur Hausärztin oder zum Hausarzt, wenn du länger als zwei Wochen erschöpft bist, plötzlich stark ab- oder zunimmst, dauerhaft schlecht schläfst oder Schmerzen nicht verschwinden.
->
-> Gib bei Chats mit KI keine Befunde, Versichertennummern oder Namen anderer Menschen ein.
->
-> Wenn es dir seelisch richtig schlecht geht, ruf die Telefonseelsorge an: 0800 111 0 111, kostenlos und rund um die Uhr. Dort hört dir ein Mensch zu.
+> Dein Assistent stellt keine Diagnose, und die Werte deiner Uhr sind keine Befunde. Bei Brustschmerzen, Atemnot, Ohnmacht oder plötzlichen Lähmungen wähle den Notruf 112. Wenn Erschöpfung länger als zwei Wochen anhält, du dauerhaft schlecht schläfst oder Schmerzen nicht verschwinden, gehört das in die Hausarztpraxis. Wenn es dir seelisch richtig schlecht geht, erreichst du die Telefonseelsorge unter 0800 111 0 111, kostenlos und rund um die Uhr.
 
 ## Alltagsgeschichte: Lina
 
@@ -139,11 +141,11 @@ Lina, 34, arbeitet im Marketing und lebte von drei Tassen Kaffee am Morgen und e
 
 Eines Abends fotografierte sie den Kühlschrank, aus purer Neugier und ohne jede Hoffnung. Zwei Minuten später stand ein Linsengericht auf dem Plan, das sie tatsächlich kochte. Am nächsten Tag ließ sie sich vom Assistenten eine Abendroutine bauen, in der das Handy um 21:30 Uhr im Flur landet. Ihr Freund fand das erst übertrieben, dann ruhig.
 
-Die App ihrer Uhr schlug ihr nach zwei Wochen vor, den Spaziergang nach dem Mittagessen zu verlängern. Lina machte daraus ihr heimliches Telefonat-Ritual. Dazu kam eine Flasche Wasser auf dem Schreibtisch, die sie anfangs für Deko hielt. Mit Yazio sah sie, dass ihr Eiweiß fehlte, und tauschte die Kekse im Notfallfach gegen Nüsse und Joghurt. Nach einem Monat war sie um 15 Uhr noch wach, was für ihre Verhältnisse an ein Wunder grenzte. Ihr Kommentar dazu: „Mein Nachmittagstief ist noch da, aber wir duzen uns jetzt.“
+Die App ihrer Uhr schlug ihr nach zwei Wochen vor, den Spaziergang nach dem Mittagessen zu verlängern. Lina machte daraus ihr heimliches Telefonat-Ritual. Dazu kam eine Flasche Wasser auf dem Schreibtisch, die sie anfangs für Deko hielt. Als ihr der Assistent beim Wochenplan zeigte, wie viel Eiweiß fehlte, tauschte sie die Kekse im Notfallfach gegen Nüsse und Joghurt. Nach einem Monat war sie um 15 Uhr noch wach, was für ihre Verhältnisse an ein Wunder grenzte. Ihr Kommentar dazu: „Mein Nachmittagstief ist noch da, aber wir duzen uns jetzt.“
 
 ## Mini-Action für heute
 
-Mach ein Foto von deinem Kühlschrank und schick es mit dem Prompt von oben an deinen Assistenten. Dauert eine Minute und spart dir heute Abend die Frage, was es zu essen gibt.
+Mach ein Foto von deinem Kühlschrank und schick es mit dem Prompt von oben an deinen Assistenten. Das dauert eine Minute und spart dir heute Abend die Frage, was es zu essen gibt.
 
 ## Buchtipp
 
@@ -151,8 +153,8 @@ Mach ein Foto von deinem Kühlschrank und schick es mit dem Prompt von oben an d
 
 ## Dein Glow-up-Level
 
-- [ ] Ich habe meinen Kühlschrank fotografiert und mir ein Essen daraus bauen lassen.
-- [ ] Ich habe eine Abendroutine ausprobiert, die zu meinem Alltag passt.
-- [ ] Ich habe fünf Minuten mit Atmung oder Meditation verbracht, zum Beispiel mit Insight Timer.
+<!-- GLOWUP 30 -->
 
-Wenn dein Körper läuft, bleibt Platz für das nächste Thema, das viele auch am Sonntagabend im Magen spüren: Arbeit und Geld. In Kapitel 4 baust du dir ein Dashboard, übst die Gehaltsverhandlung und lernst, warum dein Kontostand dir keine Vorwürfe machen will.
+Du hast dir ein Abendessen aus dem Kühlschrankfoto bauen lassen, eine Abendroutine mit zwei Varianten ausprobiert und das Handy Schritt für Schritt aus dem Schlafzimmer gelockt. Für den Nachmittag stehen jetzt Mini-Übungen, Spaziergang-Varianten und eine Notfallkiste gegen Stress bereit, und ein Wochenplan mit Puffer hält alles zusammen.
+
+Gut gemacht, dein Körper ist jetzt gecheckt. Atme tief durch, gönn dir einen Schluck Wasser oder Kaffee, wir werten nicht, und mach dich bereit für den Bereich, in dem du die meisten wachen Stunden verbringst. Als Nächstes geht es um Beruf und Geld, um volle Kalender, Gehaltsgespräche und ein Konto, das dir keine Vorwürfe mehr machen soll.

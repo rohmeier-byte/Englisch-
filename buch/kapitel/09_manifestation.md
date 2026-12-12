@@ -17,17 +17,15 @@ Manifestation ist deshalb mehr als ein Wunschzettel. Sie besteht aus drei Schrit
 
 - Wüsstest du aus dem Stand fünf Dinge zu nennen, die du dir wünschst, ohne dass eines davon „mehr Schlaf“ heißt?
 - Gehört dein letzter großer Wunsch tatsächlich dir, oder hat ihn dir ein Feed, eine Schwiegermutter oder eine Schulfreundin mit Hausbau eingepflanzt?
-- Wie viele Vision Boards hast du schon gebastelt und wie viele davon hängen noch?
 - Wenn dein Wunsch morgen wahr würde, wüsstest du, was du als Erstes tun müsstest?
-- Welchen Satz sagst du innerlich am häufigsten, wenn es um dein Wunschleben geht?
 
 ## Was Manifestation sein kann
 
 Manifestieren heißt für viele Frauen, die wir kennen: Ich werde mir klar darüber, was ich will, wie ich mich damit fühlen möchte, und ich fange an, mich ein Stück weit so zu verhalten, als wäre es schon da. Dann geschieht etwas, das sich nach Zufall anfühlt und doch nach Einladung aussieht.
 
-Wie das genau funktioniert, weiß niemand sicher. Manche erleben es als Anziehung, als würden Gedanken und Gefühle eine Art Magnet bilden. Andere sprechen von Frequenz oder davon, dass das Universum antwortet. Wieder andere sagen nüchtern: Wer genau weiß, was sie will, bemerkt Gelegenheiten, an denen sie vorher vorbeigelaufen ist. Das lässt sich vorsichtig auch psychologisch deuten, denn unsere Aufmerksamkeit richtet sich auf das, was uns wichtig ist. Das ist eine Sichtweise und Bildsprache, die manchen beim Dranbleiben hilft. Bewiesen ist davon nichts, und du musst auch nichts davon glauben, um dieses Kapitel zu nutzen.
+Wie das genau funktioniert, weiß niemand sicher. Manche erleben es als Anziehung, andere sprechen davon, dass das Universum antwortet. Wieder andere sagen nüchtern: Wer genau weiß, was sie will, bemerkt Gelegenheiten, an denen sie vorher vorbeigelaufen ist. Das lässt sich vorsichtig auch psychologisch deuten, denn unsere Aufmerksamkeit richtet sich auf das, was uns wichtig ist. Diese Bildsprache hilft manchen beim Dranbleiben. Bewiesen ist davon nichts, und du musst auch nichts davon glauben, um dieses Kapitel zu nutzen.
 
-Wir erzählen es so, wie viele es erleben: Wer wiederholt übt, sich ein Leben auszumalen, handelt oft anders, spricht anders und wird anders wahrgenommen. Und das verändert, was passiert. Wünschen allein liefert nichts, auch wenn es sich gut anfühlt. Dein Tun gehört dazu, sonst bleibt es ein sehr schönes Hobby.
+Viele erleben es so: Wer wiederholt übt, sich ein Leben auszumalen, handelt oft anders und wird anders wahrgenommen. Wünschen allein liefert nichts, dein Tun gehört dazu, sonst bleibt es ein sehr schönes Hobby.
 
 Falls bei dir bisher nichts passiert ist, kann es an einem Wunsch liegen, der gar nicht deiner ist. Ein größeres Haus, weil alle eins bauen. Ein Körper, den du nach einem Filter ausgesucht hast. Wenn dein Warum fehlt, trägt dich das Ziel nicht weit.
 
@@ -37,19 +35,19 @@ Sätze wie „Ich will schlank sein“ bleiben für Kopf und Gefühl gleicherma�
 
 Aus „Ich will schlank sein“ wird zum Beispiel: „Ich fühle mich wohl in meinem Körper, ziehe an, was mir gefällt, und mein Spiegelbild zeigt mir die Frau, die ich sein möchte.“
 
-Aus „Ich will reich sein“ wird: „Ich bin bereit, mehr Geld zu empfangen, treffe kluge Entscheidungen und gehe entspannt damit um.“ Eine Anlageberatung ist das übrigens nicht, dieses Buch gibt keine.
+Aus „Ich will reich sein“ wird: „Ich bin bereit, mehr Geld zu empfangen, treffe kluge Entscheidungen und gehe entspannt damit um.“
 
 Aus „Ich will geliebt werden“ wird: „Ich öffne mich für Nähe, sage aus, was ich brauche, und setze gesunde Grenzen.“
 
 Frage dich dazu immer: Was bringt mir dieses Ziel gefühlsmäßig? Und wie will ich mich fühlen, wenn es da ist? Schreib auch die Szenen vor dem Happy End, denn dein Wunschleben besteht zum größten Teil aus Dienstagen.
 
-Konkret wird ein Wunsch, sobald du ihn prüfen könntest. „Mehr Zeit für mich“ lässt sich nicht prüfen. „Dienstag und Donnerstag ab 18 Uhr gehört mir, egal ob ich laufe oder auf dem Sofa liege“ schon. Frag dich, woran deine beste Freundin merken würde, dass es wahr geworden ist, und was an einem ganz normalen Dienstag anders aussähe.
+Konkret wird ein Wunsch, sobald du ihn prüfen könntest. „Mehr Zeit für mich“ lässt sich nicht prüfen. „Dienstag und Donnerstag ab 18 Uhr gehört mir, egal ob ich laufe oder auf dem Sofa liege“ schon.
 
 Danach übersetzt du den Satz in einen Schritt, der unter zehn Minuten dauert. Aus „Ich öffne mich für Nähe“ wird: Ich sage am Donnerstag einer Freundin, dass ich mich mehr Verabredungen wünsche. Aus „Ich treffe kluge Geldentscheidungen“ wird: Ich schaue am Sonntag einmal in meine Kontoübersicht. Klein genug, dass du ihn nicht auf morgen schiebst, und konkret genug, dass du abends sagen kannst, ob er passiert ist.
 
 ## KI im Einsatz
 
-Dein Assistent ist gut darin, aus Gefühlsnebel Sätze zu machen. Er stellt Fragen, die du dir um Mitternacht nicht stellen würdest, und er kennt keine Peinlichkeit. Mit jedem klaren Satz wird dein Wunschleben ein Stück greifbarer, und genau das ist hier der Glow-up. Alle Prompts funktionieren in ChatGPT genauso wie in jeder anderen KI.
+Dein Assistent ist gut darin, aus Gefühlsnebel Sätze zu machen. Er stellt Fragen, die du dir um Mitternacht nicht stellen würdest, und er kennt keine Peinlichkeit. Alle Prompts funktionieren in ChatGPT genauso wie in jeder anderen KI.
 
 Zuerst brauchst du eine Bestandsaufnahme, denn ohne die weißt du nicht, wohin du dich ausrichtest.
 
@@ -65,7 +63,7 @@ Dieser Prompt prüft, ob ein Wunsch wirklich deiner ist, und ein fremder Wunsch 
 
 > Hier ist mein Wunsch: Ich will mit 45 ein eigenes Haus mit Garten haben. Prüfe ihn auf Fremdbestimmung. Welche Teile könnten aus Vergleichen, Erwartungen anderer oder Gewohnheit stammen? Stell mir drei Fragen, an denen ich merke, ob er meiner ist.
 
-Dabei zeigt sich oft schnell, ob der Wunsch dir gehört, und falls nicht, steht es hier in Klartext.
+Oft zeigt sich schnell, ob der Wunsch dir gehört.
 
 Glaubenssätze arbeiten im Hintergrund gegen deine Wünsche, und wer sie hinterfragt, nimmt ihnen Macht.
 
@@ -97,7 +95,7 @@ Carla war 41, Projektleiterin und seit Monaten mit dem Gefühl unterwegs, dass i
 
 An einem Sonntagabend tippte sie ihrem Assistenten ihren Frust ins Textfeld. Der fragte zurück: „Was brauchst du wirklich?“ Carla starrte auf den Satz, schrieb drei Absätze und fand mitten im dritten die Antwort. Sie wollte Menschen begleiten, die beruflich an einem Wendepunkt stehen. Als Coachin für berufliche Neuorientierung.
 
-Sie schrieb den Satz auf einen Zettel und klebte ihn an den Badezimmerspiegel. Dann ließ sie sich eine Vision beschreiben, las sie laut vor (der Mann fragte nur, ob sie telefoniert) und buchte am gleichen Abend die Infoveranstaltung für eine Coachingausbildung. Heute hat sie einen Plan, zwei Probekundinnen im Freundeskreis und noch immer die Quartalsfolien. Dafür hat sie eine Richtung und einen Termin im Kalender, und für den Anfang reicht das.
+Sie schrieb den Satz auf einen Zettel und klebte ihn an den Badezimmerspiegel. Dann las sie ihre Vision laut vor (der Mann fragte nur, ob sie telefoniert) und buchte am gleichen Abend die Infoveranstaltung für eine Coachingausbildung. Heute hat sie einen Plan, zwei Probekundinnen im Freundeskreis und noch immer die Quartalsfolien. Dafür hat sie eine Richtung und einen Termin im Kalender, und für den Anfang reicht das.
 
 ## Dein Vision Board
 
@@ -135,13 +133,13 @@ Als tägliche Übung reicht eine Minute: Stell dir dein Leben vor, als wäre es 
 
 ## Mini-Action
 
-Setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. Das Foto davon darf auf dein Handy. Dieser Rohstoff hilft dir später bei jedem Prompt in diesem Kapitel, weil dein Assistent dann mit deinen eigenen Worten arbeitet.
+Setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. Das Foto davon darf auf dein Handy.
 
 ## Buchtipp
 
 **Rhonda Byrne: „The Secret. Das Geheimnis“**, Goldmann, 2007 (Originalausgabe 2006) [prüfen]
 
-Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Gedanken und Gefühle haben für die Autorin Einfluss darauf, was uns begegnet, Dankbarkeit verstärkt das, und Visualisieren hilft beim Dranbleiben. Das Buch beschreibt eine Überzeugung, Belege fehlen. Lies es als Anregung und prüfe, was sich für dich stimmig anfühlt.
+Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Gedanken und Gefühle haben für die Autorin Einfluss darauf, was uns begegnet, Dankbarkeit verstärkt das, und Visualisieren hilft beim Dranbleiben. Das Buch beschreibt eine Überzeugung, Belege fehlen. Lies es als Anregung.
 
 ## Dein Glow-up-Level
 

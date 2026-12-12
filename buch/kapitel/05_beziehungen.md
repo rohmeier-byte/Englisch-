@@ -2,9 +2,13 @@
 
 # Kapitel 5: Beziehungen und Kommunikation
 
+Dein Geld hat jetzt Struktur, und damit steigen wir in den nächsten Lebensbereich ein. Es geht um deine Beziehungen, und auch ihnen verschaffen wir mit KI einen Glow-up. Es geht um Nähe, die im Alltag nicht untergeht, um Freundschaften, die mehr sind als ein Herzchen unter dem Foto, und um Gespräche, bei denen niemand „Keine Ahnung, du?“ sagt.
+
 Es ist 20:40 Uhr. Ihr sitzt auf dem Sofa, jeder mit eigenem Handy, dazwischen die Fernbedienung als neutrale Zone. Er scrollt durch Fußballergebnisse, du durch Reels von Menschen, die im Urlaub glücklicher aussehen als du. Irgendwann fragt einer von euch: „Was wollen wir schauen?“ Der andere sagt: „Keine Ahnung, du?“ Zwanzig Minuten später läuft die dritte Folge einer Serie, die keinen von euch interessiert.
 
-Böse Absicht steckte nicht dahinter, es ist schlicht nichts passiert, und so etwas schleicht sich an. Die Finanzen laufen, der Job läuft, der Haushalt läuft irgendwie. Nur die Beziehung läuft so nebenher mit, wie das Radio in der Küche.
+Böse Absicht steckt dahinter keine, es ist schlicht nichts passiert, und so etwas schleicht sich an. Die Finanzen laufen, der Job läuft, der Haushalt läuft irgendwie. Nur die Beziehung läuft so nebenher mit, wie das Radio in der Küche. Dabei fühlt sich Partnerschaft für jede anders an. Die eine liebt Freiheit, braucht ihren eigenen Raum und schätzt am meisten das gemeinsame Erleben, ohne dass jemand klammert. Die andere ist der Typ Herzemoji im Dauerabo, blüht in Nähe auf, lebt für tiefe Gespräche und fühlt sich am meisten geliebt, wenn ihr auf einer Wellenlänge schwingt. Vielleicht findest du dich je nach Lebensphase mal hier und mal dort wieder.
+
+Wie auch immer du Beziehung lebst, sie ist keine Selbstverständlichkeit. Sie wächst nicht nebenbei, sie braucht Aufmerksamkeit, ein bisschen Pflege und gelegentlich jemanden, der den Autopiloten ausschaltet. Das „Ich liebe dich“ wird zur Gewohnheit, ihr verbringt Zeit miteinander und seid trotzdem nicht da. Und irgendwo zwischen Wäscheberg und Elternabend fragt eine leise Stimme, ob da nicht mehr sein könnte.
 
 ## Selbstcheck: Wie nah ist nah?
 
@@ -32,45 +36,35 @@ Die Stellschrauben dafür sind winzig. Leg das Handy beim Essen in die Küche, b
 
 Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt es dauerhaft, spürst du es. Frag dich in einer ruhigen Minute, ob du dich gesehen fühlst und ob du selbst jemand bist, der sieht. Eine Beziehung, in der beide wachsen, lernt gemeinsam Neues und redet über die Zukunft, gern auch über den Italienischkurs für Anfänger oder den Gedanken an ein Haus am Wasser. Aus Lebensabschnittspartnern werden dann Entwicklungspartner, ein Wort mit Seminargeruch, hinter dem ein ziemlich schöner Alltag steckt.
 
-## KI im Einsatz: Dein Assistent als Erinnerungsdienst für Herzensdinge
+## KI im Einsatz: Dein Assistent als Ideengeber für Herzensdinge
 
-Dein Assistent erinnert dich zuverlässiger als dein Kopf daran, dass du eigentlich mal wieder etwas Schönes tun wolltest. Wie oft hast du gedacht „Ich müsste mal …“, und dann war Monatsende?
+Deine KI kann keine Nähe ersetzen, aber sie erinnert dich zuverlässiger als dein Kopf daran, dass du eigentlich mal wieder etwas Schönes tun wolltest. Wie oft hast du gedacht „Ich müsste mal …“, und dann war Monatsende? Die folgenden Prompts nehmen dir das Grübeln ab, damit dir Zeit für das Eigentliche bleibt.
 
-**Tipp 1: Liebevolle Gesten als geplante Aufgabe.** Wie die Morgennachricht aus der Einleitung richtest du das einmal ein (Schritte stehen in Kapitel 1). Danach liefert dein Assistent zuverlässig, auch wenn du gerade nicht an Romantik denkst. Geplante Aufgaben gibt es je nach Anbieter nur mit Abo. Ohne sie fragst du den Prompt eben jeden Sonntag selbst ab.
+**Kleine Gesten auf Bestellung.** Kleine Überraschungen sind der schnellste Weg zurück zueinander, scheitern aber meist an der Idee. Dieser Prompt liefert dir die Idee, und du erledigst den Teil mit dem Herz. Wer mag, stellt dieselbe Frage jeden Sonntag neu.
 
-**Prompt:**
+> Gib mir eine kleine Überraschungsidee für meinen Partner Markus für diese Woche, die in unter 20 Minuten umsetzbar ist, zu uns passt und ohne Kitsch auskommt. Er kocht gern, liebt alte Rocksongs und schwarze Schokolade, das Budget liegt bei höchstens 15 Euro.
 
-> Richte eine geplante Aufgabe ein: Jeden Sonntag um 18 Uhr schickst du mir eine kleine Überraschungsidee für Markus, die in unter 20 Minuten umsetzbar ist, zu uns passt und ohne Kitsch auskommt. Er kocht gern, liebt alte Rocksongs und schwarze Schokolade, das Budget liegt bei höchstens 15 Euro. Wenn ich nicht antworte, schick am Dienstag eine Erinnerung.
+Heraus kommt mal der Lieblingskuchen, mal ein Zettel im Jackentaschen-Format.
 
-Heraus kommt ein wöchentlicher Anstoß, der mal den Lieblingskuchen vorschlägt, mal einen Zettel im Jackentaschen-Format.
-
-**Tipp 2: Tiefere Gespräche.** Wenn ihr redet, aber alles an der Oberfläche bleibt, hilft eine gute Frage mehr als ein langer Abend.
-
-**Prompt:**
+**Tiefere Gespräche.** Wenn ihr redet, aber alles an der Oberfläche bleibt, hilft eine gute Frage mehr als ein langer Abend. Dieser Prompt holt euch aus dem Funktionsmodus und hinein ins Gespräch.
 
 > Gib mir sieben Fragen für ein Gespräch mit meinem Partner, die über Alltag und Organisation hinausgehen. Wir sind seit neun Jahren zusammen. Mische leichte Fragen mit solchen, die ein bisschen mutig sind. Keine Fragen zu Geld oder Schwiegereltern.
 
-Du bekommst Fragen wie „Was würdest du gern noch mit mir erleben, bevor wir alt und schrumpelig sind?“ oder „Was sehen andere an mir, das ich selbst nicht sehe?“ Das ist wie ein Kartenspiel mit Tiefgang, nur dass dein Assistent unendlich viele Karten hat.
+Du bekommst Fragen wie „Was würdest du gern noch mit mir erleben, bevor wir alt und schrumpelig sind?“ oder „Was sehen andere an mir, das ich selbst nicht sehe?“ Das ist wie ein Kartenspiel mit Tiefgang, nur dass deine KI unendlich viele Karten hat.
 
-**Tipp 3: Das Rollentauschdinner.** Ein bisschen liebevoller Quatsch macht vieles wieder leicht, und Lachen verbindet. Beim Rollentauschdinner spielt ihr einen Abend lang oder wenigstens für ein paar Minuten die Rolle des anderen: Stimme, Haltung, typische Lieblingssätze. Er ist du, du bist er. Spätestens bei „Ich hab das schon dreimal gesagt“ aus seinem Mund wirst du merken, wie gut er dir zugehört hat.
-
-**Prompt:**
+**Das Rollentauschdinner.** Ein bisschen liebevoller Quatsch macht vieles wieder leicht, und Lachen verbindet. Beim Rollentauschdinner spielt ihr einen Abend lang oder wenigstens für ein paar Minuten die Rolle des anderen: Stimme, Haltung, typische Lieblingssätze. Er ist du, du bist er. Spätestens bei „Ich hab das schon dreimal gesagt“ aus seinem Mund wirst du merken, wie gut er dir zugehört hat.
 
 > Plane für uns ein Dinner zu zweit mit vertauschten Rollen. Gib mir einen Ablauf in vier Schritten, fünf typische Sätze, die jeder vom anderen im Alltag sagt (hier meine Beobachtungen: „Wo ist das Ladekabel?“, „Ich mach das gleich“ und „Was essen wir heute?“), und zwei Gesprächsfragen für den Nachtisch. Der Ton soll liebevoll und albern sein, ohne Seitenhiebe unter die Gürtellinie.
 
 Du bekommst einen Fahrplan für einen Abend, an dem ihr beide mehr lacht als sonst in einer Woche.
 
-**Tipp 4: Date-Ideen, die nicht im Alltag versanden.** Die Frage „Was wollen wir machen?“ kann die Stimmung töten, bevor der Abend angefangen hat.
-
-**Prompt:**
+**Date-Ideen, die nicht im Alltag versanden.** Die Frage „Was wollen wir machen?“ kann die Stimmung töten, bevor der Abend angefangen hat. Mit diesem Prompt bekommst du Vorschläge, die zu Wetter, Ort und Geschmack passen, und das Thema Streamingauswahl hat sich erledigt.
 
 > Schlage mir drei Ideen für einen Abend zu zweit vor. Wohnort: Hamburg. Wetter heute: zwölf Grad und Nieselregen. Wir mögen gutes Essen, Livemusik und Spaziergänge am Wasser, haben bis 23 Uhr Zeit und möchten höchstens 60 Euro ausgeben. Eine Idee darf überraschend sein.
 
-Heraus kommen drei konkrete Vorschläge, zum Beispiel Livemusik in einer kleinen Bar an der Elbe mit Fischbrötchen vorweg, aus denen ihr nur noch wählen müsst. Das ist die Variante für Menschen, die sonst den Abend mit der Streamingauswahl verbringen.
+Heraus kommen drei konkrete Vorschläge, zum Beispiel Livemusik in einer kleinen Bar an der Elbe mit Fischbrötchen vorweg, aus denen ihr nur noch wählen müsst.
 
-**Tipp 5: Geschenkideen für Menschen, die angeblich schon alles haben.** Jeder kennt jemanden, bei dem Wünsche mit „Ich brauch nichts“ beantwortet werden. Dann hilft eine Liste, die du über Wochen füllst. Sprich einfach in dein Handy (Wispr Flow macht daraus sauberen Text, mehr dazu in Kapitel 1), sobald dir etwas auffällt: „Er hat vom Werkzeugkasten seines Vaters erzählt“ oder „Sie guckt seit Monaten ständig nach Pflanzen“.
-
-**Prompt:**
+**Geschenkideen für Menschen, die angeblich schon alles haben.** Jeder kennt jemanden, bei dem Wünsche mit „Ich brauch nichts“ beantwortet werden. Dann hilft eine Liste, die du über Wochen füllst. Sprich einfach in dein Handy, sobald dir etwas auffällt, etwa „Er hat vom Werkzeugkasten seines Vaters erzählt“ oder „Sie guckt seit Monaten ständig nach Pflanzen“. Der Prompt macht daraus eine Auswahl, die nach Aufmerksamkeit aussieht, weil sie auf deiner liegt.
 
 > Hier ist meine Notizliste über meine Freundin Anna: hat im Frühjahr mit Töpfern angefangen, schwärmt von Lissabon, trinkt Tee nur aus großen Tassen, sucht seit Monaten einen guten Regenschirm. Mach daraus zehn Geschenkideen in drei Preisklassen. Sortiere sie nach Wirkung und markiere die zwei, die am persönlichsten sind. Gib zu jeder Idee einen Satz, wie ich sie überreichen kann.
 
@@ -82,21 +76,17 @@ Freundschaften leiden leiser als Partnerschaften, weil niemand sie vermisst, sol
 
 Dabei reicht wenig. Eine Sprachnachricht auf dem Heimweg, ein Foto von etwas, das dich an sie erinnert hat, ein Satz wie „Ich musste gerade an dich denken, wie läuft der Umzug?“. Wer sich ohne Anliegen meldet, bekommt selten ein genervtes „Was willst du?“ zurück, meistens eher ein „Schön, dass du schreibst“.
 
-Auch hier kann ein Assistent kleine Anstöße geben, ganz ohne Aufwand. Lass dir regelmäßig eine Erinnerung schicken, dich bei einer bestimmten Freundin zu melden, ohne Anlass und ohne Geburtstag.
+Auch hier gibt deine KI kleine Anstöße, ganz ohne Aufwand. Dieser Prompt nimmt dir die Hürde des ersten Satzes ab, damit aus dem guten Vorsatz eine abgeschickte Nachricht wird.
 
-**Prompt:**
+> Ich möchte mich alle zwei Wochen donnerstags in der Mittagspause bei einer Freundin melden. Schreib mir für diese vier Freundinnen je eine Nachricht, die kurz ist, persönlich klingt und eine Frage enthält, die man nicht mit „gut“ beantworten kann. Anna ist gerade umgezogen, Steffi hatte im Oktober Geburtstag, Jasmin sucht einen neuen Job, und Bettina war mit den Kindern an der Ostsee.
 
-> Erinnere mich alle zwei Wochen donnerstags um 12 Uhr daran, mich bei einer Freundin aus dieser Liste zu melden: Anna, Steffi, Jasmin und Bettina. Schlage zu jeder eine Nachricht vor, die kurz ist, persönlich klingt und eine Frage enthält, die man nicht mit „gut“ beantworten kann. Berücksichtige: Anna ist gerade umgezogen, Steffi hatte im Oktober Geburtstag, Jasmin sucht einen neuen Job, und Bettina war mit den Kindern an der Ostsee.
-
-Du bekommst eine Nachricht, die du in zehn Sekunden anpassen kannst. Gib ihr eine eigene Note, denn Roboter-Flirts erkennen Freundinnen auf drei Meter Entfernung.
+Du bekommst Nachrichten, die du in zehn Sekunden anpassen kannst. Gib ihnen eine eigene Note, denn Roboter-Flirts erkennen Freundinnen auf drei Meter Entfernung.
 
 ## Familie: Gruppenchat und Sonntagsanruf
 
-In der Familie verstaubt es auf eigene Art, weil du glaubst, schon alles zu wissen. Deine Mutter erzählt zum dritten Mal vom Nachbarn, du schaust nebenbei aufs Handy, und beide ahnen, dass das Gespräch nach vier Minuten endet. Der Familienchat besteht aus Terminen, Geburtstagsgrüßen und einem Meme von Onkel Rolf. Dazwischen liegen die Fragen, die keiner stellt: Wie war das damals bei Oma? Was macht dir gerade Sorgen?
+In der Familie verstaubt es auf eigene Art, weil du glaubst, schon alles zu wissen. Deine Mutter erzählt zum dritten Mal vom Nachbarn, du schaust nebenbei aufs Handy, und beide ahnen, dass das Gespräch nach vier Minuten endet. Der Familienchat besteht aus Terminen, Geburtstagsgrüßen und einem Meme von Onkel Rolf. Dazwischen liegen die Fragen, die keiner stellt, etwa wie das damals bei Oma war oder was dich gerade beschäftigt.
 
-Hier helfen feste Rhythmen, die zum Alltag passen. Ein Anruf am Sonntag, während du spazieren gehst, klappt besser als der gute Vorsatz für einen langen Abend. Ein Foto vom Abendessen an die Eltern, ein Rezept der Großmutter, das du dir diktieren lässt, bevor es verloren geht, eine Frage beim Zähneputzen mit den Kindern: Was war heute das Beste?
-
-**Prompt:**
+Hier helfen feste Rhythmen, die zum Alltag passen. Ein Anruf am Sonntag, während du spazieren gehst, klappt besser als der gute Vorsatz für einen langen Abend. Ein Foto vom Abendessen an die Eltern, ein Rezept der Großmutter, das du dir diktieren lässt, bevor es verloren geht, eine Frage beim Zähneputzen mit den Kindern, was heute das Beste war. Der nächste Prompt bringt Schwung in Telefonate, die sonst nach Wetterbericht klingen.
 
 > Hilf mir, mit meiner Mutter wieder ins Gespräch zu kommen. Wir telefonieren etwa einmal pro Woche und reden meistens über das Wetter, ihre Nachbarin und die Enkel. Gib mir fünf Fragen zu ihrem Leben, die ich vermutlich noch nie gestellt habe, und eine Idee, wie ich sie am Telefon einbaue, ohne dass es nach Interview klingt.
 
@@ -106,22 +96,22 @@ Heraus kommen Fragen, die auch Menschen zum Erzählen bringen, die sonst nur „
 
 Julia und Tobias waren seit zwölf Jahren verheiratet, und dann kam der Alltag. Ihre Gespräche drehten sich um Rechnungen, Termine und „Hast du schon …?“, und die Spülmaschine war mehr als einmal Verhandlungsthema.
 
-Julia spürte, dass etwas fehlte. Aufs Wunder von allein wollte sie nicht warten und tippte in ihren Assistenten: „Gib mir fünf tiefgehende Fragen für meinen Partner, um unsere Beziehung wieder zu vertiefen.“ Beim Abendessen stellte sie die erste. Tobias schaute sie an, als hätte sie gefragt, ob er ihr die Steuererklärung macht. Dann antwortete er, und zwar lange. Er sprach über Dinge, die er seit Jahren nicht mehr gesagt hatte.
+Julia spürte, dass etwas fehlte. Aufs Wunder von allein wollte sie nicht warten und tippte in ihre KI: „Gib mir fünf tiefgehende Fragen für meinen Partner, um unsere Beziehung wieder zu vertiefen.“ Beim Abendessen stellte sie die erste. Tobias schaute sie an, als hätte sie gefragt, ob er ihr die Steuererklärung macht. Dann antwortete er, und zwar lange. Er sprach über Dinge, die er seit Jahren nicht mehr gesagt hatte.
 
-Ein paar Tage später bat sie ihren Assistenten um Date-Ideen für Eltern mit wenig Zeit. Eine Woche später saßen die beiden um sieben Uhr morgens mit einem Thermobecher Kaffee im Park, ohne Handy und ohne Programm. Das war ein kleiner Anfang, und Tobias bestellte danach von sich aus den nächsten Termin.
+Ein paar Tage später bat sie um Date-Ideen für Eltern mit wenig Zeit. Eine Woche später saßen die beiden um sieben Uhr morgens mit einem Thermobecher Kaffee im Park, ohne Handy und ohne Programm. Das war ein kleiner Anfang, und Tobias bestellte danach von sich aus den nächsten Termin.
 
 ## Mini-Action für heute
 
-Lass dir von deinem Assistenten eine Nachricht an deinen Partner oder eine Freundin entwerfen und schick sie ab. Ändere mindestens zwei Sätze, damit sie nach dir klingt.
+Lass dir von deiner KI eine Nachricht an deinen Partner oder eine Freundin entwerfen und schick sie ab. Ändere mindestens zwei Sätze, damit sie nach dir klingt.
 
 ## Buchtipp
 
-**Gary Chapman: „Die fünf Sprachen der Liebe“.** Der Klassiker zeigt, dass Menschen Zuneigung auf unterschiedliche Weise empfangen: durch Worte, gemeinsame Zeit, Geschenke, Hilfe im Alltag oder Berührung. Das gilt auch für Freundschaften. Verlag und Jahr der deutschen Ausgabe: [prüfen]. Wenn du wenig Zeit hast, hilft dir dein Assistent: „Fasse mir die fünf Kernaussagen aus ‚Die fünf Sprachen der Liebe‘ zusammen und gib mir eine Übung für heute Abend.“
+**Gary Chapman: „Die fünf Sprachen der Liebe“.** Der Klassiker zeigt, dass Menschen Zuneigung auf unterschiedliche Weise empfangen: durch Worte, gemeinsame Zeit, Geschenke, Hilfe im Alltag oder Berührung. Das gilt auch für Freundschaften. Verlag und Jahr der deutschen Ausgabe: [prüfen]. Wenn du wenig Zeit hast, hilft dir deine KI mit dem Auftrag „Fasse mir die fünf Kernaussagen aus ‚Die fünf Sprachen der Liebe‘ zusammen und gib mir eine Übung für heute Abend“.
 
 ## Dein Glow-up-Level
 
-- [ ] Ich habe eine wiederkehrende Aufgabe für kleine Gesten eingerichtet.
-- [ ] Wir haben einen Abend mit Gesprächsfragen oder das Rollentauschdinner ausprobiert.
-- [ ] Ich habe mich bei einer Freundin gemeldet, ohne dass es einen Anlass gab.
+<!-- GLOWUP 50 -->
 
-Wer so viel in Menschen steckt, kommt abends irgendwann nach Hause. Und dann zählt, wie es dort aussieht. Im nächsten Kapitel geht es um dein Zuhause: der Stuhl mit den Klamotten, das Regal, das du seit dem Einzug „bald“ sortieren wolltest, und die Frage, wie dein Assistent dir dabei hilft, wenn du ihm einfach dein Wohnzimmer zeigst.
+In deinen Beziehungen hast du jetzt Fragen für tiefere Gespräche, eine Idee für das Rollentauschdinner und Vorschläge für Abende, die nicht beim Streamingdienst enden. Bei deinen Freundinnen und deiner Familie hast du Nachrichten und Fragen in der Hand, die den ersten Satz erledigen.
+
+Was bringt dir die liebevollste Beziehung, wenn du dich im eigenen Zuhause nicht wohlfühlst? Dein Umfeld ist wie ein stiller Mitbewohner, es kann dich aufladen oder dir unbemerkt Kraft rauben. Also schauen wir als Nächstes auf dein Zuhause als Kraftort, auf den Stuhl mit den Klamotten, das Regal, das du seit dem Einzug „bald“ sortieren wolltest, und auf die Frage, wie deine KI dir dabei hilft.
