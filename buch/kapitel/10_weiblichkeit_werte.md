@@ -14,7 +14,7 @@ Dein Alltag beginnt sich zu verändern, wenn du nicht länger in eine Form passe
 
 ## Selbstcheck
 
-Beantworte die Fragen für dich, am besten schnell und ohne Publikum.
+Beantworte die Fragen schnell und ohne Publikum.
 
 - Wann hast du zuletzt „Entschuldigung, nur kurz“ gesagt, obwohl du gar nichts zu entschuldigen hattest?
 - Welchen Satz hast du diese Woche verschluckt, weil er jemandem hätte unangenehm sein können?
@@ -57,9 +57,9 @@ Sobald du anfängst, deinen eigenen Weg zu gehen, steht er in der Tür: der Perf
 
 Er will dich schützen, und das ist nett gemeint. Nur hält er dich dabei an der Garderobe fest, während drinnen die Party läuft. Den perfekten Plan gibt es nicht, also gehst du mit zittrigen Knien los und wirst unterwegs besser. Viele Erwartungen, die dich bremsen, hast du nie unterschrieben.
 
-Im Alltag sieht er harmlos aus. Die Einladung zum Geburtstag wartet seit Tagen im Entwurf, weil die Formulierung „Kommt gern vorbei“ plötzlich zu beiläufig wirkt. Die Präsentation ist fertig, aber um 23 Uhr probierst du noch die dritte Schriftart aus. Die Mail an die Schulleitung hast du viermal umgestellt, und die Information darin war schon beim ersten Mal vollständig.
+Im Alltag sieht er harmlos aus. Die Einladung zum Geburtstag wartet seit Tagen im Entwurf, weil „Kommt gern vorbei“ plötzlich zu beiläufig wirkt. Die Mail an die Schulleitung hast du viermal umgestellt, und die Information darin war schon beim ersten Mal vollständig.
 
-Ein praktischer Trick ist eine Frist für den Perfektionismus. Du darfst einen Text, eine Mail oder ein Angebot genau eine Runde lang polieren. Danach geht es raus, auch wenn das Komma in Zeile vier verdächtig aussieht.
+Ein praktischer Trick ist eine Frist. Du darfst einen Text genau eine Runde lang polieren. Danach geht er raus, auch wenn das Komma in Zeile vier verdächtig aussieht.
 
 Ein kleiner Satz am Morgen trainiert dein Mindset, so wie ein Spaziergang die Beine. Er erinnert dich daran, dass die unperfekte Version reicht.
 
@@ -89,7 +89,7 @@ Das ist Training für den Ernstfall. Du übst das Nein erst im Chat, dann beim A
 
 Lange wurde Technik dafür gebaut, Prozesse schneller und profitabler zu machen. Gefühle galten dabei als Störung im System. Ein perfekt gedeckter Tisch ohne Gäste bleibt eben ein gedeckter Tisch.
 
-Ein KI-Assistent spiegelt, was du ihm gibst. Gibst du ihm Chaos, kommt sortiertes Chaos zurück. Gibst du ihm deine Fragen, bekommst du Fragen zurück, die dich weiterbringen. Er kann dir Ordnung in den Kopf bringen und Raum im Kalender freischaufeln. Dafür musst du aber wissen, wohin du willst und warum. Sonst hast du am Ende einen sehr effizienten Tag, der dich nicht interessiert.
+Ein KI-Assistent spiegelt, was du ihm gibst. Gibst du ihm Chaos, kommt sortiertes Chaos zurück. Gibst du ihm deine Fragen, bekommst du Fragen zurück, die dich weiterbringen. Dafür musst du wissen, wohin du willst und warum. Sonst hast du am Ende einen sehr effizienten Tag, der dich nicht interessiert.
 
 Im Alltag läuft das so ab: Du bittest den Assistenten, deine Woche nach deinen Werten zu sortieren, und fragst ausnahmsweise nicht nach dem Tag mit den meisten Haken. Er zeigt dir schwarz auf weiß, dass der Termin mit deiner besten Freundin dreimal verschoben wurde und die Tabellenpflege am Freitagabend nie. Das ist unbequem und deshalb nützlich.
 
@@ -105,11 +105,11 @@ Du bekommst einen Tag, den du dir wirklich wünschst, und drei Gedanken, die du 
 
 Erfolg wurde lange daran gemessen, was du kannst und wie viel du schaffst. Schnell und ausdauernd sind Maschinen inzwischen auch. Interessant wird deshalb, wofür du stehst.
 
-Viele Frauen, die wir kennen und die wir gern als Vorbild nehmen, haben eine erkennbare Haltung. Sie wissen, was sie wollen und was nicht. Sie bleiben bei ihren Werten, auch wenn das unbequem wird, und nutzen Technologie, ohne sich dabei zu verbiegen. Ihre Beziehungen und Netzwerke tragen, weil man sich auf sie verlassen kann.
+Viele Frauen, die wir als Vorbild nehmen, haben eine erkennbare Haltung. Sie wissen, was sie wollen und was nicht. Sie bleiben bei ihren Werten, auch wenn das unbequem wird, und nutzen Technologie, ohne sich zu verbiegen. Ihre Beziehungen tragen, weil man sich auf sie verlassen kann.
 
-Werte werden im Alltag an Kleinigkeiten sichtbar. Wer Verlässlichkeit hoch hängt, merkt es am Gefühl nach der dritten halbherzigen Zusage in der Kita-WhatsApp-Gruppe. Wer Ruhe braucht, merkt es, wenn der Abend schon wieder mit Nachrichten endet, die bis morgen warten könnten. Ein Wert, den du kennst, macht Entscheidungen kürzer, weil du nur noch fragen musst, ob eine Sache zu ihm passt.
+Werte werden im Alltag an Kleinigkeiten sichtbar. Wer Verlässlichkeit hoch hängt, merkt es nach der dritten halbherzigen Zusage in der Kita-WhatsApp-Gruppe. Wer Ruhe braucht, merkt es, wenn der Abend schon wieder mit Nachrichten endet, die bis morgen warten könnten. Ein Wert, den du kennst, macht Entscheidungen kürzer.
 
-Wie sieht das bei dir aus? Welche drei Werte sind dir so wichtig, dass du sie auch in schwierigen Situationen nicht aus den Augen verlieren willst? Lebst du im Alltag und im Job danach? Oder gibt es Momente, in denen du dagegen handelst, weil es gerade bequemer ist?
+Welche drei Werte sind dir so wichtig, dass du sie auch in schwierigen Situationen nicht aus den Augen verlieren willst? Lebst du im Alltag danach? Oder gibt es Momente, in denen du dagegen handelst, weil es gerade bequemer ist?
 
 Werte sind der Kompass für Entscheidungen, und die meisten von uns haben ihn noch nie bewusst aufgeklappt. Das geht im Gespräch am leichtesten, weil dein Assistent so lange fragt, bis die Antwort nach dir klingt.
 
@@ -121,9 +121,9 @@ Du bekommst eine Übung im Gesprächsformat, bei der am Ende drei Werte und drei
 
 ## Freundlichkeit: unterschätzt und unbequem effektiv
 
-Freundlichkeit hat ein Imageproblem. Viele halten sie für „nett, aber nicht wichtig“, und Erfolg soll angeblich aus Härte und Strategie entstehen. Dabei bleibt in Erinnerung, wie es sich angefühlt hat, mit dir zusammen zu sein. Vertrauen entsteht durch echtes Interesse am Menschen gegenüber, zum Beispiel wenn du nach dem Befinden fragst und die Antwort tatsächlich abwartest. Wenn vieles automatisiert und glatt klingt, fällt eine menschliche Geste doppelt auf.
+Freundlichkeit hat ein Imageproblem. Viele halten sie für „nett, aber nicht wichtig“, und Erfolg soll angeblich aus Härte und Strategie entstehen. Dabei bleibt in Erinnerung, wie es sich angefühlt hat, mit dir zusammen zu sein. Vertrauen entsteht durch Interesse am Gegenüber, zum Beispiel wenn du nach dem Befinden fragst und die Antwort abwartest. Wenn vieles automatisiert und glatt klingt, fällt eine menschliche Geste doppelt auf.
 
-Freundlichkeit lässt sich üben, wie ein Muskel, der nach drei Wochen Büro-Sofa-Kombination ein bisschen eingerostet ist. Eine liebevolle Nachricht an Menschen, die damit nicht rechnen. Ein Kompliment, das du ernst meinst. Zuhören, bis die andere ausgeredet hat, und erst dann die Antwort sortieren. Dankbarkeit als Standardeinstellung.
+Freundlichkeit lässt sich üben, wie ein Muskel, der nach drei Wochen Büro-Sofa-Kombination eingerostet ist. Eine liebevolle Nachricht an Menschen, die damit nicht rechnen. Ein Kompliment, das du ernst meinst. Zuhören, bis die andere ausgeredet hat, und erst dann die Antwort sortieren.
 
 Dein Assistent hilft dir, Worte zu finden, wenn dir gerade keine einfallen. Die Regel lautet, dass du das Ergebnis so umformst, dass du dich in jedem Satz wiedererkennst. Es soll nach dir klingen, der Textbaustein bleibt draußen. Eine Mail, die Wärme zeigt, ist Freundlichkeit im Praxistest.
 
@@ -143,19 +143,19 @@ Du bekommst einen Entwurf, den du in fünf Minuten in deine Worte bringst. Das l
 
 ## Führen mit Herz und Strategie
 
-Viele Frauen erzählen, dass sie in Gesprächen Zusammenhänge erfassen, bevor andere merken, dass es einen gibt. Sie stellen die Fragen, die keiner stellen will, und bringen oft Struktur ins Projekt mit, dazu Snacks und Seelensupport. Das gilt längst nicht für alle und nicht nur für Frauen. Aber wo es zutrifft, ist es eine Stärke, die in einer Welt voller schneller Antworten gebraucht wird.
+Viele Frauen erzählen, dass sie in Gesprächen Zusammenhänge erfassen, bevor andere merken, dass es einen gibt. Sie stellen die Fragen, die keiner stellen will, und bringen Struktur ins Projekt mit, dazu Snacks und Seelensupport. Das gilt längst nicht für alle und nicht nur für Frauen. Wo es zutrifft, ist es eine Stärke, die in einer Welt voller schneller Antworten gebraucht wird.
 
-Auftreten besteht aus Kleinigkeiten, an denen du sofort drehen kannst. Beginne die Mail mit deiner Bitte, die drei Sätze Vorrede kannst du streichen. Lass deine Stimme am Satzende unten, wo sie bei einer Aussage hingehört. Sag „Ich schlage vor“ und lass „eigentlich“ und „vielleicht“ im Schrank. Bitte im Team um eine Meinung, bevor du deine nennst, wenn du merkst, dass du sonst über die Köpfe hinweg entscheidest. Das lässt sich alles üben, am besten zuerst im Chat.
+Auftreten besteht aus Kleinigkeiten. Beginne die Mail mit deiner Bitte, die drei Sätze Vorrede kannst du streichen. Lass deine Stimme am Satzende unten, wo sie bei einer Aussage hingehört. Sag „Ich schlage vor“ und lass „eigentlich“ und „vielleicht“ im Schrank. Das lässt sich alles üben, am besten zuerst im Chat.
 
-Zum Beispiel lässt du den Assistenten Protokolle und Terminlisten sortieren und nutzt die gewonnene Viertelstunde für das Gespräch mit der Kollegin, der es gerade nicht gut geht. Das Motto dazu lautet „Ich nehme das Leben ernst und mich selbst nur in Maßen“.
+Lass den Assistenten Protokolle und Terminlisten sortieren und nutze die gewonnene Viertelstunde für das Gespräch mit der Kollegin, der es gerade nicht gut geht. Das Motto dazu lautet „Ich nehme das Leben ernst und mich selbst nur in Maßen“.
 
 ## Alltagsgeschichte: Nina und die Grußkarten
 
-Nina ist zweifache Mutter und arbeitet in Teilzeit im Büro. Sie fühlte sich oft zerrissen zwischen Familie, Job und dem leisen Wunsch, auch mal wieder sie selbst zu sein. Ihr Kalender kannte jeden Zahnarzttermin der Kinder, aber keinen einzigen für sie.
+Nina ist zweifache Mutter und arbeitet in Teilzeit im Büro. Sie fühlte sich zerrissen zwischen Familie, Job und dem leisen Wunsch, wieder sie selbst zu sein. Ihr Kalender kannte jeden Zahnarzttermin der Kinder, aber keinen für sie.
 
 Als sie anfing, die KI auszuprobieren, wollte sie eigentlich nur eine Geburtstagskarte für ihre Schwester gestalten. Es wurde eine mit Wortwitz, selbst gemalter Illustration und einem Spruch, über den die halbe Verwandtschaft lachte. Danach kamen weitere. Der Assistent half ihr, Ideen zu sortieren, Texte zu verfeinern und den Mut zu fassen, die Karten tatsächlich zu zeigen.
 
-Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, mit dem Titel „Karten“, dienstags von 20 bis 21 Uhr, mit Alarm und allem, wie einen Zahnarzttermin. Der Termin hat seitdem Vorrang vor der Wäsche. Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Atemlänge passte. An einem Dienstag um 9:40 Uhr sagte sie ihn laut, ohne „vielleicht“ und ohne „nur kurz“: „Ich schlage vor, wir stellen das Projekt auf Donnerstag um.“ Es wurde kurz still, dann nickte die Runde, und niemand fragte, ob sie sich das auch wirklich überlegt habe. Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Und ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
+Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, mit dem Titel „Karten“, dienstags von 20 bis 21 Uhr, mit Alarm und allem, wie einen Zahnarzttermin. Der Termin hat seitdem Vorrang vor der Wäsche. Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Atemlänge passte. An einem Dienstag um 9:40 Uhr sagte sie ihn laut, ohne „vielleicht“ und ohne „nur kurz“: „Ich schlage vor, wir stellen das Projekt auf Donnerstag um.“ Es wurde kurz still, dann nickte die Runde, und niemand fragte, ob sie sich das auch wirklich überlegt habe. Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
 
 ## Mini-Action: dein 7-Tage-Glow-up
 

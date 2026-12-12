@@ -66,7 +66,7 @@ Wer den ganzen Tag sitzt, braucht Bewegung, die ohne Umziehen funktioniert. Kurz
 
 Du bekommst fünf Mini-Übungen, die auch im Büro funktionieren, ohne dass jemand fragt, was du da machst.
 
-Der Spaziergang in der Mittagspause scheitert selten an den Beinen, sondern am Wetter, am Kalender und an der Lust um 12 Uhr. Ein Plan mit Varianten räumt diese Ausreden vorab ab.
+Der Spaziergang in der Mittagspause scheitert am Wetter, am Kalender und an der Lust um 12 Uhr, die Beine machen selten Probleme. Ein Plan mit Varianten räumt diese Ausreden vorab ab.
 
 **Prompt:**
 
