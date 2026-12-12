@@ -17,3 +17,10 @@
 14. **Korrektur nach der ersten Runde (dauerhafte Regel):** Die Kapitel wirkten zu stark gekürzt. Kontext bleibt erhalten: Jeder Bereich erklärt, warum er zählt, was im Alltag typischerweise schiefläuft und welche kleinen Stellschrauben helfen, mit Beispielen aus dem Leben. Brauchbares aus der alten Fassung wird wieder aufgenommen, ohne Floskeln. Kapitel 3 ist das Muster (rund 2.380 Wörter). Die anderen Kapitel wachsen maßvoll, weil das PDF bei 164 Seiten bleiben soll.
 15. **Lebensrad als Grafik:** Entwurf C (Blüte mit sechs Blütenblättern und zehn Stufen, „DU“ mit Werten und Wirkung in der Mitte) ersetzt die Tabelle in Kapitel 2. Graustufen, weil der Innenteil schwarz-weiß gedruckt wird.
 16. **Korrektur zu den Prompts (dauerhafte Regel):** Prompts stehen ohne Platzhalter in eckigen Klammern. Sie sind mit einem passenden Beispiel ausgefüllt (zum Beispiel „Ich gehe meistens gegen 23 Uhr ins Bett“, „Wir sind zu viert“). Leserinnen setzen ihre eigenen Angaben selbst ein, das sieht im Buch schöner aus. Ein kurzer Satz im Buch (Kapitel 1) sagt einmal, dass die Beispiele zum Austauschen da sind.
+
+## 17. Format und Beschnitt (aus der Amazon Seite, 12.12.2026)
+- Endformat laut Amazon 15,24 × 22,86 cm, also 6 × 9 Zoll. Das alte PDF (6,125 × 9,25 Zoll) ist mit Beschnittzugabe angelegt. Bei KDP bleibt die Einstellung „mit Beschnitt“.
+- Satzspiegel: innen 1260, außen 1400 Twips, Seitenzahl 900 Twips über der Kante. Nach dem Beschnitt sitzt der Text mittig und die Seitenzahl im sicheren Bereich.
+- Titel wie Cover und Amazon: „High-Tech, High Vibes, Happy Life“.
+- Amazon zeigt 165 Seiten, das alte PDF hat 164. Ziel bleibt 164, Spinebreite vor dem Upload mit dem KDP Rechner prüfen.
+- Amazon Beschreibung muss neu: Sie enthält Gedankenstriche, „ehrlich“, Kontrastformeln, den Hinweis auf „Unperfektheiten“ im Satz und den Bonus GPT Coachin (Lou). Autorinnenname auf Amazon hat einen Tippfehler („Becker- Rohmeier“).

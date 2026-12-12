@@ -43,7 +43,7 @@ def kapitel_md(name):
     rumpf = re.sub(r"^- \[ \] (.*)$", lambda mm: div("Checkliste", "□ " + mm.group(1)), rumpf, flags=re.M)
     # Bildpfad und Breite
     rumpf = rumpf.replace("](../grafik/", "](" + str(GRAFIK) + "/")
-    rumpf = re.sub(r"(!\[[^\]]*\]\([^)]*\))", r"\1{width=4.3in}", rumpf)
+    rumpf = re.sub(r"(!\[[^\]]*\]\([^)]*\))", r"\1{width=4.2in}", rumpf)
     teile = [div("Kicker", kicker)]
     if nummer:
         teile.append(div("Kapitelnummer", nummer))
@@ -58,7 +58,7 @@ def kapitel_md(name):
 
 def vorspann_md(toc_zeilen):
     t = []
-    t.append(div("Buchtitel", "HIGH TECH,\\\nHIGH VIBES,\\\nHAPPY LIFE"))
+    t.append(div("Buchtitel", "HIGH-TECH,\\\nHIGH VIBES,\\\nHAPPY LIFE"))
     t.append(div("Untertitel", UNTERTITEL))
     t.append(div("Untertitel2", "Wie moderne Technik deinen Alltag leichter und schöner macht"))
     t.append(div("Autorinnen", "Nicole Rohmeier-Schlass\\\n&\\\nDiana Becker-Rohmeier"))
@@ -166,7 +166,7 @@ def vorlage_bauen():
 # ---------------------------------------------------------------- Nachbearbeitung der docx
 
 W = 8820; H = 13320  # 6,125 x 9,25 Zoll in Twips
-RAND = '<w:pgMar w:top="1370" w:right="1220" w:bottom="1440" w:left="1370" w:header="600" w:footer="700" w:gutter="0"/>'
+RAND = '<w:pgMar w:top="1370" w:right="1400" w:bottom="1440" w:left="1260" w:header="600" w:footer="900" w:gutter="0"/>'
 
 FOOTER = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
           '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
@@ -220,7 +220,7 @@ def nachbearbeiten(src, dst):
     def tabelle_anpassen(m):
         cols = [int(x) for x in re.findall(r'<w:gridCol w:w="(\d+)"', m.group(0))]
         summe = sum(cols) or 1
-        neu_cols = "".join(f'<w:gridCol w:w="{round(c * 6230 / summe)}"/>' for c in cols)
+        neu_cols = "".join(f'<w:gridCol w:w="{round(c * 6160 / summe)}"/>' for c in cols)
         return '<w:tblGrid>' + neu_cols + '</w:tblGrid>'
     doc = re.sub(r'<w:tblGrid>.*?</w:tblGrid>', tabelle_anpassen, doc, flags=re.S)
     def zusammenhalten(m):
