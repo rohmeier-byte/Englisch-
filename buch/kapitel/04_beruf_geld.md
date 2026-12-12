@@ -10,7 +10,7 @@ Dein Job ist mehr als ein Titel. Er spiegelt, wie sehr du deine Stärken leben k
 
 Arbeit formt dein Selbstbild und dein Energielevel, sie trägt dein ganzes Lebensgefühl oder zieht daran. Wenn du dich gesehen, eingebunden und wirksam fühlst, blühst du auf. Wenn du nur noch reagierst, dich verbiegst oder innerlich auf Sparflamme läufst, wird selbst der kleinste Termin zur Last. Du spürst das in der Pause, die sich nicht mehr nach Erholung anfühlt. Oder kurz vor dem nächsten Call, wenn für einen Augenblick Stille herrscht und eine Stimme in dir fragt: Will ich das hier wirklich noch?
 
-Vielleicht hast du ein gutes Gespür für Menschen, bringst Ruhe in hektische Phasen oder rettest die Stimmung im Team mit einem Satz. Das steht in keiner Stellenbeschreibung und verschwindet deshalb zwischen Projektstatus und Abstimmungsrunden. In dir steckt mehr, als dein Kalender zeigt. ChatGPT nimmt dir die Fleißarbeit ab, damit dieses Mehr wieder Platz bekommt. Danach kümmern wir uns um dein Geld, weil Beruf und Geld im Alltag Zwillinge sind.
+Vielleicht hast du ein gutes Gespür für Menschen, bringst Ruhe in hektische Phasen oder rettest die Stimmung im Team mit einem Satz. Das steht in keiner Stellenbeschreibung und verschwindet deshalb zwischen Projektstatus und Abstimmungsrunden. In dir steckt mehr, als dein Kalender zeigt. ChatGPT nimmt dir die Fleißarbeit ab, damit dieses Mehr wieder Platz bekommt. Danach schaust du auf dein Geld, denn Beruf und Geld sind im Alltag Zwillinge.
 
 ## Selbstcheck: Wo zwickt es?
 
@@ -24,9 +24,9 @@ Beantworte die Fragen im Kopf oder, noch besser, per Sprachnachricht an dich sel
 
 ## Was du mitbringst
 
-Bevor es um Werkzeuge geht, kurz zu dir. Vielleicht bist du die, die in hektischen Phasen den Überblick behält. Oder die, bei der Kundinnen am Telefon plötzlich ruhiger werden. Vielleicht führst du Kolleginnen durch schwierige Phasen und stärkst sie als Mentorin, ohne dass es je auf einer Folie stand.
+Bevor es um Werkzeuge geht, kurz zu dir. Vielleicht bist du die, die in hektischen Phasen den Überblick behält. Oder die, bei der Kundinnen am Telefon plötzlich ruhiger werden.
 
-Die Stärkenliste ist die Grundlage für alles Weitere in diesem Kapitel. Sie liefert dir die Argumente fürs Gehaltsgespräch, und ChatGPT merkt sich mit der Erinnerungsfunktion, wer du im Job bist. So muss deine Chefin nicht raten, was du kannst, und du musst es nicht jedes Mal neu erklären.
+Die Stärkenliste liefert dir die Argumente fürs Gehaltsgespräch, und ChatGPT merkt sich mit der Erinnerungsfunktion, wer du im Job bist. So muss deine Chefin nicht raten, was du kannst, und du musst es nicht jedes Mal neu erklären.
 
 **Prompt:**
 
@@ -36,7 +36,7 @@ Du bekommst eine Liste mit Stärken in Sätzen, die nach dir klingen und nach Ar
 
 ## KI im Büro: Schluss mit der Zettelwirtschaft
 
-In vielen Teams bleibt eine Sorte Arbeit an denen hängen, die zuverlässig sind: das Protokoll, die Terminumfrage, der Statusbericht, die Folien für den Chef. Sie zählt selten als Leistung, frisst aber die Stunden, in denen du etwas Sichtbares hättest tun können. Zurückgeholte Zeit allein befördert niemanden. Sichtbar wirst du, wenn du in der Runde sagst „Das ist Freitag fertig, hier ist die Übersicht“, und wer mit sauberen Zahlen und ordentlichen Folien kommt, wird zum nächsten Termin eingeladen. Die folgenden Abschnitte nehmen dir genau diese Fleißarbeit ab.
+In vielen Teams bleibt eine Sorte Arbeit an denen hängen, die zuverlässig sind: das Protokoll, die Terminumfrage, der Statusbericht, die Folien für den Chef. Sie zählt selten als Leistung, frisst aber die Stunden, in denen du etwas Sichtbares hättest tun können. Sichtbar wirst du, wenn du in der Runde sagst „Das ist Freitag fertig, hier ist die Übersicht“, und wer mit sauberen Zahlen und ordentlichen Folien kommt, wird zum nächsten Termin eingeladen. Die folgenden Abschnitte nehmen dir genau diese Fleißarbeit ab.
 
 ### Das Dashboard gegen die Zettelwirtschaft
 
@@ -52,17 +52,17 @@ Heraus kommt eine Übersicht, die du in Excel weiterpflegst oder als Seite in ei
 
 ### Excel: Zahlen auf Bestellung
 
-Auswertungen in Excel fühlten sich lange an wie ein Vortrag auf Finnisch. Man nickt, versteht ein Wort („Tabelle“) und hofft, dass niemand Fragen stellt. Die Wende kam mit der Idee, die Auswertung einfach zu bestellen wie einen Salat im Restaurant. Du beschreibst, was du sehen willst, und ChatGPT sagt dir, was du anklicken musst. Das lohnt sich, weil Zahlen im Meeting Gewicht haben. Wer erklären kann, warum der Umsatz im März eingebrochen ist, wird in der nächsten Runde gefragt, während die Kollegin mit drei Stunden Copy-and-paste im Monatsbericht hinten sitzt. Dir bringt es Luft, weil aus einem Nachmittag mit Formeln ein Kaffee mit Anleitung wird.
+Auswertungen in Excel fühlten sich lange an wie ein Vortrag auf Finnisch. Man nickt, versteht ein Wort („Tabelle“) und hofft, dass niemand Fragen stellt. Die Wende kam mit der Idee, die Auswertung einfach zu bestellen wie einen Salat im Restaurant. Du beschreibst, was du sehen willst, und ChatGPT sagt dir, was du anklicken musst. Wer im Meeting erklären kann, warum der Umsatz im März eingebrochen ist, wird in der nächsten Runde gefragt. Dir bringt es Luft, weil aus einem Nachmittag mit Formeln ein Kaffee mit Anleitung wird.
 
 **Prompt:**
 
 > Hier sind die Spalten meiner Excel-Tabelle: Datum, Kunde, Projekt, Stunden, Betrag. Ich möchte sehen, wie sich der Umsatz pro Kunde und Monat entwickelt. Erkläre mir Schritt für Schritt in einfachem Deutsch, wie ich das in Excel auswerte, und schreib dazu, was ich anklicken muss.
 
-Du bekommst eine Anleitung, die du neben das Excel-Fenster legst. Mit demselben Trick baust du gleich dein Haushaltsbuch und die Rechnung fürs Drei-Konten-Modell.
+Du bekommst eine Anleitung, die du neben das Excel-Fenster legst.
 
 ### Präsentationen in einer Viertelstunde
 
-Du hast eine Stunde Zeit, brauchst zwölf Folien, und die Vorlage der Firma sieht aus wie ein Behördenbescheid aus den Neunzigern. ChatGPT baut dir in wenigen Minuten die Gliederung samt Texten für jede Folie, und du kürzt, was zu viel ist. Das verschafft dir Luft, weil die leere erste Folie das Schlimmste an jeder Präsentation ist, und die hast du dann nie mehr. Folien sind im Büro eine Bühne, und wer sie baut, steht vorne. Eine Stellschraube, die viel bringt: Gib jeder Folie als Titel eine ganze Aussage wie „Der Umsatz wächst im Süden“. Das Einzelwort „Umsatz“ sagt dem Publikum nichts.
+Du hast eine Stunde Zeit, brauchst zwölf Folien, und die Vorlage der Firma sieht aus wie ein Behördenbescheid aus den Neunzigern. ChatGPT baut dir in wenigen Minuten die Gliederung samt Texten für jede Folie, und du kürzt, was zu viel ist. Das verschafft dir Luft, weil die leere erste Folie das Schlimmste an jeder Präsentation ist, und die hast du dann nie mehr. Eine Stellschraube, die viel bringt: Gib jeder Folie als Titel eine ganze Aussage wie „Der Umsatz wächst im Süden“. Das Einzelwort „Umsatz“ sagt dem Publikum nichts.
 
 **Prompt:**
 
@@ -72,19 +72,19 @@ Die Gliederung übernimmst du in die Präsentationssoftware deiner Firma, und ku
 
 ### Recherche: Die Kollegin, die nie Mittagspause macht
 
-Ein KI-Agent erledigt Schritte selbst und liefert mehr als eine Antwort. Er recherchiert, vergleicht Quellen und legt dir am Ende ein Ergebnis hin. Das ist praktisch, wenn du ein Kundengespräch vorbereitest und keine Lust hast, dich durch die alte Mailkorrespondenz, die Website und drei Branchenartikel zu klicken. Dir verschafft das Luft, weil die Vorbereitung auf eine halbe Stunde schrumpft und du abends nicht mehr Branchenmeldungen liest.
+Ein KI-Agent erledigt Schritte selbst und liefert mehr als eine Antwort. Er recherchiert, vergleicht Quellen und legt dir am Ende ein Ergebnis hin, etwa vor einem Kundengespräch. Das verschafft dir Luft, weil die Vorbereitung auf eine halbe Stunde schrumpft.
 
 **Prompt:**
 
 > Bereite mich auf ein Gespräch mit der Einkaufsleiterin eines mittelständischen Möbelherstellers vor. Recherchiere, was es zuletzt Neues über das Unternehmen gibt, was die Branche gerade beschäftigt und welche Fragen ich stellen sollte. Fasse alles auf einer Seite zusammen, nenne die Quellen und markiere, was du nicht sicher weißt.
 
-Das Ergebnis ist ein Steckbrief mit Gesprächsansätzen. Prüfe die Quellen kurz, bevor du etwas davon als Tatsache vorträgst. Kundinnen merken, wenn du vorbereitet bist, und noch mehr, wenn du danach zuhörst.
+Das Ergebnis ist ein Steckbrief mit Gesprächsansätzen. Prüfe die Quellen kurz, bevor du etwas davon als Tatsache vorträgst.
 
 ### Meeting-Notizen und englische Mails
 
 Mitschreiben ist die Disziplin, in der man gleichzeitig zuhören, tippen und klug aussehen soll. Lass es. Sprich direkt nach dem Termin drei Minuten lang auf, was beschlossen wurde, und ChatGPT macht daraus Protokoll und To-do-Liste mit Namen. Das schenkt dir Luft, weil du im Meeting zuhören kannst und das Protokoll fertig ist, bevor die anderen ihren Kaffee ausgetrunken haben. Frag vorher alle Beteiligten, ob eine Aufnahme okay ist, und lass keine vertraulichen Kundendaten in den Chat wandern.
 
-Auch für Mails und Konzepte auf Englisch hilft dir ChatGPT. Du schreibst auf Deutsch, was du sagen willst, und bekommst eine Fassung, die klingt wie von jemandem, der den Konjunktiv beherrscht. Dazu bittest du um einen freundlichen, aber bestimmten Ton, und die Mail an den Kunden in London ist in zwei Minuten fertig statt in zwanzig.
+Auch für Mails und Konzepte auf Englisch hilft dir ChatGPT. Du schreibst auf Deutsch, was du sagen willst, und bekommst eine Fassung, die klingt wie von jemandem, der den Konjunktiv beherrscht. Die Mail an den Kunden in London ist so in zwei Minuten fertig statt in zwanzig.
 
 **Prompt:**
 
@@ -94,7 +94,7 @@ Du bekommst ein Protokoll, eine Aufgabenliste und eine Mail, die du nur noch abs
 
 ### Dein Karriere-Check am Monatsende
 
-Wer sich nur durch Projekte führt, merkt irgendwann, dass sie selbst seit Jahren auf der Stelle tritt. Gönn dir deshalb einmal im Monat zwanzig Minuten mit ChatGPT, am besten samstags mit Kaffee und ohne Posteingang. Das hält dich im Job nah an dir selbst, weil du nicht erst beim Jahresgespräch überlegst, was du eigentlich erreicht hast.
+Gönn dir deshalb einmal im Monat zwanzig Minuten mit ChatGPT, am besten samstags mit Kaffee und ohne Posteingang. Das verschafft dir Luft, weil du beim Jahresgespräch nicht erst überlegen musst, was du eigentlich erreicht hast.
 
 **Prompt:**
 
@@ -104,7 +104,7 @@ Du bekommst eine Vorlage, die du in ein Projekt legst, damit ChatGPT nächsten M
 
 ## Gehaltsverhandlung: Üben mit dem knausrigen Chef
 
-Hier macht KI den größten Unterschied. Die meisten von uns haben das Gespräch hundertmal im Kopf geführt, unter der Dusche, immer mit besserem Ende als in echt. ChatGPT spielt jetzt den Chef, der sich blöd stellt, auf das Budget verweist und „Da muss ich erst Rücksprache halten“ sagt. Das trainiert deine Gelassenheit, so wie Treppensteigen die Waden trainiert. Du übst, bis dein Puls ruhig bleibt.
+Hier macht KI den größten Unterschied. Die meisten Frauen haben das Gespräch hundertmal im Kopf geführt, unter der Dusche, immer mit besserem Ende als in echt. ChatGPT spielt jetzt den Chef, der sich blöd stellt, auf das Budget verweist und „Da muss ich erst Rücksprache halten“ sagt. Das trainiert deine Gelassenheit, so wie Treppensteigen die Waden trainiert. Du übst, bis dein Puls ruhig bleibt.
 
 **Prompt:**
 
@@ -118,7 +118,7 @@ Zum Schluss lass dir das Wichtigste aus dem Übungsgespräch zusammenfassen. Wel
 
 Geld ist mehr als eine Zahl auf deinem Konto. Es beeinflusst, wie sicher du dich fühlst, welche Entscheidungen du treffen kannst und wie viel Freiheit du im Alltag erlebst. Viele Frauen verdienen ordentlich und haben trotzdem nie gelernt, mit Geld auf gutem Fuß zu stehen. Das liegt selten an den Zahlen. Es liegt an den Sätzen, die sie über Geld im Kopf mitschleppen.
 
-Ist dein Konto ein Ruhepol, oder gleicht es eher einer Spardose mit Loch? Wer sich nach Freiheit, Sicherheit und ein bisschen Luxus sehnt, ist nicht oberflächlich, sondern nimmt sich ernst. In diesem Teil geht es um Mindset und Struktur. Geld wird dabei zum Werkzeug, mit dem du dir Freiheit baust, und ChatGPT rechnet, sortiert und formuliert mit.
+Ist dein Konto ein Ruhepol, oder gleicht es eher einer Spardose mit Loch? Wer sich nach Freiheit, Sicherheit und ein bisschen Luxus sehnt, nimmt sich selbst ernst. In diesem Teil geht es um Mindset und Struktur. Geld wird dabei zum Werkzeug, mit dem du dir Freiheit baust, und ChatGPT rechnet, sortiert und formuliert mit.
 
 ### Warum du dich um dein Geld kümmern solltest
 
@@ -128,7 +128,7 @@ Viele Frauen erzählen, dass sich um das Geld irgendjemand anderes kümmert: der
 
 Ein Konto ist eine Zahl. Ein Gefühl zu Geld ist eine Geschichte, die oft älter ist als du. „Geld ist schwer zu verdienen.“ „Ich bin nicht gut mit Zahlen.“ „Geld verdirbt den Charakter.“ „Ich darf nicht mehr verdienen als mein Partner.“ Viele Frauen erzählen, dass sie solche Sätze in ihrer Kindheit am Küchentisch gehört haben, zwischen Suppe und Schweigen.
 
-Solche Glaubenssätze arbeiten wie ein Betriebssystem im Hintergrund. Du merkst sie nur, wenn etwas hängt, zum Beispiel wenn du bei einer Gehaltsfrage plötzlich den Raum verlassen möchtest. Oder wenn du den Satz „Ich bin nicht gut mit Zahlen“ sagst, während du im Job täglich Termine, Budgets und Fristen jonglierst. Das Gute daran: Du kannst dieses Betriebssystem umschreiben. Wenn Sparen zur Selbstfürsorge wird und Verdienen zum Ausdruck deines Werts, verändert sich dein Umgang mit Geld von selbst.
+Solche Glaubenssätze arbeiten wie ein Betriebssystem im Hintergrund. Du merkst sie nur, wenn etwas hängt, zum Beispiel wenn du bei einer Gehaltsfrage plötzlich den Raum verlassen möchtest. Oder wenn du den Satz „Ich bin nicht gut mit Zahlen“ sagst, während du im Job täglich Termine, Budgets und Fristen jonglierst. Das Gute daran: Du kannst dieses Betriebssystem umschreiben.
 
 **Drei Fragen für den Zettel neben deinem Kaffee:**
 
@@ -138,7 +138,7 @@ Solche Glaubenssätze arbeiten wie ein Betriebssystem im Hintergrund. Du merkst 
 
 **Die Umdeutungsübung:** Schreib die Sätze auf, die dich ausbremsen. Frag dich bei jedem, ob er belegbar ist oder nur vertraut klingt. Dann formulierst du eine Variante, die dir hilft und trotzdem zu dir passt. Aus „Geld ist schwer zu verdienen“ wird zum Beispiel „Ich verdiene mein Geld mit Fähigkeiten, die gefragt sind.“ Den Satz musst du nicht glauben, bevor du ihn aufschreibst. Er muss nur glaubwürdiger klingen als der alte.
 
-Dabei hilft dir ChatGPT, weil es Muster in deinen Sätzen erkennt, die du selbst nach dem dritten Kaffee noch übersiehst. So wird aus einem vagen Bauchgefühl ein Satz, an dem du arbeiten kannst.
+ChatGPT erkennt Muster in deinen Sätzen, die du selbst nach dem dritten Kaffee übersiehst.
 
 **Prompt:**
 
@@ -148,7 +148,7 @@ Du bekommst Sätze, die du dir auf einen Zettel schreiben kannst, ohne dass dein
 
 ## Das Drei-Konten-Modell: 70, 20, 10
 
-Die Idee ist einfach und deshalb gut. Dein Einkommen wird beim Eintreffen auf drei Konten verteilt, jedes mit einer klaren Aufgabe. Es bleibt ein Vorschlag, und du wirst dafür von niemandem kontrolliert. Die Quoten darfst du an dein Leben anpassen, zum Beispiel wenn die Miete in deiner Stadt 50 Prozent frisst oder wenn du gerade für etwas Konkretes sparst. Wichtig ist, dass du eine Struktur hast und sie nicht jeden Monat neu verhandelst. Du behältst den Überblick, ohne jeden Cent aufzuschreiben.
+Die Idee ist einfach und deshalb gut. Dein Einkommen wird beim Eintreffen auf drei Konten verteilt, jedes mit einer klaren Aufgabe. Es bleibt ein Vorschlag, und du wirst dafür von niemandem kontrolliert. Die Quoten darfst du an dein Leben anpassen, zum Beispiel wenn die Miete in deiner Stadt 50 Prozent frisst oder wenn du gerade für etwas Konkretes sparst. Wichtig ist, dass du eine Struktur hast und sie nicht jeden Monat neu verhandelst.
 
 **1. Fixkosten-Konto (etwa 70 Prozent).** Hier landen Miete oder Kredit, Strom, Internet, Versicherungen, Lebensmittel, Handyvertrag und Abos. Daueraufträge übernehmen den Rest, und du denkst zwischen Duschen und Frühstück nicht mehr an die Stromrechnung.
 
@@ -173,7 +173,7 @@ Bei 2.200 Euro ist der Spielraum eng, und die 70 Prozent sind schnell ausgeschö
 
 Das Ergebnis ist ein Plan mit deinen Zahlen aus deinem Leben.
 
-Beim Aufspüren von Fixkosten gibt es meist ein Aha-Erlebnis. Das Fitnessstudio, in dem du seit April nicht warst, kostet noch immer. Lies dazu Zeile für Zeile deine Abbuchungen der letzten drei Monate durch, und ChatGPT sortiert dir die Posten.
+Beim Aufspüren von Fixkosten gibt es meist ein Aha-Erlebnis. Das Fitnessstudio, in dem du seit April nicht warst, kostet noch immer.
 
 **Prompt:**
 
@@ -181,7 +181,7 @@ Beim Aufspüren von Fixkosten gibt es meist ein Aha-Erlebnis. Das Fitnessstudio,
 
 Du bekommst eine Rangliste und einen fertigen Text für die größte Baustelle.
 
-Der Notgroschen ist das Kissen unter dem Konto, und mit einer Zahl fürs Ziel und einer für den Anfang fällt dir das Sparen leichter.
+Mit einer Zahl fürs Ziel und einer für den Anfang fällt dir der Notgroschen leichter.
 
 **Prompt für deinen Notgroschen:**
 
