@@ -63,7 +63,7 @@ So holt sich die KI die Angaben, die du sonst vergessen hättest. Übrigens sind
 
 Bisher hat die KI dich nicht gekannt. Jedes Gespräch war für sie ein erstes Date. Das ändert sich mit der Erinnerungsfunktion. Sie kann sich merken, wer du bist, was dir wichtig ist, welche Ziele du hast und wie du angesprochen werden möchtest. Du musst nicht jedes Mal neu erklären, dass du vegetarisch isst, einen Hund hast und Montagnachmittage hasst.
 
-Warum das für dein Glow-up zählt? Weil deine KI mit deiner Persönlichkeit mitwächst. Sie begleitet dich durch alle Lebensbereiche dieses Buchs, durch Gesundheit, Geld, Beziehungen und alles andere, und ihre Vorschläge passen mit jedem Gespräch besser zu dir. Eine Freundin, die dich seit Jahren kennt, rät dir auch anders als die Kassiererin im Supermarkt. Erzähl ChatGPT deshalb einmal ein paar Dinge über dich:
+Warum das für dein Glow-up zählt? Weil deine KI mit deiner Persönlichkeit mitwächst. Sie begleitet dich durch alle Lebensbereiche dieses Buchs, durch Gesundheit, Geld, Beziehungen und alles andere, und ihre Vorschläge passen mit jedem Gespräch besser zu dir. Eine Freundin, die dich seit Jahren kennt, rät dir auch anders als die Kassiererin im Supermarkt. Erzähl deiner KI deshalb einmal ein paar Dinge über dich:
 
 **Prompt:**
 
@@ -95,7 +95,7 @@ Als Faustregel gilt: Bei Fragen, die ein Mensch mit einem Blick in dein Leben be
 
 ## Antworten prüfen
 
-Die KI klingt immer überzeugt, auch wenn sie danebenliegt. Sie erfindet manchmal Fakten, Zahlen und sogar Quellen, im selben freundlichen Ton, in dem sie dir das richtige Rezept verrät. Fachleute nennen das Halluzinieren. Du nennst es am besten „Das schau ich nach“. Frag nach, wenn es zählt:
+Die KI klingt immer überzeugt, auch wenn sie danebenliegt. Sie erfindet manchmal Fakten, Zahlen und sogar Quellen, im selben freundlichen Ton, in dem sie dir das richtige Rezept verrät. Man nennt das Halluzinieren. Du nennst es am besten „Das schau ich nach“. Frag nach, wenn es zählt:
 
 **Prompt:**
 
@@ -107,7 +107,7 @@ Die KI zeigt dir, was sie belegen kann und was nur plausibel klingt. Klick die L
 
 Vielleicht hast du Sorge, dass KI zu viel kann, zu schnell und zu reibungslos. Diese Gedanken dürfen sein, sie bringen dich nur selten weiter. Bleib neugierig, und du wirst sehen, dass dir die KI dein Leben leichter macht, ohne dich umzukrempeln. Sie urteilt nicht, sie bewertet nicht, sie hört zu, antwortet und stellt dir Fragen zurück, die du selbst fast vergessen hattest.
 
-Deine KI ist die Lichttechnikerin hinter der Bühne. Sie justiert Scheinwerfer, sortiert Kabel und sagt Bescheid, wenn der Auftritt in zehn Minuten beginnt. Was gespielt wird, entscheidest du. Sie schlägt vor, du streichst durch. Du fragst: „Wie kann ich mit dieser Entscheidung umgehen?“, und bekommst eine andere Sicht, die weder richtig noch falsch ist. Das ist oft alles, was es braucht, um eine Entscheidung wieder anzufassen. Die Richtung gibst weiter du vor, und sie leuchtet nur aus, was auf dem Weg liegt.
+Deine KI ist die Lichttechnikerin hinter der Bühne. Sie justiert Scheinwerfer, sortiert Kabel und sagt Bescheid, wenn der Auftritt in zehn Minuten beginnt. Was gespielt wird, entscheidest du. Sie schlägt vor, du streichst durch. Du fragst: „Wie kann ich mit dieser Entscheidung umgehen?“, und bekommst eine andere Sicht, die weder richtig noch falsch ist. Das ist oft alles, was es braucht, um eine Entscheidung wieder anzufassen. Die Richtung gibst du weiter vor, und sie leuchtet nur aus, was auf dem Weg liegt.
 
 Keine KI der Welt kann spüren, wie es in dir aussieht. Aber sie kann dir helfen, dich wieder an dein Gefühl zu erinnern, wenn du dich im Außen verlierst. Und irgendwann, wenn du zwischen Terminen und Alltagskleinkram kurz innehältst und denkst „Eigentlich hätte ich gern jemanden, der mir den Überblick sortiert“, hast du ihn längst, auch wenn es ein Werkzeug ist, das leise hilft.
 
@@ -135,7 +135,7 @@ Du bekommst Ideen, die persönlicher sind als der Gutschein, der wieder an der K
 
 **Prompt:**
 
-> Gib mir fünf einfache Strategien, wie ich im Alltag Geld sparen kann, ohne mich eingeschränkt zu fühlen. Meine groben Ausgaben pro Monat: Wohnen 950 Euro, Lebensmittel 400 Euro, Abos 60 Euro, Freizeit 250 Euro. Fasse alles in einer Tabelle zusammen, die ich in Excel oder Google Tabellen übernehmen kann.
+> Gib mir fünf einfache Strategien, wie ich im Alltag Geld sparen kann, ohne mich eingeschränkt zu fühlen. Meine groben Ausgaben pro Monat: Wohnen 950 Euro, Lebensmittel 400 Euro, Abos 60 Euro, Freizeit 250 Euro. Fasse alles in einer Tabelle zusammen, die ich in mein Tabellenprogramm übernehmen kann.
 
 Dabei entsteht eine übersichtliche Tabelle mit konkreten Sparideen. Das Buch gibt dir keine Anlageberatung, mehr zum Thema Geld kommt später.
 

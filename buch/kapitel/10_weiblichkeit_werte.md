@@ -8,7 +8,7 @@ Dienstag, 9:40 Uhr, Meeting. Du hast einen Gedanken, und er ist gut. Du holst Lu
 
 Kennst du das Gefühl, an dem vorbeizuleben, was dich eigentlich ausmacht? Du funktionierst, erfüllst Erwartungen, machst deinen Job, und trotzdem bleibt etwas auf der Strecke: du. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Bei vielen stammt das Muster aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, charmant, fleißig, aber bitte nicht zu laut. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dich dabei selbst verlierst.
 
-Wonach du dich sehnst, ist meistens klein und konkret. Du willst nein sagen, wo du dich sonst kleinmachst. Du willst deiner Kreativität wieder Platz geben, auch wenn sie in keiner Kennzahl auftaucht. Du willst im Meeting sagen, was du denkst, und nicht nur das, was bestellt wurde. Selbstverwirklichung klingt groß, im Alltag ist sie ein Satz, der endlich ohne Entschuldigung herauskommt.
+Wonach du dich sehnst, ist meistens klein und konkret. Du willst nein sagen, wo du dich sonst kleinmachst. Du willst deiner Kreativität wieder Platz geben, auch wenn sie in keiner Kennzahl auftaucht. Du willst im Meeting sagen, was du denkst, auch wenn es nicht bestellt wurde. Selbstverwirklichung klingt groß, im Alltag ist sie ein Satz, der endlich ohne Entschuldigung herauskommt.
 
 Dein Assistent nimmt dir Sortierarbeit ab, hört dir beim Üben zu und gibt dir Ideen, damit du mehr Platz hast für das, was dich erfüllt. Deine Persönlichkeit darfst du behalten, sie ist bereits ziemlich gut.
 
@@ -61,7 +61,7 @@ Im Alltag sieht er harmlos aus. Die Einladung zum Geburtstag wartet seit Tagen i
 
 Ein praktischer Trick ist eine Frist. Du darfst einen Text genau eine Runde lang polieren. Danach geht er raus, auch wenn das Komma in Zeile vier verdächtig aussieht.
 
-Ein kleiner Satz am Morgen trainiert dein Mindset, so wie ein Spaziergang die Beine. Er erinnert dich daran, dass die unperfekte Version reicht.
+Ein kleiner Satz am Morgen ist Zähneputzen für dein Mindset. Er erinnert dich daran, dass die unperfekte Version reicht.
 
 **Prompt:**
 
@@ -91,9 +91,9 @@ Lange wurde Technik dafür gebaut, Prozesse schneller und profitabler zu machen.
 
 Ein KI-Assistent spiegelt, was du ihm gibst. Gibst du ihm Chaos, kommt sortiertes Chaos zurück. Gibst du ihm deine Fragen, bekommst du Fragen zurück, die dich weiterbringen. Dafür musst du wissen, wohin du willst und warum. Sonst hast du am Ende einen sehr effizienten Tag, der dich nicht interessiert.
 
-Im Alltag läuft das so ab: Du bittest den Assistenten, deine Woche nach deinen Werten zu sortieren, und fragst ausnahmsweise nicht nach dem Tag mit den meisten Haken. Er zeigt dir schwarz auf weiß, dass der Termin mit deiner besten Freundin dreimal verschoben wurde und die Tabellenpflege am Freitagabend nie. Das ist unbequem und deshalb nützlich.
+Im Alltag läuft das so ab: Du bittest den Assistenten, deine Woche nach deinen Werten zu sortieren, und siehst dir an, was dabei herauskommt. Er zeigt dir schwarz auf weiß, dass der Termin mit deiner besten Freundin dreimal verschoben wurde und die Tabellenpflege am Freitagabend nie. Das ist unbequem und deshalb nützlich.
 
-Solche Fragen holen dich zu dir zurück, weil sie dich nach dem Warum fragen und nicht nach dem Pensum.
+Solche Fragen holen dich zu dir zurück, weil sie dich nach dem Warum fragen. Das Pensum kennst du ja schon.
 
 **Prompt:**
 
@@ -125,11 +125,11 @@ Freundlichkeit hat ein Imageproblem. Viele halten sie für „nett, aber nicht w
 
 Freundlichkeit lässt sich üben, wie ein Muskel, der nach drei Wochen Büro-Sofa-Kombination eingerostet ist. Eine liebevolle Nachricht an Menschen, die damit nicht rechnen. Ein Kompliment, das du ernst meinst. Zuhören, bis die andere ausgeredet hat, und erst dann die Antwort sortieren.
 
-Dein Assistent hilft dir, Worte zu finden, wenn dir gerade keine einfallen. Die Regel lautet, dass du das Ergebnis so umformst, dass du dich in jedem Satz wiedererkennst. Es soll nach dir klingen, der Textbaustein bleibt draußen. 
+Dein Assistent hilft dir, Worte zu finden, wenn dir gerade keine einfallen. Die Regel lautet, dass du das Ergebnis so umformst, dass du dich in jedem Satz wiedererkennst.
 
 **Prompt:**
 
-> Hilf mir, eine wertschätzende E-Mail an meine Kollegin Petra zu schreiben. Ich möchte mich bedanken, weil sie letzte Woche spontan meine Präsentation übernommen hat, als mein Kind krank war. Der Ton: herzlich, persönlich, maximal sieben Sätze. Frag mich vorher nach einem konkreten Detail, das ich erwähnen kann.
+> Hilf mir, eine wertschätzende E-Mail an meine Kollegin Katrin zu schreiben. Ich möchte mich bedanken, weil sie letzte Woche spontan meine Präsentation übernommen hat, als mein Kind krank war. Der Ton: herzlich, persönlich, maximal sieben Sätze. Frag mich vorher nach einem konkreten Detail, das ich erwähnen kann.
 
 Dabei entsteht ein Text, der nach dir klingt, weil dein Detail darin steckt.
 
@@ -151,11 +151,15 @@ Lass den Assistenten Protokolle und Terminlisten sortieren und nutze die gewonne
 
 ## Alltagsgeschichte: Nina und die Grußkarten
 
-Nina ist zweifache Mutter und arbeitet in Teilzeit im Büro. Sie fühlte sich zerrissen zwischen Familie, Job und dem leisen Wunsch, wieder sie selbst zu sein. Ihr Kalender kannte jeden Zahnarzttermin der Kinder, aber keinen für sie.
+Nina ist zweifache Mutter, arbeitet in Teilzeit im Büro und fühlte sich lange zerrissen zwischen Familie, Job und dem leisen Wunsch, wieder sie selbst zu sein. Ihr Kalender kannte jeden Zahnarzttermin der Kinder, aber keinen für sie.
 
 Als sie anfing, die KI auszuprobieren, wollte sie eigentlich nur eine Geburtstagskarte für ihre Schwester gestalten. Es wurde eine mit Wortwitz, selbst gemalter Illustration und einem Spruch, über den die halbe Verwandtschaft lachte. Danach kamen weitere. Der Assistent half ihr, Ideen zu sortieren, Texte zu feilen und den Mut zu fassen, die Karten zu zeigen.
 
-Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, Titel „Karten“, dienstags von 20 bis 21 Uhr, mit Alarm wie ein Zahnarzttermin. Der Termin hat seitdem Vorrang vor der Wäsche. Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Atemlänge passte. An einem Dienstag um 9:40 Uhr sagte sie ihn laut, ohne „vielleicht“ und ohne „nur kurz“: „Ich schlage vor, wir stellen das Projekt auf Donnerstag um.“ Es wurde kurz still, dann nickte die Runde, und niemand fragte, ob sie sich das auch wirklich überlegt habe. Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
+Der Wendepunkt war unspektakulär. Nina trug sich in ihren Kalender ein, Titel „Karten“, dienstags von 20 bis 21 Uhr, mit Alarm wie ein Zahnarzttermin. Der Termin hat seitdem Vorrang vor der Wäsche.
+
+Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Atemlänge passte. An einem Dienstag um 9:40 Uhr sagte sie ihn laut, ohne „vielleicht“ und ohne „nur kurz“: „Ich schlage vor, wir stellen das Projekt auf Donnerstag um.“ Es wurde kurz still, dann nickte die Runde, und niemand fragte, ob sie sich das auch wirklich überlegt habe.
+
+Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
 
 ## Mini-Action: dein 7-Tage-Glow-up
 
@@ -165,7 +169,7 @@ Heute nur eine Sache. Zehn Minuten am Tag passen auch in einen vollen Kalender u
 
 > Erstelle mir eine 7-Tage-Glow-up-Routine mit Spaß, Motivation und ohne Klosterpflicht. Pro Tag eine kleine Aufgabe, höchstens zehn Minuten.
 
-Das hat uns dein Assistent vorgeschlagen, und wir lassen es hier stehen:
+Das hat unser Assistent vorgeschlagen, und wir lassen es hier stehen:
 
 - **Tag 1:** Nenne drei Dinge, die dich glücklich machen. Kaffee zählt nur, wenn er richtig gut ist.
 - **Tag 2:** Tausche einen bremsenden Glaubenssatz gegen eine freche Affirmation aus.

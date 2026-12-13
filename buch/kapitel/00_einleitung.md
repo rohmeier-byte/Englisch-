@@ -19,7 +19,7 @@ Verschlafen springst du raus, direkt auf das Ladekabel. Autsch. Der Klassiker: U
 
 Im Kleiderschrank sieht alles aus, als hätte es die Nacht auf einer wilden Party in der Waschmaschine verbracht. Ohne dich, versteht sich. In der Küche dann das bittere Erwachen: Der Kaffee ist alle. Dein Hirn schaltet in den Überlebensmodus, Akku bei 10 Prozent, Laune bei minus drei.
 
-Ping. Die erste Nachricht des Tages, natürlich vom Chef: „Hast du die Präsentation schon rumgeschickt?“ Dein Herz stolpert. Präsentation? Welche Präsentation? Ein Blick in den Kalender. Mist. Heute, 10 Uhr. Dieses Gefühl aus Panik und „Warum bin ich eigentlich so verpeilt?“ kennen wir alle.
+Ping. Die erste Nachricht des Tages, natürlich vom Chef: „Hast du die Präsentation schon rumgeschickt?“ Dein Herz stolpert. Präsentation? Welche Präsentation? Ein Blick in den Kalender. Mist. Heute, 10 Uhr. Dieses Gefühl aus Panik und „Warum bin ich eigentlich so verpeilt?“ kennst du bestimmt.
 
 Mit einem Marmeladenbrot in der Hand hetzt du los. Natürlich landet die Marmeladenseite drei Sekunden später auf deinem weißen Shirt. Die Bahn fährt dir vor der Nase weg. Klar, ist Montag.
 
@@ -29,13 +29,13 @@ Derselbe Montag, anderer Start. Ab halb sieben füllt ein Licht langsam dein Sch
 
 > Guten Morgen, du wundervolles Wesen! Heute ist Montag, also gönn dir beim Kaffee ruhig einen Extraschuss Kakao. Ich habe deine Mails überflogen: eine nette Nachricht von deiner Kollegin, sonst nichts Dramatisches. Soll ich sie dir vorlesen, während du langsam wach wirst? Deine Top-3-To-do-Liste für heute liegt bereit, passend zu deinen Prioritäten. Deine Präsentation um 10 Uhr ist fertig und poliert. Und das zähe Meeting am Nachmittag habe ich für dich abgesagt, eine kurze, charmante Mail reicht völlig.
 
-Du nimmst den ersten Schluck Kaffee, und hey, er schmeckt nach Kaffee und nicht nach Krisenbewältigung. Du hast einen Moment Ruhe und den Überblick, ganz ohne hektisches Suchen. Um halb acht wirft dir dein Assistent ganz nonchalant deine Life-Changer-Frage zu:
+Du nimmst den ersten Schluck Kaffee, und hey, er schmeckt einfach nach Kaffee, ohne Beigeschmack von Krisenbewältigung. Du hast einen Moment Ruhe und den Überblick, ganz ohne hektisches Suchen. Um halb acht wirft dir dein Assistent ganz nonchalant deine Life-Changer-Frage zu:
 
 > Welche kleine Entscheidung kannst du heute treffen, auf die du in einem Jahr stolz zurückblickst?
 
-Gute Frage, denkst du und lehnst dich lächelnd zurück. Das Marmeladenbrot isst du heute im Sitzen, das weiße Shirt bleibt weiß, und dein Morgen fühlt sich plötzlich nach Gestalten an und kein bisschen nach Hetze.
+Gute Frage, denkst du und lehnst dich lächelnd zurück. Das Marmeladenbrot isst du heute im Sitzen, das weiße Shirt bleibt weiß, und dein Morgen fühlt sich plötzlich nach Gestalten an, und Hetze kommt darin nicht vor.
 
-Das klingt nach Zukunft, ist aber schon heute möglich. Wie das geht, zeigen wir dir am Ende des Buchs. Du musst dafür nichts einrichten, bevor du loslegst. Du fängst ganz gemütlich an, mit einer Frage an ChatGPT, und siehst, wohin dich das trägt. Das Tempo bestimmst du, und niemand schaut dir dabei über die Schulter.
+Das klingt nach Zukunft, ist aber schon heute möglich. Wie das geht, steht am Ende des Buchs. Du musst dafür nichts einrichten, bevor du loslegst. Du fängst ganz gemütlich an, mit einer Frage an ChatGPT, und siehst, wohin dich das trägt. Das Tempo bestimmst du, und niemand schaut dir dabei über die Schulter.
 
 ## Der rote Faden: ein Lebensrad in voller Blüte
 
@@ -47,17 +47,17 @@ Mit KI bringst du einen Bereich nach dem anderen auf ein neues Level. Für jeden
 
 Und warum dein früheres Ich sich wünschen wird, es schon viel eher gelesen zu haben.
 
-**Der Glow kommt nicht aus der Drogerie.** Du wirst merken, wie sich in dir etwas neu sortiert. Nicht von heute auf morgen, aber mit jedem Schritt wächst dein Flow. Du findest deinen Fokus wieder, und die Technik wird zu deinem smarten Sidekick. Sie hilft dir, den Überblick zu behalten und Dinge zu vereinfachen.
+**Der Glow kommt nicht aus der Drogerie.** Du wirst merken, wie sich in dir etwas neu sortiert. Es dauert ein bisschen, und mit jedem Schritt wächst dein Flow. Du findest deinen Fokus wieder, und die Technik wird zu deinem smarten Sidekick. Sie hilft dir, den Überblick zu behalten und Dinge zu vereinfachen.
 
-**Geld? Läuft.** Dein Money-Mindset ist kein Chaos mit Kontoauszügen mehr. Du denkst in Möglichkeiten, du planst, ohne dich einzuengen, und du schaffst dir Luft für Freiheit, für schöne Dinge, für dich.
+**Geld? Läuft.** Dein Money-Mindset lässt das Chaos mit den Kontoauszügen hinter sich. Du denkst in Möglichkeiten, du planst, ohne dich einzuengen, und du schaffst dir Luft für Freiheit, für schöne Dinge, für dich.
 
 **Entscheidungen mit Klarheit.** Du hörst auf, Entscheidungen nach dem Zufallsprinzip zu treffen. Aus „Mal schauen, was sich ergibt“ wird: „Ich weiß, was ich will, und ich weiß, warum.“ Im Job, in Beziehungen und in deinen täglichen Abläufen entscheidest du in deinem Tempo.
 
 **Tiefere Beziehungen.** Du spürst, wer dir guttut und wer nur da ist, weil du dich nicht traust, Stille auszuhalten. Small Talk mit „Hasi“ war gestern. Du suchst Nähe, die sich leicht anfühlt, und Gespräche, bei denen du nicht aufpassen musst, was du sagst.
 
-**KI plus Intuition ist dein Dreamteam.** Dein Bauchgefühl bleibt, und du trainierst es sogar. Die KI spielt dort mit, wo es dir hilft, Dinge zu klären, wie eine schlaue Assistentin, die mitdenkt und dich nicht überstimmt. Herz und Verstand arbeiten wieder zusammen, und deine Entscheidungen fühlen sich an wie ein klares „Ja, genau das“.
+**KI plus Intuition ist dein Dreamteam.** Dein Bauchgefühl bleibt, und du trainierst es sogar. Die KI spielt dort mit, wo es dir hilft, Dinge zu klären, wie eine schlaue Assistentin, die mitdenkt und dir das letzte Wort lässt. Herz und Verstand arbeiten wieder zusammen, und deine Entscheidungen fühlen sich an wie ein klares „Ja, genau das“.
 
-**Dein Mindset ist abgelevelt.** Du gestaltest deinen Tag und läufst nicht mehr auf Autopilot. Dein innerer Antrieb bekommt ein Upgrade und wird fokussierter, ruhiger und viel näher bei dir.
+**Dein Mindset ist abgelevelt.** Du gestaltest deinen Tag, und der Autopilot hat Pause. Dein innerer Antrieb bekommt ein Upgrade und rückt ein Stück näher an dich heran.
 
 ## So liest du dieses Buch
 

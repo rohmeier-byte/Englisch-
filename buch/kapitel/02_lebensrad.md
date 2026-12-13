@@ -28,7 +28,7 @@ Jedes Blütenblatt steht für einen Lebensbereich. Bleibt ein Blatt mickrig, hä
 
 **6. Achtsamkeit, Intuition und Manifestation**. Das ist die spirituelle Seite mit Ruhe, Bauchgefühl und der Frage, wohin du eigentlich willst. Wie viel davon in dein Leben darf, entscheidest du selbst.
 
-Weiblichkeit, Werte und Wirkung haben kein eigenes Blütenblatt. Sie sitzen in der Mitte der Grafik, wo „DU“ steht, und halten alle sechs Blätter zusammen. Dort geht es darum, wofür du stehst und was du ausstrahlst.
+Weiblichkeit, Werte und Wirkung sitzen in der Mitte der Grafik, wo „DU“ steht, und halten alle sechs Blätter zusammen. Dort geht es darum, wofür du stehst und was du ausstrahlst.
 
 ## Deine Blüte
 

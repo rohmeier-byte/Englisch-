@@ -72,7 +72,7 @@ Der Spaziergang in der Mittagspause scheitert am Wetter, am Kalender und an der 
 
 > Ich habe in meiner Mittagspause etwa 30 Minuten Zeit und sitze sonst den ganzen Tag. Mach mir drei Spaziergang-Varianten für schönes Wetter, Regen und Tage mit vollem Kalender. Dazu eine Idee, wie ich den ersten Spaziergang morgen wirklich antreten kann, wenn mir um 12 Uhr die Lust fehlt.
 
-Heraus kommen drei Routen für drei Stimmungen, dazu ein Trick, der dich vom Stuhl holt.
+Es entstehen drei Routen für drei Stimmungen, dazu ein Trick, der dich vom Stuhl holt.
 
 ### Ernährung
 
@@ -121,7 +121,7 @@ Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan 
 
 > Ich möchte einmal pro Woche einen Abend ohne Handy und Bildschirme verbringen. Ich arbeite Vollzeit, lebe mit meinem Partner zusammen, und abends läuft meistens nebenbei eine Serie. Schlage mir drei Abendideen vor, die ohne Bildschirm Spaß machen, und was ich mache, wenn mich um 20 Uhr die Entzugserscheinungen packen.
 
-Heraus kommen drei Abendideen und eine Notfallliste für schwache Momente, damit der Abend nicht nach zwanzig Minuten endet.
+Das Ergebnis sind drei Abendideen und eine Notfallliste für schwache Momente, damit der Abend nicht nach zwanzig Minuten endet.
 
 Zum Schluss bündelt ein Wochenplan alles, was bisher einzeln stand. Er verteilt Essen, Bewegung und Pausen auf Zeiten, die du hast, und darf realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt. Bei vielen ist das der Mittwoch.
 
@@ -157,4 +157,4 @@ Mach ein Foto von deinem Kühlschrank und schick es mit dem Prompt von oben an d
 
 Du hast dir ein Abendessen aus dem Kühlschrankfoto bauen lassen, eine Abendroutine mit zwei Varianten ausprobiert und das Handy Schritt für Schritt aus dem Schlafzimmer gelockt. Für den Nachmittag stehen jetzt Mini-Übungen, Spaziergang-Varianten und eine Notfallkiste gegen Stress bereit, und ein Wochenplan mit Puffer hält alles zusammen.
 
-Gut gemacht, dein Körper ist jetzt gecheckt. Atme tief durch, gönn dir einen Schluck Wasser oder Kaffee, wir werten nicht, und mach dich bereit für den Bereich, in dem du die meisten wachen Stunden verbringst. Als Nächstes geht es um Beruf und Geld, um volle Kalender, Gehaltsgespräche und ein Konto, das dir keine Vorwürfe mehr machen soll.
+Gut gemacht, dein Körper ist jetzt gecheckt. Atme tief durch, gönn dir einen Schluck Wasser und mach dich bereit für den Bereich, in dem du die meisten wachen Stunden verbringst. Als Nächstes geht es um Beruf und Geld, um volle Kalender, Gehaltsgespräche und ein Konto, das dir keine Vorwürfe mehr machen soll.

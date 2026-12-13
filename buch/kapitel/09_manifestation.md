@@ -5,7 +5,7 @@ Was davon zu dir passt, sagt dir nur dein Bauchgefühl.*
 
 Mit deiner Achtsamkeit und deinem Bauchgefühl hast du jetzt ein feines Gespür dafür, was in dir los ist. Damit steigen wir in den nächsten Lebensbereich ein, in die Manifestation, und verschaffen auch ihm mit KI einen Glow-up. Es geht um die Frage, was du dir eigentlich wünschst.
 
-Es ist 23:40 Uhr, du liegst im Bett und scrollst dich durch fremde Traumleben. Eine Frau in Leinenhose trinkt Kaffee auf einer Terrasse, ein Hund liegt malerisch im Gras, und niemand hat Marmelade auf dem Shirt. Du legst das Handy weg und denkst: „Bei mir hängt das Traumleben wohl noch im Paralleluniversum fest.“
+Es ist 23:40 Uhr, du liegst im Bett und scrollst dich durch fremde Traumleben. Eine Frau in Leinenhose trinkt Kaffee auf einer Terrasse, ein Hund liegt malerisch im Gras, und niemand hat Marmelade auf dem Shirt. Du legst das Handy weg und denkst: „Bei mir hängt das Traumleben wohl noch in der Warteschleife fest.“
 
 Vielleicht hängt an deiner Wand sogar ein Vision Board, und du entdeckst Zeichen, wo andere nur Zufall sehen. Vielleicht hast du es auch einmal probiert, und es ist beim Probieren geblieben. Beides ist in Ordnung. Dann merkst du, dass du dich nicht einmal genau erinnerst, was du eigentlich wolltest. Nur dass es sich anders anfühlen sollte als gerade.
 
@@ -57,7 +57,7 @@ Zuerst brauchst du eine Bestandsaufnahme, denn ohne die weißt du nicht, wohin d
 
 Heraus kommt eine Wunschliste, die nach dir klingt und Poesiealbumsprüchen aus dem Weg geht.
 
-Dieser Prompt prüft, ob ein Wunsch wirklich deiner ist, und ein fremder Wunsch trägt dich nicht weit.
+Dieser Prompt prüft, ob ein Wunsch deiner ist, und ein fremder Wunsch trägt dich nicht weit.
 
 **Prompt:**
 
@@ -79,7 +79,7 @@ Aus einem Wunsch wird ein Plan, sobald er prüfbar ist und in den Kalender passt
 
 > Hier ist mein Wunsch: Ich möchte mehr Zeit für mich. Mach ihn überprüfbar: Woran würde ich in einer normalen Woche merken, dass er wahr ist? Zerlege ihn dann in fünf Schritte, jeder unter zehn Minuten, und nenne bei jedem, wann ich ihn in meinem Kalender unterbringen könnte.
 
-Heraus kommt eine Liste, die du direkt in den Kalender übertragen kannst.
+Am Ende hast du eine Liste, die du direkt in den Kalender übertragen kannst.
 
 Mit dem Traumtag verbindest du Gefühl und Alltag, damit aus dem Wunsch eine Wochenliste wird.
 
@@ -87,7 +87,7 @@ Mit dem Traumtag verbindest du Gefühl und Alltag, damit aus dem Wunsch eine Woc
 
 > Beschreibe mir meinen Traumtag vom Aufwachen bis zum Schlafengehen, basierend auf diesen Wünschen: ein Job mit zwei Homeofficetagen, morgens Zeit zum Laufen, ein Abend pro Woche mit Freundinnen. Mach daraus einen Dreimonatsplan mit je einem kleinen Schritt pro Woche für Beruf, Gesundheit und Freundschaften.
 
-Dabei entsteht ein Plan, der aus dem Traum eine Wochenliste macht.
+Am Ende steht ein Plan, den du Woche für Woche abhaken kannst.
 
 ## Carla und der Satz im Chat
 
@@ -117,7 +117,7 @@ Aus deinem Text entsteht das Gerüst, das dein Board zusammenhält.
 
 > Hier ist mein Visionstext: In einem Jahr arbeite ich vier Tage die Woche, wohne in einer hellen Wohnung mit Balkon und fahre jeden Sommer zwei Wochen ans Meer. Schlage mir eine Kernbotschaft in einem Satz, fünf Affirmationen und sechs Bildmotive für mein Vision Board vor.
 
-Heraus kommt das Gerüst für dein Board, bevor du in Canva die erste Vorlage öffnest.
+Damit steht das Gerüst für dein Board, bevor du in Canva die erste Vorlage öffnest.
 
 ## Wunschleben als Gewohnheit
 
@@ -133,7 +133,7 @@ Als tägliche Übung reicht eine Minute: Stell dir dein Leben vor, als wäre es 
 
 ## Mini-Action
 
-Setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. Das Foto davon darf auf dein Handy.
+Damit dein Wunschleben Material bekommt, setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. Ein Foto der Liste darf anschließend auf dein Handy.
 
 ## Buchtipp
 

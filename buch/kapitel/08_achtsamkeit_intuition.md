@@ -13,7 +13,7 @@ Irgendwo zwischen der vierten Benachrichtigung und dem dritten Tab über Schlafh
 
 Was bringt dir das aufgeräumteste Zuhause, der durchstrukturierte Kalender oder ein perfekter Finanzplan, wenn du dich innerlich rastlos, unsicher oder unerfüllt fühlst? Viele Frauen balancieren zwischen Alltag, Verantwortung und dem eigenen Anspruch und verlieren dabei sich selbst aus den Augen. Du bist mehr als deine To-do-Listen, die Erwartungen anderer und dein Output.
 
-Vielleicht sehnst du dich danach, den Tag mit einem Atemzug zu beginnen und nicht mit dem Handy. Statt „Was muss ich heute schaffen?“ möchtest du fragen: „Was will ich heute erschaffen?“ und „Was fühlt sich für mein Herz richtig an, nicht nur für meinen Kopf?“ Das nennt sich Selbstführung, und es ist die Königsdisziplin eines Glow-ups. Dein KI-Assistent hilft dir dabei, die Bildschirme leiser zu stellen und die richtigen Fragen zu stellen. Antworten bekommst du nur von dir selbst.
+Vielleicht sehnst du dich danach, den Tag mit einem Atemzug zu beginnen, bevor das Handy dran ist. Du möchtest morgens fragen: „Was will ich heute erschaffen?“ und „Was fühlt sich für mein Herz und für meinen Kopf richtig an?“ Das nennt sich Selbstführung, und es ist die Königsdisziplin eines Glow-ups. Dein KI-Assistent hilft dir dabei, die Bildschirme leiser zu stellen und die richtigen Fragen zu stellen. Antworten bekommst du nur von dir selbst.
 
 ## Selbstcheck: Wie laut ist es bei dir?
 
@@ -148,7 +148,7 @@ Nach drei Monaten war sie immer noch Lena, und im Schrank hing keine Kutte. Sie 
 
 ## Mini-Action für heute
 
-Bitte deinen Assistenten um eine Fünf-Minuten-Atemübung und mach sie heute, bevor du zum ersten Mal aufs Handy schaust. Das Doomscrolling kann warten. Es ist geduldig und wird dich morgen genauso vermissen.
+Damit dein Tag ruhiger anfängt, bitte deinen Assistenten um eine Fünf-Minuten-Atemübung und mach sie heute, bevor du zum ersten Mal aufs Handy schaust. Das Doomscrolling kann warten. Es ist geduldig und wird dich morgen genauso vermissen.
 
 ## Buchtipp
 
