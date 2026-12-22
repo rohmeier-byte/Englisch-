@@ -162,7 +162,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 max(16px,3vw) 90px;color:var(--s
   <section class="tile half" style="--c:var(--s)"><div id="t-s"></div><p class="soft">Einmal tippen heißt geplant, noch einmal heißt gemacht. Künftige Tage kannst du planen.</p></section>
   <section class="tile half" style="--c:var(--f)"><div id="t-f"></div><label>Mit wem und was?<input type="text" id="mit" placeholder="Zum Beispiel Kaffee am Samstag" maxlength="160"></label></section>
 
-  <section class="tile half" style="--c:var(--p)"><div id="t-p"></div><label>Was habt ihr vor?<input type="text" id="paar" placeholder="Zum Beispiel Kino oder Spaziergang" maxlength="160"></label><ul id="geste"></ul></section>
+  <section class="tile half" style="--c:var(--p)"><div id="t-p"></div><div class="row" id="ideen" role="group" aria-label="Ideen für euch"></div><label>Was habt ihr vor?<input type="text" id="paar" placeholder="Oder eine eigene Idee" maxlength="160"></label><ul id="geste"></ul></section>
   <section class="tile half" style="--c:var(--q)"><div id="t-q"></div>
     <form class="row" id="payform"><input type="text" id="was" aria-label="Wofür" placeholder="Wofür?" maxlength="80"><input type="text" inputmode="decimal" id="euro" aria-label="Betrag in Euro" placeholder="Euro" maxlength="12" style="flex:0 0 88px"><button class="b main">Dazu</button></form>
     <p class="soft" id="payerr" role="alert" hidden>Schreib den Betrag bitte als Zahl, zum Beispiel 12,50.</p>
@@ -266,7 +266,7 @@ const LOOKS=[['huegel','Hügelland'],['ostsee','Ostsee'],['flieder','Fliederzeit
 const docs=new Map(),dirty=new Map(),busy=new Set();
 let col=null,local=false,ready=false;
 const LS='lebensdashboard.v1';
-const DEF={look:'ostsee',chosen:true,name:'Nicole',book:'',evt:'Wachgeküsst Nachmittag',evd:'2027-01-24',gw:8,ge:2,gr:20,gl:15,gz:10,gs:1,gf:1,gp:1,budget:20000};
+const DEF={look:'ostsee',chosen:true,name:'Nicole',book:'',evt:'Wachgeküsst Nachmittag',evd:'2027-01-24',gw:8,ge:2,gr:20,gl:15,gz:10,gs:1,gf:1,pt:14,budget:20000};
 const conf=()=>({...DEF,...docs.get('einstellungen')});
 const day=k=>{const d=docs.get('d-'+k)||{};return{w:int(d.w),m:d.m&&typeof d.m=='object'?d.m:{},r:int(d.r),l:int(d.l),z:int(d.z),note:typeof d.note=='string'?d.note:'',lieb:!!d.lieb,pay:Array.isArray(d.pay)?d.pay.filter(x=>x&&x.c>0):[]}};
 const week=k=>{const d=docs.get('w-'+k)||{},f=a=>WD.map((_,i)=>Array.isArray(a)?int(a[i])%3:0);return{s:f(d.s),f:f(d.f),p:f(d.p),paar:typeof d.paar=='string'?d.paar:'',mit:typeof d.mit=='string'?d.mit:''}};
@@ -342,9 +342,20 @@ function minutes(h,t,big){
   const c=conf(),d=day(sel),p=prog(d,h,c);
   paint($('t-'+h),`<div style="display:grid;gap:14px">${head(h,t,p>=1)}<div class="big"><span class="num">${d[h]}</span><span>von ${min(int(c['g'+h]))}</span></div>${bar(p)}<div class="row"><button class="b" data-k="${h}-5" data-min="${h},-5" aria-label="5 Minuten weniger ${t}" ${d[h]?'':'disabled'}>${ic('min')}</button><button class="b" data-k="${h}5" data-min="${h},5">+5</button><button class="b main" data-k="${h}${big}" data-min="${h},${big}">+${big}</button></div></div>`);
 }
+const weekDays=(h,t,w)=>`<div class="days">${WD.map((x,i)=>`<button data-k="${h}${i}" data-week="${h},${i}" class="p${w[h][i]}" aria-label="${t} ${x}, ${['frei','geplant','gemacht'][w[h][i]]}">${x}${w[h][i]==2?ic('ok'):''}</button>`).join('')}</div>`;
+// Zeit zu zweit zählt über Wochen hinweg, immer ab heute gerechnet
+function pair(){
+  const c=conf(),mo=vw(),w=week(mo),gap=Math.max(1,int(c.pt));let last='',plan='';
+  for(const k of docs.keys())if(/^w-\d{4}-\d\d-\d\d$/.test(k))week(k.slice(2)).p.forEach((v,i)=>{const q=add(k.slice(2),i);if(v==2&&q<=today&&q>last)last=q;if(v==1&&q>=today&&(!plan||q<plan))plan=q});
+  const left=last?gap-between(last,today):0,dt=q=>parse(q).toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'long'});
+  const big=left>0?`<span class="num">${left}</span><span>${left==1?'Tag':'Tage'} bis zur nächsten Zeit zu zweit</span>`:`<span class="num">Zeit für euch</span>`;
+  const info=[plan&&(plan==today?'Heute geplant.':'Geplant am '+dt(plan)+'.'),last&&'Zuletzt am '+dt(last)+'.',`Euer Rhythmus: ${gap==1?'jeden Tag':'alle '+gap+' Tage'}.`].filter(Boolean).join(' ');
+  paint($('t-p'),`<div style="display:grid;gap:14px">${head('p','Beziehung',left>0)}<div class="big">${big}</div><p class="soft">${info}</p>${weekDays('p','Zeit zu zweit',w)}</div>`);
+  paint($('ideen'),['Spa','Essen gehen','Ostsee'].map(x=>`<button class="b ${w.paar==x?'on':''}" data-k="i${x}" data-idee="${x}" aria-pressed="${w.paar==x}">${x}</button>`).join(''));
+}
 function weekly(h,t){
   const c=conf(),mo=vw(),w=week(mo),n=w[h].filter(x=>x==2).length,g=int(c['g'+h]);
-  paint($('t-'+h),`<div style="display:grid;gap:14px">${head(h,t,n>=g)}<div class="big"><span class="num">${n}</span><span>von ${g} Mal ${h=='p'?'Zeit zu zweit ':''}${mo==monday(today)?'diese Woche':ahead?'nächste Woche':'in dieser Woche'}</span></div><div class="days">${WD.map((x,i)=>`<button data-k="${h}${i}" data-week="${h},${i}" class="p${w[h][i]}" aria-label="${t} ${x}, ${['frei','geplant','gemacht'][w[h][i]]}">${x}${w[h][i]==2?ic('ok'):''}</button>`).join('')}</div></div>`);
+  paint($('t-'+h),`<div style="display:grid;gap:14px">${head(h,t,n>=g)}<div class="big"><span class="num">${n}</span><span>von ${g} Mal ${mo==monday(today)?'diese Woche':ahead?'nächste Woche':'in dieser Woche'}</span></div>${weekDays(h,t,w)}</div>`);
 }
 const looksHtml=c=>LOOKS.map(([k,n])=>`<button type="button" data-k="${k}" data-look="${k}" aria-pressed="${c.look==k}"><svg viewBox="340 60 520 540" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${SC[k](.6).replace(/P([1-4])\b/g,k+'$1')}</svg><span>${n}</span></button>`).join('');
 const min=n=>n+(n==1?' Minute':' Minuten');
@@ -379,7 +390,7 @@ function draw(){
 
   minutes('z','Meditieren',10);minutes('r','Lesen',20);minutes('l','Fortbilden',15);
   weekly('s','Spinning');weekly('f','Freundinnen treffen');
-  weekly('p','Beziehung');field('paar',wk.paar);
+  pair();field('paar',wk.paar);
   paint($('geste'),`<li class="${d.lieb?'done':''}"><button class="tick" role="checkbox" aria-checked="${d.lieb}" data-k="lieb" data-lieb="1"><i>${ic('ok')}</i>${isT?'Heute':'An diesem Tag'} etwas Liebes gesagt oder getan</button></li>`);
   const bud=Math.max(0,+c.budget||0),out=WD.reduce((a,_,j)=>a+day(add(mo,j)).pay.reduce((x,y)=>x+y.c,0),0),rest=bud-out;
   paint($('t-q'),`<div style="display:grid;gap:14px">${head('q','Geld')}<div class="big"><span class="num">${eur(bud?Math.abs(rest):out)}</span><span>${bud?(rest<0?'über dem Budget':'übrig von '+eur(bud)):'ausgegeben'} ${mo==monday(today)?'diese Woche':ahead?'nächste Woche':'in dieser Woche'}</span></div>${bud?bar(Math.min(1,out/bud)):''}</div>`);
@@ -417,6 +428,7 @@ document.addEventListener('click',e=>{
   else if(s.day)go(s.day);
   else if(s.look)editConf({look:s.look});
   else if(s.todo){const t=docs.get(s.todo);if(t)put(s.todo,{...t,done:t.done?'':today})}
+  else if(s.idee)editWeek(w=>{w.paar=w.paar==s.idee?'':s.idee});
   else if(s.lieb)editDay(d=>{d.lieb=!d.lieb});
   else if(s.pay){const q=sel,x=day(q).pay[+s.pay];if(x){put('d-'+q,{...day(q),pay:day(q).pay.filter((_,j)=>j!=+s.pay)});toast('Ausgabe gelöscht',()=>put('d-'+q,{...day(q),pay:[...day(q).pay,x]}))}}
   else if(s.del){const t=docs.get(s.del);if(t){put(s.del,null);toast('Aufgabe gelöscht',()=>put(s.del,{...t}))}}
@@ -437,7 +449,7 @@ auto('mit',q=>week(q).mit,(q,v)=>put('w-'+q,{...week(q),mit:v}),vw);
 auto('paar',q=>week(q).paar,(q,v)=>put('w-'+q,{...week(q),paar:v}),vw);
 $('payform').onsubmit=e=>{e.preventDefault();if(!ready)return;const c=cents($('euro').value);$('payerr').hidden=!!c;if(!c)return $('euro').focus();const w=$('was').value.trim();$('was').value=$('euro').value='';ahead=false;editDay(d=>{d.pay=[...d.pay,{t:w,c}]})};
 $('budget').onchange=e=>{const v=e.target.value.trim(),c=v?cents(v):0;$('payerr').hidden=c!==null;if(c!==null)editConf({budget:c})};
-const GOALS=[['gw','Gläser Wasser am Tag',1,20],['ge','Gesunde Mahlzeiten am Tag',1,4],['gz','Minuten meditieren',1,180],['gl','Minuten fortbilden',1,300],['gr','Minuten lesen',1,300],['gs','Spinning pro Woche',1,7],['gf','Freundinnen pro Woche',1,7],['gp','Zeit zu zweit pro Woche',1,7]];
+const GOALS=[['gw','Gläser Wasser am Tag',1,20],['ge','Gesunde Mahlzeiten am Tag',1,4],['gz','Minuten meditieren',1,180],['gl','Minuten fortbilden',1,300],['gr','Minuten lesen',1,300],['gs','Spinning pro Woche',1,7],['gf','Freundinnen pro Woche',1,7],['pt','Zeit zu zweit, Abstand in Tagen',1,90]];
 $('goals').innerHTML=GOALS.map(([k,t,a,b])=>`<label>${t}<input type="number" inputmode="numeric" id="${k}" min="${a}" max="${b}"></label>`).join('');
 for(const[k,,a,b]of GOALS)$(k).onchange=e=>{const v=Math.min(b,Math.max(a,int(e.target.value)||DEF[k]));e.target.value=v;editConf({[k]:v})};
 $('evd').onchange=e=>{if(e.target.value)editConf({evd:e.target.value})};
