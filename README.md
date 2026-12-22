@@ -36,3 +36,13 @@ Ein Sprechtrainer für Meetings und Webinare im Ordner [`sprechen/`](./sprechen/
 - **Vor dem Meeting:** ein Schnellcheck in sechs Schritten.
 
 Die App steht in `sprechen/app.html`. `node sprechen/build.js` baut daraus `sprechen/index.html`.
+
+# Lebensdashboard
+
+Ein persönliches Dashboard im Ordner [`lebensdashboard/`](./lebensdashboard/index.html), eine einzige HTML Datei ohne Build.
+
+- **Jeden Tag:** Wasser, 50/50 gesund essen, Meditieren, Lesen und Fortbilden. Der Ring oben zeigt den Tag, die Figur in der Landschaft wandert mit.
+- **Jede Woche:** Spinning und Freundinnen treffen, erst planen, dann abhaken.
+- **Dazu:** Checkliste, Vorfreude mit Countdown, schöner Moment, Wochenüberblick, Nachtragen für vergangene Tage.
+- **Vier helle Designs:** Hügelland, Ostsee, Fliederzeit, Zitronengarten.
+- **Speichern:** Im claude.ai Link privat und auf allen Geräten, lokal geöffnet nur im Browser.
