@@ -30,7 +30,7 @@ h1,h2,p{margin:0}
 h1,h2,.num{font-family:var(--disp);font-weight:var(--dw);font-style:var(--ds);line-height:1.05}
 h1{font-size:var(--hs);text-wrap:balance}
 h2{font-size:var(--h2)}
-button,input{font:inherit;color:inherit}
+button,input,select{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation}
 a{color:inherit;text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--w);outline-offset:2px}
@@ -62,7 +62,7 @@ main>*{grid-column:span 6}
 .head h2{flex:1 1 auto;max-width:calc(100% - 52px)}
 .head i{width:40px;height:40px;border-radius:calc(var(--rad)*.5);background:var(--c);color:#fff;display:grid;place-items:center;flex:none}
 .ok{background:var(--btn);color:#fff;border-radius:99px;padding:3px 11px;font-size:14px;font-weight:600}
-.big{display:flex;align-items:baseline;gap:8px}
+.big .num{flex:none}.big{flex-wrap:wrap;display:flex;align-items:baseline;gap:8px}
 .num{font-size:var(--num);font-variant-numeric:lining-nums}
 .bar{height:12px;border-radius:9px;background:color-mix(in srgb,var(--c) 22%,#fff);overflow:hidden}
 .bar b{display:block;height:100%;border-radius:9px;background:var(--c);transition:width .5s}
@@ -92,7 +92,7 @@ main>*{grid-column:span 6}
 .days button:disabled{opacity:.45;cursor:default}
 .wk{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .wk h2{flex:1}
-input[type=text],input[type=date],input[type=number]{width:100%;min-height:46px;font-size:16px;padding:8px 14px;border-radius:calc(var(--rad)*.5);border:1.5px solid color-mix(in srgb,var(--ink) 30%,#fff);background:#fff}
+select,input[type=text],input[type=date],input[type=number]{width:100%;min-height:46px;font-size:16px;padding:8px 14px;border-radius:calc(var(--rad)*.5);border:1.5px solid color-mix(in srgb,var(--ink) 30%,#fff);background:#fff}
 label{display:grid;gap:5px;font-weight:600;font-size:15px}
 form.row{flex-wrap:nowrap}
 ul{list-style:none;margin:0;padding:0;display:grid}
@@ -159,7 +159,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 max(16px,3vw) 90px;color:var(--s
   <section class="tile third" style="--c:var(--r)"><div id="t-r"></div><label class="push">Mein Buch gerade<input type="text" id="book" placeholder="Titel eintragen" maxlength="120"></label></section>
   <section class="tile third" style="--c:var(--l)"><div id="t-l"></div><div class="row push"><a class="b" href="https://claude.ai/artifact/6Awq7UV8hcUQ4qcB4d7yBa" target="_blank" rel="noopener">Verb First</a><a class="b" href="https://claude.ai/artifact/LbNBb7huut7kZXQA9CzzoY" target="_blank" rel="noopener">Stimmwerk</a></div></section>
 
-  <section class="tile half" style="--c:var(--s)"><div id="t-s"></div><p class="soft">Einmal tippen heißt geplant, noch einmal heißt gemacht. Künftige Tage kannst du planen.</p></section>
+  <section class="tile half" style="--c:var(--s)"><div id="t-s"></div><p class="soft"><span id="fest"></span>Einmal tippen heißt geplant, noch einmal heißt gemacht. Künftige Tage kannst du planen.</p></section>
   <section class="tile half" style="--c:var(--f)"><div id="t-f"></div><label>Mit wem und was?<input type="text" id="mit" placeholder="Zum Beispiel Kaffee am Samstag" maxlength="160"></label></section>
 
   <section class="tile half" style="--c:var(--p)"><div id="t-p"></div><div class="row" id="ideen" role="group" aria-label="Ideen für euch"></div><label>Was habt ihr vor?<input type="text" id="paar" placeholder="Oder eine eigene Idee" maxlength="160"></label><ul id="geste"></ul></section>
@@ -188,6 +188,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 max(16px,3vw) 90px;color:var(--s
   <div class="head"><h2 id="settitle">Ziele und Design</h2><button class="b main">Fertig</button></div>
   <div class="looks" id="looks2"></div>
   <div class="goals" id="goals"></div>
+  <label>Fester Tag fürs Spinning<select id="sd"></select></label>
   <label>Worauf freust du dich?<input type="text" id="evt" maxlength="120"></label>
   <label>Wann ist es?<input type="date" id="evd"></label>
   <label>Dein Name<input type="text" id="name" maxlength="40"></label>
@@ -205,6 +206,7 @@ const parse=k=>{const[a,b,c]=k.split('-').map(Number);return new Date(a,b-1,c)};
 const add=(k,n)=>{const d=parse(k);return key(new Date(d.getFullYear(),d.getMonth(),d.getDate()+n))};
 const monday=k=>add(k,-((parse(k).getDay()+6)%7));
 const between=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
+const LONG=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'];
 const WD=['Mo','Di','Mi','Do','Fr','Sa','So'];
 let today=key(new Date()),sel=today,ahead=false; // ahead: kommende Woche zum Planen
 const vw=()=>ahead?add(monday(today),7):monday(sel);
@@ -266,13 +268,18 @@ const LOOKS=[['huegel','Hügelland'],['ostsee','Ostsee'],['flieder','Fliederzeit
 const docs=new Map(),dirty=new Map(),busy=new Set();
 let col=null,local=false,ready=false;
 const LS='lebensdashboard.v1';
-const DEF={look:'ostsee',chosen:true,name:'Nicole',book:'',evt:'Wachgeküsst Nachmittag',evd:'2027-01-24',gw:8,ge:2,gr:20,gl:15,gz:10,gs:1,gf:1,pt:14,budget:20000};
+const DEF={look:'ostsee',chosen:true,name:'Nicole',book:'',evt:'Wachgeküsst Nachmittag',evd:'2027-01-24',gw:8,ge:2,gr:20,gl:15,gz:10,gs:1,gf:1,pt:14,sd:6,budget:20000};
 const conf=()=>({...DEF,...docs.get('einstellungen')});
 const day=k=>{const d=docs.get('d-'+k)||{};return{w:int(d.w),m:d.m&&typeof d.m=='object'?d.m:{},r:int(d.r),l:int(d.l),z:int(d.z),note:typeof d.note=='string'?d.note:'',lieb:!!d.lieb,pay:Array.isArray(d.pay)?d.pay.filter(x=>x&&x.c>0):[]}};
-const week=k=>{const d=docs.get('w-'+k)||{},f=a=>WD.map((_,i)=>Array.isArray(a)?int(a[i])%3:0);return{s:f(d.s),f:f(d.f),p:f(d.p),paar:typeof d.paar=='string'?d.paar:'',mit:typeof d.mit=='string'?d.mit:''}};
+const week=k=>{const d=docs.get('w-'+k)||{},f=a=>WD.map((_,i)=>Array.isArray(a)?int(a[i])%3:0);const s=f(d.s),sd=conf().sd;
+  // fester Spinningtag: gilt ab der Startwoche, bis die Woche einmal gespeichert ist (sf)
+  if(!d.sf&&k>='2026-12-21'&&WD[sd]&&!s[sd])s[sd]=1;
+  return{sf:!!d.sf,s,f:f(d.f),p:f(d.p),paar:typeof d.paar=='string'?d.paar:'',mit:typeof d.mit=='string'?d.mit:''}};
 const say=t=>{$('status').hidden=!t;$('status').textContent=t||''};
 function put(id,val){ // val null löscht
   if(!ready)return;
+  // fester Spinningtag wird erst mitgespeichert, wenn Spinning selbst angetippt wurde
+  if(val&&id.startsWith('w-')&&!val.sf)val={...val,s:docs.get(id)?.s||WD.map(()=>0)};
   val===null?docs.delete(id):docs.set(id,val);
   if(local){try{localStorage.setItem(LS,JSON.stringify([...docs]))}catch(e){say('Dieser Browser erlaubt kein Speichern. Deine Haken gehen beim Schließen verloren.')}}
   else{dirty.set(id,val);clearTimeout(put.t);put.t=setTimeout(flush,450)}
@@ -325,7 +332,7 @@ const editWeek=f=>{const k=vw(),w=week(k);f(w);put('w-'+k,w)};
 const editConf=o=>put('einstellungen',{...conf(),...o});
 
 // Geld rechnet in Cent. Versteht 12,50 und 1.200,50 und 12.50
-const cents=s=>{s=String(s).replace(/[€\s]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return/^\d+(\.\d{1,2})?$/.test(s)?Math.round(s*100):null};
+const cents=s=>{s=String(s).replace(/euro?|[€\s]/gi,'').replace(/^,/,'0,');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return/^\d+(\.\d{1,2})?$/.test(s)?Math.round(s*100):null};
 const eur=c=>(c/100).toLocaleString('de-DE',{style:'currency',currency:'EUR',minimumFractionDigits:c%100?2:0,maximumFractionDigits:2});
 
 /* ---------- Zeichnen ---------- */
@@ -371,6 +378,7 @@ function draw(){
   $('hello').textContent=isT?hi+(nm?', '+nm:''):'Rückblick';
   const i=ps.findIndex(p=>p<1),k=i>=0&&HAB[i][0],left=k&&int(c['g'+k])-val(d,k);
   $('next').textContent=!ready?'':!isT?`${n} von 5 geschafft. Du kannst hier nachtragen.`:!k?'Alles geschafft für heute. Genieß den Rest des Tages.':'Als Nächstes: '+{z:min(left)+' meditieren',w:left==1?'noch ein Glas Wasser':`noch ${left} Gläser Wasser`,e:left==1?'eine gesunde Mahlzeit':`${left} gesunde Mahlzeiten`,l:min(left)+' fortbilden',r:min(left)+' lesen'}[k];
+  const ti=(parse(today).getDay()+6)%7;if(ready&&isT&&week(monday(today)).s[ti]==1)$('next').textContent+=($('next').textContent.endsWith('.')?'':'.')+' Heute ist Spinning.';
   ring(ps,n);
 
   $('pick').hidden=!ready||!!c.chosen;
@@ -394,8 +402,9 @@ function draw(){
   paint($('geste'),`<li class="${d.lieb?'done':''}"><button class="tick" role="checkbox" aria-checked="${d.lieb}" data-k="lieb" data-lieb="1"><i>${ic('ok')}</i>${isT?'Heute':'An diesem Tag'} etwas Liebes gesagt oder getan</button></li>`);
   const bud=Math.max(0,+c.budget||0),out=WD.reduce((a,_,j)=>a+day(add(mo,j)).pay.reduce((x,y)=>x+y.c,0),0),rest=bud-out;
   paint($('t-q'),`<div style="display:grid;gap:14px">${head('q','Geld')}<div class="big"><span class="num">${eur(bud?Math.abs(rest):out)}</span><span>${bud?(rest<0?'über dem Budget':'übrig von '+eur(bud)):'ausgegeben'} ${mo==monday(today)?'diese Woche':ahead?'nächste Woche':'in dieser Woche'}</span></div>${bud?bar(Math.min(1,out/bud)):''}</div>`);
-  paint($('pays'),d.pay.map((x,j)=>`<li><span style="flex:1;overflow-wrap:anywhere">${esc(x.t||'Ausgabe')}</span><b>${eur(x.c)}</b><button class="x" data-pay="${j}" aria-label="${esc(x.t||'Ausgabe')} löschen">${ic('x')}</button></li>`).join(''));
+  paint($('pays'),(ahead?[]:d.pay).map((x,j)=>`<li><span style="flex:1;overflow-wrap:anywhere">${esc(x.t||'Ausgabe')}</span><b>${eur(x.c)}</b><button class="x" data-pay="${j}" aria-label="${esc(x.t||'Ausgabe')} löschen">${ic('x')}</button></li>`).join(''));
   field('budget',bud?(bud/100).toLocaleString('de-DE',{useGrouping:false,minimumFractionDigits:bud%100?2:0}):'');
+  $('fest').textContent=LONG[c.sd]?`Jeden ${LONG[c.sd]} fest eingeplant. `:'';
   field('book',c.book);field('mit',wk.mit);field('moment',d.note);
   $('momlab').textContent=isT?'Was war heute schön?':'Was war an diesem Tag schön?';
 
@@ -424,11 +433,11 @@ document.addEventListener('click',e=>{
   if(s.glass)editDay(d=>{const g=+s.glass;d.w=d.w==g?g-1:g});
   else if(s.meal){const[m,v]=s.meal.split(',');editDay(d=>{d.m={...d.m,[m]:d.m[m]==v?'':v}})}
   else if(s.min){const[h,v]=s.min.split(',');editDay(d=>{d[h]=int(d[h]+ +v)})}
-  else if(s.week){const[h,i]=s.week.split(',');editWeek(w=>{w[h][i]=add(vw(),+i)>today?(w[h][i]?0:1):(w[h][i]+1)%3})}
+  else if(s.week){const[h,i]=s.week.split(',');editWeek(w=>{if(h=='s')w.sf=true;w[h][i]=add(vw(),+i)>today?(w[h][i]?0:1):(w[h][i]+1)%3})}
   else if(s.day)go(s.day);
   else if(s.look)editConf({look:s.look});
   else if(s.todo){const t=docs.get(s.todo);if(t)put(s.todo,{...t,done:t.done?'':today})}
-  else if(s.idee)editWeek(w=>{w.paar=w.paar==s.idee?'':s.idee});
+  else if(s.idee){leave();editWeek(w=>{w.paar=w.paar==s.idee?'':s.idee})}
   else if(s.lieb)editDay(d=>{d.lieb=!d.lieb});
   else if(s.pay){const q=sel,x=day(q).pay[+s.pay];if(x){put('d-'+q,{...day(q),pay:day(q).pay.filter((_,j)=>j!=+s.pay)});toast('Ausgabe gelöscht',()=>put('d-'+q,{...day(q),pay:[...day(q).pay,x]}))}}
   else if(s.del){const t=docs.get(s.del);if(t){put(s.del,null);toast('Aufgabe gelöscht',()=>put(s.del,{...t}))}}
@@ -452,8 +461,10 @@ $('budget').onchange=e=>{const v=e.target.value.trim(),c=v?cents(v):0;$('payerr'
 const GOALS=[['gw','Gläser Wasser am Tag',1,20],['ge','Gesunde Mahlzeiten am Tag',1,4],['gz','Minuten meditieren',1,180],['gl','Minuten fortbilden',1,300],['gr','Minuten lesen',1,300],['gs','Spinning pro Woche',1,7],['gf','Freundinnen pro Woche',1,7],['pt','Zeit zu zweit, Abstand in Tagen',1,90]];
 $('goals').innerHTML=GOALS.map(([k,t,a,b])=>`<label>${t}<input type="number" inputmode="numeric" id="${k}" min="${a}" max="${b}"></label>`).join('');
 for(const[k,,a,b]of GOALS)$(k).onchange=e=>{const v=Math.min(b,Math.max(a,int(e.target.value)||DEF[k]));e.target.value=v;editConf({[k]:v})};
+$('sd').innerHTML=LONG.map((x,i)=>`<option value="${i}">${x}</option>`).join('')+'<option value="9">Kein fester Tag</option>';
+$('sd').onchange=e=>editConf({sd:+e.target.value});
 $('evd').onchange=e=>{if(e.target.value)editConf({evd:e.target.value})};
-$('openset').onclick=()=>{if(!ready)return;const c=conf();for(const[k]of GOALS)$(k).value=c[k];$('evt').value=c.evt;$('evd').value=c.evd;$('name').value=c.name;$('set').showModal();draw()};
+$('openset').onclick=()=>{if(!ready)return;const c=conf();for(const[k]of GOALS)$(k).value=c[k];$('sd').value=c.sd;$('evt').value=c.evt;$('evd').value=c.evd;$('name').value=c.name;$('set').showModal();draw()};
 $('set').addEventListener('click',e=>{if(e.target==$('set'))$('set').close()});
 function tick(){const t=key(new Date());if(t!==today){leave();const was=sel==today;today=t;if(was)sel=t;ahead=false}draw()}
 setInterval(()=>{const o=phase;setPhase();if(key(new Date())!==today||o!==phase)tick()},20000);
