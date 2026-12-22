@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Mein Lebensdashboard</title>
-<meta name="claude:search" content="Persönliches Lebensdashboard und Gewohnheitstracker auf Deutsch. Man hakt Wasser, Mahlzeiten, Lesen, Fortbilden und Meditieren ab, plant Spinning und Freundinnen für die Woche und führt eine Aufgabenliste. Oben steht eine gemalte Landschaft mit Tagesring, dazu vier helle Designs. Auch: Habit Tracker, Tagesplaner, Life Dashboard.">
+<meta name="claude:search" content="Persönliches Lebensdashboard und Gewohnheitstracker auf Deutsch. Man hakt Wasser, Mahlzeiten, Lesen, Fortbilden und Meditieren ab, plant Spinning, Freundinnen und Zeit zu zweit, notiert Ausgaben und führt eine Aufgabenliste. Oben steht eine gemalte Landschaft mit Tagesring, dazu vier helle Designs. Auch: Habit Tracker, Tagesplaner, Life Dashboard.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Instrument+Serif&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap">
 <style>
@@ -11,17 +11,17 @@
 :root{color-scheme:light}
 body{
   --bg:#eaf4fb;--ink:#17284d;--soft:#4b5c80;--card:#fff;--line:#cfdeeb;--btn:#17284d;
-  --w:#2f8fe0;--e:#2f9e63;--r:#7a5be0;--l:#d98a00;--z:#d9508a;--s:#e2573f;--f:#c545a8;--t:#17284d;
+  --w:#2f8fe0;--e:#2f9e63;--r:#7a5be0;--l:#d98a00;--z:#d9508a;--s:#e2573f;--f:#c545a8;--p:#d6344f;--q:#12857a;--t:#17284d;
   --disp:"Instrument Serif",Georgia,serif;--dw:400;--ds:normal;--hs:clamp(46px,8vw,76px);--h2:28px;--num:46px;
   --rad:24px;--mix:15%;--bd:0px solid transparent;--sh:none}
 body[data-look=ostsee]{--bg:#fff8e6;--ink:#0f3550;--soft:#476377;--line:#ecdfbd;--btn:#0f3550;
-  --w:#1593b8;--e:#4c9a4a;--r:#3f6fd1;--l:#e08a12;--z:#e2675a;--s:#d8433b;--f:#d6588c;
+  --w:#1593b8;--e:#4c9a4a;--r:#3f6fd1;--l:#e08a12;--z:#e2675a;--s:#d8433b;--f:#d6588c;--p:#c23a63;--q:#1f8577;
   --disp:"Fredoka",system-ui,sans-serif;--dw:600;--hs:clamp(36px,6.4vw,58px);--h2:22px;--num:36px;--rad:30px;--mix:30%}
 body[data-look=flieder]{--bg:#f7edf9;--ink:#43265c;--soft:#735b86;--line:#e6d3ec;--btn:#6d3f97;
-  --w:#5b8fd6;--e:#5a9b6a;--r:#8a5cc9;--l:#c9803a;--z:#cf4f93;--s:#d0577a;--f:#b04fb8;
+  --w:#5b8fd6;--e:#5a9b6a;--r:#8a5cc9;--l:#c9803a;--z:#cf4f93;--s:#d0577a;--f:#b04fb8;--p:#c43d5f;--q:#3f8a83;
   --disp:"Playfair Display",Georgia,serif;--dw:500;--ds:italic;--hs:clamp(38px,6.6vw,62px);--h2:24px;--num:38px;--rad:18px;--mix:0%;--sh:0 10px 30px -14px #6d3f9766}
 body[data-look=zitrone]{--bg:#fffdf2;--ink:#1f3b2c;--soft:#50675a;--line:#1f3b2c;--btn:#1f3b2c;
-  --w:#2b86c5;--e:#4f9a3a;--r:#5f63c4;--l:#e0a100;--z:#ea6f4a;--s:#d94b33;--f:#d95f8b;
+  --w:#2b86c5;--e:#4f9a3a;--r:#5f63c4;--l:#e0a100;--z:#ea6f4a;--s:#d94b33;--f:#d95f8b;--p:#c9364f;--q:#1f8a78;
   --disp:"Outfit",system-ui,sans-serif;--dw:800;--hs:clamp(36px,6.6vw,60px);--h2:22px;--num:38px;--rad:10px;--mix:20%;--bd:2px solid #1f3b2c;--sh:4px 4px 0 #1f3b2c}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -162,6 +162,13 @@ footer{max-width:1240px;margin:0 auto;padding:0 max(16px,3vw) 90px;color:var(--s
   <section class="tile half" style="--c:var(--s)"><div id="t-s"></div><p class="soft">Einmal tippen heißt geplant, noch einmal heißt gemacht. Künftige Tage kannst du planen.</p></section>
   <section class="tile half" style="--c:var(--f)"><div id="t-f"></div><label>Mit wem und was?<input type="text" id="mit" placeholder="Zum Beispiel Kaffee am Samstag" maxlength="160"></label></section>
 
+  <section class="tile half" style="--c:var(--p)"><div id="t-p"></div><label>Was habt ihr vor?<input type="text" id="paar" placeholder="Zum Beispiel Kino oder Spaziergang" maxlength="160"></label><ul id="geste"></ul></section>
+  <section class="tile half" style="--c:var(--q)"><div id="t-q"></div>
+    <form class="row" id="payform"><input type="text" id="was" aria-label="Wofür" placeholder="Wofür?" maxlength="80"><input type="text" inputmode="decimal" id="euro" aria-label="Betrag in Euro" placeholder="Euro" maxlength="12" style="flex:0 0 88px"><button class="b main">Dazu</button></form>
+    <p class="soft" id="payerr" role="alert" hidden>Schreib den Betrag bitte als Zahl, zum Beispiel 12,50.</p>
+    <ul id="pays"></ul>
+    <label class="push">Mein Budget pro Woche in Euro<input type="text" inputmode="decimal" id="budget" placeholder="Betrag eintragen" maxlength="12"></label></section>
+
   <section class="tile half plain" style="--c:var(--t)">
     <div class="head"><i id="ic-t"></i><h2>Meine Checkliste</h2><span class="soft" id="tcount"></span></div>
     <form class="row" id="addform"><input type="text" id="newtodo" aria-label="Neue Aufgabe" placeholder="Was steht an?" maxlength="300"><button class="b main">Dazu</button></form>
@@ -203,7 +210,7 @@ let today=key(new Date()),sel=today,ahead=false; // ahead: kommende Woche zum Pl
 const vw=()=>ahead?add(monday(today),7):monday(sel);
 
 /* ---------- Icons ---------- */
-const I={w:'M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z',e:'M5 21C5 10 11 4 20 4c0 9-6 15-13 13M5 21c2-6 5-9 9-11',r:'M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14',l:'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6',z:'M12 20c-5 0-9-3-10-8 3 0 5 1 6 2 0-4 2-8 4-10 2 2 4 6 4 10 1-1 3-2 6-2-1 5-5 8-10 8z',s:'M6 21a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM18 21a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM6 17l4-8h6l2 8M10 9l3 8M8 6h4M16 9l-1-4h3',f:'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-5 3-7 7-7s7 2 7 7M16 3a4 4 0 0 1 0 8M18 14c3 1 4 3 4 7',t:'M4 6l2 2 3-4M4 14l2 2 3-4M13 6h7M13 14h7M4 21h16',c:'M4 6h16v15H4zM4 11h16M8 3v5M16 3v5',m:'M12 20C5 15 3 12 3 8.500a4.500 4.500 0 0 1 9-1 4.500 4.500 0 0 1 9 1C21 12 19 15 12 20z',g:'M4 7h9M17 7h3M4 17h3M11 17h9M15 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM9 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z',ok:'M5 13l4 4L19 7',x:'M6 6l12 12M18 6L6 18',a:'M15 5l-7 7 7 7',b:'M9 5l7 7-7 7',min:'M6 12h12'};
+const I={w:'M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z',e:'M5 21C5 10 11 4 20 4c0 9-6 15-13 13M5 21c2-6 5-9 9-11',r:'M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14',l:'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5M22 9v6',z:'M12 20c-5 0-9-3-10-8 3 0 5 1 6 2 0-4 2-8 4-10 2 2 4 6 4 10 1-1 3-2 6-2-1 5-5 8-10 8z',s:'M6 21a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM18 21a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM6 17l4-8h6l2 8M10 9l3 8M8 6h4M16 9l-1-4h3',f:'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-5 3-7 7-7s7 2 7 7M16 3a4 4 0 0 1 0 8M18 14c3 1 4 3 4 7',p:'M9 19C4 15 2 12 2 9a3.500 3.500 0 0 1 7-1 3.500 3.500 0 0 1 7 1c0 3-2 6-7 10zM15 5a3.500 3.500 0 0 1 7 2c0 3-2 5-5 8',q:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM15.500 8.500a4.500 4.500 0 1 0 0 7M7 11h6M7 13.500h5',t:'M4 6l2 2 3-4M4 14l2 2 3-4M13 6h7M13 14h7M4 21h16',c:'M4 6h16v15H4zM4 11h16M8 3v5M16 3v5',m:'M12 20C5 15 3 12 3 8.500a4.500 4.500 0 0 1 9-1 4.500 4.500 0 0 1 9 1C21 12 19 15 12 20z',g:'M4 7h9M17 7h3M4 17h3M11 17h9M15 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM9 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z',ok:'M5 13l4 4L19 7',x:'M6 6l12 12M18 6L6 18',a:'M15 5l-7 7 7 7',b:'M9 5l7 7-7 7',min:'M6 12h12'};
 const ic=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${I[n]}"/></svg>`;
 $('openset').innerHTML=ic('g');$('prev').innerHTML=ic('a');$('nextw').innerHTML=ic('b');
 for(const k of['t','c','m'])$('ic-'+k).innerHTML=ic(k);
@@ -259,10 +266,10 @@ const LOOKS=[['huegel','Hügelland'],['ostsee','Ostsee'],['flieder','Fliederzeit
 const docs=new Map(),dirty=new Map(),busy=new Set();
 let col=null,local=false,ready=false;
 const LS='lebensdashboard.v1';
-const DEF={look:'ostsee',chosen:true,name:'Nicole',book:'',evt:'Wachgeküsst Nachmittag',evd:'2027-01-24',gw:8,ge:2,gr:20,gl:15,gz:10,gs:1,gf:1};
+const DEF={look:'ostsee',chosen:true,name:'Nicole',book:'',evt:'Wachgeküsst Nachmittag',evd:'2027-01-24',gw:8,ge:2,gr:20,gl:15,gz:10,gs:1,gf:1,gp:1,budget:20000};
 const conf=()=>({...DEF,...docs.get('einstellungen')});
-const day=k=>{const d=docs.get('d-'+k)||{};return{w:int(d.w),m:d.m&&typeof d.m=='object'?d.m:{},r:int(d.r),l:int(d.l),z:int(d.z),note:typeof d.note=='string'?d.note:''}};
-const week=k=>{const d=docs.get('w-'+k)||{},f=a=>WD.map((_,i)=>Array.isArray(a)?int(a[i])%3:0);return{s:f(d.s),f:f(d.f),mit:typeof d.mit=='string'?d.mit:''}};
+const day=k=>{const d=docs.get('d-'+k)||{};return{w:int(d.w),m:d.m&&typeof d.m=='object'?d.m:{},r:int(d.r),l:int(d.l),z:int(d.z),note:typeof d.note=='string'?d.note:'',lieb:!!d.lieb,pay:Array.isArray(d.pay)?d.pay.filter(x=>x&&x.c>0):[]}};
+const week=k=>{const d=docs.get('w-'+k)||{},f=a=>WD.map((_,i)=>Array.isArray(a)?int(a[i])%3:0);return{s:f(d.s),f:f(d.f),p:f(d.p),paar:typeof d.paar=='string'?d.paar:'',mit:typeof d.mit=='string'?d.mit:''}};
 const say=t=>{$('status').hidden=!t;$('status').textContent=t||''};
 function put(id,val){ // val null löscht
   if(!ready)return;
@@ -317,6 +324,10 @@ const editDay=f=>{const d=day(sel);f(d);put('d-'+sel,d)};
 const editWeek=f=>{const k=vw(),w=week(k);f(w);put('w-'+k,w)};
 const editConf=o=>put('einstellungen',{...conf(),...o});
 
+// Geld rechnet in Cent. Versteht 12,50 und 1.200,50 und 12.50
+const cents=s=>{s=String(s).replace(/[€\s]/g,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');return/^\d+(\.\d{1,2})?$/.test(s)?Math.round(s*100):null};
+const eur=c=>(c/100).toLocaleString('de-DE',{style:'currency',currency:'EUR',minimumFractionDigits:c%100?2:0,maximumFractionDigits:2});
+
 /* ---------- Zeichnen ---------- */
 function paint(el,html){
   if(el._h===html)return;el._h=html;
@@ -333,7 +344,7 @@ function minutes(h,t,big){
 }
 function weekly(h,t){
   const c=conf(),mo=vw(),w=week(mo),n=w[h].filter(x=>x==2).length,g=int(c['g'+h]);
-  paint($('t-'+h),`<div style="display:grid;gap:14px">${head(h,t,n>=g)}<div class="big"><span class="num">${n}</span><span>von ${g} Mal ${mo==monday(today)?'diese Woche':ahead?'nächste Woche':'in dieser Woche'}</span></div><div class="days">${WD.map((x,i)=>`<button data-k="${h}${i}" data-week="${h},${i}" class="p${w[h][i]}" aria-label="${t} ${x}, ${['frei','geplant','gemacht'][w[h][i]]}">${x}${w[h][i]==2?ic('ok'):''}</button>`).join('')}</div></div>`);
+  paint($('t-'+h),`<div style="display:grid;gap:14px">${head(h,t,n>=g)}<div class="big"><span class="num">${n}</span><span>von ${g} Mal ${h=='p'?'Zeit zu zweit ':''}${mo==monday(today)?'diese Woche':ahead?'nächste Woche':'in dieser Woche'}</span></div><div class="days">${WD.map((x,i)=>`<button data-k="${h}${i}" data-week="${h},${i}" class="p${w[h][i]}" aria-label="${t} ${x}, ${['frei','geplant','gemacht'][w[h][i]]}">${x}${w[h][i]==2?ic('ok'):''}</button>`).join('')}</div></div>`);
 }
 const looksHtml=c=>LOOKS.map(([k,n])=>`<button type="button" data-k="${k}" data-look="${k}" aria-pressed="${c.look==k}"><svg viewBox="340 60 520 540" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${SC[k](.6).replace(/P([1-4])\b/g,k+'$1')}</svg><span>${n}</span></button>`).join('');
 const min=n=>n+(n==1?' Minute':' Minuten');
@@ -368,6 +379,12 @@ function draw(){
 
   minutes('z','Meditieren',10);minutes('r','Lesen',20);minutes('l','Fortbilden',15);
   weekly('s','Spinning');weekly('f','Freundinnen treffen');
+  weekly('p','Beziehung');field('paar',wk.paar);
+  paint($('geste'),`<li class="${d.lieb?'done':''}"><button class="tick" role="checkbox" aria-checked="${d.lieb}" data-k="lieb" data-lieb="1"><i>${ic('ok')}</i>${isT?'Heute':'An diesem Tag'} etwas Liebes gesagt oder getan</button></li>`);
+  const bud=Math.max(0,+c.budget||0),out=WD.reduce((a,_,j)=>a+day(add(mo,j)).pay.reduce((x,y)=>x+y.c,0),0),rest=bud-out;
+  paint($('t-q'),`<div style="display:grid;gap:14px">${head('q','Geld')}<div class="big"><span class="num">${eur(bud?Math.abs(rest):out)}</span><span>${bud?(rest<0?'über dem Budget':'übrig von '+eur(bud)):'ausgegeben'} ${mo==monday(today)?'diese Woche':ahead?'nächste Woche':'in dieser Woche'}</span></div>${bud?bar(Math.min(1,out/bud)):''}</div>`);
+  paint($('pays'),d.pay.map((x,j)=>`<li><span style="flex:1;overflow-wrap:anywhere">${esc(x.t||'Ausgabe')}</span><b>${eur(x.c)}</b><button class="x" data-pay="${j}" aria-label="${esc(x.t||'Ausgabe')} löschen">${ic('x')}</button></li>`).join(''));
+  field('budget',bud?(bud/100).toLocaleString('de-DE',{useGrouping:false,minimumFractionDigits:bud%100?2:0}):'');
   field('book',c.book);field('mit',wk.mit);field('moment',d.note);
   $('momlab').textContent=isT?'Was war heute schön?':'Was war an diesem Tag schön?';
 
@@ -380,7 +397,7 @@ function draw(){
   paint($('event'),left2===null||!c.evt?'<p class="soft">Trag oben rechts ein, worauf du dich freust.</p>':`<div class="big"><span class="num">${left2>0?left2:left2==0?'Heute':'Vorbei'}</span><span>${left2>0?(left2==1?'Tag bis ':'Tage bis '):''}${esc(c.evt)}</span></div><p class="soft">${parse(c.evd).toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</p>`);
 
   const cells=(f,col)=>WD.map((_,j)=>f(j,col)).join('');
-  paint($('mat'),'<span></span>'+WD.map(x=>`<em>${x}</em>`).join('')+HAB.map(([a,t])=>`<span>${t}</span>`+cells(j=>{const p=prog(day(add(mo,j)),a,c);return`<div style="--c:var(--${a})" role="img" aria-label="${WD[j]} ${Math.round(p*100)} Prozent"><b style="height:${p*100}%"></b></div>`})).join('')+[['s','Spinning'],['f','Freundinnen']].map(([a,t])=>`<span>${t}</span>`+cells(j=>`<div class="${wk[a][j]==1?'plan':''}" style="--c:var(--${a})" role="img" aria-label="${WD[j]} ${['frei','geplant','gemacht'][wk[a][j]]}"><b style="height:${wk[a][j]==2?100:0}%"></b></div>`)).join(''));
+  paint($('mat'),'<span></span>'+WD.map(x=>`<em>${x}</em>`).join('')+HAB.map(([a,t])=>`<span>${t}</span>`+cells(j=>{const p=prog(day(add(mo,j)),a,c);return`<div style="--c:var(--${a})" role="img" aria-label="${WD[j]} ${Math.round(p*100)} Prozent"><b style="height:${p*100}%"></b></div>`})).join('')+[['s','Spinning'],['f','Freundinnen'],['p','Zu zweit']].map(([a,t])=>`<span>${t}</span>`+cells(j=>`<div class="${wk[a][j]==1?'plan':''}" style="--c:var(--${a})" role="img" aria-label="${WD[j]} ${['frei','geplant','gemacht'][wk[a][j]]}"><b style="height:${wk[a][j]==2?100:0}%"></b></div>`)).join(''));
 }
 function ring(ps,n){
   const R=126,L=2*Math.PI*R,seg=L/5,gap=36,len=seg-gap;
@@ -400,9 +417,11 @@ document.addEventListener('click',e=>{
   else if(s.day)go(s.day);
   else if(s.look)editConf({look:s.look});
   else if(s.todo){const t=docs.get(s.todo);if(t)put(s.todo,{...t,done:t.done?'':today})}
+  else if(s.lieb)editDay(d=>{d.lieb=!d.lieb});
+  else if(s.pay){const q=sel,x=day(q).pay[+s.pay];if(x){put('d-'+q,{...day(q),pay:day(q).pay.filter((_,j)=>j!=+s.pay)});toast('Ausgabe gelöscht',()=>put('d-'+q,{...day(q),pay:[...day(q).pay,x]}))}}
   else if(s.del){const t=docs.get(s.del);if(t){put(s.del,null);toast('Aufgabe gelöscht',()=>put(s.del,{...t}))}}
 });
-function leave(){const a=document.activeElement;if(a?.matches?.('#mit,#moment'))a.blur()} // speichert für den alten Tag
+function leave(){const a=document.activeElement;if(a?.matches?.('#mit,#moment,#paar'))a.blur()} // speichert für den alten Tag
 function go(k){leave();ahead=false;sel=k>today?today:k;draw()}
 $('prev').onclick=()=>go(ahead?sel:add(sel,-7));
 $('nextw').onclick=()=>{if(monday(sel)==monday(today)){leave();ahead=true;draw()}else go(add(sel,7))};
@@ -415,7 +434,10 @@ auto('name',()=>conf().name,(q,v)=>editConf({name:v}));
 auto('evt',()=>conf().evt,(q,v)=>editConf({evt:v}));
 auto('moment',q=>day(q).note,(q,v)=>put('d-'+q,{...day(q),note:v}));
 auto('mit',q=>week(q).mit,(q,v)=>put('w-'+q,{...week(q),mit:v}),vw);
-const GOALS=[['gw','Gläser Wasser am Tag',1,20],['ge','Gesunde Mahlzeiten am Tag',1,4],['gz','Minuten meditieren',1,180],['gl','Minuten fortbilden',1,300],['gr','Minuten lesen',1,300],['gs','Spinning pro Woche',1,7],['gf','Freundinnen pro Woche',1,7]];
+auto('paar',q=>week(q).paar,(q,v)=>put('w-'+q,{...week(q),paar:v}),vw);
+$('payform').onsubmit=e=>{e.preventDefault();if(!ready)return;const c=cents($('euro').value);$('payerr').hidden=!!c;if(!c)return $('euro').focus();const w=$('was').value.trim();$('was').value=$('euro').value='';ahead=false;editDay(d=>{d.pay=[...d.pay,{t:w,c}]})};
+$('budget').onchange=e=>{const v=e.target.value.trim(),c=v?cents(v):0;$('payerr').hidden=c!==null;if(c!==null)editConf({budget:c})};
+const GOALS=[['gw','Gläser Wasser am Tag',1,20],['ge','Gesunde Mahlzeiten am Tag',1,4],['gz','Minuten meditieren',1,180],['gl','Minuten fortbilden',1,300],['gr','Minuten lesen',1,300],['gs','Spinning pro Woche',1,7],['gf','Freundinnen pro Woche',1,7],['gp','Zeit zu zweit pro Woche',1,7]];
 $('goals').innerHTML=GOALS.map(([k,t,a,b])=>`<label>${t}<input type="number" inputmode="numeric" id="${k}" min="${a}" max="${b}"></label>`).join('');
 for(const[k,,a,b]of GOALS)$(k).onchange=e=>{const v=Math.min(b,Math.max(a,int(e.target.value)||DEF[k]));e.target.value=v;editConf({[k]:v})};
 $('evd').onchange=e=>{if(e.target.value)editConf({evd:e.target.value})};
@@ -426,8 +448,8 @@ setInterval(()=>{const o=phase;setPhase();if(key(new Date())!==today||o!==phase)
 
 /* ---------- Start ---------- */
 $('main').inert=true;$('openset').disabled=true;
-function start(s){if(s?.sel&&s.sel<=today)sel=s.sel;if(s?.todo)$('newtodo').value=s.todo;draw();connect()}
-window.claude?.hot?.snapshot?.(()=>({sel,todo:$('newtodo').value}));
+function start(s){if(s?.sel&&s.sel<=today)sel=s.sel;for(const[i,k]of[['newtodo','todo'],['was','was'],['euro','euro']])if(s?.[k])$(i).value=s[k];draw();connect()}
+window.claude?.hot?.snapshot?.(()=>({sel,todo:$('newtodo').value,was:$('was').value,euro:$('euro').value}));
 if(window.claude?.hot?.ready)claude.hot.ready(start);else start(window.claude?.hot?.data||{});
 }
 </script>

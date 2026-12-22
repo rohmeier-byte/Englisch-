@@ -42,7 +42,8 @@ Die App steht in `sprechen/app.html`. `node sprechen/build.js` baut daraus `spre
 Ein persönliches Dashboard im Ordner [`lebensdashboard/`](./lebensdashboard/index.html), eine einzige HTML Datei ohne Build.
 
 - **Jeden Tag:** Wasser, 50/50 gesund essen, Meditieren, Lesen und Fortbilden. Der Ring oben zeigt den Tag, die Figur in der Landschaft wandert mit.
-- **Jede Woche:** Spinning und Freundinnen treffen, erst planen, dann abhaken.
+- **Jede Woche:** Spinning, Freundinnen und Zeit zu zweit, erst planen, dann abhaken.
+- **Geld:** Wochenbudget und Ausgaben.
 - **Dazu:** Checkliste, Vorfreude mit Countdown, schöner Moment, Wochenüberblick, Nachtragen für vergangene Tage.
-- **Vier helle Designs:** Hügelland, Ostsee, Fliederzeit, Zitronengarten.
+- **Vier helle Designs:** Hügelland, Ostsee, Fliederzeit, Zitronengarten. Gewählt ist Ostsee.
 - **Speichern:** Im claude.ai Link privat und auf allen Geräten, lokal geöffnet nur im Browser.
