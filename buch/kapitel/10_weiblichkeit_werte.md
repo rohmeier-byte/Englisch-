@@ -197,4 +197,4 @@ Du bekommst fünf Gedanken und eine Übung. Danach weißt du, ob das Buch auf de
 
 Du hast deinen Satz fürs Meeting geübt, bis er in eine Atemlänge passt, ein Nein formuliert, das dein Magen mittragen kann, und deine drei wichtigsten Werte auf den Tisch gelegt. Damit ist die Mitte der Blüte fertig, und mit ihr alle Blätter: Körper, Job und Geld, Beziehungen, Zuhause, Entwicklung, Achtsamkeit und Manifestation haben ihren Glow-up bekommen. Du stehst auf Glow-up-Level 100.
 
-Und jetzt? Jetzt fängt das eigentliche Leben mit diesem Wissen an, mit kleinen Routinen und Prompts, die zu dir passen. Auf den nächsten Seiten findest du den Ausblick, eine Toolbox auf einer Seite, damit alles griffbereit ist, und einen Bonus für alle, die Lust auf mehr Technik haben.
+Und jetzt? Jetzt fängt das eigentliche Leben mit diesem Wissen an, mit kleinen Routinen und Prompts, die zu dir passen. Auf den nächsten Seiten findest du einen Ausblick, deinen 30-Tage-Glow-up-Plan, eine Toolbox mit den besten Prompts zum Nachschlagen und einen Bonus mit Extras für alle, die Lust auf mehr haben.
