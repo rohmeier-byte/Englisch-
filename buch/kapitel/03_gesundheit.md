@@ -8,7 +8,7 @@ Wie geht es eigentlich deinem Körper? Um ihn und deine Energie dreht sich diese
 
 Morgens schlägt der Tag schon beim Aufwachen zu. Du drückst die Schlummertaste, einmal, zweimal, und dein Kopf läuft im Autopilot, bevor du überhaupt aus dem Bett gestiegen bist. Du startest motiviert, spürst aber spätestens am Nachmittag, wie die Kraft nachlässt, und abends bist du so erschöpft, dass selbst die Fernbedienung schwer wirkt. Der Vorsatz, später noch eine Runde Yoga zu machen, sinkt mit dir aufs Sofa. Später ist ein Ort, an dem du bisher nie angekommen bist.
 
-Gesundheit bedeutet mehr, als keine Krankheit zu haben. Dazu gehören Lebensfreude und das gute Gefühl im eigenen Körper. Wie fühlst du dich gerade, eher wie eine Powerfrau oder wie ein Handy mit zehn Prozent Akku? Dein Körper spricht dauernd mit dir, und manchmal reicht ein einziger tiefer Atemzug, um zu hören, was er sagt. Seit Monaten schreibt er dir Nachrichten, und du hast sie alle auf „später lesen“ gestellt.
+Gesundheit bedeutet mehr, als keine Krankheit zu haben. Dazu gehören Lebensfreude und das gute Gefühl im eigenen Körper. Wie fühlst du dich gerade, eher wie eine Powerfrau oder wie ein Handy mit zehn Prozent Akku? Dein Körper spricht dauernd mit dir, und manchmal reicht eine stille Minute, um zu hören, was er sagt. Seit Monaten schreibt er dir Nachrichten, und du hast sie alle auf „später lesen“ gestellt.
 
 ## Selbstcheck
 
@@ -30,7 +30,7 @@ Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert läng
 
 Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. Noch eine Folge, noch ein Video, noch ein Blick aufs Handy, das praktischerweise direkt neben dem Kopfkissen liegt. Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet. Eine Erinnerung um 22 Uhr, die dich Richtung Bett schickt, bricht diese Schleife.
 
-Abends bleibt scheinbar nie Zeit für Rituale. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war. Etwas weniger Koffein am Nachmittag hilft vielen.
+Abends bleibt scheinbar nie Zeit für Rituale. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Die Kleidung für morgen schon am Abend herauslegen. Etwas weniger Koffein am Nachmittag hilft vielen.
 
 Eine Routine hält nur, wenn sie zu deinem Leben passt, und genau dafür ist deine KI gut. Sie kennt Wäscheberge und Elternabende, und die Yogalehrerin auf Bali darf draußen bleiben.
 
@@ -105,23 +105,17 @@ Fünf Gerichte samt Einkaufsliste stehen dann bereit, damit du am Donnerstag nic
 
 Der gesündeste Smoothie bringt wenig, wenn dein Kopf im Dauerstress hängt. Dauerstress sitzt selten nur im Kopf: Er drückt auf den Schlaf, macht Lust auf Süßes und lässt die Schultern Richtung Ohren wandern. Im Alltag sieht das so aus, dass du beim Zähneputzen Mails liest, beim Kochen Nachrichten beantwortest und dich abends wunderst, warum im Kopf noch Licht brennt. Das Handy ist dabei der Dauergast, der nie nach Hause geht.
 
-Kleine Pausen helfen mehr, als man denkt. Probiere fünf Minuten Dankbarkeit am Morgen, noch vor der ersten Mail: drei Dinge aufschreiben, die gut waren, und wenn es nur der Kaffee ist. Probiere die 4-7-8-Atmung, bei der du vier Sekunden einatmest, sieben hältst und acht ausatmest. Wenn dir dabei schwindelig wird, atme einfach normal weiter und lass die Zahlen kleiner. Und gönn dir einen Abend pro Woche als Digital Detox, an dem das Handy im Flur schläft und dein Partner lernt, dass Gespräche auch ohne Streamingdienst funktionieren.
+Kleine Pausen helfen mehr, als man denkt. Stell dich zwischen zwei Aufgaben ans offene Fenster, iss dein Mittagessen ohne Posteingang und leg einen Termin so, dass davor zehn Minuten frei bleiben. Schreib abends einen Zettel für morgen, damit dein Kopf die offenen Punkte nicht mit ins Bett nimmt.
 
-Stress trifft meist im ungünstigsten Moment ein, kurz vor dem Termin oder der Präsentation. Für genau diesen Moment lohnt sich eine kleine Notfallkiste an Methoden, die deine KI dir zusammenstellt.
+Am meisten verrät dir ein Energieprotokoll. Du notierst eine Woche lang dreimal am Tag, um 10, 13 und 16 Uhr, eine Zahl von 1 bis 10 für deine Kraft und ein Stichwort dazu, etwa „durchgeschlafen“, „Meeting“ oder „draußen gewesen“. Das dauert jeweils zehn Sekunden. Nach ein paar Tagen siehst du, was dich auflädt und was dich leert, und kannst deine schwierigen Aufgaben in die starken Stunden legen.
 
-**Prompt:**
-
-> Ich bin gerade gestresst, weil ich morgen präsentiere und die Folien noch nicht fertig sind. Gib mir drei Methoden, mit denen ich innerhalb von fünf Minuten runterkomme und meine Gedanken ordne. Erkläre jede in zwei Sätzen, damit ich sie sofort machen kann.
-
-Damit hast du drei Mini-Übungen für den Moment, in dem du am liebsten die Tür zuknallen würdest.
-
-Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan B, denn gegen die Gewohnheit, abends zu scrollen, gewinnt nur eine bessere Idee.
+Die Auswertung übernimmt deine KI. Dieser Prompt zeigt dir Muster, die zwischen Brotdosen und Kalender sonst untergehen.
 
 **Prompt:**
 
-> Ich möchte einmal pro Woche einen Abend ohne Handy und Bildschirme verbringen. Ich arbeite Vollzeit, lebe mit meinem Partner zusammen, und abends läuft meistens nebenbei eine Serie. Schlage mir drei Abendideen vor, die ohne Bildschirm Spaß machen, und was ich mache, wenn mich um 20 Uhr die Entzugserscheinungen packen.
+> Hier ist mein Energieprotokoll der Woche. Montag: 10 Uhr 7, ausgeschlafen. 13 Uhr 5, Mittag am Schreibtisch. 16 Uhr 3, drei Meetings. Dienstag: 10 Uhr 4, spät ins Bett. 13 Uhr 7, Spaziergang. 16 Uhr 6, ruhiger Nachmittag. Welche Muster siehst du, was lädt mich auf, was leert mich? Schlag mir zwei kleine Änderungen für nächste Woche vor.
 
-Das Ergebnis sind drei Abendideen und eine Notfallliste für schwache Momente, damit der Abend nicht nach zwanzig Minuten endet.
+Du bekommst zwei Stellschrauben, die aus deinen eigenen Tagen stammen.
 
 Zum Schluss bündelt ein Wochenplan alles, was bisher einzeln stand. Er verteilt Essen, Bewegung und Pausen auf Zeiten, die du hast, und darf realistisch sein, also mit Puffer für den Tag, an dem alles anders kommt. Bei vielen ist das der Mittwoch.
 
@@ -155,6 +149,6 @@ Mach ein Foto von deinem Kühlschrank und schick es mit dem Prompt von oben an d
 
 <!-- GLOWUP 30 -->
 
-Du hast dir ein Abendessen aus dem Kühlschrankfoto bauen lassen, eine Abendroutine mit zwei Varianten ausprobiert und das Handy Schritt für Schritt aus dem Schlafzimmer gelockt. Für den Nachmittag stehen jetzt Mini-Übungen, Spaziergang-Varianten und eine Notfallkiste gegen Stress bereit, und ein Wochenplan mit Puffer hält alles zusammen.
+Du hast dir ein Abendessen aus dem Kühlschrankfoto bauen lassen, eine Abendroutine mit zwei Varianten ausprobiert und das Handy Schritt für Schritt aus dem Schlafzimmer gelockt. Für den Nachmittag stehen jetzt Mini-Übungen, Spaziergang-Varianten und ein Energieprotokoll für deine starken Stunden bereit, und ein Wochenplan mit Puffer hält alles zusammen.
 
 Gut gemacht, dein Körper ist jetzt gecheckt. Atme tief durch, gönn dir einen Schluck Wasser und mach dich bereit für den Bereich, in dem du die meisten wachen Stunden verbringst. Dort warten Beruf und Geld mit vollen Kalendern, Gehaltsgesprächen und einem Konto, das dir keine Vorwürfe mehr machen soll.

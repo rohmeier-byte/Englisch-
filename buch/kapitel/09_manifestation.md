@@ -65,13 +65,13 @@ Dieser Prompt prüft, ob ein Wunsch deiner ist, und ein fremder Wunsch trägt di
 
 Oft zeigt sich schnell, ob der Wunsch dir gehört.
 
-Glaubenssätze arbeiten im Hintergrund gegen deine Wünsche, und wer sie hinterfragt, nimmt ihnen Macht.
+Manchmal hängt an einem Wunsch sofort ein „aber“: „Ich hätte gern ein kleines Café, aber dafür bin ich zu alt.“ Schreib diesen Nachsatz auf und prüf, ob er eine Tatsache ist oder nur Lampenfieber.
 
 **Prompt:**
 
-> Ich glaube gerade den Satz: „Ich werde nie finanziell frei sein“. Hilf mir, ihn zu hinterfragen, und formuliere drei Varianten, die ich glaubwürdig finden könnte, ohne dass es nach Schönreden klingt.
+> Ich wünsche mir ein eigenes kleines Café und denke sofort: „Dafür bin ich mit 46 zu alt.“ Trenne, was an diesem Zweifel eine prüfbare Frage ist und was bloß Sorge. Nenne mir für jede Frage einen kleinen Weg, sie diese Woche zu klären.
 
-Du bekommst Sätze, die du dir zumuten kannst, zum Beispiel „Ich bin offen für mehr Möglichkeiten beim Geld“. Glaubenssätze erkennst du daran, dass sie bei einem Wunsch sofort ein „aber“ hinterherschicken: „Ich würde gern mehr verdienen, aber Frauen in meiner Familie haben nie …“. Schreib diesen Nachsatz auf, er ist der Kandidat für den Prompt.
+Du siehst, welche Teile des Zweifels eine Antwort brauchen und welche nur laut sind.
 
 Aus einem Wunsch wird ein Plan, sobald er prüfbar ist und in den Kalender passt.
 
@@ -121,7 +121,7 @@ Damit steht das Gerüst für dein Board, bevor du in Canva die erste Vorlage öf
 
 ## Wunschleben als Gewohnheit
 
-Manifestation lebt von einer Handvoll kleiner Gewohnheiten, die auch an einem verregneten Dienstag funktionieren. Meditation, Journaling, Dankbarkeit und Bewegung bringen dich in die Stimmung, in der du dein Wunschleben überhaupt wahrnimmst. Dein Assistent schreibt dir dafür auf Wunsch eine Minimeditation, die dich in genau diese Stimmung bringt.
+Manifestation lebt von einer Handvoll kleiner Gewohnheiten, die auch an einem verregneten Dienstag funktionieren. Meditation, Journaling, Musik und Bewegung bringen dich in die Stimmung, in der du dein Wunschleben überhaupt wahrnimmst. Dein Assistent schreibt dir dafür auf Wunsch eine Minimeditation, die dich in genau diese Stimmung bringt.
 
 **Prompt:**
 
@@ -145,6 +145,6 @@ Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Geda
 
 <!-- GLOWUP 90 -->
 
-Du hast deine Wünsche aufgeschrieben und auf Fremdbestimmung geprüft, einen Glaubenssatz hinterfragt, ein Vision Board gebaut und aus dem Traumtag einen Dreimonatsplan gemacht. Damit hat dein Wunschleben endlich Szenen, Termine und ein Bild auf dem Handy.
+Du hast deine Wünsche aufgeschrieben und auf Fremdbestimmung geprüft, den Zweifel an deinem Wunsch geprüft, ein Vision Board gebaut und aus dem Traumtag einen Dreimonatsplan gemacht. Damit hat dein Wunschleben endlich Szenen, Termine und ein Bild auf dem Handy.
 
 Wer sich ein Wunschleben ausmalt, merkt schnell, wie sehr es an den Rollen hängt, die man spielt: Tochter, Kollegin, Mutter, Projektleiterin. Dein Wunschleben braucht auch eine Frau, die darin wohnt. Zum Abschluss geht es deshalb um Weiblichkeit, Werte und Wirkung, also darum, wer unter diesen Rollen steckt und was ein Satz im Meeting ausrichten kann.

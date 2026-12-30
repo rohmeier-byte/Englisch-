@@ -41,7 +41,7 @@ Manche erleben diese Stille als Verbindung mit etwas Größerem, andere als schl
 
 Stress kündigt sich selten mit Fanfare an. Meist beginnt er mit Kleinigkeiten. Du liest dieselbe Mail dreimal, trinkst den Kaffee kalt und schimpfst mit der Spülmaschine, weil sie nicht von allein ausräumt. Kiefer, Nacken und Magen melden sich oft früher als der Kopf, der behauptet, alles sei im Griff.
 
-Genau dort setzen kleine Stellschrauben an. Ein Atemzug, der länger ausgeht als er einkommt, bevor du den Meetingraum betrittst. Ein Glas Wasser, bevor du die gereizte Nachricht beantwortest. Der Blick aus dem Fenster zwischen zwei Terminen, bevor der nächste Tab aufgeht. Und ein Satz, den viele Frauen als Erleichterung erleben: „Ich melde mich heute Nachmittag.“ Er verschafft dir Luft, und niemand muss beleidigt sein.
+Genau dort setzen kleine Stellschrauben an. Ein Atemzug, der länger ausgeht als er einkommt, bevor du den Meetingraum betrittst. Die gereizte Nachricht erst als Entwurf speichern und nach dem nächsten Gang zum Kopierer noch einmal lesen. Der Blick aus dem Fenster zwischen zwei Terminen, bevor der nächste Tab aufgeht. Und ein Satz, den viele Frauen als Erleichterung erleben: „Ich melde mich heute Nachmittag.“ Er verschafft dir Luft, und niemand muss beleidigt sein.
 
 ## Intuition: Der Bauch war schneller
 
@@ -61,7 +61,7 @@ Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen 
 
 **2. Fünf Minuten Stille.** Hinsetzen, atmen, nichts optimieren. Wenn dir mittendrin einfällt, dass du noch Zahnpasta kaufen musst, ist das normal. Gedanken notieren, weiteratmen. Die ersten Tage sind meist holprig, und der Kopf verhält sich wie ein Hund an der Leine, der jedes Eichhörnchen kommentiert. Das gibt sich, wenn du täglich zur selben Zeit sitzt, etwa mit dem ersten Kaffee.
 
-**3. Aufschreiben, was kreist.** Welche Themen kommen immer wieder? Welcher Gedanke bleibt auch nach dem dritten Kaffee noch da? Auf Papier sortiert sich das schneller als im Kopf.
+**3. Den Körper fragen.** Schließ kurz die Augen und wandere mit der Aufmerksamkeit von der Stirn bis zu den Zehen. Wo ist es eng, wo warm, wo merkst du gar nichts? Denk dabei an die offene Zusage oder die Einladung für Samstag. Wird der Bauch weit oder hart? Du musst daraus nichts schließen, das Bemerken ist die Übung.
 
 **4. Schnelle Entscheidungen üben.** Such dir etwas Kleines aus, die Farbe für den Pullover oder das Mittagessen, und entscheide in drei Sekunden. Achte darauf, ob sich die Entscheidung leicht oder schwer anfühlt. Mit den kleinen Dingen trainierst du den Muskel, den du bei den großen brauchst. Wer jeden Pullover tagelang abwägt, hat bei der Wohnungssuche schlechte Karten.
 
@@ -69,30 +69,31 @@ Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen 
 
 Zwischen Meeting und Abendessen findet niemand eine freie Stunde, also bau Stille in Wege ein, die du ohnehin gehst. Das Handy bleibt im Flugmodus, solange du im Aufzug stehst, auf die Bahn wartest oder die Spülmaschine ausräumst. Beim Zähneputzen schaust du aus dem Fenster und lässt den Bildschirm im Schrank. Nach dem Mittagessen drehst du eine Runde um den Block, ohne Kopfhörer, dafür mit offenen Ohren für die Vögel, den Lieferwagen und den Nachbarn, der schon wieder mit seinem Laubbläser kämpft.
 
-Die größte Stellschraube steckt im Handy selbst. Schalte Benachrichtigungen für alles aus, was keine Menschen sind: Shopping-Apps, Push-Meldungen der Nachrichtenportale, das Spiel, das dich angeblich vermisst. Lade das Gerät nachts außerhalb des Betts und besorg dir einen kleinen Wecker, der dich nicht gleich in den Feed zieht. Ein bildschirmfreier Sonntagvormittag klingt nach 1995, funktioniert aber erstaunlich gut.
+Die größte Stellschraube steckt im Handy selbst. Schalte Benachrichtigungen für alles aus, was keine Menschen sind: Shopping-Apps, Push-Meldungen der Nachrichtenportale, das Spiel, das dich angeblich vermisst. Verbanne die lautesten Apps vom Startbildschirm, damit dein Daumen erst suchen muss. Ein bildschirmfreier Sonntagvormittag klingt nach 1995, funktioniert aber erstaunlich gut.
 
 Wer kleine Pausen sammelt, hat nach einer Woche mehr Stille als jemand, der sich ein Wochenende im Kloster vornimmt und dann doch absagt. Dein Assistent hilft, damit die Pausen nicht untergehen. Frag ihn, wo in deiner Woche am wenigsten los ist, und trag dort dreimal zehn Minuten Nichtstun ein.
 
 ## Reflexionsübung: Fünf Minuten mit dir
 
-Diese Übung gibt deinem neuen Schwung eine Richtung, weil du dir selbst zuhörst, bevor jemand anderes etwas will. Setz dich hin und schließe die Augen. Dein Zukunfts-Ich aus dem Bereich persönliche Entwicklung schaut vorbei, gelassen und trotzdem mit allem fertig (ja, das gibt es, vermutlich hat es einen guten Assistenten). Was würde sie dir raten? Schreib die ersten Gedanken auf, die auftauchen, ohne sie zu bewerten. Danach beantwortest du für dich:
+Diese Übung gibt deinem neuen Schwung eine Richtung, weil du dir selbst zuhörst, bevor jemand anderes etwas will. Setz dich hin, schließe die Augen und warte, bis die erste Unruhe vorbeigezogen ist. Danach beantwortest du für dich:
 
 - Wie sieht deine Beziehung zu dir selbst gerade aus?
 - Bei welcher Gelegenheit hast du diese Woche bei dir eingecheckt?
 - Was brauchst du heute, wenn dir niemand zuhören würde?
-- Wofür bist du dankbar, auch wenn der Tag mäßig war?
+
+**Drei Dinge zum Schluss.** Schreib drei Dinge auf, für die du heute dankbar bist, so genau wie möglich. „Meine Familie“ ist nett. „Mein Sohn hat mir ungefragt die Tür aufgehalten“ bleibt hängen. An mäßigen Tagen zählt auch die Socke, die ihren Partner wiedergefunden hat. Wer das ein paar Wochen lang macht, schaut im Lauf des Tages anders hin, weil der Kopf schon Material für den Abend sammelt.
 
 ## KI im Einsatz
 
-Der Assistent ist hier eine Taschenlampe. Du entscheidest, wohin du leuchtest. Er stellt Fragen und sortiert Gedanken, deine Intuition ersetzt er nicht.
+Der Assistent ist hier eine Taschenlampe. Du entscheidest, wohin du leuchtest. Er stellt Fragen und sortiert Gedanken, das Spüren bleibt deine Aufgabe.
 
-Die Morgenfrage kennst du schon vom Anfang des Buchs, hier bekommt sie einen ruhigeren Ton. Wer morgens zuerst nach innen schaut, startet anders in den Tag.
+Deine tägliche Frage darf auch leiser klingen. An vollen Wochen tauschst du sie gegen eine, die zuerst nach innen schaut.
 
 **Prompt:**
 
-> Stell mir jeden Morgen um 7:30 Uhr eine einzige kurze Reflexionsfrage, die mir hilft, achtsam in den Tag zu starten. Gib mir ausschließlich die Frage und keine Ratschläge.
+> Gib meiner täglichen Frage diese Woche einen ruhigeren Ton. Frag mich nach meinem Körper oder meiner Stimmung, zum Beispiel: Was in mir braucht heute Ruhe? Gib mir ausschließlich die Frage und keine Ratschläge.
 
-So begleitet dich eine Frage, bevor die erste Mail dich einholt. Falls deine App keine geplanten Aufgaben anbietet, stellst du dir eine Erinnerung und fragst selbst.
+So begleitet dich eine Frage, bevor die erste Mail dich einholt.
 
 Bei großen Entscheidungen sortiert der Kopf gern zu schnell. Mit diesem Prompt fragt dich die KI so lange, bis dein Gefühl zu Wort kommt.
 
@@ -120,6 +121,8 @@ Damit kommt Ordnung in den Knoten, ohne dass jemand deinen Tag für dich umbaut.
 
 Atmen kannst du üben wie jeden anderen Muskel, und eine geführte Übung nimmt dir das Mitzählen ab.
 
+Ein bewährter Rhythmus ist die 4-7-8-Atmung. Du atmest vier Sekunden durch die Nase ein, hältst sieben und atmest acht Sekunden durch den Mund aus, vier Runden lang. Wird dir schwindelig, atme normal weiter und wähle beim nächsten Mal kleinere Zahlen. Gut passt das vor einem schwierigen Telefonat oder im geparkten Auto, bevor du in den Familienabend gehst.
+
 **Prompt:**
 
 > Führe mich durch eine fünfminütige Atemübung für einen stressigen Nachmittag. Sprich in kurzen Sätzen und mit langen Pausen.
@@ -134,15 +137,13 @@ Dieser Prompt verbindet Bauch und Kopf und macht Entscheidungen belastbar.
 
 So triffst du Entscheidungen mit beidem, Gefühl und Verstand, ohne dass eines das andere niederbrüllt.
 
-Zum Journaling eignet sich dein Assistent ebenfalls. Du schreibst oder sprichst deine Gedanken ein, und er fragt behutsam nach, ohne zu gähnen. Mit eingeschalteter Erinnerungsfunktion erkennt er nach ein paar Wochen auch, welche Themen bei dir wiederkehren.
-
 ## Alltagsgeschichte: Wie Lena ihre innere Ruhe fand
 
 Lena war immer unterwegs. Meetings, Deadlines, To-do-Listen, dazwischen ein Joghurt im Stehen. Ihr Tag war voll, ihr Kopf leer, und Ruhe kannte sie nur als Wort aus Werbeprospekten für Wellnesshotels.
 
 Dann zog ihr Körper die Reißleine. Sie schlief schlecht, hatte ständig Kopfschmerzen und fuhr bei Kleinigkeiten aus der Haut, einmal wegen eines Kugelschreibers. Nichts Dramatisches, aber genug, um aufzuwachen. Sie ließ sich ärztlich durchchecken, es war nichts Ernstes, und die Ärztin sagte nur: „Sie brauchen Pausen.“
 
-Lenas erster Schritt war winzig. Sie nahm sich fünf Minuten Stille am Morgen vor, noch vor dem Handy. Ein KI-Assistent kam ins Spiel, als sie sich jeden Morgen eine Reflexionsfrage schicken ließ. Dazu installierte sie Insight Timer und hörte kurze Meditationen, meistens im Bus. Bevor sie die Nachrichten öffnete, schrieb sie drei Dinge auf, für die sie dankbar war. Anfangs war das „Kaffee, Kaffee, Kaffee“.
+Lenas erster Schritt war winzig. Sie nahm sich fünf Minuten Stille am Morgen vor, noch vor dem Handy. Ein KI-Assistent kam ins Spiel, als sie abends ihre Grübelthemen einsprach und sich eine einzige Rückfrage geben ließ. Dazu installierte sie Insight Timer und hörte kurze Meditationen, meistens im Bus. Bevor sie die Nachrichten öffnete, schrieb sie drei Dinge auf, für die sie dankbar war. Anfangs war das „Kaffee, Kaffee, Kaffee“.
 
 Nach drei Monaten war sie immer noch Lena, und im Schrank hing keine Kutte. Sie rannte nicht mehr durch den Tag, und wenn sie Ja sagte, war es wieder ihr eigenes Ja. Zu ihrer Schwester sagte sie: „Ich dachte früher, Achtsamkeit sei etwas für Leute mit viel Zeit. Inzwischen weiß ich, dass es mir Zeit gibt.“
 
@@ -152,18 +153,12 @@ Damit dein Tag ruhiger anfängt, bitte deinen Assistenten um eine Fünf-Minuten-
 
 ## Buchtipp
 
-**Michael A. Singer: „Die Seele will frei sein“** (Ullstein, 2016 [prüfen]). Singer beschreibt, wie du die ständige innere Stimme beobachten lernst, ohne dich von jeder Laune mitreißen zu lassen. Das Buch liest sich wie ein ruhiger Spaziergang mit jemandem, der viel nachgedacht hat. Wenn du den Inhalt vorher testen willst, hilft dein Assistent. Er gibt dir einen schnellen Überblick und macht aus den Ideen kleine Übungen:
-
-**Prompt:**
-
-> Fasse die drei wichtigsten Gedanken aus „Die Seele will frei sein“ von Michael A. Singer zusammen und gib mir daraus drei kleine Übungen für den Alltag.
-
-Damit hast du das Wichtigste in wenigen Minuten beisammen. Prüfe die Zusammenfassung im Zweifel am Buch, denn Assistenten fassen auch mal frei zusammen.
+**Michael A. Singer: „Die Seele will frei sein“** (Ullstein, 2016 [prüfen]). Singer beschreibt, wie du die ständige innere Stimme beobachten lernst, ohne dich von jeder Laune mitreißen zu lassen. Das Buch liest sich wie ein ruhiger Spaziergang mit jemandem, der viel nachgedacht hat. Fang mit zehn Seiten an und beobachte am nächsten Tag, wie oft deine innere Stimme den Wetterbericht kommentiert.
 
 ## Dein Glow-up-Level
 
 <!-- GLOWUP 80 -->
 
-Du hast dem Kühlschrank im Nebenzimmer wieder zugehört. Mit fünf Minuten Stille, einer Morgenfrage, einer Atemübung und Fragen für große Entscheidungen hast du gelernt, erst zu spüren und dann zu prüfen.
+Du hast dem Kühlschrank im Nebenzimmer wieder zugehört. Mit fünf Minuten Stille, drei dankbaren Sätzen, einer Atemübung und Fragen für große Entscheidungen hast du gelernt, erst zu spüren und dann zu prüfen.
 
 Sobald es innen leiser wird, hörst du auch wieder, was du dir wünschst. Daraus macht die Manifestation ein Vorhaben. Ein Vorgeschmack: Wünsche aufschreiben ist erlaubt, Aufräumen danach auch.

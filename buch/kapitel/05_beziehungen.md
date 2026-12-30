@@ -106,7 +106,7 @@ Lass dir von deiner KI eine Nachricht an deinen Partner oder eine Freundin entwe
 
 ## Buchtipp
 
-**Gary Chapman: „Die fünf Sprachen der Liebe“.** Der Klassiker zeigt, dass Menschen Zuneigung auf unterschiedliche Weise empfangen: durch Worte, gemeinsame Zeit, Geschenke, Hilfe im Alltag oder Berührung. Das gilt auch für Freundschaften. Verlag und Jahr der deutschen Ausgabe: [prüfen]. Wenn du wenig Zeit hast, hilft dir deine KI mit dem Auftrag „Fasse mir die fünf Kernaussagen aus ‚Die fünf Sprachen der Liebe‘ zusammen und gib mir eine Übung für heute Abend“.
+**Gary Chapman: „Die fünf Sprachen der Liebe“.** Der Klassiker zeigt, dass Menschen Zuneigung auf unterschiedliche Weise empfangen: durch Worte, gemeinsame Zeit, Geschenke, Hilfe im Alltag oder Berührung. Das gilt auch für Freundschaften. Verlag und Jahr der deutschen Ausgabe: [prüfen]. Spannend wird es zu zweit: Jede Person rät, welche Sprache die andere spricht.
 
 ## Dein Glow-up-Level
 

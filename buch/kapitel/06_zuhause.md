@@ -36,7 +36,7 @@ Drei Dinge machen aus einer Wohnung einen Ort, der dich auflädt.
 
 **Verbindung zu Menschen.** Ein Ort wird lebendig, wenn Menschen darin vorkommen. Kennst du deine Nachbarn mit Vornamen? Gibt es ein Café, in dem dich jemand grüßt? Ein Lächeln im Treppenhaus kostet nichts und verändert erstaunlich viel.
 
-Auftanken geht am besten mit einem festen Ritual. Kaum jemand kommt von der Arbeit durch die Tür und ist sofort entspannt, vor allem nicht mit einem Kind, das schon im Flur Neuigkeiten verkündet. Hilfreich ist ein kleiner Übergang, der immer gleich abläuft: Schuhe aus, Jacke an den Haken, Handy an die Ladestation im Flur, Wasser trinken und zwei Minuten auf den Sessel setzen. Danach darf der Abend losgehen. Dein Körper lernt schnell, dass an dieser Stelle Feierabend ist.
+Auftanken geht am besten mit einem festen Ritual. Kaum jemand kommt von der Arbeit durch die Tür und ist sofort entspannt, vor allem nicht mit einem Kind, das schon im Flur Neuigkeiten verkündet. Hilfreich ist ein kleiner Übergang, der immer gleich abläuft: Schuhe aus, Jacke an den Haken, Schlüssel in die Schale, bequeme Sachen an und zwei Minuten auf den Sessel setzen. Danach darf der Abend losgehen. Dein Körper lernt schnell, dass an dieser Stelle Feierabend ist.
 
 ## KI im Einsatz: Dein Raum auf dem Prüfstand
 
@@ -62,7 +62,7 @@ Und falls du merkst, dass du etwas Neues brauchst, spart dir dein Assistent den 
 
 > Formuliere mir eine sympathische, überzeugende Bewerbung für eine Wohnung in Hamburg Eimsbüttel. Kurz, freundlich, mit meinem Beruf als Grundschullehrerin, einem sicheren Einkommen und dem Wunsch nach langfristigem Wohnen.
 
-Daraus wird ein Text, den Vermieter tatsächlich zu Ende lesen. Kontonummern und Ausweisdaten gehören nicht hinein.
+Daraus wird ein Text, den Vermieter tatsächlich zu Ende lesen.
 
 ## Minimalismus: Raum für das, was zählt
 
@@ -94,13 +94,13 @@ Das Halten fällt schwerer als das Aussortieren. Ein paar kleine Regeln tragen w
 
 ## Digitaler Minimalismus
 
-Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem Stuhl. Tausende ungelesene Mails, eine Fotomediathek mit 14 Versionen desselben Sonnenuntergangs und ein Feed, der dich um 23 Uhr noch einmal schnell „was nachsehen“ lässt, bis es 23:50 Uhr ist. Die Bildschirmzeit findest du in den Einstellungen deines Handys, dort siehst du genau, wie viele Stunden dein Daumen schon geleistet hat. Mit dieser Zahl im Gepäck bekommst du von deiner KI einen Plan, der zu deinen Zeitfressern passt.
+Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem Stuhl. Tausende ungelesene Mails, eine Fotomediathek mit 14 Versionen desselben Sonnenuntergangs, Apps aus dem Urlaub vor drei Jahren und ein Download-Ordner, in den sich niemand mehr hineintraut. Aufgeräumt wird hier wie in der Kommode, eine Schublade nach der anderen. Lösch heute die doppelten Fotos eines einzigen Ausflugs, morgen die Apps, deren Namen dir nichts mehr sagen. Mit diesem Prompt bekommst du eine Reihenfolge, die nicht im ersten Ordner stecken bleibt.
 
 **Prompt:**
 
-> Ich verbringe zu viel Zeit am Handy. Hilf mir, meine Bildschirmzeit zu reduzieren, ohne etwas Wichtiges zu verpassen. Meine größten Zeitfresser sind Instagram, E-Mails am Abend und Nachrichtenseiten. Mach mir einen Plan für eine Woche.
+> Mein Handy ist voll. Ich habe etwa 6.000 Fotos, 3.000 ungelesene Mails und viele Apps, die ich nie öffne. Mach mir einen Aufräumplan für eine Woche, jeden Tag höchstens zehn Minuten, und sag mir, was ich vor dem Löschen sichern sollte.
 
-Dein Plan bringt handyfreie Zeiten, einen Vorschlag, welche Benachrichtigungen du abschalten kannst, und kleine Ersatzhandlungen für das Scrollen.
+Dein Plan bringt sieben kleine Etappen, und am Ende ist wieder Platz für das nächste Foto von der Pflanze, die überlebt hat.
 
 ## Alltagsgeschichte: Sabine und die Kommode
 
@@ -116,27 +116,23 @@ Nach drei Monaten hatte sie freie Flächen und einen Esstisch, an dem wieder geg
 
 ## Mini-Action für heute
 
-Dein Zukunfts-Ich, die Version von dir, die schon richtig aufgeblüht ist, kommt dich heute besuchen. Gelassen, gut gelaunt, mit einem Alltag, der leichter läuft als deiner. Würde sie sich bei dir wohlfühlen, oder würde sie sich als Erstes auf den Stuhl setzen wollen und erschrecken?
+Such dir den Raum aus, in dem du am meisten Zeit verbringst, mach ein Foto und schick es deinem Assistenten.
 
-Mach ein Foto von dem Raum, in dem du am meisten Zeit verbringst, und schick es deinem Assistenten.
+> Was in diesem Raum macht mir vermutlich jeden Tag unnötig Arbeit? Nenne mir die drei wirksamsten Änderungen, jede in höchstens 15 Minuten umsetzbar.
 
-> Was würde mein Zukunfts-Ich hier sofort ausmisten, damit sich mein Zuhause leichter und freier anfühlt? Nenne mir die drei wirksamsten Dinge.
-
-Erledige davon eins, noch heute.
+Erledige davon eine, noch heute. Die Version von dir, die abends die Tür aufschließt, wird es dir danken.
 
 ## Buchtipp
 
 Marie Kondo: „Magic Cleaning. Wie richtiges Aufräumen Ihr Leben verändert“, Rowohlt, 2013 [prüfen]
 
-Wer das Buch nicht lesen will, lässt es sich zusammenfassen:
-
-> Fasse „Magic Cleaning“ in fünf Punkten zusammen und gib mir eine praktische Übung für heute Abend, die höchstens zwanzig Minuten dauert.
+Wenn du wenig Zeit hast, lies zuerst den Teil über das Falten und probier ihn an einer Schublade mit T-Shirts aus.
 
 
 ## Dein Glow-up-Level
 
 <!-- GLOWUP 60 -->
 
-Dein Zuhause hat ein Update bekommen. Du hast deinen Raum per Kamera prüfen lassen, dir die 30-Tage-Challenge als geplante Aufgabe schicken lassen, deinem Handy einen Wochenplan verpasst und dem Stuhl mit den Klamotten den Kampf angesagt.
+Dein Zuhause hat ein Update bekommen. Du hast deinen Raum per Kamera prüfen lassen, dir die 30-Tage-Challenge als geplante Aufgabe schicken lassen, deinem vollen Handy einen Aufräumplan verpasst und dem Stuhl mit den Klamotten den Kampf angesagt.
 
 Dein Zuhause ist ein Spiegel deiner inneren Welt, und das gilt umgekehrt auch für dich. Was nützt das schönste Umfeld, wenn du dich innerlich blockiert fühlst oder dein Potenzial liegen lässt wie die Jeans auf dem Stuhl? Dein Wachstum hört an der Haustür nicht auf, es beginnt in dir. Nun richtet sich der Blick auf deine persönliche Entwicklung und darauf, wohin du eigentlich wachsen willst.

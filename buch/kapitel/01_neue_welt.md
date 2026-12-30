@@ -15,7 +15,7 @@ Der erste Schritt ist der kleinste. Du lernst ChatGPT kennen.
 
 ChatGPT ist ein Programm, mit dem du chatten kannst, getippt oder gesprochen. Du stellst eine Frage oder gibst einen Auftrag, und es antwortet in ganz normalem Deutsch. Wenn du dich unklar ausdrückst, rät es, was du meinen könntest, und liegt dabei erstaunlich oft richtig.
 
-Im Alltag heißt das zum Beispiel: Du lässt dir eine Mail an die Hausverwaltung formulieren, einen Wochenplan für fünf Menschen mit sechs Terminen sortieren oder erklären, was der Brief vom Amt eigentlich von dir will. Du fotografierst den Kühlschrank, und aus zwei Eiern, einem halben Brokkoli und einem Stück Feta wird ein Abendessen, ohne dass die KI dabei kichert. Du bekommst Geschenkideen, Packlisten und eine zweite Sicht auf eine knifflige Entscheidung. Auf Wunsch malt es dir sogar eine Geburtstagskarte mit dem Hund im Ballonkleid.
+Im Alltag heißt das zum Beispiel: Du lässt dir eine Mail an die Hausverwaltung formulieren, einen Wochenplan für fünf Menschen mit sechs Terminen sortieren oder erklären, was der Brief vom Amt eigentlich von dir will. Du tippst ein, dass am Samstag acht Leute kommen und dein Herd nur zwei Platten hat, und bekommst ein Menü, das trotzdem klappt, ohne dass die KI dabei kichert. Du bekommst Geschenkideen, Packlisten und eine zweite Sicht auf eine knifflige Entscheidung. Auf Wunsch malt es dir sogar eine Geburtstagskarte mit dem Hund im Ballonkleid.
 
 Die Routineaufgaben wandern zu deiner KI, damit du Platz hast für den Teil des Lebens, der Applaus verdient.
 
@@ -31,11 +31,11 @@ Noch bequemer wird es mit Wispr Flow, einer App, die aufschreibt, was du sagst, 
 
 Der beste Einstieg ist eine kleine Frage, bei der du sofort merkst, ob die Antwort stimmt. Frag morgens, ob du heute einen Schirm brauchst. Frag, was du mit einem halben Sack Kartoffeln anstellen kannst, oder wie lange ein hartgekochtes Ei wirklich braucht. Die Antwort kommt prompt, ohne dass die KI vorwurfsvoll auf deine Wetter-App blickt.
 
-Probier danach eine Frage, die ein bisschen mehr verlangt. An vollen Tagen hilft sie dir, den Kopf zu sortieren. Du bekommst damit in zwei Minuten einen Atemrhythmus und eine Frage, die dir den Faden zurückgibt.
+Probier danach eine Frage, die ein bisschen mehr verlangt. Vor einem Kurztrip nimmt sie dir das Grübeln über den Koffer ab. Du bekommst damit eine Liste und die Rückfrage, an die du erst auf der Autobahn gedacht hättest.
 
 **Prompt:**
 
-> Ich brauche kurz eine Pause. Gib mir eine Anleitung, mit der ich in zwei Minuten runterkomme, ohne Hilfsmittel und ohne Räucherstäbchen. Stell mir danach eine einzige Frage, was ich als Nächstes tun könnte.
+> Ich fahre am Freitag mit zwei Kindern, sechs und neun Jahre alt, für drei Tage an die Ostsee. Mach mir eine kurze Packliste, nach Koffern sortiert, und frag mich danach, was wir dort vorhaben, damit nichts fehlt.
 
 Das Ganze funktioniert wie ein Notizbuch, das antwortet. Du schreibst, es reagiert, und manchmal reicht das schon, um dich wieder zu spüren.
 

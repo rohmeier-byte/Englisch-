@@ -32,7 +32,7 @@ Das Anpassen hat Gründe, und es hat dich weit gebracht. Es muss nur nicht für 
 
 Du musst dafür nicht auf die nächste Gelegenheit warten. Schreib dir heute auf, was du brauchst, und zwar vor der Frage, was andere erwarten. Plane deine Woche so, dass deine Kraft bis zum Donnerstag reicht und am Freitag sogar noch ein Rest übrig ist.
 
-Hier kommt dein Assistent ins Spiel. Er hat keinen Chef, den er beeindrucken muss, und hört dir auch beim fünften Anlauf zu.
+Hier kommt dein Assistent ins Spiel. Er hat keinen Chef, den er beeindrucken muss, und bleibt auch dann freundlich, wenn du denselben Satz zum fünften Mal drehst.
 
 ## KI im Einsatz: den Satz üben
 
@@ -42,9 +42,9 @@ Ein Satz sitzt erst, wenn er einmal laut durch deinen Mund gegangen ist. Deshalb
 
 > Ich möchte in einem Meeting am Donnerstag ansprechen, dass das Projekt seit drei Wochen ohne klare Zuständigkeiten läuft, und die Leitung für den Kundenteil übernehmen. Mein Problem: Ich entschuldige mich und benutze Konjunktive. Formuliere mir drei Versionen eines klaren Satzes, kurz genug für eine Atemlänge. Spiel danach den Kollegen, der mir widerspricht, und sag mir nach jeder Runde, wo ich mich wieder kleingemacht habe.
 
-So hast du drei Satzvarianten und ein Gegenüber, das dich nicht ausbremst. Sprich den Prompt und deine Antworten ruhig laut ein, auf dem Sofa, im Auto oder in der Küche, wenn niemand zuhört.
+So hast du drei Satzvarianten und ein Gegenüber, das dich nicht ausbremst. Üb gern auf dem Sofa, im Auto oder in der Küche, wenn niemand zuhört.
 
-Deine KI kann sich merken, wer du bist und was dir wichtig ist, und sie kennt dich nur so gut, wie du ihr von dir erzählst. Mit dieser Frage bekommst du den Blick von außen, den dir sonst nur die beste Freundin gibt.
+Deine KI kennt dich nur so gut, wie du ihr von dir erzählst. Mit dieser Frage bekommst du den Blick von außen, den dir sonst nur die beste Freundin gibt.
 
 **Prompt:**
 
@@ -62,19 +62,19 @@ Im Alltag sieht er harmlos aus. Die Einladung zum Geburtstag wartet seit Tagen i
 
 Ein praktischer Trick ist eine Frist. Du darfst einen Text genau eine Runde lang polieren. Danach geht er raus, auch wenn das Komma in Zeile vier verdächtig aussieht.
 
-Ein kleiner Satz am Morgen ist Zähneputzen für dein Mindset. Er erinnert dich daran, dass die unperfekte Version reicht.
+Ein kleiner Satz am Morgen ist Zähneputzen für dein Mindset. Er erinnert dich daran, dass die unperfekte Version reicht. Falls du schon eine tägliche Frage bekommst, häng ihr diese an: Was schicke ich heute ab, obwohl es nicht perfekt ist?
 
 **Prompt:**
 
-> Richte mir eine tägliche Aufgabe ein: Jeden Morgen um 8:00 Uhr schickst du mir einen einzigen kurzen Satz, der mir hilft, mit einer unperfekten Version loszulegen. Warten gilt nicht. Der Ton soll freundlich und ein bisschen frech sein, ohne Kalenderspruch-Kitsch.
+> Ich sitze seit drei Tagen an der Einladung zu meinem Geburtstag. Gib mir einen einzigen kurzen Satz, der mir hilft, sie heute in einer unperfekten Version abzuschicken. Freundlich und ein bisschen frech, ohne Kalenderspruch-Kitsch.
 
-Du bekommst jeden Morgen eine kleine Erlaubnis in den Posteingang. Wie du geplante Aufgaben einrichtest, zeigen dir die Extras weiter hinten Schritt für Schritt.
+Du bekommst eine kleine Erlaubnis, genau dann, wenn du sie brauchst.
 
 ## Empowerment: Haltung für Alltag und Dienstag
 
 Empowerment ist die tägliche Entscheidung, nicht leiser zu werden, wenn du dir sicher bist. Es besteht aus kleinen Handgriffen, eine Instagram-Kachel brauchst du dafür nicht.
 
-Du vertraust dir, auch wenn niemand klatscht. Schreib heute drei Dinge auf, auf die du stolz bist, ohne Publikum und ohne Story. Du setzt eine Grenze aus Respekt vor dir selbst, ohne Türenknallen. Formuliere heute ein klares, freundliches Nein. Und sag einen Satz, der sonst im Hals stecken geblieben wäre.
+Du vertraust dir, auch wenn niemand klatscht. Nimm das nächste Kompliment an und sag nur „Danke“, ohne die Bluse als uralt zu entschuldigen. Du setzt eine Grenze aus Respekt vor dir selbst, ohne Türenknallen. Formuliere heute ein klares, freundliches Nein. Und sag einen Satz, der sonst im Hals stecken geblieben wäre.
 
 Dein Assistent hilft dir, deine eigene Stimme zu hören, weil er dich nie unterbricht. Das Nein ist die beste Übung dafür, denn hier bekommst du Formulierungen zum Ausprobieren, ohne dass jemand die Stirn runzelt.
 
@@ -172,25 +172,17 @@ Heute nur eine Sache. Zehn Minuten am Tag passen auch in einen vollen Kalender u
 
 Das hat unser Assistent vorgeschlagen, und wir lassen es hier stehen:
 
-- **Tag 1:** Nenne drei Dinge, die dich glücklich machen. Kaffee zählt nur, wenn er richtig gut ist.
-- **Tag 2:** Tausche einen bremsenden Glaubenssatz gegen eine freche Affirmation aus.
+- **Tag 1:** Such das Lied, bei dem du sofort gerader stehst, und hör es vor dem ersten Termin.
+- **Tag 2:** Sag bei der nächsten Frage nach dem Restaurant, wohin du willst.
 - **Tag 3:** Tu etwas, das du sonst vermeidest, und feier dich dafür.
-- **Tag 4:** Schreib fünf Dinge auf, für die du dankbar bist.
+- **Tag 4:** Schreib abends den Satz auf, mit dem du heute für dich eingestanden bist.
 - **Tag 5:** Plane 30 Minuten für dich, ohne Handy.
 - **Tag 6:** Sag einem Menschen, warum er dir wichtig ist.
 - **Tag 7:** Gönn dir etwas Schönes, ohne vorher etwas dafür geleistet zu haben.
 
 ## Buchtipp
 
-**Tara Brach: „Radical Acceptance“** (Bantam, 2003). Titel, Verlag und Erscheinungsjahr der deutschen Ausgabe [prüfen]. Ein Buch über Mitgefühl mit dir selbst und mit anderen. Es zeigt, wie Veränderung durch liebevolle Zuwendung entsteht.
-
-Mit einer kurzen Zusammenfassung entscheidest du, bevor du bestellst, ob das Buch zu dir passt.
-
-**Prompt:**
-
-> Fasse das Buch „Radical Acceptance“ von Tara Brach in fünf Hauptgedanken zusammen und gib mir eine kleine Übung für heute daraus. Weise darauf hin, wenn du dir bei einer Angabe nicht sicher bist.
-
-Du bekommst fünf Gedanken und eine Übung. Danach weißt du, ob das Buch auf deinen Nachttisch gehört.
+**Tara Brach: „Radical Acceptance“** (Bantam, 2003). Titel, Verlag und Erscheinungsjahr der deutschen Ausgabe [prüfen]. Ein Buch über Mitgefühl mit dir selbst und mit anderen. Es zeigt, wie Veränderung durch liebevolle Zuwendung entsteht. Lies zuerst die Leseprobe und schau, ob der Ton dich abholt.
 
 ## Dein Glow-up-Level
 

@@ -26,7 +26,7 @@ Du kannst im Kopf antworten oder, noch besser, per Sprachnachricht an dich selbs
 
 Bevor es um Werkzeuge geht, kurz zu dir. Vielleicht bist du die, die in hektischen Phasen den Überblick behält. Oder die, bei der Kundinnen am Telefon plötzlich ruhiger werden.
 
-Die Stärkenliste liefert dir die Argumente fürs Gehaltsgespräch, und dein Assistent merkt sich mit der Erinnerungsfunktion, wer du im Job bist. So muss deine Chefin nicht raten, was du kannst, und du musst es nicht jedes Mal neu erklären.
+Die Stärkenliste liefert dir die Argumente fürs Gehaltsgespräch, und dein Assistent kann sich merken, wer du im Job bist. So muss deine Chefin nicht raten, was du kannst, und du musst es nicht jedes Mal neu erklären.
 
 **Prompt:**
 
@@ -126,19 +126,7 @@ In vielen Familien kümmert sich irgendjemand anderes um das Geld: der Partner, 
 
 ## Geld und Kopf: Die Sätze, die du von früher mitschleppst
 
-Ein Konto ist eine Zahl. Ein Gefühl zu Geld ist eine Geschichte, die oft älter ist als du. „Geld ist schwer zu verdienen.“ „Ich bin nicht gut mit Zahlen.“ „Geld verdirbt den Charakter.“ „Ich darf nicht mehr verdienen als mein Partner.“ Oft stammen solche Sätze aus der Kindheit, vom Küchentisch, irgendwo zwischen Suppe und Schweigen.
-
-Solche Glaubenssätze arbeiten wie ein Betriebssystem im Hintergrund. Du merkst sie nur, wenn etwas hängt, zum Beispiel wenn du bei einer Gehaltsfrage plötzlich den Raum verlassen möchtest. Oder wenn du den Satz „Ich bin nicht gut mit Zahlen“ sagst, während du im Job täglich Termine, Budgets und Fristen jonglierst. Das Gute daran: Du kannst dieses Betriebssystem umschreiben.
-
-**Drei Fragen für den Zettel neben deinem Kaffee:**
-
-- Welche Überzeugung über Geld habe ich von meinen Eltern übernommen?
-- Wann habe ich mich zuletzt finanziell kleiner gemacht, als es nötig war?
-- Wie viel darf eine Frau mit meiner Erfahrung verdienen, und woher kommt diese Zahl?
-
-**Die Umdeutungsübung:** Schreib die Sätze auf, die dich ausbremsen. Frag dich bei jedem, ob er belegbar ist oder nur vertraut klingt. Dann formulierst du eine Variante, die dir hilft und trotzdem zu dir passt. Aus „Geld ist schwer zu verdienen“ wird zum Beispiel „Ich verdiene mein Geld mit Fähigkeiten, die gefragt sind.“ Den Satz musst du nicht glauben, bevor du ihn aufschreibst. Er muss nur glaubwürdiger klingen als der alte.
-
-Die KI erkennt Muster in deinen Sätzen, die du selbst nach dem dritten Kaffee übersiehst.
+Ein Konto ist eine Zahl. Ein Gefühl zu Geld ist eine Geschichte, die oft älter ist als du, mit Sätzen vom Küchentisch wie „Über Geld spricht man nicht“ oder „Reich werden nur die anderen“. Wenn dich so ein Satz bei der nächsten Gehaltsfrage bremst, lass deine KI ihn auf Geld und Zahlen abklopfen. Sie erkennt Muster, die du selbst nach dem dritten Kaffee übersiehst.
 
 **Prompt:**
 
@@ -189,7 +177,7 @@ Mit einer Zahl fürs Ziel und einer für den Anfang fällt dir der Notgroschen l
 
 Das Ergebnis ist eine Zahl für das Ziel und eine für den Anfang.
 
-> **Hinweis zum Thema Geld:** Dieses Buch gibt keine Anlageberatung, und für persönliche Fragen sind Fachleute zuständig. Die Beispiele zeigen Strukturen und Denkweisen. Produkte nennt dieses Buch nicht. Bevor du Geld langfristig anlegst, lass dich von einer unabhängigen Finanz- oder Verbraucherberatung informieren. Gib deiner KI keine Kontonummern, Passwörter oder vollständigen Kontoauszüge.
+> **Hinweis zum Thema Geld:** Dieses Buch gibt keine Anlageberatung, und für persönliche Fragen sind Fachleute zuständig. Die Beispiele zeigen Strukturen und Denkweisen. Produkte nennt dieses Buch nicht. Bevor du Geld langfristig anlegst, lass dich von einer unabhängigen Finanz- oder Verbraucherberatung informieren.
 
 ## Deine Geld-Routine in fünf Minuten
 
@@ -199,13 +187,9 @@ Jeden Morgen, wenn der Kaffee durchläuft, kannst du diese kleine Routine einbau
 2. **Triff eine Geldentscheidung,** und zwar eine, die du aussprichst: kaufen, ablehnen, zur Seite legen.
 3. **Lies abends drei Minuten** etwas über Finanzen, am besten im Buchtipp unten.
 
-Wenn dir das zu viel Disziplin am Morgen ist, lass dir den Gedanken des Tages von deiner KI schicken. Die Frage lässt sich auch als geplante Aufgabe einrichten, dann steht der Impuls morgens von allein auf dem Handy. Die Anleitung dafür findest du ganz hinten im Bonusteil.
+Wer seine tägliche Frage schon hat, tauscht sie an ein paar Tagen im Monat gegen eine Geldfrage aus: Welche Ausgabe von gestern würde ich heute wieder machen? Die Antwort zeigt dir schnell, wofür du dein Geld gern hergibst und was nur aus Gewohnheit vom Konto wandert.
 
-**Prompt:**
-
-> Schick mir jeden Morgen um 7:30 Uhr einen kurzen Gedanken zum Umgang mit Geld, mit einer kleinen Aufgabe für den Tag. Keine Floskeln, keine Anlagetipps, maximal drei Sätze.
-
-Jeden Tag landet dann ein Impuls bei dir, der in den Flur zwischen Mantel und Schlüssel passt.
+Für Spontankäufe hilft außerdem eine einfache Regel. Alles über 50 Euro, das nicht geplant war, wartet eine Nacht im Warenkorb. Am nächsten Tag kaufst du es mit gutem Gefühl oder merkst, dass du die dritte Kerze im Glas gar nicht brauchst.
 
 ## Alltagsgeschichte: Sarah und der Montag mit dem Zahlen-Schock
 
@@ -223,7 +207,7 @@ Frag deine KI, welche Aufgabe in deinem Job dir am meisten Kraft raubt und wie d
 
 ## Buchtipp
 
-**Natascha Wegelin: „Madame Moneypenny“** (Titelzusatz, Verlag und Erscheinungsjahr [prüfen], die alte Fassung nannte den Zusatz „Was Managerinnen ihren Freundinnen empfehlen“)
+**Natascha Wegelin: „Madame Moneypenny“** (Untertitel, Verlag und Erscheinungsjahr [prüfen])
 
 Das Buch erklärt Geldthemen für Frauen ohne Fachchinesisch und mit viel Alltag, von der Absicherung bis zur Frage, wie man mit dem Partner über Geld spricht. Ideal, wenn du nach diesem Kapitel mehr wissen willst, ohne dass dir jemand ein Produkt verkauft.
 

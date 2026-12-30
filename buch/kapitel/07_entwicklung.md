@@ -42,7 +42,7 @@ Wo stehst du, und wo willst du hin? Fang mit einem sehr kleinen Zielbild an. Die
 
 Schreib die Antwort auf, am besten in drei bis fünf Sätzen. Es sind fast immer kleine Dinge, zum Beispiel früher ins Bett gegangen, ein Gespräch geführt, einen Termin abgesagt. Du hinterlässt damit deinem früheren Ich eine Notiz mit dem Inhalt „Hey, das hat funktioniert“. Und dann machst du genau das öfter. Hilfreich ist, die Notiz an einen Ort zu legen, an dem du ohnehin vorbeikommst, etwa auf den Kühlschrank oder in die Notizen-App neben die Einkaufsliste.
 
-Dein Assistent kann diese Notiz mit dir schärfen. Die Erinnerungsfunktion der KI merkt sich deine Ziele und dein Zukunfts-Ich, und so wächst sie mit deiner Entwicklung mit.
+Dein Assistent kann diese Notiz mit dir schärfen. Bitte ihn, sich dein Zielbild zu merken, dann wächst er mit deiner Entwicklung mit.
 
 **Prompt:**
 
@@ -68,7 +68,7 @@ Du kennst diese innere Stimme, die genau dann auftaucht, wenn du etwas Neues wag
 
 Das sind Glaubenssätze. Sie entstehen aus Sätzen, die vor langer Zeit jemand beiläufig gesagt hat, beim Mittagessen oder im Zeugnis. Typisch ist „Mathe lag mir nie“, ein Urteil aus der siebten Klasse, das mit sechsunddreißig noch die Steuererklärung blockiert. Oft stimmen solche Sätze nicht einmal, wirken aber wie ein Drehbuch, nach dem du jeden Tag spielst. Die gute Nachricht ist, dass du es umschreiben kannst.
 
-**Übung: Glaubenssätze verwandeln.**
+**Übung: Glaubenssätze verwandeln.** Nimm dir dafür einen ruhigen Abend und einen Zettel.
 
 1. Schreib einen Satz auf, der dich bremst.
 2. Frag dich, woher er kommt und ob er überhaupt stimmt. Gibt es Beweise dagegen? (Spoiler: meistens ja.)
@@ -90,6 +90,10 @@ Manche Abende sind laut im Kopf. Die Besprechung läuft in Dauerschleife, du has
 
 Dann bitte deinen Assistenten, Fragen zu stellen wie eine gute Freundin. Er sortiert, fragt nach, spiegelt dir Muster zurück und hat um 23 Uhr noch Zeit, wenn die menschliche Freundin längst schläft oder ihre eigenen Kinder ins Bett bringt.
 
+### Der Lernmoment des Tages
+
+Abends, beim Zähneputzen oder im Bett, beantwortest du eine einzige Frage: Was habe ich heute gelernt? Das kann ein Excel-Kniff sein, aber auch die Erkenntnis, dass du vor dem Mittagessen keine Diskussionen führen solltest. Ein Satz in der Notizen-App reicht. Nach einem Monat hast du dreißig Belege dafür, dass du dich bewegst, auch in Wochen, die sich nach Stillstand anfühlen.
+
 ## KI im Einsatz
 
 Das erste Interview geht tiefer als jeder Persönlichkeitstest aus dem Wartezimmer und sortiert deine Wünsche, bevor du dich für irgendeinen Umbau entscheidest.
@@ -100,13 +104,13 @@ Das erste Interview geht tiefer als jeder Persönlichkeitstest aus dem Wartezimm
 
 So entsteht ein Interview, das nicht lockerlässt.
 
-Die zweite Aufgabe nutzt das Gedächtnis deines Assistenten. Er wird dadurch zur Erinnerung, die dich liebevoll nervt, und genau das hält Vorsätze am Leben.
+Die zweite Aufgabe nutzt das Gedächtnis deines Assistenten. Er fragt nach, wenn du wiederkommst, und genau das hält Vorsätze am Leben.
 
 **Prompt:**
 
-> Ich möchte im Beruf selbstbewusster auftreten. Merk dir das. Frag mich jeden Sonntag, was ich in dieser Woche dafür getan habe, und hilf mir, den nächsten kleinen Schritt festzulegen.
+> Ich möchte im Beruf selbstbewusster auftreten. Merk dir das. Wenn ich mich wieder melde, frag mich zuerst, was ich dafür getan habe, und hilf mir, den nächsten kleinen Schritt festzulegen.
 
-Wenn du die Frage zusätzlich als geplante Aufgabe einrichtest, kommt sie ohne dein Zutun aufs Handy.
+So beginnt euer nächstes Gespräch dort, wo du stehst.
 
 Das dritte Beispiel trainiert das schwierige Gespräch vorher, so wie du eine Rede vorm Spiegel übst. Du gehst mit Sätzen hinein, die schon einmal gesprochen wurden.
 
@@ -128,7 +132,7 @@ Heraus kommt ein neuer Satz, der zu dir passt und den kein Küchenkalender je ge
 
 Miriam war seit vielen Jahren Bürokauffrau, gut in ihrem Job und leise in den Meetings. Ihr Traum war es, Immobilien zu verkaufen. Sobald sie daran dachte, meldete sich die Stimme: „Was, wenn ich scheitere? Was, wenn ich nicht gut genug bin?“ Also ließ sie es bleiben, jahrelang, und tröstete sich mit Wohnungsanzeigen am Sonntagabend.
 
-Dann beschloss sie, sich wichtiger zu nehmen, und startete mit einer Morgenroutine, an der man nicht scheitern kann: drei Dinge aufschreiben, für die sie dankbar war. Ihr Assistent schickte ihr jeden Morgen eine neue Reflexionsfrage. Abends sprach sie ihm aufs Handy, was sie umtrieb, und er hakte nach, bis sie selbst merkte, wo das Problem lag. Außerdem ließ sie sich Fachbücher über Vertrieb und Immobilien zusammenfassen, auf dem Weg zur Arbeit.
+Dann beschloss sie, sich wichtiger zu nehmen, und startete mit einer Morgenroutine, an der man nicht scheitern kann: jeden Abend den Lernmoment des Tages notieren, anfangs Sätze wie „Der Drucker mag keine Eile“. Abends sprach sie ihm aufs Handy, was sie umtrieb, und er hakte nach, bis sie selbst merkte, wo das Problem lag. Außerdem ließ sie sich Fachbücher über Vertrieb und Immobilien zusammenfassen, auf dem Weg zur Arbeit.
 
 Nach sechs Monaten bewarb sie sich auf eine Stelle im Vertrieb. Im Vorstellungsgespräch trat sie ruhig auf, weil sie die schwierigen Fragen vorher mit ihrem Assistenten durchgespielt hatte, inklusive der gemeinen. Sie bekam die Stelle. Einen Satz klebte sie sich an den Badezimmerspiegel: „Ich habe aufgehört, darauf zu warten, dass sich etwas verändert. Ich bin selbst die Veränderung geworden.“
 

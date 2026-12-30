@@ -28,7 +28,7 @@ Eine Morgennachricht schickt dir deine KI jeden Tag von selbst aufs Handy, noch 
 
 **Schritt 6: Einmal testen.** Bitte den Assistenten, die Aufgabe jetzt sofort auszuführen. Passt der Ton nicht, sagst du ihm, was anders sein soll: kürzer, frecher, ohne Smileys. Er merkt sich das für die nächsten Tage.
 
-Falls du kein Abo hast, hilft ein Trick. Leg im Handy eine feste Erinnerung für 6:45 Uhr an, die dir sagt, deinem Assistenten drei Wörter zu schreiben: „Mein Tag, bitte.“ Das ist unglamourös und liefert dir dieselbe Nachricht, mit einem Handgriff extra. Wer mag, bittet den Assistenten nach einer Woche, die Nachricht um das Wetter oder um einen Satz zu ergänzen, der dich zum Lachen bringt.
+Falls du kein Abo hast, hilft ein Trick. Leg im Handy eine feste Erinnerung zur gleichen Zeit an, die dir sagt, deinem Assistenten drei Wörter zu schreiben: „Mein Tag, bitte.“ Das ist unglamourös und liefert dir dieselbe Nachricht, mit einem Handgriff extra. Wer mag, bittet den Assistenten nach einer Woche, die Nachricht um das Wetter oder um einen Satz zu ergänzen, der dich zum Lachen bringt.
 
 ## Deine Geschäftsidee mit KI
 

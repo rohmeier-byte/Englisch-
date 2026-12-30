@@ -39,7 +39,7 @@ Derselbe Montag, anderer Start. Ab halb sieben füllt ein Licht langsam dein Sch
 
 > Guten Morgen, du wundervolles Wesen! Heute ist Montag, also gönn dir beim Kaffee ruhig einen Extraschuss Kakao. Ich habe deine Mails überflogen: eine nette Nachricht von deiner Kollegin, sonst nichts Dramatisches. Soll ich sie dir vorlesen, während du langsam wach wirst? Deine Top-3-To-do-Liste für heute liegt bereit, passend zu deinen Prioritäten. Deine Präsentation um 10 Uhr ist fertig und poliert. Und das zähe Meeting am Nachmittag habe ich für dich abgesagt, eine kurze, charmante Mail reicht völlig.
 
-Du nimmst den ersten Schluck Kaffee, und hey, er schmeckt einfach nach Kaffee, ohne Beigeschmack von Krisenbewältigung. Du hast einen Moment Ruhe und den Überblick, ganz ohne hektisches Suchen. Um halb acht wirft dir dein Assistent ganz nonchalant deine Life-Changer-Frage zu:
+Du probierst deinen Kaffee, und hey, er schmeckt einfach nach Kaffee, ohne Beigeschmack von Krisenbewältigung. Du hast einen Moment Ruhe und den Überblick, ganz ohne hektisches Suchen. Beim zweiten Schluck wirft dir dein Assistent ganz nonchalant deine Life-Changer-Frage zu:
 
 > Welche kleine Entscheidung kannst du heute treffen, auf die du in einem Jahr stolz zurückblickst?
 

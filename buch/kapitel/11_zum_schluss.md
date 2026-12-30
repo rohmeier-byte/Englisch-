@@ -6,7 +6,7 @@
 
 Das Buch ist ausgelesen, und vermutlich liegt irgendwo ein Handy mit deutlich mehr Chatverläufen als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich ausdauernder Gesprächspartner ist, auch nach Feierabend.
 
-Damit dieser Schwung sich hält, helfen dir Gewohnheiten, die in den Alltag passen. Je genauer du beschreibst, was du willst, desto besser wird die Antwort. Gib deiner KI eine Rolle, zum Beispiel Kommunikationstrainerin, Planerin oder Ideengeberin, und sag dazu, wie sie klingen soll: sachlich, herzlich oder mit einem Augenzwinkern. Wenn die Antwort nicht passt, schreib einfach „Kürzer“ oder „Freundlicher“. Dein Assistent ist weder beleidigt noch müde, und er bleibt geduldig bis zur letzten Korrektur.
+Damit dieser Schwung sich hält, helfen dir Gewohnheiten, die in den Alltag passen. Je genauer du beschreibst, was du willst, desto besser wird die Antwort. Gib deiner KI eine Rolle, zum Beispiel Kommunikationstrainerin, Planerin oder Ideengeberin, und sag dazu, wie sie klingen soll: sachlich, herzlich oder mit einem Augenzwinkern. Dein Assistent ist weder beleidigt noch müde, und er bleibt geduldig bis zur letzten Korrektur.
 
 Eine Sache gehört trotzdem in deine eigenen Hände. Deine KI kennt Muster und liefert Vorschläge, die Wahrheit über dein Leben kennst nur du. Bei Gesundheit, Geld und großen Lebensentscheidungen bist du die letzte Instanz. Prüfe, was du liest, und entscheide dann selbst, mit KI an deiner Seite.
 
@@ -29,9 +29,9 @@ Der Plan holt das Gelernte in deinen Alltag, Lebensbereich für Lebensbereich, i
 - [ ] Tag 8: Lass dir eine Nachricht an deinen Partner oder eine Freundin entwerfen, ändere zwei Sätze und schick sie ab.
 - [ ] Tag 9: Hol dir eine kleine Überraschungsidee für einen Menschen, der dir wichtig ist, und trag sie in den Kalender ein.
 - [ ] Tag 10: Melde dich bei einer Freundin, von der du länger nichts gehört hast, mit einer Frage, die mehr als „gut“ verlangt.
-- [ ] Tag 11: Fotografiere den Raum, in dem du am meisten Zeit verbringst, und frag, was dein Zukunfts-Ich zuerst ausmisten würde.
+- [ ] Tag 11: Fotografiere den Raum, in dem du am meisten Zeit verbringst, und frag, was dir dort unnötig Arbeit macht.
 - [ ] Tag 12: Stell den Timer auf 15 Minuten und räum eine einzige Schublade aus.
-- [ ] Tag 13: Schau in die Bildschirmzeit deines Handys und notiere den größten Zeitfresser.
+- [ ] Tag 13: Lösch auf deinem Handy zehn Minuten lang doppelte Fotos und Apps, die du nie öffnest.
 - [ ] Tag 14: Rückblick. Was ist in zwei Wochen leichter geworden? Schreib drei Sätze.
 
 ### Woche 3
@@ -39,7 +39,7 @@ Der Plan holt das Gelernte in deinen Alltag, Lebensbereich für Lebensbereich, i
 - [ ] Tag 15: Sag deiner KI: „Ich möchte besser verstehen, was ich mir wünsche. Stell mir die erste Frage.“ Beantworte sie.
 - [ ] Tag 16: Gib einen bremsenden Glaubenssatz ein und lass dir drei neue Formulierungen vorschlagen.
 - [ ] Tag 17: Mach vor dem ersten Blick aufs Handy eine Atemübung von fünf Minuten.
-- [ ] Tag 18: Nimm dir fünf Minuten mit dir selbst und schreib auf, was dich gerade am meisten beschäftigt.
+- [ ] Tag 18: Schreib am Abend drei Dinge auf, für die du heute dankbar bist, so genau wie möglich.
 - [ ] Tag 19: Schreib zehn Minuten lang auf, was du in den nächsten sechs Monaten erleben möchtest.
 - [ ] Tag 20: Nimm einen Wunsch von gestern, mach ihn überprüfbar und trag den ersten Schritt in den Kalender ein.
 - [ ] Tag 21: Ruhetag. Dein Wunschleben wartet gern bis morgen.
