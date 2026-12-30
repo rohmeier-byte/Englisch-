@@ -175,7 +175,7 @@ def vorlage_bauen():
 # ---------------------------------------------------------------- Nachbearbeitung der docx
 
 W = 8820; H = 13320  # 6,125 x 9,25 Zoll in Twips
-RAND = '<w:pgMar w:top="1370" w:right="1400" w:bottom="1440" w:left="1260" w:header="600" w:footer="900" w:gutter="0"/>'
+RAND = '<w:pgMar w:top="1370" w:right="1400" w:bottom="1560" w:left="1260" w:header="600" w:footer="820" w:gutter="0"/>'
 
 FOOTER = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
           '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
@@ -196,28 +196,34 @@ def obfuskieren(daten, guid):
     return bytes(b)
 
 
-def nachbearbeiten(src, dst):
+def nachbearbeiten(src, dst, leer_vor=()):
     z = zipfile.ZipFile(src)
     teile = {n: z.read(n) for n in z.namelist()}
     doc = teile["word/document.xml"].decode()
 
     # Fußzeile anlegen
     teile["word/footer1.xml"] = FOOTER.encode()
+    teile["word/footer2.xml"] = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+        '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:p/></w:ftr>').encode()
     rels = teile["word/_rels/document.xml.rels"].decode()
-    rels = rels.replace("</Relationships>", '<Relationship Id="rIdFtr1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/></Relationships>')
+    rels = rels.replace("</Relationships>", '<Relationship Id="rIdFtr1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/><Relationship Id="rIdFtr2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer2.xml"/></Relationships>')
     teile["word/_rels/document.xml.rels"] = rels.encode()
     ct = teile["[Content_Types].xml"].decode()
     ct = ct.replace("</Types>", '<Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>'
+                    '<Override PartName="/word/footer2.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>'
                     '<Default Extension="odttf" ContentType="application/vnd.openxmlformats-officedocument.obfuscatedFont"/>'
                     + ('' if 'Extension="png"' in ct else '<Default Extension="png" ContentType="image/png"/>') + '</Types>')
     teile["[Content_Types].xml"] = ct.encode()
 
     # Abschnitte: Vorspann ohne Seitenzahl, Hauptteil ab Seite 1
     sect_vor = f'<w:sectPr><w:pgSz w:w="{W}" w:h="{H}"/>{RAND}<w:cols w:space="720"/></w:sectPr>'
-    def sect(start=False):
+    def sect(start=False, leer=False):
         nr = '<w:pgNumType w:start="1"/>' if start else ""
-        return (f'<w:sectPr><w:footerReference w:type="default" r:id="rIdFtr1"/><w:type w:val="oddPage"/>'
+        fuss = ('<w:footerReference w:type="default" r:id="rIdFtr2"/><w:footerReference w:type="first" r:id="rIdFtr2"/>' if leer
+                else '<w:footerReference w:type="default" r:id="rIdFtr1"/><w:footerReference w:type="first" r:id="rIdFtr2"/>')
+        return (f'<w:sectPr>{fuss}<w:type w:val="nextPage"/>'
                 f'<w:pgSz w:w="{W}" w:h="{H}"/>{RAND}{nr}<w:cols w:space="720"/><w:titlePg/></w:sectPr>')
+    winzig = '<w:spacing w:before="0" w:after="0" w:line="20" w:lineRule="exact"/>'
     m = re.search(r'<w:p>(?:(?!</w:p>).)*?SECTIONBREAK.*?</w:p>', doc, flags=re.S)
     doc = doc[:m.start()] + f'<w:p><w:pPr>{sect_vor}</w:pPr></w:p>' + doc[m.end():]
     # Jedes Kapitel beginnt als eigener Abschnitt auf einer rechten Seite
@@ -225,7 +231,11 @@ def nachbearbeiten(src, dst):
     for i, pos in reversed(list(enumerate(kicker))):
         if i == 0:
             continue
-        doc = doc[:pos] + f'<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="20" w:lineRule="exact"/>{sect(start=(i == 1))}</w:pPr></w:p>' + doc[pos:]
+        einschub = f'<w:p><w:pPr>{winzig}{sect(start=(i == 1))}</w:pPr></w:p>'
+        if i in leer_vor:
+            # eigene Leerseite ohne Seitenzahl, damit der Auftakt rechts steht
+            einschub += f'<w:p><w:pPr>{winzig}{sect(leer=True)}</w:pPr></w:p>'
+        doc = doc[:pos] + einschub + doc[pos:]
     def tabelle_anpassen(m):
         cols = [int(x) for x in re.findall(r'<w:gridCol w:w="(\d+)"', m.group(0))]
         summe = sum(cols) or 1
@@ -289,7 +299,7 @@ def nachbearbeiten(src, dst):
 
 # ---------------------------------------------------------------- Bauen und Seiten zählen
 
-def bauen(toc_seiten=None):
+def bauen(toc_seiten=None, leer_vor=()):
     teile, eintraege = [], []
     for d in DATEIEN:
         md, e = kapitel_md(d)
@@ -301,7 +311,7 @@ def bauen(toc_seiten=None):
     subprocess.run(["pandoc", str(TMP / "buch.md"), "-f", "markdown+task_lists", "-o", str(roh),
                     "--reference-doc", str(vorlage_bauen())], check=True)
     ziel = OUT / (os.environ.get("NAME", "High_Tech_High_Vibes_Happy_Life_Stand_2026") + ".docx")
-    nachbearbeiten(roh, ziel)
+    nachbearbeiten(roh, ziel, leer_vor)
     return ziel, eintraege
 
 
@@ -334,10 +344,21 @@ def seiten_finden(pdf, eintraege):
 
 
 if __name__ == "__main__":
+    # Lauf 1 ohne Leerseiten: wo landen die Auftakte?
     docx, eintraege = bauen()
     pdf = pdf_rendern(docx)
     n, start, seiten = seiten_finden(pdf, eintraege)
-    docx, _ = bauen(seiten)
+    # Jeder Auftakt soll auf einer ungeraden Seite stehen. Eine Leerseite verschiebt alles Folgende um eins.
+    leer, versatz = set(), 0
+    for i, s in enumerate(seiten):
+        if i == 0 or not s.isdigit():
+            continue
+        if (int(s) + versatz) % 2 == 0:
+            leer.add(i); versatz += 1
+    docx, _ = bauen(seiten, leer)
+    pdf = pdf_rendern(docx)
+    n, start, seiten = seiten_finden(pdf, eintraege)
+    docx, _ = bauen(seiten, leer)
     pdf = pdf_rendern(docx)
     n2, start2, seiten2 = seiten_finden(pdf, eintraege)
     print(json.dumps({"pdf_seiten": n2, "vorspann": start2, "kapitelstart": seiten2}, ensure_ascii=False))
