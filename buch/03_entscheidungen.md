@@ -49,3 +49,8 @@
 - Nicht gewählt: Blüte zum zweiten Ausmalen, Prompt-Baukasten als eigene Seite.
 - LOU bleibt mit QR-Code. Link aus dem alten QR-Code: https://chatgpt.com/g/g-683c711092c88191bdf795ebb6b5db4d-bettermind-mit-lou-glow-up-fur-dein-leben. Die Autorin prüft, ob er noch funktioniert.
 - Dateien: kapitel/11_zum_schluss.md, kapitel/12_bonus.md, kapitel/13_abschluss.md.
+
+## 21. Lesbarkeit und Seitenzahl (30.12.2026)
+- **Dauerhafte Regel:** Das Buch muss für Leserinnen über 40 gut lesbar sein. Fließtext Inter 11 Punkt, Zeilenabstand 1,5, Promptkästen 10 Punkt, Zwischentitel in Großbuchstaben 9 Punkt und dunkler.
+- Das Cover wird neu gestaltet. Damit fällt die Vorgabe von genau 164 Seiten weg. Die Rückenbreite wird für die neue Seitenzahl mit KDP berechnet.
+- Stand mit Schlussteil: 193 Seiten.

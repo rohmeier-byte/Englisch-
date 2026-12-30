@@ -28,10 +28,10 @@ Sie schreiben über Werkzeuge, die im Alltag funktionieren, über Fragen, die we
 
 ## Impressum
 
-Alle Rechte vorbehalten.
-Copyright © 2025
+Alle Rechte vorbehalten.\
+Copyright © 2025, aktualisierte Ausgabe 2026
 
-Dieses Buch ist mit viel Herz und Sorgfalt entstanden. Bitte respektiere die Arbeit der Autorinnen. Kein Teil des Buchs darf ohne unsere vorherige schriftliche Zustimmung vervielfältigt oder weitergegeben werden. Kurze Zitate in Rezensionen und die nicht kommerzielle Nutzung sind davon ausgenommen. Danke für dein Verständnis.
+Dieses Buch ist mit viel Herz und Sorgfalt entstanden. Bitte respektiere die Arbeit der Autorinnen. Kein Teil des Buchs darf ohne unsere vorherige schriftliche Zustimmung vervielfältigt oder weitergegeben werden. Ausgenommen sind kurze Zitate in Rezensionen oder in nicht kommerziellem Zusammenhang. Danke für dein Verständnis.
 
 Nicole Rohmeier-Schlass\
 Eppendorfer Baum 27\

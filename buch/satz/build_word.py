@@ -81,7 +81,7 @@ def vorspann_md(toc_zeilen):
 def toc_tabelle(eintraege, seiten):
     zeilen = ["| | |", "|:" + "-" * 88 + "|" + "-" * 9 + ":|"]
     for (kicker, nummer, titel), seite in zip(eintraege, seiten):
-        label = kicker.capitalize() if not nummer else f"{int(nummer)}"
+        label = kicker.title() if not nummer else f"{int(nummer)}"
         links = f"**{label}** {titel}" if nummer or kicker != "EINLEITUNG" else f"**{titel}**"
         zeilen.append(f"| {links} | {seite} |")
     return "\n".join(zeilen) + "\n"
@@ -115,18 +115,18 @@ def pstyle(sid, name, ppr="", rp="", based="Normal", nxt=None, typ="paragraph"):
 
 def styles_xml(orig):
     neue = {
-        "Normal": pstyle("Normal", "Normal", '<w:widowControl/><w:spacing w:after="160" w:line="396" w:lineRule="auto"/><w:jc w:val="both"/>', rpr(sz=21, color="222222"), based=None),
+        "Normal": pstyle("Normal", "Normal", '<w:widowControl/><w:spacing w:after="150" w:line="360" w:lineRule="auto"/><w:jc w:val="both"/>', rpr(sz=22, color="222222"), based=None),
         "BodyText": pstyle("BodyText", "Body Text", "", "", nxt="BodyText"),
         "FirstParagraph": pstyle("FirstParagraph", "First Paragraph", "", "", based="BodyText", nxt="BodyText"),
         "Compact": pstyle("Compact", "Compact", '<w:spacing w:after="50"/><w:jc w:val="left"/>', "", based="BodyText"),
         "Heading1": pstyle("Heading1", "heading 1", '<w:keepNext/><w:keepLines/><w:spacing w:before="0" w:after="200" w:line="240" w:lineRule="auto"/><w:jc w:val="left"/><w:outlineLvl w:val="0"/>', rpr(font=DISPLAY, sz=44, color="111111", spacing=-10), nxt="BodyText"),
         "Heading2": pstyle("Heading2", "heading 2", '<w:keepNext/><w:keepLines/><w:spacing w:before="300" w:after="110" w:line="240" w:lineRule="auto"/><w:jc w:val="left"/><w:outlineLvl w:val="1"/>', rpr(font=DISPLAY, sz=26, color="111111"), nxt="BodyText"),
-        "Heading3": pstyle("Heading3", "heading 3", '<w:keepNext/><w:keepLines/><w:spacing w:before="200" w:after="60"/><w:jc w:val="left"/><w:outlineLvl w:val="2"/>', rpr(sz=17, bold=True, caps=True, color="555555", spacing=20), nxt="BodyText"),
-        "BlockText": pstyle("BlockText", "Block Text", '<w:pBdr><w:top w:val="single" w:sz="4" w:space="6" w:color="F1F1F1"/><w:left w:val="single" w:sz="24" w:space="8" w:color="222222"/><w:bottom w:val="single" w:sz="4" w:space="6" w:color="F1F1F1"/><w:right w:val="single" w:sz="4" w:space="6" w:color="F1F1F1"/></w:pBdr><w:shd w:val="clear" w:color="auto" w:fill="F1F1F1"/><w:spacing w:before="80" w:after="240" w:line="300" w:lineRule="auto"/><w:ind w:left="170" w:right="130"/><w:jc w:val="left"/>', rpr(sz=19, color="222222")),
+        "Heading3": pstyle("Heading3", "heading 3", '<w:keepNext/><w:keepLines/><w:spacing w:before="200" w:after="60"/><w:jc w:val="left"/><w:outlineLvl w:val="2"/>', rpr(sz=18, bold=True, caps=True, color="444444", spacing=20), nxt="BodyText"),
+        "BlockText": pstyle("BlockText", "Block Text", '<w:pBdr><w:top w:val="single" w:sz="4" w:space="6" w:color="F1F1F1"/><w:left w:val="single" w:sz="24" w:space="8" w:color="222222"/><w:bottom w:val="single" w:sz="4" w:space="6" w:color="F1F1F1"/><w:right w:val="single" w:sz="4" w:space="6" w:color="F1F1F1"/></w:pBdr><w:shd w:val="clear" w:color="auto" w:fill="F1F1F1"/><w:spacing w:before="80" w:after="240" w:line="320" w:lineRule="auto"/><w:ind w:left="170" w:right="130"/><w:jc w:val="left"/>', rpr(sz=20, color="222222")),
         "Kicker": pstyle("Kicker", "Kicker", '<w:keepNext/><w:spacing w:before="2800" w:after="0"/><w:jc w:val="left"/>', rpr(sz=15, bold=True, color="888888", spacing=60)),
         "Kapitelnummer": pstyle("Kapitelnummer", "Kapitelnummer", '<w:keepNext/><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(font=DISPLAY, sz=120, color="C9C9C9")),
-        "Motto": pstyle("Motto", "Motto", '<w:pBdr><w:top w:val="single" w:sz="6" w:space="10" w:color="222222"/></w:pBdr><w:spacing w:before="60" w:after="420" w:line="280" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(sz=19, italic=True, color="555555")),
-        "Checkliste": pstyle("Checkliste", "Checkliste", '<w:spacing w:after="80"/><w:ind w:left="284" w:hanging="284"/><w:jc w:val="left"/>', rpr(sz=21)),
+        "Motto": pstyle("Motto", "Motto", '<w:pBdr><w:top w:val="single" w:sz="6" w:space="10" w:color="222222"/></w:pBdr><w:spacing w:before="60" w:after="420" w:line="280" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(sz=20, italic=True, color="555555")),
+        "Checkliste": pstyle("Checkliste", "Checkliste", '<w:spacing w:after="80"/><w:ind w:left="284" w:hanging="284"/><w:jc w:val="left"/>', rpr(sz=22)),
         "Buchtitel": pstyle("Buchtitel", "Buchtitel", '<w:spacing w:before="1800" w:after="360" w:line="240" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(font=DISPLAY, sz=60, color="111111")),
         "Untertitel": pstyle("Untertitel", "Untertitel", '<w:pBdr><w:top w:val="single" w:sz="12" w:space="10" w:color="111111"/></w:pBdr><w:spacing w:after="120"/><w:jc w:val="left"/>', rpr(sz=26, bold=True, color="111111")),
         "Untertitel2": pstyle("Untertitel2", "Untertitel 2", '<w:spacing w:after="1800"/><w:jc w:val="left"/>', rpr(sz=20, color="555555")),
@@ -144,7 +144,7 @@ def styles_xml(orig):
     # Standardschrift und Sprache
     s = re.sub(r"<w:rPrDefault>.*?</w:rPrDefault>",
                '<w:rPrDefault><w:rPr><w:rFonts w:ascii="Inter" w:hAnsi="Inter" w:cs="Inter" w:eastAsia="Inter"/>'
-               '<w:sz w:val="21"/><w:szCs w:val="21"/><w:lang w:val="de-DE" w:eastAsia="de-DE" w:bidi="ar-SA"/></w:rPr></w:rPrDefault>', s, flags=re.S)
+               '<w:sz w:val="22"/><w:szCs w:val="22"/><w:lang w:val="de-DE" w:eastAsia="de-DE" w:bidi="ar-SA"/></w:rPr></w:rPrDefault>', s, flags=re.S)
     for sid, xml in neue.items():
         pat = re.compile(r'<w:style [^>]*w:styleId="%s"[^>]*>.*?</w:style>' % sid, re.S)
         if pat.search(s):
@@ -240,6 +240,10 @@ def nachbearbeiten(src, dst):
             return re.sub(r'(<w:pStyle w:val="[^"]*" ?/>)', r'\1<w:keepNext/>', p, count=1)
         return p
     doc = re.sub(r'<w:p>(?:(?!</w:p>).)*?<w:pStyle w:val="(?:BodyText|FirstParagraph)" ?/>.*?</w:p>', zusammenhalten, doc, flags=re.S)
+    # Absätze mit festen Zeilenumbrüchen (Adresse) linksbündig, damit nichts auseinandergezogen wird
+    doc = re.sub(r'<w:p>(?:(?!</w:p>).)*?<w:br />.*?</w:p>',
+                 lambda mm: mm.group(0).replace('</w:pPr>', '<w:jc w:val="left"/></w:pPr>', 1) if '<w:jc ' not in mm.group(0) else mm.group(0),
+                 doc, flags=re.S)
     doc = doc.replace('</w:tbl>', '</w:tbl><w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="200" w:lineRule="exact"/></w:pPr></w:p>')
     doc = re.sub(r'<w:tblW w:type="auto" w:w="0" />', '<w:tblW w:type="pct" w:w="5000" /><w:tblLayout w:type="fixed" />', doc)
     doc = re.sub(r"(<w:sectPr\s*/>|<w:sectPr\b[^/]*?>.*?</w:sectPr>)\s*</w:body>", lambda _m: sect() + "</w:body>", doc, flags=re.S)
