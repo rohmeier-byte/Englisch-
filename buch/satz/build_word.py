@@ -16,7 +16,7 @@ OUT.mkdir(exist_ok=True); TMP.mkdir(exist_ok=True)
 
 DATEIEN = ["00_einleitung", "01_neue_welt", "02_lebensrad", "03_gesundheit", "04_beruf_geld",
            "05_beziehungen", "06_zuhause", "07_entwicklung", "08_achtsamkeit_intuition",
-           "09_manifestation", "10_weiblichkeit_werte"]
+           "09_manifestation", "10_weiblichkeit_werte", "11_zum_schluss", "12_bonus", "13_abschluss"]
 # Teilausgabe zum Lesen: AUSWAHL="00_einleitung,01_neue_welt" NAME="Probe"
 if os.environ.get("AUSWAHL"):
     DATEIEN = os.environ["AUSWAHL"].split(",")
@@ -41,8 +41,8 @@ def kapitel_md(name):
         nr, titel = int(m.group(1)), m.group(2)
         kicker, nummer = "KAPITEL", f"{nr:02d}"
     else:
-        titel = kopf.split(": ", 1)[1] if ": " in kopf else kopf
-        kicker, nummer = "EINLEITUNG", None
+        stich, titel = kopf.split(": ", 1) if ": " in kopf else ("Einleitung", kopf)
+        kicker, nummer = stich.upper(), None
     # Checklisten mit Kästchen
     rumpf = re.sub(r"^- \[ \] (.*)$", lambda mm: div("Checkliste", "□ " + mm.group(1)), rumpf, flags=re.M)
     # Bildpfad und Breite
@@ -51,6 +51,7 @@ def kapitel_md(name):
     # Glow-up-Balken nach dem Breitensatz einsetzen, ohne Bildunterschrift
     rumpf = re.sub(r"<!--\s*GLOWUP\s+(\d+)\s*-->",
                    lambda mm: div("GlowUp", f"![Glow-up-Level {mm.group(1)} Prozent]({GRAFIK}/glowup_{int(mm.group(1)):03d}.png){{width=3.4in}}\\ "), rumpf)
+    rumpf = re.sub(r"<!--\s*LOUQR\s*-->", lambda mm: div("GlowUp", f"![QR-Code zu Lou]({GRAFIK}/lou_qr.png){{width=1.3in}}\\ "), rumpf)
     teile = [div("Kicker", kicker)]
     if nummer:
         teile.append(div("Kapitelnummer", nummer))
@@ -80,8 +81,8 @@ def vorspann_md(toc_zeilen):
 def toc_tabelle(eintraege, seiten):
     zeilen = ["| | |", "|:" + "-" * 88 + "|" + "-" * 9 + ":|"]
     for (kicker, nummer, titel), seite in zip(eintraege, seiten):
-        label = "Einleitung" if not nummer else f"{int(nummer)}"
-        links = f"**{label}** {titel}" if nummer else f"**{titel}**"
+        label = kicker.capitalize() if not nummer else f"{int(nummer)}"
+        links = f"**{label}** {titel}" if nummer or kicker != "EINLEITUNG" else f"**{titel}**"
         zeilen.append(f"| {links} | {seite} |")
     return "\n".join(zeilen) + "\n"
 
@@ -311,13 +312,18 @@ def seiten_finden(pdf, eintraege):
     texte = [subprocess.run(["pdftotext", "-f", str(i), "-l", str(i), "-layout", str(pdf), "-"], capture_output=True, text=True).stdout for i in range(1, n + 1)]
     # Erste Seite mit Seitenzahl 1 ist die Einleitung
     start = next(i for i, t in enumerate(texte) if i > 2 and eintraege[0][2] in t and "Inhalt" not in t)
-    seiten = []
+    seiten, ab = [], start
     for kicker, nummer, titel in eintraege:
         wort = titel.split()[0]
-        for i in range(start, n):
+        for i in range(ab, n):
             t = texte[i]
-            if (nummer is None or re.search(r"^\s*%s\s*$" % nummer, t, re.M)) and wort in t:
-                seiten.append(str(i - start + 1)); break
+            if nummer:
+                treffer = re.search(r"^\s*%s\s*$" % nummer, t, re.M) and wort in t
+            else:
+                # Auftaktseite ohne Nummer: ganzer Titel auf einer fast leeren Seite
+                treffer = " ".join(titel.split()) in " ".join(t.split()) and len(t.split()) < 60
+            if treffer:
+                seiten.append(str(i - start + 1)); ab = i + 1; break
         else:
             seiten.append("?")
     return n, start, seiten
