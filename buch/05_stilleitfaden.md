@@ -51,6 +51,10 @@ Was diese Stellen gemeinsam haben: Man sieht ein Bild vor sich und kennt das Det
 - Jeder Prompt und jede Übung bekommt einen Satz, wozu sie gut ist.
 - Telefonseelsorge und Fachleute nur einmal im Buch erwähnen.
 
+- Keine Doppelungen im Inhalt und im Wording. Jeder Kapitelanfang ist anders formuliert, keine Schablone für den Einstieg in den nächsten Lebensbereich.
+- „Glow-up“ außerhalb der Überschrift „Dein Glow-up-Level“ höchstens einmal pro Kapitel.
+- Mottos unter Kapiteltiteln sind beim ersten Lesen verständlich und haben erkennbar mit dem Kapitel zu tun.
+
 ## Verbotsliste
 
 Diese Muster erkennen Leserinnen als Text von KI. Der Prüfagent zählt sie in jedem Kapitel.

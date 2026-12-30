@@ -54,3 +54,12 @@
 - **Dauerhafte Regel:** Das Buch muss für Leserinnen über 40 gut lesbar sein. Fließtext Inter 11 Punkt, Zeilenabstand 1,5, Promptkästen 10 Punkt, Zwischentitel in Großbuchstaben 9 Punkt und dunkler.
 - Das Cover wird neu gestaltet. Damit fällt die Vorgabe von genau 164 Seiten weg. Die Rückenbreite wird für die neue Seitenzahl mit KDP berechnet.
 - Stand mit Schlussteil: 193 Seiten.
+
+## 22. Rückmeldung nach dem ersten Lesen der Gesamtfassung (30.12.2026)
+- **Pferdekutsche:** Das Bild am Anfang wird ausgebaut. Deutlich machen: Wer KI nicht nutzt, fährt mit der Pferdekutsche auf der Autobahn, während die anderen vorbeiziehen. Positiv und machbar formuliert.
+- **Mottos unter den Kapiteltiteln** müssen selbsterklärend sein. Man versteht beim ersten Lesen, was gemeint ist und was es mit dem Kapitel zu tun hat. Kurz, positiv, keine verschachtelten Bilder.
+- **Wissenschaft am Anfang:** In die Einleitung kommt ein kurzer, fundierter Teil zu Frauen und KI mit echten Studien (Quelle, Jahr, Zahl). Nur geprüfte Zahlen, keine erfundenen.
+- **Keine Doppelungen beim Einstieg:** Die Blüte wird nur einmal ausführlich erklärt, im Kapitel Standortbestimmung. Die Einleitung kündigt sie höchstens in einem Satz an. Danach geht es zügig in die Lebensbereiche.
+- **KI und Coaching verbinden:** Klar machen, dass die KI wie ein Coach mit dir arbeitet und das Lebensrad ein Werkzeug aus dem Coaching ist. Klar machen, dass es danach mit Gesundheit und den weiteren Bereichen weitergeht.
+- **Gute Tipps, positiv formuliert:** Jeder Lebensbereich gibt handfeste Tipps und bleibt im Ton aufbauend.
+- **Dauerhafte Regel gegen Wiederholungen:** Keine Doppelungen im Inhalt und im Wording. Kapitelanfänge werden jedes Mal anders formuliert (keine Schablone wie „Jetzt steigen wir in den nächsten Lebensbereich ein“). „Glow-up“ sparsam: außer in der Überschrift „Dein Glow-up-Level“ höchstens einmal pro Kapitel im Fließtext.
