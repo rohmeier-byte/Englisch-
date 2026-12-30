@@ -16,7 +16,7 @@ Gönn dir ein paar ruhige Minuten nur für diese Fragen. Niemand schaut zu, auch
 
 - Hörst du zu, ohne parallel schon die Antwort zu planen?
 - Wie lange ist es her, dass ihr etwas zum ersten Mal gemacht habt?
-- Wann hast du zuletzt aus freien Stücken etwas Liebes gesagt, ohne Geburtstag, Jahrestag oder schlechtes Gewissen?
+- Ist dir in dieser Woche aus freien Stücken etwas Liebes über die Lippen gekommen, ohne Geburtstag, Jahrestag oder schlechtes Gewissen?
 - Mit welcher Freundin hast du seit einem halben Jahr nur Herzchen getauscht?
 - Wo wünschst du dir mehr Tiefe, und was tust du gerade dafür?
 
@@ -28,7 +28,7 @@ Mit 90 blickst du zurück, und die Steuererklärung, die du um 23:57 Uhr abgesch
 
 Trotzdem gibst du ausgerechnet dafür die schlechtesten Zeiten her. Das Abendessen kann schön sein oder zur Nebensache werden, wenn beide aufs Handy schauen und mit dem Kopf in der Mail von 16 Uhr stecken. Nähe verabschiedet sich ohne Knall und ohne Abschiedsbrief. Zurückholen lässt sie sich schon mit einem Essen ohne Bildschirm.
 
-Warum verstaubt es ausgerechnet bei den Menschen, die dir am wichtigsten sind? Weil sie nicht weglaufen. Der Chef bekommt die pünktliche Mail, die Kita die Unterschrift, und der Partner bekommt den Rest vom Tag, wenn überhaupt. Gespräche bestehen dann aus Zuständigkeiten, also aus der Frage, wer abholt, wer einkauft und wann der Handwerker kommt. Das gehört geklärt, und danach ist der Abend trotzdem vorbei, ohne dass du erfahren hast, was ihn gerade beschäftigt. Eine einzige Frage nach seinem Tag, die nichts organisieren will, ändert das.
+Warum verstaubt Nähe ausgerechnet bei den Menschen, die dir am wichtigsten sind? Weil sie nicht weglaufen. Der Chef bekommt die pünktliche Mail, die Kita die Unterschrift, und der Partner bekommt den Rest vom Tag, wenn überhaupt. Gespräche bestehen dann aus Zuständigkeiten, also aus der Frage, wer abholt, wer einkauft und wann der Handwerker kommt. Das gehört geklärt, und danach ist der Abend trotzdem vorbei, ohne dass du erfahren hast, was ihn gerade beschäftigt. Eine einzige Frage nach seinem Tag, die nichts organisieren will, ändert das.
 
 Beziehungen hält der Kuss am Morgen zusammen, der nach Lust schmeckt. Dazu kommen die Hand im Vorbeigehen und ein Blick, der „Ich sehe dich“ sagt. Die Weltreise darfst du gern zusätzlich buchen. Der größte Beziehungskiller heißt übrigens Gleichgültigkeit, und Streit ist dagegen fast ein Lebenszeichen. Wenn keine Fragen mehr kommen und keine Träume, bleibt nur die To-do-Liste mit zwei Namen drauf.
 
@@ -40,7 +40,9 @@ Dazu gehört ein Gleichgewicht. Mal gibst du mehr, mal bekommst du mehr. Kippt e
 
 Deine KI kann keine Nähe ersetzen, aber sie erinnert dich zuverlässiger als dein Kopf daran, dass du eigentlich mal wieder etwas Schönes tun wolltest. Wie oft hast du gedacht „Ich müsste mal …“, und dann war Monatsende? Die folgenden Prompts nehmen dir das Grübeln ab, damit dir Zeit für das Eigentliche bleibt.
 
-**Kleine Gesten auf Bestellung.** Kleine Überraschungen sind der schnellste Weg zurück zueinander, scheitern aber meist an der Idee. Dieser Prompt liefert dir die Idee, und du erledigst den Teil mit dem Herz. Wer mag, stellt dieselbe Frage jeden Sonntag neu.
+**Kleine Gesten auf Bestellung.** Kleine Überraschungen bringen euch flott wieder näher, scheitern aber meist an der Idee. Dieser Prompt liefert dir die Idee, und du erledigst den Teil mit dem Herz. Wer mag, stellt dieselbe Frage jeden Sonntag neu.
+
+**Prompt:**
 
 > Gib mir eine kleine Überraschungsidee für meinen Partner Markus für diese Woche, die in unter 20 Minuten umsetzbar ist, zu uns passt und ohne Kitsch auskommt. Er kocht gern, liebt alte Rocksongs und schwarze Schokolade, das Budget liegt bei höchstens 15 Euro.
 
@@ -48,11 +50,15 @@ Mal schlägt deine KI den Lieblingskuchen vor, mal einen Zettel für die Jackent
 
 **Tiefere Gespräche.** Wenn ihr redet, aber alles an der Oberfläche bleibt, hilft eine gute Frage mehr als ein langer Abend. Dieser Prompt holt euch aus dem Funktionsmodus und hinein ins Gespräch.
 
+**Prompt:**
+
 > Gib mir sieben Fragen für ein Gespräch mit meinem Partner, die über Alltag und Organisation hinausgehen. Wir sind seit neun Jahren zusammen. Mische leichte Fragen mit solchen, die ein bisschen mutig sind. Keine Fragen zu Geld oder Schwiegereltern.
 
 Darunter sind Fragen wie „Was würdest du gern noch mit mir erleben, bevor wir alt und schrumpelig sind?“ oder „Was sehen andere an mir, das ich selbst nicht sehe?“ Das ist wie ein Kartenspiel mit Tiefgang, nur dass deine KI unendlich viele Karten hat.
 
 **Das Rollentauschdinner.** Ein bisschen liebevoller Quatsch macht vieles wieder leicht, und Lachen verbindet. Beim Rollentauschdinner spielt ihr einen Abend lang oder wenigstens für ein paar Minuten die Rolle des anderen: Stimme, Haltung, typische Lieblingssätze. Er ist du, du bist er. Spätestens bei „Ich hab das schon dreimal gesagt“ aus seinem Mund wirst du merken, wie gut er dir zugehört hat.
+
+**Prompt:**
 
 > Plane für uns ein Dinner zu zweit mit vertauschten Rollen. Gib mir einen Ablauf in vier Schritten, fünf typische Sätze, die jeder vom anderen im Alltag sagt (hier meine Beobachtungen: „Wo ist das Ladekabel?“, „Ich mach das gleich“ und „Was essen wir heute?“), und zwei Gesprächsfragen für den Nachtisch. Der Ton soll liebevoll und albern sein, ohne Seitenhiebe unter die Gürtellinie.
 
@@ -60,11 +66,15 @@ Damit steht der Fahrplan für einen Abend, an dem ihr beide mehr lacht als sonst
 
 **Date-Ideen, die nicht im Alltag versanden.** Die Frage „Was wollen wir machen?“ kann die Stimmung töten, bevor der Abend angefangen hat. Mit diesem Prompt bekommst du Vorschläge, die zu Wetter, Ort und Geschmack passen, und das Thema Streamingauswahl hat sich erledigt.
 
+**Prompt:**
+
 > Schlage mir drei Ideen für einen Abend zu zweit vor. Wohnort: Hamburg. Wetter heute: zwölf Grad und Nieselregen. Wir mögen gutes Essen, Livemusik und Spaziergänge am Wasser, haben bis 23 Uhr Zeit und möchten höchstens 60 Euro ausgeben. Eine Idee darf überraschend sein.
 
 Zur Auswahl stehen dann drei konkrete Vorschläge, zum Beispiel Livemusik in einer kleinen Bar an der Elbe mit Fischbrötchen vorweg, aus denen ihr nur noch wählen müsst.
 
 **Geschenkideen für Menschen, die angeblich schon alles haben.** Jeder kennt jemanden, bei dem Wünsche mit „Ich brauch nichts“ beantwortet werden. Dann hilft eine Liste, die du über Wochen füllst. Sprich einfach in dein Handy, sobald dir etwas auffällt, etwa „Er hat vom Werkzeugkasten seines Vaters erzählt“ oder „Sie guckt seit Monaten ständig nach Pflanzen“. Der Prompt macht daraus eine Auswahl, die nach Aufmerksamkeit aussieht, weil sie auf deiner liegt.
+
+**Prompt:**
 
 > Hier ist meine Notizliste über meine Freundin Anna: hat im Frühjahr mit Töpfern angefangen, schwärmt von Lissabon, trinkt Tee nur aus großen Tassen, sucht seit Monaten einen guten Regenschirm. Mach daraus zehn Geschenkideen in drei Preisklassen. Sortiere sie nach Wirkung und markiere die zwei, die am persönlichsten sind. Gib zu jeder Idee einen Satz, wie ich sie überreichen kann.
 
@@ -78,15 +88,19 @@ Dabei reicht wenig. Eine Sprachnachricht auf dem Heimweg, ein Foto von etwas, da
 
 Auch hier gibt deine KI kleine Anstöße, ganz ohne Aufwand. Dieser Prompt nimmt dir die Hürde des ersten Satzes ab, damit aus dem guten Vorsatz eine abgeschickte Nachricht wird.
 
+**Prompt:**
+
 > Ich möchte mich alle zwei Wochen donnerstags in der Mittagspause bei einer Freundin melden. Schreib mir für diese vier Freundinnen je eine Nachricht, die kurz ist, persönlich klingt und eine Frage enthält, die man nicht mit „gut“ beantworten kann. Anna ist gerade umgezogen, Steffi hatte im Oktober Geburtstag, Jasmin sucht einen neuen Job, und Bettina war mit den Kindern an der Ostsee.
 
-Die Entwürfe passt du in zehn Sekunden an. Gib ihnen eine eigene Note, denn Roboter-Flirts erkennen Freundinnen auf drei Meter Entfernung.
+Die Entwürfe passt du im Handumdrehen an. Gib ihnen eine eigene Note, denn Roboter-Flirts erkennen Freundinnen auf drei Meter Entfernung.
 
 ## Familie: Gruppenchat und Sonntagsanruf
 
-In der Familie verstaubt es auf eigene Art, weil du glaubst, schon alles zu wissen. Deine Mutter erzählt zum dritten Mal vom Nachbarn, du schaust nebenbei aufs Handy, und beide ahnen, dass das Gespräch nach vier Minuten endet. Der Familienchat besteht aus Terminen, Geburtstagsgrüßen und einem Meme von Onkel Rolf. Dazwischen liegen die Fragen, die keiner stellt, etwa wie das damals bei Oma war oder was dich gerade beschäftigt.
+In der Familie schläft das Gespräch auf eigene Art ein, weil du glaubst, schon alles zu wissen. Deine Mutter erzählt zum dritten Mal vom Nachbarn, du schaust nebenbei aufs Handy, und beide ahnen, dass das Gespräch nach vier Minuten endet. Der Familienchat besteht aus Terminen, Geburtstagsgrüßen und einem Meme von Onkel Rolf. Dazwischen liegen die Fragen, die keiner stellt, etwa wie das damals bei Oma war oder was dich gerade beschäftigt.
 
 Hier helfen feste Rhythmen, die zum Alltag passen. Ein Anruf am Sonntag, während du spazieren gehst, klappt besser als der gute Vorsatz für einen langen Abend. Ein Foto vom Abendessen an die Eltern, ein Rezept der Großmutter, das du dir diktieren lässt, bevor es verloren geht, eine Frage beim Zähneputzen mit den Kindern, was heute das Beste war. Der nächste Prompt bringt Schwung in Telefonate, die sonst nach Wetterbericht klingen.
+
+**Prompt:**
 
 > Hilf mir, mit meiner Mutter wieder ins Gespräch zu kommen. Wir telefonieren etwa einmal pro Woche und reden meistens über das Wetter, ihre Nachbarin und die Enkel. Gib mir fünf Fragen zu ihrem Leben, die ich vermutlich noch nie gestellt habe, und eine Idee, wie ich sie am Telefon einbaue, ohne dass es nach Interview klingt.
 

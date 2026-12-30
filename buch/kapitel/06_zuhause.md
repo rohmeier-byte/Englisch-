@@ -8,7 +8,7 @@ Du schlägst die Augen auf, und das Erste, was du siehst, ist der Stuhl. Du wei�
 
 Dann gibt es den anderen Morgen. Die Sonne fällt aufs Fensterbrett, die Pflanze hat überlebt, die Tischplatte ist frei, und auf dem Stuhl steht tatsächlich nur ein Stuhl. Du atmest tief ein und fühlst dich einfach wohl. Den Unterschied macht dein Blick, der den ganzen Tag über Dinge auffängt, die leise „Erledige mich“ rufen.
 
-Dein Umfeld wirkt auf dich, jeden Tag und jede Minute. Es kann dich inspirieren oder ausbremsen, dir Kraft geben oder welche abziehen. Dein Zuhause sollte dich abends empfangen wie ein guter Freund, mit Ruhe, Geborgenheit und einem tiefen Atemzug, der sagt: Hier bist du richtig. Tatsächlich schiebst du Besuch lieber auf, weil du vorher noch drei Dinge in den Flur räumen müsstest. Egal, ob du gerade zwischen Wäscheberg und Papierchaos dein Sofa suchst oder dein Zuhause schon ein kleiner Tempel ist: Du kannst dein Umfeld gestalten, und deine KI hilft dir dabei.
+Dein Umfeld wirkt auf dich, jeden Tag und jede Minute. Es kann dich inspirieren oder ausbremsen, dir Kraft geben oder welche abziehen. Dein Zuhause sollte dich abends empfangen wie ein guter Freund, mit Ruhe, Geborgenheit und einem tiefen Atemzug, der sagt: Hier bist du richtig. Tatsächlich schiebst du Besuch lieber auf, weil du vorher noch drei Dinge in den Flur räumen müsstest. Egal, ob du gerade zwischen Wäscheberg und Papierchaos dein Sofa suchst oder dein Zuhause schon ein kleiner Tempel ist: Du kannst dein Umfeld gestalten, mit deinem Assistenten als Verstärkung.
 
 ## Selbstcheck: Wie sieht es bei dir aus?
 
@@ -30,7 +30,7 @@ Warum Unordnung so müde macht, lässt sich im Alltag gut beobachten. Jeder Hauf
 
 Drei Dinge machen aus einer Wohnung einen Ort, der dich auflädt.
 
-**Sicherheit und Geborgenheit.** Du kommst abends heim und kannst abschalten. Du hast einen Rückzugsort, und sei es nur die Ecke mit der Decke. Dafür helfen kleine Dinge wie warmes Licht am Abend, ein Duft, den du magst, und eine Trennung zwischen dem Platz, an dem du arbeitest, und dem, an dem du dich erholst. Der Laptop gehört nicht neben das Kopfkissen, auch wenn er dort so schön warm wird.
+**Sicherheit und Geborgenheit.** Du kommst abends heim und kannst abschalten. Du hast einen Rückzugsort, notfalls die Ecke mit der Decke. Dafür helfen kleine Dinge wie warmes Licht am Abend, ein Duft, den du magst, und eine Trennung zwischen dem Platz, an dem du arbeitest, und dem, an dem du dich erholst. Der Laptop gehört nicht neben das Kopfkissen, auch wenn er dort so schön warm wird.
 
 **Energie und Inspiration.** Manche Orte machen dich wach und lebendig, andere wirken erdrückend und träge. Dein Zuhause darf dich inspirieren. Manche Frauen brauchen dafür Pflanzen, andere ein Regal mit Büchern, wieder andere eine einzige schöne Wand. Ein paar Kerzen, eine Decke und ein umgestelltes Sofa reichen oft aus, damit ein Raum frisch wirkt. Frag dich auch, ob du in der richtigen Umgebung lebst. Brauchst du das Brummen der Stadt, oder tut dir Weite gut?
 
@@ -70,7 +70,7 @@ Ein leeres Zimmer mit einer Matratze und einer Zimmerpflanze ist Minimalismus in
 
 Jeder Gegenstand will etwas von dir. Er will abgestaubt, sortiert, repariert oder irgendwann entsorgt werden. Der Pulli, den du nie trägst, belegt Platz im Schrank und jeden Morgen einen kurzen Gedanken in deinem Kopf: „Den müsste ich mal anziehen. Oder weggeben. Oder umnähen.“ Das summiert sich, und dann stehst du im Flur und fühlst dich müde, ohne dass etwas passiert ist.
 
-Drei Schritte reichen für den Anfang:
+Für den Start genügen drei Schritte:
 
 1. Sortiere aus, was du weder benutzt noch liebst.
 2. Gib jedem Ding, das bleibt, einen festen Platz.
@@ -118,9 +118,11 @@ Nach drei Monaten hatte sie freie Flächen und einen Esstisch, an dem wieder geg
 
 Such dir den Raum aus, in dem du am meisten Zeit verbringst, mach ein Foto und schick es deinem Assistenten.
 
+**Prompt:**
+
 > Was in diesem Raum macht mir vermutlich jeden Tag unnötig Arbeit? Nenne mir die drei wirksamsten Änderungen, jede in höchstens 15 Minuten umsetzbar.
 
-Erledige davon eine, noch heute. Die Version von dir, die abends die Tür aufschließt, wird es dir danken.
+Erledige davon eine, noch heute. Die Version von dir, die abends die Tür aufschließt, freut sich schon.
 
 ## Buchtipp
 

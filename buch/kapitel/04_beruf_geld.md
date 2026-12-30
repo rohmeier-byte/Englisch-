@@ -16,7 +16,7 @@ Vielleicht hast du ein gutes Gespür für Menschen, bringst Ruhe in hektische Ph
 
 Du kannst im Kopf antworten oder, noch besser, per Sprachnachricht an dich selbst.
 
-- Wann hast du zuletzt mittags gedacht: „Das hätte jede andere genauso gut machen können“?
+- Gab es diese Woche einen Mittag, an dem du dachtest: „Das hätte jede andere genauso gut machen können“?
 - Welche Aufgabe schiebst du seit Wochen vor dir her, obwohl sie dich nur eine Stunde kosten würde?
 - Wüsstest du aus dem Stand, was du im Monat für Abos ausgibst? Auf zehn Euro genau?
 - Wie lange liegt deine letzte Bitte um mehr Geld zurück, und was hast du hinterher gedacht?
@@ -24,9 +24,7 @@ Du kannst im Kopf antworten oder, noch besser, per Sprachnachricht an dich selbs
 
 ## Was du mitbringst
 
-Bevor es um Werkzeuge geht, kurz zu dir. Vielleicht bist du die, die in hektischen Phasen den Überblick behält. Oder die, bei der Kundinnen am Telefon plötzlich ruhiger werden.
-
-Die Stärkenliste liefert dir die Argumente fürs Gehaltsgespräch, und dein Assistent kann sich merken, wer du im Job bist. So muss deine Chefin nicht raten, was du kannst, und du musst es nicht jedes Mal neu erklären.
+Deine besten Fähigkeiten übersiehst du selbst am leichtesten, weil sie dir so leichtfallen. Eine Liste davon liefert dir die Argumente fürs Gehaltsgespräch, und dein Assistent kann sich merken, wer du im Job bist. So muss deine Chefin nicht raten, was du kannst, und du musst es nicht jedes Mal neu erklären.
 
 **Prompt:**
 
@@ -153,7 +151,7 @@ Die Idee ist einfach und deshalb gut. Dein Einkommen wird beim Eintreffen auf dr
 | 2.200 € | 1.540 € | 440 € | 220 € |
 | 3.500 € | 2.450 € | 700 € | 350 € |
 
-Bei 2.200 Euro ist der Spielraum eng, und die 70 Prozent sind schnell ausgeschöpft. Mit den 1.500 Euro Fixkosten aus den Prompts unten liegst du bei rund 68 Prozent. Dann könnte die Verteilung zum Beispiel 75, 15 und 10 lauten. Bei 3.500 Euro darf das Sparkonto wachsen, etwa auf 15 Prozent, weil die Fixkosten selten im gleichen Tempo steigen wie das Gehalt. Dein Assistent rechnet dir das in Sekunden durch, du musst nur sagen, was dein Leben kostet.
+Bei 2.200 Euro ist der Spielraum eng, und die 70 Prozent sind schnell ausgeschöpft. Mit den 1.500 Euro Fixkosten aus den Prompts unten liegst du bei rund 68 Prozent. Steigt die Miete, könnte die Verteilung zum Beispiel 75, 15 und 10 lauten. Bei 3.500 Euro darf das Sparkonto wachsen, etwa auf 15 Prozent, weil die Fixkosten selten im gleichen Tempo steigen wie das Gehalt. Dein Assistent rechnet dir das in Sekunden durch, du musst nur sagen, was dein Leben kostet.
 
 **Prompt:**
 
@@ -169,7 +167,7 @@ Beim Aufspüren von Fixkosten gibt es meist ein Aha-Erlebnis. Das Fitnessstudio,
 
 Rangliste und fertiger Text für die größte Baustelle liegen jetzt bereit.
 
-Mit einer Zahl fürs Ziel und einer für den Anfang fällt dir der Notgroschen leichter.
+Auch für deinen Puffer gibt es einen Prompt, der aus dem Berg überschaubare Etappen macht.
 
 **Prompt für deinen Notgroschen:**
 

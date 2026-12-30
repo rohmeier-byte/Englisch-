@@ -81,7 +81,7 @@ Ein Spaziergang trainiert die Beine, und eine tägliche Frage trainiert dein Min
 
 > Stell mir eine einzige Frage, über die ich beim Kaffee nachdenken kann. Sie soll mich zu einer kleinen Entscheidung für heute bringen, auf die ich in einem Jahr stolz sein werde. Jeden Tag eine andere Frage.
 
-Du startest mit einem Gedanken, der dir gehört, bevor dir die Nachrichten das Herz schwer machen. Dabei bekommst du Rückfragen, zum Beispiel „Was würde dir heute gut tun?“ Das gibt dir einen Impuls ohne Tschakka und ohne Druck, eine Einladung, bei dir anzukommen. Wer will, kann daraus später eine feste Morgennachricht machen, die dein Assistent jeden Tag von selbst schickt. Die Anleitung dafür wartet ganz hinten bei den Extras.
+Du startest mit einem Gedanken, der dir gehört, bevor dir die Nachrichten das Herz schwer machen. Dabei bekommst du Rückfragen, zum Beispiel „Was würde dir heute guttun?“ Das gibt dir einen Impuls ohne Tschakka und ohne Druck, eine Einladung, bei dir anzukommen. Wer will, kann daraus später eine feste Morgennachricht machen, die dein Assistent jeden Tag von selbst schickt. Die Anleitung dafür wartet ganz hinten bei den Extras.
 
 ## Wo die KI glänzt und wo sie aussteigt
 
@@ -111,21 +111,21 @@ Keine KI der Welt kann spüren, wie es in dir aussieht. Aber sie kann dir helfen
 
 Hier sind zehn Bereiche, in denen deine KI dir sofort etwas abnimmt. Jeder Prompt zeigt dir, wie weit ein einziger gut formulierter Auftrag trägt. Kopiere sie, tausche die Beispielangaben gegen deine eigenen aus, und schau, was passiert.
 
-**1. Einkaufsplanung**
+**1. Pannen im Haushalt**
 
 **Prompt:**
 
-> Du bist meine Ernährungsberaterin. Erstelle mir eine Einkaufsliste für die Woche mit einfachen, gesunden Rezepten für drei Personen. Berücksichtige, dass wir vegetarisch essen und mein Sohn keine Pilze anrührt, und sortiere die Liste nach Supermarktabteilung.
+> Mein Geschirrspüler pumpt seit gestern nicht mehr ab, unten steht Wasser. Sag mir Schritt für Schritt, was ich selbst gefahrlos prüfen kann, in welcher Reihenfolge, und ab wann ich den Kundendienst rufen sollte.
 
-Heraus kommen ein Wochenplan und eine Liste, die du im Laden von oben nach unten abarbeitest.
+Heraus kommt eine Prüfliste, mit der du weißt, ob ein verstopftes Sieb schuld ist oder ein Profi ranmuss.
 
-**2. Geschenkideen**
+**2. Papierkram**
 
 **Prompt:**
 
-> Schlag mir zehn Geschenke für meine beste Freundin vor. Sie liest Krimis, reist gern allein und hört Podcasts beim Kochen, mein Budget liegt bei 50 Euro, und es soll nichts sein, was sie schon hat.
+> Ich sitze vor meiner Steuererklärung. Ich bin angestellt, pendle drei Tage pro Woche 25 Kilometer ins Büro, arbeite sonst zu Hause und habe ein Kind in der Kita. Welche Belege sollte ich zusammensuchen? Mach mir eine Liste zum Abhaken.
 
-Du bekommst Ideen, die persönlicher sind als der Gutschein, der wieder an der Kasse hängen bleibt.
+Du bekommst eine Sammelliste, mit der der Schuhkarton voller Zettel seinen Schrecken verliert.
 
 **3. Geld sparen**
 
@@ -143,13 +143,13 @@ Dabei entsteht eine übersichtliche Tabelle mit konkreten Sparideen. Das Buch gi
 
 Du lernst wie im Gespräch mit jemandem, der Geduld hat. Eine Fremdsprache übst du genauso, einfach im Dialog.
 
-**5. Beziehungen und Gespräche**
+**5. Worte für besondere Anlässe**
 
 **Prompt:**
 
-> Wie kann ich mit meiner Schwester ein tiefes Gespräch führen, das nicht an der Oberfläche bleibt? Gib mir fünf Fragen, die zu unserer Situation passen: Wir telefonieren jede Woche, reden aber nur über die Kinder und Mamas Knie.
+> Mein Vater wird 70, und ich soll ein paar Worte sagen. Er war Busfahrer, repariert alles selbst und erzählt jeden Witz zweimal. Schreib mir eine Rede von zwei Minuten, herzlich und mit einem Lacher.
 
-Du hast fünf Gesprächsanfänge, die weiter tragen als „Und sonst so?“.
+Du hast einen Entwurf, in den nur noch deine eigene Lieblingserinnerung gehört.
 
 **6. Schlaf**
 
@@ -183,13 +183,13 @@ Du bekommst fünf Minuten, die auch im Schlafanzug klappen.
 
 Das Ergebnis sind fünf Ideen im Maßstab deines Lebens, ohne dass du morgen deine Möbel verbrennst.
 
-**10. Souveräner auftreten**
+**10. Reklamieren**
 
 **Prompt:**
 
-> Ich will in Meetings souveräner auftreten, zum Beispiel wenn ich meinem Chef sagen muss, dass der Termin so nicht zu halten ist. Spiel meinen Chef und lass mich diesen einen Satz üben. Gib mir danach Rückmeldung, wie er bei dir angekommen ist.
+> Mein bestelltes Regal ist mit einem Kratzer angekommen, und der Händler antwortet seit zehn Tagen nicht. Schreib mir eine freundliche, bestimmte Nachricht mit einer Frist von einer Woche und der Bitte um Ersatz oder Preisnachlass.
 
-Du übst den Satz mit einem Gegenüber, das nicht beleidigt ist, wenn du ihn viermal von vorn beginnst.
+Zurück kommt ein Text, den du abschickst, ohne dich erst eine Woche lang zu ärgern.
 
 ## Mini-Action für heute
 

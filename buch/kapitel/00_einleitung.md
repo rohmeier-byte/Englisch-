@@ -43,7 +43,7 @@ Du probierst deinen Kaffee, und hey, er schmeckt einfach nach Kaffee, ohne Beige
 
 > Welche kleine Entscheidung kannst du heute treffen, auf die du in einem Jahr stolz zurückblickst?
 
-Gute Frage, denkst du und lehnst dich lächelnd zurück. Das Marmeladenbrot isst du heute im Sitzen, das weiße Shirt bleibt weiß, und dein Morgen fühlt sich plötzlich nach Gestalten an, und Hetze kommt darin nicht vor.
+Gute Frage, denkst du und lehnst dich lächelnd zurück. Das Marmeladenbrot isst du heute im Sitzen, das weiße Shirt bleibt weiß, und dein Morgen fühlt sich plötzlich nach Gestalten an.
 
 Das klingt nach Zukunft, ist aber schon heute möglich. Wie das geht, steht am Ende des Buchs. Du musst dafür nichts einrichten, bevor du loslegst. Das Tempo bestimmst du, und niemand schaut dir dabei über die Schulter.
 
@@ -74,7 +74,7 @@ Die Kapitel zu den Lebensbereichen sind ähnlich aufgebaut, damit du dich schnel
 - einen **Buchtipp**, falls du tiefer einsteigen willst
 - dein **Glow-up-Level**, das Kapitel für Kapitel wächst
 
-Leg dir einen Stift neben das Buch. Am Ende ist Platz für deine Notizen und für alles, was dir beim Lesen einfällt.
+Leg dir einen Stift und ein Notizbuch neben das Buch, für alles, was dir beim Lesen einfällt.
 
 ## Los geht’s
 

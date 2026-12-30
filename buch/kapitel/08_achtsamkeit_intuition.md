@@ -3,7 +3,7 @@ Die passenden Fragen dazu liefert dir dein Assistent.*
 
 # Kapitel 8: Achtsamkeit und Intuition
 
-Die Spülmaschine ist durch, das Handy schweigt ausnahmsweise, und für ungefähr vier Sekunden will niemand etwas von dir. Hast du so einen Moment neulich bemerkt? Um diese Stille geht es bei Achtsamkeit und Intuition. Mit deiner KI findest du mitten im lauten Tag öfter eine davon.
+Die Spülmaschine ist durch, das Handy schweigt ausnahmsweise, und für ungefähr vier Sekunden will niemand etwas von dir. Hast du so einen Moment neulich bemerkt? Um diese Stille geht es bei Achtsamkeit und Intuition. Deine KI unterstützt dich dabei, mitten im lauten Tag öfter eine davon zu erwischen.
 
 ## Drei Bildschirme und ein leises Gefühl
 
@@ -33,7 +33,7 @@ Viele Frauen erleben Achtsamkeit zuerst als weitere Aufgabe. Noch ein Punkt auf 
 
 Achtsamkeit heißt zunächst, kurz anzuhalten und zu merken, was gerade da ist. Der Kiefer ist angespannt. Die Schultern wohnen neben den Ohren. Du bist gereizt, weil du seit sieben Stunden nichts getrunken hast. Dein Atem sitzt seit dem Frühstück flach im Brustkorb, ohne dass du es bemerkt hast. Aus dem Autopiloten wird für einen Moment ein Mensch mit Steuer.
 
-Genau dieser Moment macht einen großen Unterschied. Du reagierst seltener auf Zuruf und entscheidest öfter selbst, was du sagst oder lässt. Du fragst dich, was du gerade brauchst, und stellst fest, dass die Antwort selten „noch ein Tab“ lautet.
+Genau dieser Moment macht einen großen Unterschied. Du reagierst seltener auf Zuruf und entscheidest öfter selbst, was du sagst oder lässt. Du fragst dich, was du gerade brauchst, und merkst, dass die Antwort selten „noch ein Tab“ lautet.
 
 Manche erleben diese Stille als Verbindung mit etwas Größerem, andere als schlichte Erholung für den Kopf. Beides ist in Ordnung, und beides funktioniert ohne Eintrittskarte.
 
@@ -103,7 +103,7 @@ Bei großen Entscheidungen sortiert der Kopf gern zu schnell. Mit diesem Prompt 
 
 Du merkst, bei welcher Frage du zögerst. Dort liegt oft die Antwort.
 
-Viele Ruhekiller sind Gewohnheiten, die du längst nicht mehr bemerkst. Ein Blick von außen macht sie sichtbar.
+Viele Ruhekiller sind Gewohnheiten, die du längst nicht mehr bemerkst. Von außen betrachtet werden sie sichtbar.
 
 **Prompt:**
 

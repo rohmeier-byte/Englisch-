@@ -15,7 +15,7 @@ Manifestation ist deshalb mehr als ein Wunschzettel. Sie besteht aus drei Schrit
 
 ## Selbstcheck
 
-- Wüsstest du aus dem Stand fünf Dinge zu nennen, die du dir wünschst, ohne dass eines davon „mehr Schlaf“ heißt?
+- Fallen dir spontan fünf Dinge ein, die du dir wünschst, ohne dass eines davon „mehr Schlaf“ heißt?
 - Gehört dein letzter großer Wunsch tatsächlich dir, oder hat ihn dir ein Feed, eine Schwiegermutter oder eine Schulfreundin mit Hausbau eingepflanzt?
 - Wenn dein Wunsch morgen wahr würde, wüsstest du, was du als Erstes tun müsstest?
 
@@ -57,7 +57,7 @@ Zuerst brauchst du eine Bestandsaufnahme, denn ohne die weißt du nicht, wohin d
 
 Heraus kommt eine Wunschliste, die nach dir klingt und Poesiealbumsprüchen aus dem Weg geht.
 
-Dieser Prompt prüft, ob ein Wunsch deiner ist, und ein fremder Wunsch trägt dich nicht weit.
+Dieser Prompt klopft ab, ob ein Wunsch aus dir selbst kommt.
 
 **Prompt:**
 
@@ -95,7 +95,7 @@ Carla war 41, Projektleiterin und seit Monaten mit dem Gefühl unterwegs, dass i
 
 An einem Sonntagabend tippte sie ihrem Assistenten ihren Frust ins Textfeld. Der fragte zurück: „Was brauchst du wirklich?“ Carla starrte auf den Satz, schrieb drei Absätze und fand mitten im dritten die Antwort. Sie wollte Menschen begleiten, die beruflich an einem Wendepunkt stehen. Als Coachin für berufliche Neuorientierung.
 
-Sie schrieb den Satz auf einen Zettel und klebte ihn an den Badezimmerspiegel. Dann las sie ihre Vision laut vor (der Mann fragte nur, ob sie telefoniert) und buchte am gleichen Abend die Infoveranstaltung für eine Coachingausbildung. Heute hat sie einen Plan, zwei Probekundinnen im Freundeskreis und noch immer die Quartalsfolien. Dafür hat sie eine Richtung und einen Termin im Kalender, und für den Anfang reicht das.
+Sie schrieb den Satz auf einen Zettel und klebte ihn an den Badezimmerspiegel. Dann las sie ihre Vision laut vor (der Mann fragte nur, ob sie telefoniert) und buchte am gleichen Abend die Infoveranstaltung für eine Coachingausbildung. Heute hat sie einen Plan, zwei Probekundinnen im Freundeskreis und noch immer die Quartalsfolien. Dafür hat sie eine Richtung und einen Termin im Kalender, und mehr braucht der Start nicht.
 
 ## Dein Vision Board
 
@@ -145,6 +145,6 @@ Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Geda
 
 <!-- GLOWUP 90 -->
 
-Du hast deine Wünsche aufgeschrieben und auf Fremdbestimmung geprüft, den Zweifel an deinem Wunsch geprüft, ein Vision Board gebaut und aus dem Traumtag einen Dreimonatsplan gemacht. Damit hat dein Wunschleben endlich Szenen, Termine und ein Bild auf dem Handy.
+Du hast deine Wünsche aufgeschrieben und auf Fremdbestimmung geprüft, den Zweifel daran auseinandergenommen, ein Vision Board gebaut und aus dem Traumtag einen Dreimonatsplan gemacht. Damit hat dein Wunschleben endlich Szenen, Termine und ein Bild auf dem Handy.
 
 Wer sich ein Wunschleben ausmalt, merkt schnell, wie sehr es an den Rollen hängt, die man spielt: Tochter, Kollegin, Mutter, Projektleiterin. Dein Wunschleben braucht auch eine Frau, die darin wohnt. Zum Abschluss geht es deshalb um Weiblichkeit, Werte und Wirkung, also darum, wer unter diesen Rollen steckt und was ein Satz im Meeting ausrichten kann.

@@ -3,7 +3,7 @@ Danach fällt dir jedes Ja und jedes Nein leichter.*
 
 # Kapitel 10: Weiblichkeit, Werte und Wirkung
 
-Eines fehlt noch, und zwar die Mitte deiner Blüte. Weiblichkeit, Werte und Wirkung bilden den letzten Bereich, das „DU“, um das sich alles andere dreht. Deine KI hilft dir hier, Sätze zu finden und zu üben, die nach dir klingen.
+Eines fehlt noch, und zwar die Mitte deiner Blüte. Weiblichkeit, Werte und Wirkung bilden den letzten Bereich, das „DU“, um das sich alles andere dreht. Beim Finden und Üben von Sätzen, die zu dir passen, ist deine KI eine gute Partnerin.
 
 Dienstag, 9:40 Uhr, Meeting. Du hast einen Gedanken, und er ist gut. Du holst Luft, öffnest den Mund und hörst dich sagen: „Ich weiß nicht, ob das jetzt passt, aber vielleicht könnte man eventuell …“ Drei Sekunden später sagt der Kollege von gegenüber exakt deinen Gedanken, nur im Indikativ und mit Ausrufezeichen in der Stimme. Alle nicken. Jemand sagt „Super Idee“. Du nickst auch, denn was bleibt dir übrig.
 
@@ -94,7 +94,7 @@ Ein KI-Assistent spiegelt, was du ihm gibst. Gibst du ihm Chaos, kommt sortierte
 
 Im Alltag läuft das so ab: Du bittest den Assistenten, deine Woche nach deinen Werten zu sortieren, und siehst dir an, was dabei herauskommt. Er zeigt dir schwarz auf weiß, dass der Termin mit deiner besten Freundin dreimal verschoben wurde und die Tabellenpflege am Freitagabend nie. Das ist unbequem und deshalb nützlich.
 
-Solche Fragen holen dich zu dir zurück, weil sie dich nach dem Warum fragen. Das Pensum kennst du ja schon.
+Fragen nach dem Warum holen dich zu dir zurück, und davon darf deine KI dir gern ein paar stellen.
 
 **Prompt:**
 
@@ -106,7 +106,7 @@ Heraus kommt ein Tag, den du dir wünschst, und drei Gedanken, die du ab sofort 
 
 Erfolg wurde lange daran gemessen, was du kannst und wie viel du schaffst. Schnell und ausdauernd sind Maschinen auch. Interessant wird deshalb, wofür du stehst.
 
-Viele Frauen, die wir als Vorbild nehmen, haben eine erkennbare Haltung. Sie wissen, was sie wollen und was nicht. Sie bleiben bei ihren Werten, auch wenn das unbequem wird, und nutzen Technologie, ohne sich zu verbiegen. Ihre Beziehungen tragen, weil man sich auf sie verlassen kann.
+Frauen, an denen wir uns orientieren, haben eine erkennbare Haltung. Sie wissen, was sie wollen und was nicht. Sie bleiben bei ihren Werten, auch wenn das unbequem wird, und nutzen Technologie, ohne sich zu verbiegen. Ihre Beziehungen tragen, weil man sich auf sie verlassen kann.
 
 Werte werden im Alltag an Kleinigkeiten sichtbar. Wer Verlässlichkeit hoch hängt, merkt es nach der dritten halbherzigen Zusage in der Kita-WhatsApp-Gruppe. Wer Ruhe braucht, merkt es, wenn der Abend schon wieder mit Nachrichten endet, die bis morgen warten könnten. Ein Wert, den du kennst, macht Entscheidungen kürzer.
 
@@ -144,7 +144,7 @@ Du bekommst einen Entwurf, den du in fünf Minuten in deine Worte bringst.
 
 ## Führen mit Herz und Strategie
 
-Manche Frauen erfassen in Gesprächen Zusammenhänge, bevor andere merken, dass es einen gibt. Sie stellen die Fragen, die keiner stellen will, und bringen Struktur ins Projekt mit, dazu Snacks und Seelensupport. Das gilt längst nicht für alle und nicht nur für Frauen. Wo es zutrifft, ist es eine Stärke, die in einer Welt voller schneller Antworten gebraucht wird.
+Manche Frauen erfassen in Gesprächen Zusammenhänge, bevor andere merken, dass es einen gibt. Sie sprechen Unbequemes an und bringen Struktur ins Projekt, dazu Snacks und Seelensupport. Das hängt am Menschen und weniger am Geschlecht, und trotzdem erkennen sich viele Frauen darin wieder. Wo es zutrifft, ist es eine Stärke, die in einer Welt voller schneller Antworten gebraucht wird.
 
 Auftreten besteht aus Kleinigkeiten. Beginne die Mail mit deiner Bitte, die drei Sätze Vorrede kannst du streichen. Lass deine Stimme am Satzende unten, wo sie bei einer Aussage hingehört. Sag „Ich schlage vor“ und lass „eigentlich“ und „vielleicht“ im Schrank. Das lässt sich alles üben, am besten zuerst im Chat.
 
@@ -190,4 +190,4 @@ Das hat unser Assistent vorgeschlagen, und wir lassen es hier stehen:
 
 Du hast deinen Satz fürs Meeting geübt, bis er in eine Atemlänge passt, ein Nein formuliert, das dein Magen mittragen kann, und deine drei wichtigsten Werte auf den Tisch gelegt. Damit ist die Mitte der Blüte fertig, und alle Blätter drumherum leuchten mit, vom Körper bis zu deinen Wünschen. Dein Balken steht auf 100.
 
-Und jetzt? Jetzt fängt das eigentliche Leben mit diesem Wissen an, mit kleinen Routinen und Prompts, die zu dir passen. Auf den nächsten Seiten findest du einen Ausblick, einen Plan für dreißig Tage, eine Toolbox mit den besten Prompts zum Nachschlagen und Extras für alle, die Lust auf mehr haben.
+Und jetzt? Jetzt fängt das eigentliche Leben mit diesem Wissen an, mit kleinen Routinen und Prompts, die zu dir passen. Auf den nächsten Seiten findest du einen Ausblick, einen Plan für dreißig Tage, eine Toolbox mit den besten Prompts zum Nachschlagen und obendrauf ein paar Extras.

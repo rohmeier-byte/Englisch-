@@ -11,14 +11,14 @@ Vielleicht gehörst du zu denen, die sagen: „Persönliche Entwicklung? Klingt 
 
 Persönliche Entwicklung klingt nach Seminar im Tagungshotel, nach Räucherstäbchen und Menschen, die „Ich bin im Fluss“ sagen. Dabei gehört sie jeder, die sich ein Leben mit Freude und Selbstvertrauen wünscht, auch ohne Vorstandsposten. Du musst weder den Job kündigen noch barfuß über Kohlen laufen. Es reicht, ab und zu die Frage zu stellen, die dein Alltag sonst übertönt: Was will ich eigentlich?
 
-Im Spiegel steht manchmal jemand, die genau weiß, was sie will. Meistens gleichen sich die Tage, und die Wünsche bleiben Ideen. Am Ende willst du nicht zurückblicken und denken: „Hätte ich doch.“ Dann ist jetzt dein Moment, und mit KI wird er deutlich leichter.
+Im Spiegel steht manchmal jemand, die sehr klar ist in dem, was sie will. Meistens gleichen sich die Tage, und die Wünsche bleiben Ideen. Am Ende willst du nicht zurückblicken und denken: „Hätte ich doch.“ Dann ist jetzt dein Moment, und mit KI wird er deutlich leichter.
 
 ## Selbstcheck: Wie weit bist du mit dir?
 
 Beantworte kurz und ohne zu schummeln. Es liest nur dein Kater mit.
 
 - Welches Ja aus dieser Woche war eigentlich ein Nein? Das von gestern? Das von heute Morgen?
-- Gibt es einen Wunsch, den du seit Jahren mit dir herumträgst und nie ausgesprochen hast?
+- Trägst du seit Jahren einen Wunsch mit dir herum, den du nie ausgesprochen hast?
 - Wie oft sagst du „Ich bin halt so“, wenn du eigentlich meinst „Ich traue mich nicht“?
 - Auf einer Skala von 1 bis 10: Wie sehr fühlt sich dein Leben nach dir an? Und was würde die Zahl um einen Punkt erhöhen?
 
@@ -132,7 +132,7 @@ Heraus kommt ein neuer Satz, der zu dir passt und den kein Küchenkalender je ge
 
 Miriam war seit vielen Jahren Bürokauffrau, gut in ihrem Job und leise in den Meetings. Ihr Traum war es, Immobilien zu verkaufen. Sobald sie daran dachte, meldete sich die Stimme: „Was, wenn ich scheitere? Was, wenn ich nicht gut genug bin?“ Also ließ sie es bleiben, jahrelang, und tröstete sich mit Wohnungsanzeigen am Sonntagabend.
 
-Dann beschloss sie, sich wichtiger zu nehmen, und startete mit einer Morgenroutine, an der man nicht scheitern kann: jeden Abend den Lernmoment des Tages notieren, anfangs Sätze wie „Der Drucker mag keine Eile“. Abends sprach sie ihm aufs Handy, was sie umtrieb, und er hakte nach, bis sie selbst merkte, wo das Problem lag. Außerdem ließ sie sich Fachbücher über Vertrieb und Immobilien zusammenfassen, auf dem Weg zur Arbeit.
+Dann beschloss sie, sich wichtiger zu nehmen, und startete mit einer Gewohnheit, an der man nicht scheitern kann: jeden Abend den Lernmoment des Tages notieren, anfangs Sätze wie „Der Drucker mag keine Eile“. Ihrem Assistenten sprach sie aufs Handy, was sie umtrieb, und er hakte nach, bis sie selbst merkte, wo das Problem lag. Außerdem ließ sie sich Fachbücher über Vertrieb und Immobilien zusammenfassen, auf dem Weg zur Arbeit.
 
 Nach sechs Monaten bewarb sie sich auf eine Stelle im Vertrieb. Im Vorstellungsgespräch trat sie ruhig auf, weil sie die schwierigen Fragen vorher mit ihrem Assistenten durchgespielt hatte, inklusive der gemeinen. Sie bekam die Stelle. Einen Satz klebte sie sich an den Badezimmerspiegel: „Ich habe aufgehört, darauf zu warten, dass sich etwas verändert. Ich bin selbst die Veränderung geworden.“
 

@@ -21,7 +21,7 @@ Der Plan holt das Gelernte in deinen Alltag, Lebensbereich für Lebensbereich, i
 - [ ] Tag 3: Lade dein Handy über Nacht in der Küche und schau, wie dein Morgen aussieht.
 - [ ] Tag 4: Frag deine KI, welche Aufgabe im Job dir am meisten Kraft raubt, und sprich die Antwort ein.
 - [ ] Tag 5: Such dir einen Posten aus deinen Fixkosten und lass dir einen Kündigungs- oder Verhandlungstext schreiben.
-- [ ] Tag 6: Nimm dir fünf Minuten für dein Konto und notiere, wohin das Geld fließt.
+- [ ] Tag 6: Nimm dir fünf Minuten für deine Geld-Routine und notiere in einem Satz, wie du heute mit Geld umgehen möchtest.
 - [ ] Tag 7: Ruhetag. Heute darf dein Handy Pause machen.
 
 ### Woche 2
@@ -48,10 +48,10 @@ Der Plan holt das Gelernte in deinen Alltag, Lebensbereich für Lebensbereich, i
 
 - [ ] Tag 22: Übe zehn Minuten lang mit deiner KI einen klaren Satz für dein nächstes Meeting, bis er in eine Atemlänge passt.
 - [ ] Tag 23: Lass dir ein Nein in drei Versionen formulieren und schick die passende ab.
-- [ ] Tag 24: Fang eine Aufgabe in einer unperfekten Version an, arbeite zehn Minuten daran und zeig sie jemandem.
+- [ ] Tag 24: Nimm einen Text, der noch im Entwurf liegt, polier ihn genau eine Runde und schick ihn ab.
 - [ ] Tag 25: Finde in einer Viertelstunde mit deiner KI deine drei wichtigsten Werte heraus.
 - [ ] Tag 26: Schreib einer Kollegin oder Freundin eine wertschätzende Nachricht mit einem konkreten Detail.
-- [ ] Tag 27: Such dir pro Wert eine Handlung für die nächste Woche aus.
+- [ ] Tag 27: Setz eine der Handlungen aus deiner Werteübung um.
 - [ ] Tag 28: Rückblick. Welcher Lebensbereich hat sich am meisten verändert?
 - [ ] Tag 29: Wähle den Bereich, den du als Nächstes vertiefen willst, und plane ihn im Kalender ein.
 - [ ] Tag 30: Feiere deinen Monat mit etwas, das dir richtig Freude macht.
