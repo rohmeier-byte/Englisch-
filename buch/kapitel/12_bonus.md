@@ -6,11 +6,11 @@ Hier findest du Zugaben für alle, die Lust auf mehr haben: eine Morgennachricht
 
 ## Deine Morgennachricht
 
-Eine Morgennachricht schickt dir deine KI jeden Tag von selbst aufs Handy, noch bevor du sie ansprichst. Dein Morgen bekommt damit einen Anfang, den du dir ausgesucht hast, und kein Zufall aus Nachrichten und Newslettern. Technisch heißt das geplante Aufgabe: Du erklärst deinem Assistenten einmal, was er wann tun soll, und ab dann meldet er sich allein. Die Menüs ändern sich bei den Anbietern ständig, deshalb gibt es hier keine Klickwege. Im Zweifel fragst du den Assistenten selbst, wo er die Funktion versteckt hat. Die Einrichtung dauert zehn Minuten, und danach hast du jeden Tag einen kleinen Vorsprung vor deiner To-do-Liste.
+Eine Morgennachricht schickt dir deine KI jeden Tag von selbst aufs Handy, noch bevor du sie ansprichst. Dein Morgen bekommt damit einen Anfang, den du dir ausgesucht hast, und kein Zufall aus Nachrichten und Newslettern. Technisch heißt das geplante Aufgabe: Du erklärst deinem Assistenten einmal, was er wann tun soll, und ab dann meldet er sich allein. Die Menüs ändern sich bei den Anbietern ständig, deshalb gibt es hier keine Klickwege. Im Zweifel fragst du den Assistenten selbst, wo er die Funktion versteckt hat. Die Einrichtung ist an einem ruhigen Abend erledigt, und danach hast du jeden Tag einen kleinen Vorsprung vor deiner To-do-Liste.
 
 **Schritt 1: Assistent bereithalten.** Du brauchst die App deiner KI auf dem Handy und ein Konto. Geplante Aufgaben gibt es je nach Anbieter nur mit Abo. Schau kurz nach, was bei dir freigeschaltet ist, bevor du dich über eine fehlende Funktion ärgerst.
 
-**Schritt 2: Kalender und Mails verbinden, wenn du magst.** Das ist freiwillig. Ohne Verbindung funktioniert die Nachricht trotzdem, sie weiß dann nur nichts von deinem Zahnarzttermin. Gib deinem Assistenten nur Zugriff auf das, was er für die Aufgabe braucht.
+**Schritt 2: Kalender und Mails verbinden, wenn du magst.** Das ist freiwillig. Ohne Verbindung funktioniert die Nachricht trotzdem, sie weiß dann nur nichts von deinem Zahnarzttermin. Gib deinem Assistenten nur Zugriff auf das, was er für die Aufgabe braucht. Wer sich dabei unwohl fühlt, lässt es weg und nennt die Termine einfach im Prompt.
 
 **Schritt 3: Die Morgennachricht planen.** Dieser Prompt richtet die Nachricht ein, die du zwischen Zähneputzen und Kaffee liest.
 
@@ -46,7 +46,7 @@ Dieser Prompt holt aus dir heraus, was du ohnehin gut kannst, und macht daraus I
 
 ### Schritt 2: Idee testen
 
-Hier prüfst du die Idee, bevor du Geld ausgibst.
+Hier prüfst du die Idee, bevor du Geld ausgibst. Das gibt dir die Sicherheit, dass du nicht für dein Wohnzimmer plötzlich eine Großbäckerei planst.
 
 **Prompt:**
 
@@ -72,7 +72,7 @@ Ein Name macht aus deiner Idee etwas, das man weiterempfehlen kann.
 
 > Gib mir zehn Namensideen für mein kleines Tortenatelier. Sie sollen warm und modern klingen, auf Deutsch, kurz und als Name auf Instagram tauglich. Schreib zu jedem Namen einen Satz, wie er wirkt.
 
-Sag der KI ruhig, welche Namen du magst und welche nicht, dann werden die nächsten zehn besser.
+Sag der KI ruhig, welche Namen du magst und welche nicht, dann werden die nächsten zehn besser. Prüfe vor dem Druck der Visitenkarten, ob es den Namen schon gibt.
 
 ### Schritt 5: Den ersten Beitrag schreiben
 
@@ -94,11 +94,11 @@ Du kannst dir in deiner KI einen persönlichen Coach anlegen, der dich in allen 
 
 > Du bist ab jetzt mein persönlicher Glow-up-Coach. Sprich mich mit du an, freundlich, klar und mit einem Augenzwinkern, ohne Floskeln. Meine Ziele: mehr Bewegung im Alltag, im Job eine Gehaltsverhandlung wagen, am Wochenende Zeit für Freundinnen und abends zwanzig Minuten Ruhe. Stell mir pro Gespräch höchstens drei Fragen, erst nach meinem Gefühl, dann nach dem nächsten kleinen Schritt. Frag mich am Ende, was ich bis morgen konkret tue, und erinnere mich beim nächsten Mal daran.
 
-In vielen KIs lässt sich dieser Text als eigenes Projekt oder als dauerhafte Anweisung speichern. Dann musst du ihn nicht jedes Mal neu einfügen, und dein Coach meldet sich beim nächsten Gespräch schon mit dem Wissen von gestern. Alle paar Wochen bittest du ihn, mit dir zu prüfen, was sich getan hat und welches Blütenblatt wieder Aufmerksamkeit braucht. Dann bleibt dein Glow-up eine Gewohnheit und wird kein Projekt für den Januar.
+In vielen KIs lässt sich dieser Text als eigenes Projekt oder als dauerhafte Anweisung speichern. Dann musst du ihn nicht jedes Mal neu einfügen, und dein Coach meldet sich beim nächsten Gespräch schon mit dem Wissen von gestern. Alle paar Wochen bittest du ihn, mit dir zu prüfen, was sich getan hat und welches Blütenblatt wieder Aufmerksamkeit braucht. So bleibt dein Glow-up eine Gewohnheit und lebt weiter, wenn die guten Vorsätze längst im Altpapier liegen.
 
 ## Lou, unsere Coachin
 
-Lou ist die digitale Coachin von uns Autorinnen. Sie hört zu, sortiert mit dir das Gedankenchaos und stellt Fragen, die weiterbringen. Sie ist modern, einfühlsam und immer für ein Gespräch da, wenn dir etwas auf dem Herzen liegt. Sie ersetzt keine Freundin, aber sie hat um Mitternacht noch ein offenes Ohr.
+Lou ist die digitale Coachin von uns Autorinnen. Sie hört zu, sortiert mit dir das Gedankenchaos und stellt Fragen, die weiterbringen. Sie ist modern, einfühlsam und immer für ein Gespräch da, wenn dir etwas auf dem Herzen liegt. Sie hat auch um Mitternacht noch ein offenes Ohr, wenn die Freundin schon schläft.
 
 <!-- LOUQR -->
 
