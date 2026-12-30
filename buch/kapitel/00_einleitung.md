@@ -1,5 +1,5 @@
-*Digitale Helfer sparen dir Zeit.
-Was du damit anstellst, geht niemanden etwas an.*
+*Deine KI nimmt dir lästige Arbeit ab.
+Die gewonnene Zeit gehört ganz dir.*
 
 # Einleitung: Dein Weckruf zum Glow-up
 
@@ -7,9 +7,19 @@ Kurze Frage zum Aufwärmen: Wie viele Tabs hast du gerade offen? Im Browser und 
 
 Dieses Buch lädt dich ein, dein Leben ein bisschen leichter, bunter und vielleicht sogar etwas schöner zu gestalten, mit Hilfe von KI. Die nimmt dir die nervigen Sachen ab, die Packliste, die Steuerunterlagen, die dritte Erinnerungsmail an den Handwerker, damit mehr Zeit bleibt für alles, worauf du Lust hast.
 
-Die Technik rast gerade so schnell, dass man sich fühlt wie in einer Pferdekutsche auf der Autobahn. Sieht charmant aus, aber alle hupen. Höchste Zeit, umzusteigen.
+Die Technik ist gerade so schnell unterwegs wie der Verkehr auf der Überholspur. Wer KI links liegen lässt, fährt mit der Pferdekutsche auf der Autobahn. Das sieht charmant aus, aber rechts und links ziehen die anderen vorbei, erledigen ihre Mails, planen ihre Woche und sind längst an der Ausfahrt Feierabend. Und der Abstand wächst jeden Monat ein bisschen. Die gute Nachricht: Umsteigen ist leicht, du brauchst dafür weder einen neuen Führerschein noch Benzin im Blut. Genau dabei hilft dir dieses Buch.
 
-Keine Sorge, du musst dafür kein Technikprofi sein. Wer WhatsApp bedienen kann, kann auch mit ChatGPT schreiben. Du tippst oder sprichst einfach so, wie du mit einer Freundin reden würdest, und bekommst Antworten, mit denen du im Alltag wirklich etwas anfangen kannst.
+## Frauen und KI: was die Forschung zeigt
+
+Falls du bisher eher vom Kutschbock aus zugeschaut hast, bist du in großer Gesellschaft. Eine Studie der Initiative D21 und des Instituts für Arbeitsmarkt- und Berufsforschung (IAB) aus dem Jahr 2026 zeigt für Deutschland: 37 Prozent der Frauen nutzen KI, bei den Männern sind es 53 Prozent.
+
+Das ist auch anderswo so. Forschende der Harvard Business School um Nicholas Otis und Rembrand Koning haben 18 Studien mit mehr als 140.000 Menschen weltweit ausgewertet. Frauen nutzen generative KI, also Programme, die Texte oder Bilder erzeugen, rund 20 Prozent seltener als Männer. Als Gründe nennen die Forschenden weniger Vertrautheit, weniger Zutrauen in die eigenen Fähigkeiten und häufiger die Sorge, KI zu nutzen sei so etwas wie Schummeln. Begabung kommt auf dieser Liste gar nicht vor.
+
+In Dänemark haben Anders Humlum und Emilie Vestergaard rund 100.000 Beschäftigte untersucht, veröffentlicht 2025 in der Fachzeitschrift PNAS. Frauen hatten ChatGPT für die Arbeit 16 Prozentpunkte seltener genutzt als Männer im selben Beruf. Als Hürde nannten sie am häufigsten fehlende Schulung.
+
+Und jetzt kommt der Teil, der Lust macht. Laut D21 und IAB steigt die Nutzung bei Frauen um 15 Prozentpunkte, wenn sie sich KI-Wissen selbst aneignen, bei Männern um 8. Selber lernen zahlt sich für dich also besonders aus. Vertrautheit und Zutrauen wachsen beim Ausprobieren, und dieses Buch ist dein Lernweg dafür. Schummeln darfst du dabei getrost von deiner Sorgenliste streichen.
+
+Du musst dafür kein Technikprofi sein. Wer WhatsApp bedienen kann, kann auch mit ChatGPT schreiben. Du tippst oder sprichst einfach so, wie du mit einer Freundin reden würdest, und bekommst Antworten, mit denen du im Alltag etwas anfangen kannst.
 
 ## Damals: der klassische Morgen
 
@@ -17,7 +27,7 @@ Der Wecker reißt dich mit seinem schrillen Määääääääh! aus dem Schlaf, 
 
 Verschlafen springst du raus, direkt auf das Ladekabel. Autsch. Der Klassiker: USB-Fußmassage, gratis und ungefragt.
 
-Im Kleiderschrank sieht alles aus, als hätte es die Nacht auf einer wilden Party in der Waschmaschine verbracht. Ohne dich, versteht sich. In der Küche dann das bittere Erwachen: Der Kaffee ist alle. Dein Hirn schaltet in den Überlebensmodus, Akku bei 10 Prozent, Laune bei minus drei.
+Im Kleiderschrank sieht alles aus, als hätte es die Nacht auf einer wilden Party in der Waschmaschine verbracht. Ohne dich, versteht sich. In der Küche dann das bittere Erwachen: Der Kaffee ist alle. Dein Hirn schaltet in den Überlebensmodus, Reserveleuchte an, Laune bei minus drei.
 
 Ping. Die erste Nachricht des Tages, natürlich vom Chef: „Hast du die Präsentation schon rumgeschickt?“ Dein Herz stolpert. Präsentation? Welche Präsentation? Ein Blick in den Kalender. Mist. Heute, 10 Uhr. Dieses Gefühl aus Panik und „Warum bin ich eigentlich so verpeilt?“ kennst du bestimmt.
 
@@ -35,19 +45,13 @@ Du nimmst den ersten Schluck Kaffee, und hey, er schmeckt einfach nach Kaffee, o
 
 Gute Frage, denkst du und lehnst dich lächelnd zurück. Das Marmeladenbrot isst du heute im Sitzen, das weiße Shirt bleibt weiß, und dein Morgen fühlt sich plötzlich nach Gestalten an, und Hetze kommt darin nicht vor.
 
-Das klingt nach Zukunft, ist aber schon heute möglich. Wie das geht, steht am Ende des Buchs. Du musst dafür nichts einrichten, bevor du loslegst. Du fängst ganz gemütlich an, mit einer Frage an ChatGPT, und siehst, wohin dich das trägt. Das Tempo bestimmst du, und niemand schaut dir dabei über die Schulter.
-
-## Der rote Faden: ein Lebensrad in voller Blüte
-
-Stell dir dein Leben als Blüte mit sechs Blütenblättern vor. Jedes Blütenblatt ist ein Lebensbereich, zum Beispiel Gesundheit, Beziehungen oder Zuhause. Bei den meisten Frauen ist die Blüte ein wenig schief. Ein Blatt ist prall und glänzt, weil der Job läuft. Ein anderes hängt schlapp, weil dafür seit Monaten keine Zeit war, und du weißt genau, welches.
-
-Mit KI bringst du einen Bereich nach dem anderen auf ein neues Level. Für jeden Bereich steigt dein Glow-up-Level, und wenn alle Blütenblätter leuchten, steht am Ende die 100 Prozent. Dein Assistent begleitet dich dabei wie eine Freundin, die immer Zeit hat, auch um 23 Uhr, wenn der Kopf nicht abschaltet. Du kannst der Reihe nach lesen oder direkt dorthin springen, wo es gerade am meisten zwickt.
+Das klingt nach Zukunft, ist aber schon heute möglich. Wie das geht, steht am Ende des Buchs. Du musst dafür nichts einrichten, bevor du loslegst. Das Tempo bestimmst du, und niemand schaut dir dabei über die Schulter.
 
 ## Was du nach diesem Buch garantiert mitnimmst
 
 Und warum dein früheres Ich sich wünschen wird, es schon viel eher gelesen zu haben.
 
-**Der Glow kommt nicht aus der Drogerie.** Du wirst merken, wie sich in dir etwas neu sortiert. Es dauert ein bisschen, und mit jedem Schritt wächst dein Flow. Du findest deinen Fokus wieder, und die Technik wird zu deinem smarten Sidekick. Sie hilft dir, den Überblick zu behalten und Dinge zu vereinfachen.
+**Der Glow beginnt innen.** Du wirst merken, wie sich in dir etwas neu sortiert. Es dauert ein bisschen, und mit jedem Schritt wächst dein Flow. Du findest deinen Fokus wieder, und die Technik wird zu deinem cleveren Sidekick. Sie hilft dir, den Überblick zu behalten und Dinge zu vereinfachen.
 
 **Geld? Läuft.** Dein Money-Mindset lässt das Chaos mit den Kontoauszügen hinter sich. Du denkst in Möglichkeiten, du planst, ohne dich einzuengen, und du schaffst dir Luft für Freiheit, für schöne Dinge, für dich.
 
@@ -57,21 +61,21 @@ Und warum dein früheres Ich sich wünschen wird, es schon viel eher gelesen zu 
 
 **KI plus Intuition ist dein Dreamteam.** Dein Bauchgefühl bleibt, und du trainierst es sogar. Die KI spielt dort mit, wo es dir hilft, Dinge zu klären, wie eine schlaue Assistentin, die mitdenkt und dir das letzte Wort lässt. Herz und Verstand arbeiten wieder zusammen, und deine Entscheidungen fühlen sich an wie ein klares „Ja, genau das“.
 
-**Dein Mindset ist abgelevelt.** Du gestaltest deinen Tag, und der Autopilot hat Pause. Dein innerer Antrieb bekommt ein Upgrade und rückt ein Stück näher an dich heran.
+**Dein Mindset ist abgelevelt.** Du gestaltest deinen Tag, und der Autopilot hat Pause. Dein innerer Antrieb bekommt neuen Schwung und gehört wieder dir.
 
 ## So liest du dieses Buch
 
-Zuerst lernst du ChatGPT ohne Eile und ohne Vorkenntnisse kennen, danach schaust du mit dem Lebensrad, wo du gerade stehst. Dann gehen wir einen Lebensbereich nach dem anderen durch. In jedem Bereich findest du:
+Die Kapitel zu den Lebensbereichen sind ähnlich aufgebaut, damit du dich schnell zurechtfindest. Du kannst der Reihe nach lesen oder direkt dorthin springen, wo es gerade am meisten zwickt. In jedem Lebensbereich findest du:
 
 - einen **Selbstcheck** mit ein paar Fragen, die ein bisschen piksen
 - **Prompts** zum Ausprobieren. So heißen die Anweisungen, die du deiner KI gibst. Sie sind mit Beispielen ausgefüllt, die du gegen deine eigenen Angaben austauschst.
 - die **Alltagsgeschichte** einer Frau, die es ausprobiert hat
 - eine **Mini-Action** für heute
 - einen **Buchtipp**, falls du tiefer einsteigen willst
-- dein **Glow-up-Level**, das ein Stück weiter steigt
+- dein **Glow-up-Level**, das Kapitel für Kapitel wächst
 
 Leg dir einen Stift neben das Buch. Am Ende ist Platz für deine Notizen und für alles, was dir beim Lesen einfällt.
 
 ## Los geht’s
 
-Du weißt jetzt, wie dein Morgen aussehen kann und wie die Blüte wächst. Also schnall dich an, denn die beste Version von dir hat gerade erst angefangen. Wir freuen uns, dass du dabei bist.
+Zum Start machst du es dir gemütlich und lernst ChatGPT kennen, ohne Eile und ohne Vorkenntnisse. Danach malst du dein Lebensrad aus, eine Blüte, die dir zeigt, wo du gerade stehst, und von dort geht es in die einzelnen Lebensbereiche. Also schnall dich an, die beste Version von dir hat gerade erst angefangen. Wir freuen uns, dass du dabei bist.

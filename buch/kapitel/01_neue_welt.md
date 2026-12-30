@@ -1,5 +1,5 @@
-*Ein Prompt ist nur eine Bestellung.
-Wer „Salat“ sagt, bekommt eben irgendeinen.*
+*Je genauer du deiner KI sagst, was du brauchst,
+desto besser kann sie dir helfen.*
 
 # Kapitel 1: Neue Welt: KI als Alltagshelferin
 
@@ -7,9 +7,9 @@ Du stehst im Flur, in der einen Hand den Autoschlüssel, in der anderen das Hand
 
 Willkommen im 21. Jahrhundert, in dem dein Handy klüger ist als dein Mathelehrer und dein Kühlschrank dich besser kennt als deine Mutter. Technik ist längst in deinem Alltag angekommen, still und ohne großen Auftritt. Künstliche Intelligenz klingt nach einem großen Wort, aber im Kern hat sie eine ganz einfache Aufgabe. Sie hält dir den Rücken frei. Sie vereinfacht das Komplizierte und ordnet das Zeitraubende, damit du Luft zum Denken hast und zum Atmen.
 
-Es gibt diese Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Dann hilft dir eine Idee, ein kleiner Impuls, der die innere Tür einen Spalt weit öffnet. Genau dafür gibt es ChatGPT. Du schreibst oder sprichst mit einem Programm wie mit einer sehr belesenen Kollegin, die nie genervt die Augen verdreht. Blinklicht und Roboterarme gibt es dabei keine, und das Handy lädt sich nachts weiterhin nur über dein Kabel.
+Es gibt diese Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Dann hilft dir eine Idee, ein kleiner Impuls, der die innere Tür einen Spalt weit öffnet. Hier kommt ChatGPT ins Spiel. Es ist wie eine sehr belesene Kollegin, die nie genervt die Augen verdreht. Blinklicht und Roboterarme gibt es dabei keine, und das Handy lädt sich nachts weiterhin nur über dein Kabel.
 
-In diesem Buch bringst du mit KI einen Lebensbereich nach dem anderen auf ein neues Level. Jeder Bereich ist ein Blütenblatt deines Lebensrads, und am Ende jedes Kapitels blüht deine Blume ein Stück weiter auf. Der erste Schritt ist der kleinste. Du lernst ChatGPT kennen.
+Der erste Schritt ist der kleinste. Du lernst ChatGPT kennen.
 
 ## Was ChatGPT ist und was es für dich tun kann
 
@@ -17,13 +17,13 @@ ChatGPT ist ein Programm, mit dem du chatten kannst, getippt oder gesprochen. Du
 
 Im Alltag heißt das zum Beispiel: Du lässt dir eine Mail an die Hausverwaltung formulieren, einen Wochenplan für fünf Menschen mit sechs Terminen sortieren oder erklären, was der Brief vom Amt eigentlich von dir will. Du fotografierst den Kühlschrank, und aus zwei Eiern, einem halben Brokkoli und einem Stück Feta wird ein Abendessen, ohne dass die KI dabei kichert. Du bekommst Geschenkideen, Packlisten und eine zweite Sicht auf eine knifflige Entscheidung. Auf Wunsch malt es dir sogar eine Geburtstagskarte mit dem Hund im Ballonkleid.
 
-Der Kleinkram wandert zu deiner KI, damit du Platz hast für den Teil des Lebens, der Applaus verdient.
+Die Routineaufgaben wandern zu deiner KI, damit du Platz hast für den Teil des Lebens, der Applaus verdient.
 
 ## Wie du ChatGPT bekommst
 
 Lade dir die ChatGPT-App aufs Smartphone oder öffne die Website im Browser, ganz wie es dir lieber ist. Du legst ein Konto an, mit deiner E-Mail-Adresse, und schon kann es losgehen. Die Grundversion kostet nichts. Sie hat Grenzen, die du im Alltag kaum merkst, und für den Anfang reicht sie völlig. Alles in diesem Buch funktioniert genauso mit jeder anderen KI, die du gern nutzt.
 
-Du musst dafür kein Technikprofi sein, ein bisschen Neugier genügt. Tippe deine Frage einfach ein, oder tippe auf das Mikrofon und sprich sie hinein. Wer beim Kochen, im geparkten Auto oder auf dem Sofa mit hochgelegten Füßen lieber redet als tippt, wird den Sprachmodus lieben. Dein Daumen wird es dir danken.
+Ein bisschen Neugier genügt völlig. Tippe deine Frage einfach ein, oder tippe auf das Mikrofon und sprich sie hinein. Wer beim Kochen, im geparkten Auto oder auf dem Sofa mit hochgelegten Füßen lieber redet als tippt, wird den Sprachmodus lieben. Dein Daumen wird es dir danken.
 
 Noch bequemer wird es mit Wispr Flow, einer App, die aufschreibt, was du sagst, in Mails, Chats und Notizen. Sie glättet den Text und streicht die Ähms und Füllwörter. Du diktierst Ideen beim Spazierengehen, und dein Assistent sortiert sie später für dich. Auch Fotos kannst du deiner KI zeigen, etwa den Kleiderschrank, das Wohnzimmer oder den Brief, den du schon dreimal gelesen und nicht verstanden hast. Sie sieht hin und antwortet.
 
@@ -31,7 +31,7 @@ Noch bequemer wird es mit Wispr Flow, einer App, die aufschreibt, was du sagst, 
 
 Der beste Einstieg ist eine kleine Frage, bei der du sofort merkst, ob die Antwort stimmt. Frag morgens, ob du heute einen Schirm brauchst. Frag, was du mit einem halben Sack Kartoffeln anstellen kannst, oder wie lange ein hartgekochtes Ei wirklich braucht. Die Antwort kommt prompt, ohne dass die KI vorwurfsvoll auf deine Wetter-App blickt.
 
-Probier danach eine Frage, die ein bisschen mehr verlangt. An vollen Tagen hilft sie dir, den Kopf zu sortieren, und genau darum geht es in diesem Buch. Du bekommst damit in zwei Minuten einen Atemrhythmus und eine Frage, die dir den Faden zurückgibt.
+Probier danach eine Frage, die ein bisschen mehr verlangt. An vollen Tagen hilft sie dir, den Kopf zu sortieren. Du bekommst damit in zwei Minuten einen Atemrhythmus und eine Frage, die dir den Faden zurückgibt.
 
 **Prompt:**
 
@@ -75,17 +75,13 @@ Sensible Daten wie Gesundheitsdaten, Kontonummern und Passwörter bleiben drauß
 
 ## Die tägliche Frage: Training fürs Mindset
 
-Ein Spaziergang trainiert die Beine, und eine tägliche Frage trainiert dein Mindset. Sie lenkt deinen Blick vom Was-ist-noch-alles-zu-tun auf das, was du selbst gestalten kannst. Frag dich morgens, bevor die Welt ihre Wünsche anmeldet, diese eine Frage:
-
-*Welche kleine Entscheidung kannst du heute treffen, auf die du in einem Jahr stolz bist?*
-
-Du kannst sie dir beim Kaffee selbst stellen oder deine KI darum bitten:
+Ein Spaziergang trainiert die Beine, und eine tägliche Frage trainiert dein Mindset. Sie lenkt deinen Blick vom Was-ist-noch-alles-zu-tun auf das, was du selbst gestalten kannst. Die Frage nach der kleinen Entscheidung, auf die du in einem Jahr stolz bist, kennst du schon vom Morgen am Anfang des Buchs. Stell sie dir beim Kaffee, bevor die Welt ihre Wünsche anmeldet, oder lass deine KI jeden Tag eine neue finden:
 
 **Prompt:**
 
 > Stell mir eine einzige Frage, über die ich beim Kaffee nachdenken kann. Sie soll mich zu einer kleinen Entscheidung für heute bringen, auf die ich in einem Jahr stolz sein werde. Jeden Tag eine andere Frage.
 
-Du startest mit einem Gedanken, der dir gehört, bevor dir die Nachrichten das Herz schwer machen. Dabei bekommst du Rückfragen, zum Beispiel „Was würde dir heute gut tun?“ Das gibt dir einen Impuls ohne Tschakka und ohne Druck, eine Einladung, bei dir anzukommen. Wer will, kann daraus später eine feste Morgennachricht machen, die dein Assistent jeden Tag von selbst schickt. Wie das geht, steht als Bonus am Ende des Buchs.
+Du startest mit einem Gedanken, der dir gehört, bevor dir die Nachrichten das Herz schwer machen. Dabei bekommst du Rückfragen, zum Beispiel „Was würde dir heute gut tun?“ Das gibt dir einen Impuls ohne Tschakka und ohne Druck, eine Einladung, bei dir anzukommen. Wer will, kann daraus später eine feste Morgennachricht machen, die dein Assistent jeden Tag von selbst schickt. Die Anleitung dafür wartet ganz hinten bei den Extras.
 
 ## Wo die KI glänzt und wo sie aussteigt
 
@@ -109,7 +105,7 @@ Vielleicht hast du Sorge, dass KI zu viel kann, zu schnell und zu reibungslos. D
 
 Deine KI ist die Lichttechnikerin hinter der Bühne. Sie justiert Scheinwerfer, sortiert Kabel und sagt Bescheid, wenn der Auftritt in zehn Minuten beginnt. Was gespielt wird, entscheidest du. Sie schlägt vor, du streichst durch. Du fragst: „Wie kann ich mit dieser Entscheidung umgehen?“, und bekommst eine andere Sicht, die weder richtig noch falsch ist. Das ist oft alles, was es braucht, um eine Entscheidung wieder anzufassen. Die Richtung gibst du weiter vor, und sie leuchtet nur aus, was auf dem Weg liegt.
 
-Keine KI der Welt kann spüren, wie es in dir aussieht. Aber sie kann dir helfen, dich wieder an dein Gefühl zu erinnern, wenn du dich im Außen verlierst. Und irgendwann, wenn du zwischen Terminen und Alltagskleinkram kurz innehältst und denkst „Eigentlich hätte ich gern jemanden, der mir den Überblick sortiert“, hast du ihn längst, auch wenn es ein Werkzeug ist, das leise hilft.
+Keine KI der Welt kann spüren, wie es in dir aussieht. Aber sie kann dir helfen, dich wieder an dein Gefühl zu erinnern, wenn du dich im Außen verlierst. Und irgendwann, wenn du zwischen Terminen und Brotdosen kurz innehältst und denkst „Eigentlich hätte ich gern jemanden, der mir den Überblick sortiert“, hast du ihn längst, auch wenn es ein Werkzeug ist, das leise hilft.
 
 ## Zehn Einsatzbereiche mit Prompts
 
@@ -203,6 +199,6 @@ Du übst den Satz mit einem Gegenüber, das nicht beleidigt ist, wenn du ihn vie
 
 <!-- GLOWUP 10 -->
 
-Du hast dir die KI geholt, die ersten kleinen Fragen gestellt und gelernt, wie du so bestellst, dass etwas Brauchbares auf dem Teller landet. Dazu hast du ihr erzählt, wer du bist, und die tägliche Frage als Training für dein Mindset entdeckt. Dein Assistent ist startklar, und das erste Blütenblatt deiner Blume ist aufgegangen.
+Du hast dir die KI geholt, die ersten kleinen Fragen gestellt und gelernt, wie du so bestellst, dass etwas Brauchbares auf dem Teller landet. Dazu hast du ihr erzählt, wer du bist, und die tägliche Frage als Training für dein Mindset entdeckt. Dein Assistent ist startklar, und dein erster Erfolg ist damit verbucht.
 
-Jetzt fehlt noch die Frage, wohin es überhaupt gehen soll. Ein Navi bringt dich schließlich nur ans Ziel, wenn du weißt, wo du gerade stehst. Im nächsten Kapitel schaust du dir mit dem Lebensrad als Blüte an, wie es in jedem Lebensbereich um dich steht, und dein Assistent hilft dir, die Lücken zu sehen, die du bisher mit Kaffee zugedeckt hast.
+Jetzt fehlt noch die Frage, wohin es überhaupt gehen soll. Ein Navi bringt dich schließlich nur ans Ziel, wenn du weißt, wo du gerade stehst. Deshalb malst du gleich dein Lebensrad als Blüte aus und siehst, was schon gut läuft und wo noch Kaffee über den Lücken steht.

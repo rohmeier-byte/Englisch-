@@ -1,22 +1,18 @@
-*Wer nie auf die Landkarte schaut, wundert sich über jede Umleitung.*
+*Wo stehst du gerade? Ein Stift, fünf Minuten und deine KI zeigen es dir.*
 
 # Kapitel 2: Standortbestimmung: Dein Lebensrad
 
-Ab hier bekommt dein Leben einen Glow-up mit KI, Lebensbereich für Lebensbereich. Damit du weißt, wo du anfängst, schaust du zuerst, wo du gerade stehst.
+Drück dein Leben kurz auf Pause und schau von oben drauf, so wie aus dem Flugzeug auf eine Stadt. Du erkennst die Hauptstraße, das Industriegebiet und irgendwo ganz hinten den Park, in dem du seit drei Jahren nicht mehr warst.
 
-Drück dein Leben kurz auf Pause und schau von oben drauf, so wie aus dem Flugzeug auf eine Stadt. Du erkennst die Hauptstraße, das Industriegebiet und irgendwo ganz hinten den Park, in dem du seit drei Jahren nicht mehr warst. Läuft alles rund oder gibt es ein paar holprige Stellen?
+Meistens läuft es ungleich. Im Job rollt es, aber der Rücken meldet sich mit einer Beschwerde, die klingt wie ein Kündigungsschreiben. Das Konto sieht ordentlich aus, doch Freundinnen hörst du nur noch als Sprachnachricht, die du auf 1,5-facher Geschwindigkeit abspielst. Das ist völlig normal und eine prima Ausgangslage, denn was du siehst, kannst du verändern.
 
-Meistens läuft es ungleich. Im Job rollt es, aber der Rücken meldet sich mit einer Beschwerde, die klingt wie ein Kündigungsschreiben. Das Konto sieht ordentlich aus, doch Freundinnen hörst du nur noch als Sprachnachricht, die du auf 1,5-facher Geschwindigkeit abspielst. Oder die Wohnung ist ein Traum, nur du bist selten drin.
-
-Vielleicht kennst du das Gefühl, dass ein Bereich glänzt, während ein anderer auf der Strecke bleibt. Verändern lässt sich nur, was du gesehen hast, und zwar ohne Druck und mit Neugier. Wer weiß, wo er steht, kann gezielt kleine Dinge anstoßen, auch mit smarten Helfern, die den Alltag leichter machen.
-
-Genau dafür gibt es das Lebensrad. Es sieht aus wie eine Blüte mit sechs Blütenblättern, und du gibst jedem Blatt eine Zahl. Das war es schon. Niemand prüft das, niemand wertet es aus, und die Schulnote bekommst du auch nicht. Du brauchst einen Stift und fünf Minuten.
+Dafür gibt es das Lebensrad, ein bewährtes Werkzeug aus dem Coaching. Coachinnen nutzen es, um mit ihren Klientinnen sichtbar zu machen, wo sie zufrieden sind und wo sie sich mehr wünschen. Die Rolle der Coachin übernimmt hier deine KI: Sie stellt Fragen, sortiert deine Antworten und bleibt mit dir dran. Du brauchst nur einen Stift und fünf Minuten, und Schulnoten verteilt niemand.
 
 ## Die sechs Bereiche
 
-Jedes Blütenblatt steht für einen Lebensbereich. Bleibt ein Blatt mickrig, hängt die ganze Blüte schief. Deshalb schauen wir uns alle sechs an, und zwar in der Reihenfolge, in der sie in diesem Buch drankommen.
+Dein Lebensrad ist eine Blüte, und jedes ihrer sechs Blätter steht für einen Lebensbereich. Erst zusammen ergeben sie das ganze Bild.
 
-**1. Gesundheit und Energie**. Schlaf, Bewegung, Essen und der Zustand deines Akkus um 15 Uhr. Dieser Bereich ist der Boden, auf dem der Rest steht.
+**1. Gesundheit und Energie**. Schlaf, Bewegung, Essen und die Frage, wie viel um 15 Uhr noch in dir steckt.
 
 **2. Beruf und Geld**. Macht dir deine Arbeit Sinn, und reicht, was am Monatsende übrig bleibt? Auch die Frage, was du dir bei Geld seit Jahren einredest, gehört hierher.
 
@@ -53,7 +49,7 @@ Gesucht ist der kleinste Schritt. Bei Schlaf kann das heißen: Handy abends in d
 
 ## KI im Einsatz
 
-Wenn du deine Zahlen hast, kann dein Assistent daraus eine Reihenfolge machen. Er sieht, wo mehrere schwache Bereiche zusammenhängen, und schlägt vor, womit du anfängst. Das spart dir die Grübelrunde und gibt deinem Glow-up eine Route.
+Jetzt beginnt die Coachingstunde. Aus deinen Zahlen macht dein Assistent eine Reihenfolge. Er sieht, wo mehrere schwache Bereiche zusammenhängen, und schlägt vor, womit du anfängst. Das spart dir die Grübelrunde und gibt deinem Glow-up eine Route.
 
 **Prompt:**
 
@@ -63,10 +59,12 @@ Du bekommst eine begründete Reihenfolge und einen ersten Schritt, den du ohne V
 
 Du musst dem Vorschlag nicht folgen. Wenn dein Gefühl sagt, dass Zuhause vor Gesundheit kommt, hat dein Gefühl in deinem Leben Hausrecht. Sag das deinem Assistenten einfach, und er sortiert neu.
 
+Damit aus der Zahl eine Veränderung wird, trag dir einen Termin in vier Wochen in den Kalender ein. Dann erzählst du deiner KI, was geklappt hat, und überlegst mit ihr den nächsten kleinen Schritt. Auch ein halber Punkt mehr ist ein Grund, dir auf die Schulter zu klopfen.
+
 ## Dein Glow-up-Level
 
 <!-- GLOWUP 20 -->
 
-Du hast dein Leben aus der Vogelperspektive angeschaut, sechs Blütenblätter ausgemalt und für jeden Bereich den kleinsten Schritt aufgeschrieben. Dein Assistent hat daraus eine Reihenfolge gebaut, die du nach deinem Gefühl umsortieren darfst.
+Dein Startpunkt steht. Du hast sechs Blätter ausgemalt, für jeden Bereich den kleinsten Schritt notiert und mit deiner KI eine erste Reihenfolge gefunden, die du nach Gefühl umbauen darfst.
 
-Stell dir dein Leben als Garten vor. Manche Ecken blühen schon, andere brauchen ein bisschen Liebe, und wir gehen jetzt durch jeden Bereich und pimpen ihn auf, bis dein Garten strahlt. Du musst nicht alles auf einmal gießen. Also Gießkanne kurz abstellen, durchatmen und auf den Boden schauen, denn ohne nährstoffreiche Erde vertrocknet selbst die schönste Blüte. Deshalb beginnen wir mit dem, was dich trägt, mit deiner Gesundheit und Energie.
+Jetzt geht es der Reihe nach durch die Lebensbereiche. Den Anfang machen Gesundheit und Energie. Danach folgen Beruf und Geld, Beziehungen, Zuhause, Entwicklung, Achtsamkeit, Manifestation und zum Schluss Weiblichkeit und Werte. Also Stift weglegen, einmal tief durchatmen und bei dem anfangen, was dich jeden Tag trägt.
