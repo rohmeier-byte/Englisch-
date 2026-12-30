@@ -1,8 +1,9 @@
-*Du bist hier, um dein eigenes Licht anzuknipsen. Den Schalter hast du längst gefunden.*
+*Du hast viel ausprobiert.
+Behalte, was dich zum Strahlen bringt.*
 
 # Danke: Dein Licht bleibt an
 
-Du hast dich durch Körper, Job und Geld, Beziehungen, Zuhause, Entwicklung, Achtsamkeit, Manifestation und Weiblichkeit gearbeitet. Du hast Prompts ausprobiert, bei denen du anfangs skeptisch die Augenbraue gehoben hast, und dein Assistent kennt inzwischen Dinge über dich, die nicht mal deine Schwester weiß. Jeder Lebensbereich hat einen Glow-up bekommen, und das Beste daran ist, dass es sich im Alltag leicht anfühlt.
+Du hast dich durch Körper, Job und Geld, Beziehungen, Zuhause, Entwicklung, Achtsamkeit, Manifestation und Weiblichkeit gearbeitet. Du hast Prompts ausprobiert, bei denen du anfangs skeptisch warst, und dein Assistent kennt inzwischen Dinge über dich, die nicht mal deine Schwester weiß. Jeder Lebensbereich hat ein Upgrade bekommen, und am schönsten ist, dass es sich im Alltag leicht anfühlt.
 
 Dieses Buch endet hier, dein Weg geht weiter. Du bist nicht mehr dieselbe Frau wie auf der ersten Seite. Irgendwo unterwegs hat sich eine Tür geöffnet, vielleicht durch eine Idee, vielleicht durch einen Moment, in dem du gedacht hast: Das probiere ich aus. Vielleicht hast du gemerkt, dass dein Bauchgefühl genauso viel wert ist wie jede Auswertung. Vielleicht hast du entdeckt, dass KI dir Zeit für das schenkt, was dich menschlich macht. Oder du hast beim Ausprobieren ein bisschen mehr Vertrauen in dich gefunden.
 

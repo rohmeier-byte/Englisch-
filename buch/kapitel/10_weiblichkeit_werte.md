@@ -1,12 +1,13 @@
-*Am Ende erinnert sich jeder daran, wie du mit Menschen umgegangen bist.*
+*Finde heraus, was dir wichtig ist.
+Danach fällt dir jedes Ja und jedes Nein leichter.*
 
 # Kapitel 10: Weiblichkeit, Werte und Wirkung
 
-Jetzt steigen wir in den letzten Lebensbereich ein, in Weiblichkeit, Werte und Wirkung, und verschaffen auch ihm mit KI einen Glow-up. Er ist die Mitte der Blüte, das „DU“, das alle Blätter zusammenhält. Wer sich vorher mit Manifestation beschäftigt hat, weiß ja schon: Ein Wunsch trägt nur, wenn die Frau dahinter zu ihm steht.
+Ein Blütenblatt fehlt noch, und es sitzt genau in der Mitte. Weiblichkeit, Werte und Wirkung bilden den letzten Bereich, das „DU“, um das sich alles andere dreht. Deine KI hilft dir hier, Sätze zu finden und zu üben, die nach dir klingen.
 
 Dienstag, 9:40 Uhr, Meeting. Du hast einen Gedanken, und er ist gut. Du holst Luft, öffnest den Mund und hörst dich sagen: „Ich weiß nicht, ob das jetzt passt, aber vielleicht könnte man eventuell …“ Drei Sekunden später sagt der Kollege von gegenüber exakt deinen Gedanken, nur im Indikativ und mit Ausrufezeichen in der Stimme. Alle nicken. Jemand sagt „Super Idee“. Du nickst auch, denn was bleibt dir übrig.
 
-Kennst du das Gefühl, an dem vorbeizuleben, was dich eigentlich ausmacht? Du funktionierst, erfüllst Erwartungen, machst deinen Job, und trotzdem bleibt etwas auf der Strecke: du. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Bei vielen stammt das Muster aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, charmant, fleißig, aber bitte nicht zu laut. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dich dabei selbst verlierst.
+Kennst du das Gefühl, an dem vorbeizuleben, was dich eigentlich ausmacht? Du funktionierst, erfüllst Erwartungen, machst deinen Job, und trotzdem bleibt etwas auf der Strecke: du. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Bei vielen stammt das Muster aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, charmant, fleißig, aber bitte nicht zu laut. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dich dabei selbst verlierst. Dagegen hilft eine kurze Pause vor jeder Zusage, mit der Frage, was du selbst gerade willst.
 
 Wonach du dich sehnst, ist meistens klein und konkret. Du willst nein sagen, wo du dich sonst kleinmachst. Du willst deiner Kreativität wieder Platz geben, auch wenn sie in keiner Kennzahl auftaucht. Du willst im Meeting sagen, was du denkst, auch wenn es nicht bestellt wurde. Selbstverwirklichung klingt groß, im Alltag ist sie ein Satz, der endlich ohne Entschuldigung herauskommt.
 
@@ -16,7 +17,7 @@ Dein Assistent nimmt dir Sortierarbeit ab, hört dir beim Üben zu und gibt dir 
 
 Beantworte die Fragen schnell und ohne Publikum.
 
-- Wann hast du zuletzt „Entschuldigung, nur kurz“ gesagt, obwohl du gar nichts zu entschuldigen hattest?
+- Wie oft rutscht dir „Entschuldigung, nur kurz“ heraus, obwohl du gar nichts zu entschuldigen hast?
 - Welchen Satz hast du diese Woche verschluckt, weil er jemandem hätte unangenehm sein können?
 - Bei welcher Entscheidung weißt du eigentlich längst, was du willst, fragst aber trotzdem noch drei Leute?
 - Was würdest du heute anders machen, wenn du dir selbst mehr vertraust als den Erwartungen anderer?
@@ -25,13 +26,13 @@ Hast du bei zwei Fragen genickt, ist dieses Kapitel für dich gebaut.
 
 ## Selbstverwirklichung: das Leben, das zu dir passt
 
-Im Alltag sieht Selbstverwirklichung meistens aus wie ein freier Dienstagabend. Du sagst nein zu der Aufgabe, die eigentlich jemand anderem gehört. Du gibst deiner Kreativität einen Termin im Kalender.
+Im Alltag sieht Selbstverwirklichung meistens aus wie ein freier Dienstagabend. Die Aufgabe, die eigentlich jemand anderem gehört, geht zurück an den Absender. Deine Kreativität bekommt einen Termin im Kalender.
 
 Das Anpassen hat Gründe, und es hat dich weit gebracht. Es muss nur nicht für immer so bleiben. Selbstverwirklichung heißt für uns, deine Bedürfnisse ernst zu nehmen, ohne dafür eine Rechtfertigung zu schreiben. Erfolg so zu definieren, dass er sich für dich gut anfühlt. Grenzen zu setzen, auch wenn sie nicht allen gefallen. Menschen zu wählen, die mit dir wachsen wollen, und auf dein Bauchgefühl zu hören.
 
 Du musst dafür nicht auf die nächste Gelegenheit warten. Schreib dir heute auf, was du brauchst, und zwar vor der Frage, was andere erwarten. Plane deine Woche so, dass deine Kraft bis zum Donnerstag reicht und am Freitag sogar noch ein Rest übrig ist.
 
-Hier kommt dein Assistent ins Spiel. Er hat keinen Chef, den er beeindrucken muss, und er ist um 23 Uhr noch wach.
+Hier kommt dein Assistent ins Spiel. Er hat keinen Chef, den er beeindrucken muss, und hört dir auch beim fünften Anlauf zu.
 
 ## KI im Einsatz: den Satz üben
 
@@ -41,7 +42,7 @@ Ein Satz sitzt erst, wenn er einmal laut durch deinen Mund gegangen ist. Deshalb
 
 > Ich möchte in einem Meeting am Donnerstag ansprechen, dass das Projekt seit drei Wochen ohne klare Zuständigkeiten läuft, und die Leitung für den Kundenteil übernehmen. Mein Problem: Ich entschuldige mich und benutze Konjunktive. Formuliere mir drei Versionen eines klaren Satzes, kurz genug für eine Atemlänge. Spiel danach den Kollegen, der mir widerspricht, und sag mir nach jeder Runde, wo ich mich wieder kleingemacht habe.
 
-Du bekommst drei Satzvarianten und ein Gegenüber, das dich nicht ausbremst. Sprich den Prompt und deine Antworten ruhig laut ein, auf dem Sofa, im Auto oder in der Küche, wenn niemand zuhört.
+So hast du drei Satzvarianten und ein Gegenüber, das dich nicht ausbremst. Sprich den Prompt und deine Antworten ruhig laut ein, auf dem Sofa, im Auto oder in der Küche, wenn niemand zuhört.
 
 Deine KI kann sich merken, wer du bist und was dir wichtig ist, und sie kennt dich nur so gut, wie du ihr von dir erzählst. Mit dieser Frage bekommst du den Blick von außen, den dir sonst nur die beste Freundin gibt.
 
@@ -67,7 +68,7 @@ Ein kleiner Satz am Morgen ist Zähneputzen für dein Mindset. Er erinnert dich 
 
 > Richte mir eine tägliche Aufgabe ein: Jeden Morgen um 8:00 Uhr schickst du mir einen einzigen kurzen Satz, der mir hilft, mit einer unperfekten Version loszulegen. Warten gilt nicht. Der Ton soll freundlich und ein bisschen frech sein, ohne Kalenderspruch-Kitsch.
 
-Du bekommst jeden Morgen eine kleine Erlaubnis in den Posteingang. Wie geplante Aufgaben funktionieren, steht als Bonus am Ende des Buchs.
+Du bekommst jeden Morgen eine kleine Erlaubnis in den Posteingang. Wie du geplante Aufgaben einrichtest, zeigen dir die Extras weiter hinten Schritt für Schritt.
 
 ## Empowerment: Haltung für Alltag und Dienstag
 
@@ -99,7 +100,7 @@ Solche Fragen holen dich zu dir zurück, weil sie dich nach dem Warum fragen. Da
 
 > Stell mir drei Fragen, eine nach der anderen, und frag dabei nach dem, was ich erschaffen möchte. Danach beschreibst du mir einen Tag, an dem ich abends alles Wichtige erledigt habe und mich auch gut fühle. Zum Schluss nennst du drei Gedanken, die mich klein halten, und wie ich denken würde, wenn ich mir vertraue.
 
-Du bekommst einen Tag, den du dir wünschst, und drei Gedanken, die du ab sofort misstrauisch beäugen kannst.
+Heraus kommt ein Tag, den du dir wünschst, und drei Gedanken, die du ab sofort misstrauisch beäugen kannst.
 
 ## Werte: dein persönlicher Algorithmus des Guten
 
@@ -117,7 +118,7 @@ Werte sind der Kompass für Entscheidungen, und die meisten haben ihn noch nie a
 
 > Führe mich durch eine Übung, mit der ich meine drei wichtigsten Werte herausfinde. Stell mir eine Frage nach der anderen und warte jeweils auf meine Antwort. Am Ende fasst du die Werte zusammen und schlägst mir pro Wert eine konkrete Handlung für diese Woche vor.
 
-Am Ende liegen drei Werte und drei Handlungen auf dem Tisch.
+Danach liegen drei Werte und drei Handlungen auf dem Tisch.
 
 ## Freundlichkeit: unterschätzt und unbequem effektiv
 
@@ -143,7 +144,7 @@ Du bekommst einen Entwurf, den du in fünf Minuten in deine Worte bringst.
 
 ## Führen mit Herz und Strategie
 
-Viele Frauen erzählen, dass sie in Gesprächen Zusammenhänge erfassen, bevor andere merken, dass es einen gibt. Sie stellen die Fragen, die keiner stellen will, und bringen Struktur ins Projekt mit, dazu Snacks und Seelensupport. Das gilt längst nicht für alle und nicht nur für Frauen. Wo es zutrifft, ist es eine Stärke, die in einer Welt voller schneller Antworten gebraucht wird.
+Manche Frauen erfassen in Gesprächen Zusammenhänge, bevor andere merken, dass es einen gibt. Sie stellen die Fragen, die keiner stellen will, und bringen Struktur ins Projekt mit, dazu Snacks und Seelensupport. Das gilt längst nicht für alle und nicht nur für Frauen. Wo es zutrifft, ist es eine Stärke, die in einer Welt voller schneller Antworten gebraucht wird.
 
 Auftreten besteht aus Kleinigkeiten. Beginne die Mail mit deiner Bitte, die drei Sätze Vorrede kannst du streichen. Lass deine Stimme am Satzende unten, wo sie bei einer Aussage hingehört. Sag „Ich schlage vor“ und lass „eigentlich“ und „vielleicht“ im Schrank. Das lässt sich alles üben, am besten zuerst im Chat.
 
@@ -161,13 +162,13 @@ Außerdem übte sie mit dem Assistenten ihren Meeting-Satz, bis er in eine Ateml
 
 Heute verkauft sie ihre Karten an Freundinnen, Kolleginnen und deren Kolleginnen. Das Extra-Einkommen ist klein, aber es gehört ihr. Ihr Partner weiß inzwischen, dass dienstags ab 20 Uhr der Küchentisch besetzt ist.
 
-## Mini-Action: dein 7-Tage-Glow-up
+## Mini-Action: deine sieben Tage
 
 Heute nur eine Sache. Zehn Minuten am Tag passen auch in einen vollen Kalender und machen aus guten Vorsätzen eine Gewohnheit. Gib deinem Assistenten diesen Prompt:
 
 **Prompt:**
 
-> Erstelle mir eine 7-Tage-Glow-up-Routine mit Spaß, Motivation und ohne Klosterpflicht. Pro Tag eine kleine Aufgabe, höchstens zehn Minuten.
+> Erstelle mir eine Routine für sieben Tage mit Spaß, Motivation und ohne Klosterpflicht. Pro Tag eine kleine Aufgabe, höchstens zehn Minuten.
 
 Das hat unser Assistent vorgeschlagen, und wir lassen es hier stehen:
 
@@ -195,6 +196,6 @@ Du bekommst fünf Gedanken und eine Übung. Danach weißt du, ob das Buch auf de
 
 <!-- GLOWUP 100 -->
 
-Du hast deinen Satz fürs Meeting geübt, bis er in eine Atemlänge passt, ein Nein formuliert, das dein Magen mittragen kann, und deine drei wichtigsten Werte auf den Tisch gelegt. Damit ist die Mitte der Blüte fertig, und mit ihr alle Blätter: Körper, Job und Geld, Beziehungen, Zuhause, Entwicklung, Achtsamkeit und Manifestation haben ihren Glow-up bekommen. Du stehst auf Glow-up-Level 100.
+Du hast deinen Satz fürs Meeting geübt, bis er in eine Atemlänge passt, ein Nein formuliert, das dein Magen mittragen kann, und deine drei wichtigsten Werte auf den Tisch gelegt. Damit ist die Mitte der Blüte fertig, und alle Blätter drumherum leuchten mit, vom Körper bis zu deinen Wünschen. Dein Balken steht auf 100.
 
-Und jetzt? Jetzt fängt das eigentliche Leben mit diesem Wissen an, mit kleinen Routinen und Prompts, die zu dir passen. Auf den nächsten Seiten findest du einen Ausblick, deinen 30-Tage-Glow-up-Plan, eine Toolbox mit den besten Prompts zum Nachschlagen und einen Bonus mit Extras für alle, die Lust auf mehr haben.
+Und jetzt? Jetzt fängt das eigentliche Leben mit diesem Wissen an, mit kleinen Routinen und Prompts, die zu dir passen. Auf den nächsten Seiten findest du einen Ausblick, einen Plan für dreißig Tage, eine Toolbox mit den besten Prompts zum Nachschlagen und Extras für alle, die Lust auf mehr haben.

@@ -4,11 +4,11 @@
 
 ## Was nach dem Buch bleibt
 
-Das Buch ist ausgelesen, und vermutlich liegt irgendwo ein Handy mit deutlich mehr Chatverläufen als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich geduldiger Gesprächspartner ist, der um 23 Uhr noch Zeit hat.
+Das Buch ist ausgelesen, und vermutlich liegt irgendwo ein Handy mit deutlich mehr Chatverläufen als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich ausdauernder Gesprächspartner ist, auch um 23 Uhr.
 
-Damit dieser Schwung sich hält, helfen dir Gewohnheiten, die in den Alltag passen. Je genauer du beschreibst, was du willst, desto besser wird die Antwort. Gib deiner KI eine Rolle, zum Beispiel Kommunikationstrainerin, Planerin oder Sparringspartnerin, und sag dazu, wie sie klingen soll: sachlich, herzlich oder mit einem Augenzwinkern. Wenn die Antwort nicht passt, schreib einfach „Kürzer“ oder „Freundlicher“. Dein Assistent ist weder beleidigt noch müde, und er hat den ganzen Abend Zeit.
+Damit dieser Schwung sich hält, helfen dir Gewohnheiten, die in den Alltag passen. Je genauer du beschreibst, was du willst, desto besser wird die Antwort. Gib deiner KI eine Rolle, zum Beispiel Kommunikationstrainerin, Planerin oder Ideengeberin, und sag dazu, wie sie klingen soll: sachlich, herzlich oder mit einem Augenzwinkern. Wenn die Antwort nicht passt, schreib einfach „Kürzer“ oder „Freundlicher“. Dein Assistent ist weder beleidigt noch müde, und er bleibt geduldig bis zur letzten Korrektur.
 
-Eine Sache gehört trotzdem in deine eigenen Hände. Deine KI kennt Muster und liefert Vorschläge, die Wahrheit über dein Leben kennst nur du. Bei Gesundheit, Geld und großen Lebensentscheidungen bleibt dein eigener Kompass die letzte Instanz. Prüfe, was du liest, und entscheide dann selbst, mit KI an deiner Seite.
+Eine Sache gehört trotzdem in deine eigenen Hände. Deine KI kennt Muster und liefert Vorschläge, die Wahrheit über dein Leben kennst nur du. Bei Gesundheit, Geld und großen Lebensentscheidungen bist du die letzte Instanz. Prüfe, was du liest, und entscheide dann selbst, mit KI an deiner Seite.
 
 Damit es sofort weitergeht, folgen ein Plan für die ersten dreißig Tage und eine Toolbox mit den besten Prompts zum Nachschlagen.
 
@@ -56,7 +56,7 @@ Der Plan holt das Gelernte in deinen Alltag, Lebensbereich für Lebensbereich, i
 - [ ] Tag 27: Such dir pro Wert eine Handlung für die nächste Woche aus.
 - [ ] Tag 28: Rückblick. Welcher Lebensbereich hat sich am meisten verändert?
 - [ ] Tag 29: Wähle den Bereich, den du als Nächstes vertiefen willst, und plane ihn im Kalender ein.
-- [ ] Tag 30: Gönn dir etwas Schönes, ohne vorher etwas dafür geleistet zu haben.
+- [ ] Tag 30: Feiere deinen Monat mit etwas, das dir richtig Freude macht.
 
 ## Deine Prompt-Toolbox
 
@@ -118,11 +118,11 @@ Dieser Prompt schickt dir jeden Abend eine einzige Aufgabe zum Entrümpeln, die 
 
 ### Persönliche Entwicklung
 
-Hier übernimmt deine KI die Rolle der Sparringspartnerin und hakt nach, wenn du ausweichst.
+Hier fordert dich deine KI heraus und bleibt dran, wenn du ausweichst.
 
 **Prompt:**
 
-> Du bist meine Sparringspartnerin für persönliche Entwicklung. Stell mir nacheinander zehn Fragen, mit denen ich herausfinde, was ich im Leben will. Warte nach jeder Frage auf meine Antwort und hak nach, wenn ich ausweiche.
+> Du bist meine Sparringspartnerin für persönliche Entwicklung. Finde mit mir in zehn Fragen heraus, was ich im Leben will. Stell immer nur eine, warte auf meine Antwort und hak nach, wenn ich ausweiche.
 
 ### Achtsamkeit und Intuition
 

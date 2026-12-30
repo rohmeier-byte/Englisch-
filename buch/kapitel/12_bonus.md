@@ -1,8 +1,8 @@
 *Ein bisschen Technik, ein bisschen Mut und ein Kaffee reichen für den Anfang.*
 
-# Bonus: Extras für deinen Glow-up
+# Bonus: Extras für dich
 
-Hier findest du Zugaben für alle, die Lust auf mehr haben: eine Morgennachricht, die von selbst kommt, eine Geschäftsidee mit Rückenwind, einen persönlichen Coach in deiner KI und Lou, unsere digitale Coachin.
+Hier findest du Zugaben für alle, die Lust auf mehr haben: eine Morgennachricht, die von selbst kommt, eine Geschäftsidee zum Ausprobieren, einen persönlichen Coach in deiner KI und Lou, unsere digitale Coachin.
 
 ## Deine Morgennachricht
 
@@ -32,7 +32,7 @@ Falls du kein Abo hast, hilft ein Trick. Leg im Handy eine feste Erinnerung für
 
 ## Deine Geschäftsidee mit KI
 
-Manche Frauen wollen neben dem Job etwas Eigenes aufbauen, andere gleich ganz selbstständig werden. Beides fängt mit einer Idee an, und da hilft deine KI als Sparringspartnerin, die nie müde wird. Sie stellt dir Fragen, auf die du allein nicht gekommen wärst, spielt die kritische Freundin und bereitet Texte vor, die du danach in deinen Worten abrundest. Entscheiden und verkaufen tust du selbst. Je genauer du ihr erzählst, wer du bist und wie viel Zeit du hast, desto besser passen die Antworten. Und wenn dir ein Vorschlag nicht gefällt, sagst du es, dann liefert sie den nächsten.
+Manche Frauen wollen neben dem Job etwas Eigenes aufbauen, andere gleich ganz selbstständig werden. Beides fängt mit einer Idee an, und da hilft deine KI als Ideenpartnerin, die nie müde wird. Sie stellt dir Fragen, auf die du allein nicht gekommen wärst, spielt die kritische Freundin und bereitet Texte vor, die du danach in deinen Worten abrundest. Entscheiden und verkaufen tust du selbst. Je genauer du ihr erzählst, wer du bist und wie viel Zeit du hast, desto besser passen die Antworten. Und wenn dir ein Vorschlag nicht gefällt, sagst du es, dann liefert sie den nächsten.
 
 Als Beispiel begleitet uns Ulrike. Sie backt seit zwanzig Jahren Torten für Kindergeburtstage in der Nachbarschaft und fragt sich, ob daraus mehr werden kann. Setz an ihre Stelle dich, mit deinem Backen, Nähen, Organisieren oder was du am besten kannst.
 
@@ -86,13 +86,13 @@ Damit hast du Text für den Start. Trau dich, ihn abzuschicken, bevor die Torte 
 
 Bevor du die erste Torte verkaufst, klär Gewerbeanmeldung und Steuern bei deiner Gemeinde oder deinem Finanzamt. Dieses Buch gibt dazu keine Rechtsberatung.
 
-## Dein eigener Glow-up-Coach
+## Dein eigener Coach
 
 Du kannst dir in deiner KI einen persönlichen Coach anlegen, der dich in allen Lebensbereichen weiter begleitet. Er kennt deine Ziele, redet in deinem Ton mit dir und fragt so, wie es dir guttut. Dazu gibst du ihm einmal Rolle, Ton, Ziele und die Art der Fragen mit. Die Ziele sind die aus deiner Blüte, die Beispiele hier sind zum Austauschen da.
 
 **Prompt:**
 
-> Du bist ab jetzt mein persönlicher Glow-up-Coach. Sprich mich mit du an, freundlich, klar und mit einem Augenzwinkern, ohne Floskeln. Meine Ziele: mehr Bewegung im Alltag, im Job eine Gehaltsverhandlung wagen, am Wochenende Zeit für Freundinnen und abends zwanzig Minuten Ruhe. Stell mir pro Gespräch höchstens drei Fragen, erst nach meinem Gefühl, dann nach dem nächsten kleinen Schritt. Frag mich am Ende, was ich bis morgen konkret tue, und erinnere mich beim nächsten Mal daran.
+> Du bist ab jetzt mein persönlicher Coach. Sprich mich mit du an, freundlich, klar und mit einem Augenzwinkern, ohne Floskeln. Meine Ziele: mehr Bewegung im Alltag, im Job eine Gehaltsverhandlung wagen, am Wochenende Zeit für Freundinnen und abends zwanzig Minuten Ruhe. Stell mir pro Gespräch höchstens drei Fragen, erst nach meinem Gefühl, dann nach dem nächsten kleinen Schritt. Frag mich am Ende, was ich bis morgen konkret tue, und erinnere mich beim nächsten Mal daran.
 
 In vielen KIs lässt sich dieser Text als eigenes Projekt oder als dauerhafte Anweisung speichern. Dann musst du ihn nicht jedes Mal neu einfügen, und dein Coach meldet sich beim nächsten Gespräch schon mit dem Wissen von gestern. Alle paar Wochen bittest du ihn, mit dir zu prüfen, was sich getan hat und welches Blütenblatt wieder Aufmerksamkeit braucht. So bleibt dein Glow-up eine Gewohnheit und lebt weiter, wenn die guten Vorsätze längst im Altpapier liegen.
 

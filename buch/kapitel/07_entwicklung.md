@@ -1,13 +1,13 @@
-*Du bist schon da.
-Es fehlt nur der Mut, dich zu zeigen.*
+*Wachsen geht auch in kleinen Schritten.
+Deine KI fragt nach, bis du den ersten kennst.*
 
 # Kapitel 7: Persönliche Entwicklung
 
-Dein Zuhause ist aufgeräumt, dein Umfeld gibt dir Rückenwind, und der Küchentisch sieht endlich aus wie ein Möbelstück. Jetzt steigen wir in den nächsten Lebensbereich ein, in deine persönliche Entwicklung. Auch ihr verschaffen wir mit KI einen Glow-up, denn das schönste Zuhause nützt wenig, wenn du dich selbst noch im Karton mit der Aufschrift „Irgendwann“ verstaut hast.
+Dein Vorsatz vom Januar wartet noch, leicht eingestaubt, irgendwo zwischen Fitnessstudio-Vertrag und Spanischkurs. Jetzt darf er raus, denn nun ist deine persönliche Entwicklung dran. Deine KI hilft dir, aus dem guten Vorhaben einen ersten Schritt für diese Woche zu machen.
 
 Sonntag, 21:40 Uhr. Die Wäsche liegt (ungefähr) im Schrank, und du sitzt auf dem Sofa mit dem Gefühl, dass irgendwas fehlt. Im Kühlschrank liegt es nicht, im Terminkalender auch nicht. Es fehlt in der Rubrik „Ich“.
 
-Vielleicht gehörst du zu denen, die sagen: „Persönliche Entwicklung? Klingt anstrengend. Ich bleibe einfach, wie ich bin.“ Oder du denkst: „Ich will wachsen, Neues lernen, mutiger werden, meine Träume verwirklichen. Aber wo fange ich an?“ Vor drei Jahren hast du dir vorgenommen, mehr aus deinen Talenten zu machen. Seither setzt du sie vor allem für Wäscheberge, Elternabende und das Weiterleiten fremder Probleme ein. Dein Vorsatz liegt irgendwo zwischen Fitnessstudio-Vertrag und Spanischkurs.
+Vielleicht gehörst du zu denen, die sagen: „Persönliche Entwicklung? Klingt anstrengend. Ich bleibe einfach, wie ich bin.“ Oder du denkst: „Ich will wachsen, Neues lernen, mutiger werden, meine Träume verwirklichen. Aber wo fange ich an?“ Deine Talente sind derweil gut beschäftigt, mit Wäschebergen, Elternabenden und dem Weiterleiten fremder Probleme.
 
 Persönliche Entwicklung klingt nach Seminar im Tagungshotel, nach Räucherstäbchen und Menschen, die „Ich bin im Fluss“ sagen. Dabei gehört sie jeder, die sich ein Leben mit Freude und Selbstvertrauen wünscht, auch ohne Vorstandsposten. Du musst weder den Job kündigen noch barfuß über Kohlen laufen. Es reicht, ab und zu die Frage zu stellen, die dein Alltag sonst übertönt: Was will ich eigentlich?
 
@@ -28,7 +28,7 @@ Die letzte Frage ist die wichtigste. 1 heißt, du fühlst dich fremdgesteuert un
 
 Du lernst dich besser kennen: deine Stärken, deine Muster, die Stellen, an denen du dir selbst ein Bein stellst. Dazu gehört, in schwierigen Phasen nicht auseinanderzufallen. Und du baust dir ein Leben, das nach dir aussieht, auch wenn Schwiegermutter, Chef und Instagram andere Pläne haben.
 
-Der Alltag läuft dabei gern auf Autopilot. Du fährst den gleichen Weg zur Arbeit, bestellst die gleiche Pizza und führst die gleichen Diskussionen über die Spülmaschine. Irgendwann merkst du, dass du seit Monaten nichts Neues über dich erfahren hast.
+Der Alltag läuft dabei gern auf Autopilot. Du fährst den gleichen Weg zur Arbeit, bestellst die gleiche Pizza und führst die gleichen Diskussionen über die Spülmaschine. Ein guter Ausstieg ist eine kleine Premiere pro Woche, etwa ein neuer Heimweg, ein Probetraining oder eine Frage, die du im Meeting sonst verschluckst.
 
 Veränderung entsteht in kleinen Momenten. Warum triggert mich diese E-Mail so? Weshalb sage ich ja zum dritten Kuchenbasar, obwohl ich Kuchenbasare hasse? Wieso mache ich mich klein, obwohl ich längst groß denken könnte? Wie kann ich meine Fähigkeiten ausleben?
 
@@ -38,7 +38,7 @@ Wer sich solche Fragen stellt, hört auf, sich selbst zu übergehen. Du wirst di
 
 Wo stehst du, und wo willst du hin? Fang mit einem sehr kleinen Zielbild an. Die Übung dient dazu, dass du dein Zukunfts-Ich einmal als Person vor dir siehst, mit der du verhandeln kannst.
 
-**Übung: Dein Zukunfts-Ich.** Du wachst eines Tages auf, und alles fühlt sich leichter und ruhiger an. Nicht perfekt, aber mehr du. Du sitzt mit dem Kaffee am Fenster, die Sonne fällt auf deinen Schoß, und du denkst: Irgendwas ist anders. Welche Dinge hast du in den letzten Wochen anders gemacht, damit du genau hier sitzen kannst?
+**Übung: Dein Zukunfts-Ich.** Du wachst eines Tages auf, und alles fühlt sich leichter und ruhiger an. Vieles fühlt sich nach dir an. Du sitzt mit dem Kaffee am Fenster, die Sonne fällt auf deinen Schoß, und du denkst: Irgendwas ist anders. Welche Dinge hast du in den letzten Wochen anders gemacht, damit du genau hier sitzen kannst?
 
 Schreib die Antwort auf, am besten in drei bis fünf Sätzen. Es sind fast immer kleine Dinge, zum Beispiel früher ins Bett gegangen, ein Gespräch geführt, einen Termin abgesagt. Du hinterlässt damit deinem früheren Ich eine Notiz mit dem Inhalt „Hey, das hat funktioniert“. Und dann machst du genau das öfter. Hilfreich ist, die Notiz an einen Ort zu legen, an dem du ohnehin vorbeikommst, etwa auf den Kühlschrank oder in die Notizen-App neben die Einkaufsliste.
 
@@ -76,11 +76,11 @@ Das sind Glaubenssätze. Sie entstehen aus Sätzen, die vor langer Zeit jemand b
 
 Hilfreich ist eine kleine Beweisliste: Schreib drei Dinge auf, die du in diesem Jahr gut hinbekommen hast, auch wenn sie dir banal vorkommen. Das Kita-Fest zu retten zählt. Aus „Ich bin nicht gut genug“ wird zum Beispiel: „Ich lerne schnell, und meine Fähigkeiten sind wertvoll.“ Sag ihn laut, bis er sich nicht mehr nach Theater anfühlt.
 
-## Dein Assistent als Sparringspartnerin
+## Dein Assistent als Coach
 
 Ein Coach, der dich erinnert, Fragen stellt und nachhakt, war früher teuer und musste in den Kalender. Heute übernimmt dein KI-Assistent diese Rolle und hört geduldig zu, auch beim vierten Mal Hin und Her. Das trainiert dein Selbstbild, so wie Dehnen am Morgen die Schultern lockert.
 
-Stark ist das Gedächtnis. Wenn du es erlaubst, merkt sich dein Assistent, was du dir vornimmst, und fragt zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ Das ist eine Sparringspartnerin, die deine Vorsätze nicht vergisst, auch wenn du sie schon vergessen hast. Sie kennt dein Zukunfts-Ich, deine Ziele und die Sätze, die dich bremsen, und deshalb wird sie mit jedem Gespräch treffsicherer.
+Stark ist das Gedächtnis. Wenn du es erlaubst, merkt sich dein Assistent, was du dir vornimmst, und fragt zwei Wochen später: „Wie lief eigentlich das Gespräch mit deiner Chefin?“ So bekommst du eine Begleiterin, die deine Vorsätze nicht vergisst, auch wenn du sie schon vergessen hast. Sie kennt dein Zukunfts-Ich, deine Ziele und die Sätze, die dich bremsen, und deshalb wird sie mit jedem Gespräch treffsicherer.
 
 Für größere Themen lohnt sich ein eigenes Projekt. Leg eines an, nenn es „Mein Weg“ und erzähl am Anfang, wer du bist, was du erreichen willst und wo du feststeckst.
 
@@ -96,9 +96,9 @@ Das erste Interview geht tiefer als jeder Persönlichkeitstest aus dem Wartezimm
 
 **Prompt:**
 
-> Du bist meine Sparringspartnerin für persönliche Entwicklung. Stell mir nacheinander zehn Fragen, mit denen ich herausfinde, was ich im Leben will. Warte nach jeder Frage auf meine Antwort und hak nach, wenn ich ausweiche.
+> Du bist meine Sparringspartnerin für persönliche Entwicklung. Finde mit mir in zehn Fragen heraus, was ich im Leben will. Stell immer nur eine, warte auf meine Antwort und hak nach, wenn ich ausweiche.
 
-Du bekommst ein Interview, das nicht lockerlässt.
+So entsteht ein Interview, das nicht lockerlässt.
 
 Die zweite Aufgabe nutzt das Gedächtnis deines Assistenten. Er wird dadurch zur Erinnerung, die dich liebevoll nervt, und genau das hält Vorsätze am Leben.
 
@@ -122,7 +122,7 @@ Beim vierten Prompt geht es um den inneren Kritiker. Er prüft deinen Glaubenssa
 
 > Mein Glaubenssatz lautet: „Ich bin einfach nicht kreativ.“ Hilf mir zu prüfen, ob er stimmt. Stell mir Fragen, finde Gegenbeispiele aus meinem Leben und schlag drei neue Formulierungen vor, die ich mir glauben könnte.
 
-Am Ende steht ein neuer Satz, der zu dir passt und den kein Küchenkalender je gedruckt hat.
+Heraus kommt ein neuer Satz, der zu dir passt und den kein Küchenkalender je gedruckt hat.
 
 ## Alltagsgeschichte: Miriam und der Traum von den Häusern
 
@@ -146,4 +146,4 @@ Viktor E. Frankl: „…trotzdem Ja zum Leben sagen. Ein Psychologe erlebt das K
 
 Du hast dein Zukunfts-Ich aufgeschrieben und deinem Assistenten anvertraut, damit er sich merkt, wohin du willst. Du hast einen Glaubenssatz geprüft und umgeschrieben, ein schwieriges Gespräch geübt, bevor es stattfand, und an einem lauten Abend deine Gedanken sortieren lassen.
 
-So wie persönliches Wachstum dich stärkt, gibt dir die Stille die Tiefe, um bei dir selbst anzukommen. Hinter dem ganzen Lärm wartet irgendwo ein Moment, in dem man länger bleiben möchte. Im nächsten Lebensbereich geht es um Achtsamkeit und Intuition, und darum, wie sich ein Bauchgefühl anhört, wenn man ihm endlich zuhört.
+Wer so viel an sich schraubt, braucht zwischendurch eine Pause zum Ankommen. Deshalb folgen Achtsamkeit und Intuition, mit ruhigen Minuten und der Frage, wie sich ein Bauchgefühl anhört, wenn man ihm endlich zuhört.
