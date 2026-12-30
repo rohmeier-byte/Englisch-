@@ -2,15 +2,15 @@
 
 # Zum Schluss: Und jetzt?
 
-## Du bist auf Glow-up-Level 100
+## Was nach dem Buch bleibt
 
-Die Blüte ist voll, alle Blätter haben ihren Glow-up bekommen, und vermutlich liegt irgendwo ein Handy mit deutlich mehr Chatverläufen als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich geduldiger Gesprächspartner ist, der um 23 Uhr noch Zeit hat.
+Das Buch ist ausgelesen, und vermutlich liegt irgendwo ein Handy mit deutlich mehr Chatverläufen als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich geduldiger Gesprächspartner ist, der um 23 Uhr noch Zeit hat.
 
-Damit sich das hält, helfen dir Gewohnheiten, die in den Alltag passen. Je genauer du beschreibst, was du willst, desto besser wird die Antwort. Gib deiner KI eine Rolle, zum Beispiel Kommunikationstrainerin, Planerin oder Sparringspartnerin, und sag dazu, wie sie klingen soll: sachlich, herzlich oder mit einem Augenzwinkern. Wenn die Antwort nicht passt, schreib einfach „Kürzer“ oder „Freundlicher“. Dein Assistent ist weder beleidigt noch müde.
+Damit dieser Schwung sich hält, helfen dir Gewohnheiten, die in den Alltag passen. Je genauer du beschreibst, was du willst, desto besser wird die Antwort. Gib deiner KI eine Rolle, zum Beispiel Kommunikationstrainerin, Planerin oder Sparringspartnerin, und sag dazu, wie sie klingen soll: sachlich, herzlich oder mit einem Augenzwinkern. Wenn die Antwort nicht passt, schreib einfach „Kürzer“ oder „Freundlicher“. Dein Assistent ist weder beleidigt noch müde, und er hat den ganzen Abend Zeit.
 
-Eine Sache gehört trotzdem in deine eigenen Hände. Deine KI kennt Muster, aber keine Wahrheit. Bei Gesundheit, Geld und großen Lebensentscheidungen bleibt dein eigener Kompass die letzte Instanz. Prüfe, was du liest, hol dir Rat und entscheide dann selbst, mit KI an deiner Seite.
+Eine Sache gehört trotzdem in deine eigenen Hände. Deine KI kennt Muster und liefert Vorschläge, die Wahrheit über dein Leben kennst nur du. Bei Gesundheit, Geld und großen Lebensentscheidungen bleibt dein eigener Kompass die letzte Instanz. Prüfe, was du liest, und entscheide dann selbst, mit KI an deiner Seite.
 
-Auf den nächsten Seiten findest du einen Plan für die ersten dreißig Tage und eine Toolbox mit den besten Prompts aus dem Buch.
+Damit es sofort weitergeht, folgen ein Plan für die ersten dreißig Tage und eine Toolbox mit den besten Prompts zum Nachschlagen.
 
 ## Dein 30-Tage-Glow-up-Plan
 
@@ -48,10 +48,10 @@ Der Plan holt das Gelernte in deinen Alltag, Lebensbereich für Lebensbereich, i
 
 ### Woche 4
 
-- [ ] Tag 22: Übe mit deiner KI einen klaren Satz für dein nächstes Meeting, bis er in eine Atemlänge passt.
+- [ ] Tag 22: Übe zehn Minuten lang mit deiner KI einen klaren Satz für dein nächstes Meeting, bis er in eine Atemlänge passt.
 - [ ] Tag 23: Lass dir ein Nein in drei Versionen formulieren und schick die passende ab.
-- [ ] Tag 24: Fang eine Aufgabe in einer unperfekten Version an und zeig sie jemandem.
-- [ ] Tag 25: Finde mit deiner KI deine drei wichtigsten Werte heraus.
+- [ ] Tag 24: Fang eine Aufgabe in einer unperfekten Version an, arbeite zehn Minuten daran und zeig sie jemandem.
+- [ ] Tag 25: Finde in einer Viertelstunde mit deiner KI deine drei wichtigsten Werte heraus.
 - [ ] Tag 26: Schreib einer Kollegin oder Freundin eine wertschätzende Nachricht mit einem konkreten Detail.
 - [ ] Tag 27: Such dir pro Wert eine Handlung für die nächste Woche aus.
 - [ ] Tag 28: Rückblick. Welcher Lebensbereich hat sich am meisten verändert?
@@ -84,7 +84,7 @@ Dieser Prompt baut dir eine Abendroutine, die auch an Abenden funktioniert, an d
 
 **Prompt:**
 
-> Ich gehe meist gegen 23 Uhr ins Bett, stehe um 6:30 Uhr auf und habe abends zwei Kinder, die um 20 Uhr noch Hausaufgaben entdecken. Bau mir eine Abendroutine, die höchstens 20 Minuten dauert. Gib mir eine Version für normale Abende und eine für Abende, an denen ich völlig fertig bin.
+> Ich gehe meist gegen 23 Uhr ins Bett, stehe um 6:30 Uhr auf und habe abends zwei Kinder, die um 20 Uhr noch Hausaufgaben entdecken. Bau mir eine Abendroutine, die höchstens 20 Minuten dauert und zu meinem Alltag passt. Gib mir eine Version für normale Abende und eine für Abende, an denen ich völlig fertig bin.
 
 ### Beruf und Geld
 
@@ -98,7 +98,7 @@ Dieser Prompt macht aus deinem Netto und deinen Fixkosten einen Plan für einen 
 
 **Prompt:**
 
-> Mein Monatsnetto beträgt 2.200 Euro, meine Fixkosten liegen bei 1.500 Euro. Ich möchte einen Notgroschen aufbauen. Rechne mir drei Monatsausgaben als Ziel aus, schlage mir einen ersten Meilenstein vor und sag mir, wie viele Monate ich bei 150 Euro pro Monat brauche. Bitte ohne Produktempfehlungen.
+> Mein Monatsnetto beträgt 2.200 Euro, meine Fixkosten liegen bei 1.500 Euro. Ich möchte einen Notgroschen aufbauen. Rechne mir drei Monatsausgaben auf Basis der Fixkosten als Ziel aus, schlage mir einen ersten kleinen Meilenstein vor und sag mir, wie viele Monate ich bei 150 Euro pro Monat brauche. Bitte ohne Produktempfehlungen.
 
 ### Beziehungen
 

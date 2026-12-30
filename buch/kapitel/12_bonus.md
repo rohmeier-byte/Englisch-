@@ -6,7 +6,7 @@ Hier findest du Zugaben für alle, die Lust auf mehr haben: eine Morgennachricht
 
 ## Deine Morgennachricht
 
-Eine Morgennachricht schickt dir deine KI jeden Tag von selbst aufs Handy, noch bevor du sie ansprichst. Dein Morgen bekommt damit einen Anfang, den du dir ausgesucht hast, und kein Zufall aus Nachrichten und Newslettern. Technisch heißt das geplante Aufgabe: Du erklärst deinem Assistenten einmal, was er wann tun soll, und ab dann meldet er sich allein. Die Menüs ändern sich bei den Anbietern ständig, deshalb gibt es hier keine Klickwege. Im Zweifel fragst du den Assistenten selbst, wo er die Funktion versteckt hat. Die Einrichtung ist an einem ruhigen Abend erledigt, und danach hast du jeden Tag einen kleinen Vorsprung vor deiner To-do-Liste.
+Eine Morgennachricht schickt dir deine KI jeden Tag von selbst aufs Handy, noch bevor du sie ansprichst. Dein Morgen bekommt damit einen Anfang, den du dir ausgesucht hast, während Nachrichten und Newsletter warten dürfen. Technisch heißt das geplante Aufgabe: Du erklärst deinem Assistenten einmal, was er wann tun soll, und ab dann meldet er sich allein. Die Menüs ändern sich bei den Anbietern ständig, deshalb gibt es hier keine Klickwege. Im Zweifel fragst du den Assistenten selbst, wo er die Funktion versteckt hat. Die Einrichtung ist an einem ruhigen Abend erledigt, und danach hast du jeden Tag einen kleinen Vorsprung vor deiner To-do-Liste.
 
 **Schritt 1: Assistent bereithalten.** Du brauchst die App deiner KI auf dem Handy und ein Konto. Geplante Aufgaben gibt es je nach Anbieter nur mit Abo. Schau kurz nach, was bei dir freigeschaltet ist, bevor du dich über eine fehlende Funktion ärgerst.
 
@@ -18,7 +18,7 @@ Eine Morgennachricht schickt dir deine KI jeden Tag von selbst aufs Handy, noch 
 
 > Richte eine geplante Aufgabe ein, die jeden Morgen um 6:45 Uhr läuft. Schick mir dann eine kurze Nachricht mit drei Teilen: meine Termine heute, alles Wichtige aus meinen Mails und die Punkte von meiner Einkaufsliste, die ich auf dem Weg erledigen könnte. Schreib freundlich, knapp und mit einem Augenzwinkern, höchstens acht Sätze.
 
-**Schritt 4: Die Lebensfrage planen.** Die tägliche Frage trainiert dein Mindset, so wie ein Spaziergang die Beine trainiert. Sie gefällt vielen am besten.
+**Schritt 4: Die Lebensfrage planen.** Die tägliche Frage trainiert dein Mindset, und sie braucht weniger Zeit als dein Kaffee. Sie ist unser Favorit.
 
 **Prompt:**
 
@@ -28,7 +28,7 @@ Eine Morgennachricht schickt dir deine KI jeden Tag von selbst aufs Handy, noch 
 
 **Schritt 6: Einmal testen.** Bitte den Assistenten, die Aufgabe jetzt sofort auszuführen. Passt der Ton nicht, sagst du ihm, was anders sein soll: kürzer, frecher, ohne Smileys. Er merkt sich das für die nächsten Tage.
 
-Und falls du kein Abo hast, hilft ein Trick. Leg im Handy eine feste Erinnerung für 6:45 Uhr an, die dir sagt, deinem Assistenten drei Wörter zu schreiben: „Mein Tag, bitte.“ Das ist unglamourös und liefert dir dieselbe Nachricht, mit einem Handgriff extra. Wer mag, bittet den Assistenten nach einer Woche, die Nachricht um das Wetter oder um einen Satz zu ergänzen, der dich zum Lachen bringt.
+Falls du kein Abo hast, hilft ein Trick. Leg im Handy eine feste Erinnerung für 6:45 Uhr an, die dir sagt, deinem Assistenten drei Wörter zu schreiben: „Mein Tag, bitte.“ Das ist unglamourös und liefert dir dieselbe Nachricht, mit einem Handgriff extra. Wer mag, bittet den Assistenten nach einer Woche, die Nachricht um das Wetter oder um einen Satz zu ergänzen, der dich zum Lachen bringt.
 
 ## Deine Geschäftsidee mit KI
 

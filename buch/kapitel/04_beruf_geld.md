@@ -193,7 +193,7 @@ Das Ergebnis ist eine Zahl für das Ziel und eine für den Anfang.
 
 ## Deine Geld-Routine in fünf Minuten
 
-Jeden Morgen, wenn der Kaffee durchläuft, kannst du diese kleine Routine einbauen. Sie macht aus Geld ein Thema, das du anfasst, bevor es dich anfasst, und trainiert dein Money-Mindset, so wie ein Spaziergang die Beine trainiert.
+Jeden Morgen, wenn der Kaffee durchläuft, kannst du diese kleine Routine einbauen. Sie macht aus Geld ein Thema, das du anfasst, bevor es dich anfasst, und trainiert nebenbei dein Money-Mindset.
 
 1. **Notiere in einem Satz,** wie du heute mit Geld umgehen möchtest. Zum Beispiel: „Ich schaue vor dem Kauf zwei Minuten auf mein Spaß-Konto.“
 2. **Triff eine Geldentscheidung,** und zwar eine, die du aussprichst: kaufen, ablehnen, zur Seite legen.

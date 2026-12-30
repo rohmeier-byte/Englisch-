@@ -1,6 +1,6 @@
 *Du bist hier, um dein eigenes Licht anzuknipsen. Den Schalter hast du längst gefunden.*
 
-# Danke: Was für eine Reise
+# Danke: Dein Licht bleibt an
 
 Du hast dich durch Körper, Job und Geld, Beziehungen, Zuhause, Entwicklung, Achtsamkeit, Manifestation und Weiblichkeit gearbeitet. Du hast Prompts ausprobiert, bei denen du anfangs skeptisch die Augenbraue gehoben hast, und dein Assistent kennt inzwischen Dinge über dich, die nicht mal deine Schwester weiß. Jeder Lebensbereich hat einen Glow-up bekommen, und das Beste daran ist, dass es sich im Alltag leicht anfühlt.
 
@@ -10,7 +10,7 @@ Was auch immer es war, es zählt. Es ist dein Wachstum, und Wachstum ist gelebte
 
 Die Technik wird sich weiterdrehen, schneller, als dein Kalender mitkommt. Was morgen möglich ist, können wir heute kaum erahnen. Dein Herz, deine Intuition und deine Werte bleiben dabei dein Kompass und führen dich zuverlässig dorthin, wo du hinwillst. Nutz KI, um dir das Leben leichter zu machen, und behalte selbst die Regie über alles, was dich ausmacht. Sei neugierig auf die Zukunft, während das echte Leben genau jetzt stattfindet, vermutlich gerade mit einer Tasse Kaffee, die kalt wird.
 
-Dein Glow-up heißt, immer mehr du selbst zu werden. Er heißt, Möglichkeiten zu sehen, wo früher nur Hindernisse standen. Er heißt, groß zu denken, mutig zu sein und Zweifeln höchstens einen Sitzplatz im hinteren Bereich anzubieten. Und er heißt zu wissen, dass du nicht perfekt sein musst. Du musst nur anfangen.
+Dein Glow-up heißt, immer mehr du selbst zu werden. Er heißt, Möglichkeiten zu sehen, wo früher nur Hindernisse standen. Er heißt, groß zu denken, mutig zu sein und Zweifeln höchstens einen Sitzplatz im hinteren Bereich anzubieten. Und er heißt zu wissen, dass eine unperfekte Version völlig reicht, solange du anfängst.
 
 Danke, dass du diesen Weg mit uns gegangen bist. Danke für deine Zeit, deine Neugier und deinen Mut, neue Ideen und auch dich selbst genauer anzuschauen. Die Zukunft gehört denen, die sich mit ihr weiterentwickeln, und du bist jetzt ein Teil davon.
 

@@ -86,7 +86,7 @@ Diese Übung gibt deinem Glow-up eine Richtung, weil du dir selbst zuhörst, bev
 
 Der Assistent ist hier eine Taschenlampe. Du entscheidest, wohin du leuchtest. Er stellt Fragen und sortiert Gedanken, deine Intuition ersetzt er nicht.
 
-Eine tägliche Frage trainiert dein Mindset, so wie ein Spaziergang die Beine. Wer morgens zuerst nach innen schaut, startet anders in den Tag.
+Die Morgenfrage kennst du schon vom Anfang des Buchs, hier bekommt sie einen ruhigeren Ton. Wer morgens zuerst nach innen schaut, startet anders in den Tag.
 
 **Prompt:**
 
