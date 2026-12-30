@@ -2,7 +2,7 @@
 
 # Kapitel 3: Gesundheit und Energie
 
-Wie geht es eigentlich deinem Körper? Um ihn und deine Energie dreht sich dieses Kapitel, und deine KI hilft dir, mit kleinen Schritten wieder mehr Kraft zu tanken.
+Wie geht es eigentlich deinem Körper? Um ihn und deine Energie dreht sich dieses Kapitel. Kleine Schritte bringen dir neue Kraft, und beim Planen greift dir deine KI unter die Arme.
 
 15:12 Uhr, und du sitzt vor einer Tabelle, die dir seit zehn Minuten dieselbe Zeile zeigt. Dein Kopf fühlt sich an wie Watte mit Schnupfen. Auf dem Schreibtisch steht der dritte Kaffee, kalt, daneben liegt die halbe Packung Kekse, die „nur für Notfälle“ da war. Dieser Notfall hat einen Namen: Nachmittagstief, Dienstag, Edition Mittagessen im Stehen.
 
@@ -14,7 +14,7 @@ Gesundheit bedeutet mehr, als keine Krankheit zu haben. Dazu gehören Lebensfreu
 
 Geh die Fragen in Ruhe durch, ohne Publikum und ohne Ausreden, die kennst du ohnehin alle auswendig:
 
-- Wie oft drückst du morgens die Schlummertaste, bis der Wecker aufgibt?
+- Fühlst du dich eine Stunde nach dem Aufstehen wach oder noch halb im Kissen?
 - Wann hast du zuletzt einen Spaziergang gemacht, bei dem du kein Telefonat geführt hast?
 - Was war dein Mittagessen gestern, und hast du es gesehen, bevor es weg war?
 - Bei wie vielen Mahlzeiten pro Woche sitzt du, ohne dabei auf einen Bildschirm zu schauen?

@@ -4,7 +4,7 @@
 
 Dein Tag beginnt in deiner Wohnung, und dort endet er auch. Grund genug, dein Zuhause jetzt genauer anzuschauen, mit deiner KI als geduldiger Aufräumplanerin an der Seite.
 
-Um 6:50 Uhr schlägst du die Augen auf, und das Erste, was du siehst, ist der Stuhl. Du weißt, welcher. Darauf liegen drei Pullover, eine Jeans, die „nur kurz“ da liegt, seit der Mond noch anders aussah, und ein BH, der eindeutig Ambitionen hat, Hausmeister zu werden. Daneben der Wäscheständer, der seit Mittwoch Dauergast ist, und auf dem Esstisch die Post, die du „später“ öffnest. Noch vor dem ersten Kaffee hat dein Gehirn fünf Baustellen gezählt, und du fühlst dich wie eine Hausverwaltung im Rückstand.
+Du schlägst die Augen auf, und das Erste, was du siehst, ist der Stuhl. Du weißt, welcher. Darauf liegen drei Pullover, eine Jeans, die „nur kurz“ da liegt, seit der Mond noch anders aussah, und ein BH, der eindeutig Ambitionen hat, Hausmeister zu werden. Daneben der Wäscheständer, der seit Mittwoch Dauergast ist, und auf dem Esstisch die Post, die du „später“ öffnest. Noch vor dem ersten Kaffee hat dein Gehirn fünf Baustellen gezählt, und du fühlst dich wie eine Hausverwaltung im Rückstand.
 
 Dann gibt es den anderen Morgen. Die Sonne fällt aufs Fensterbrett, die Pflanze hat überlebt, die Tischplatte ist frei, und auf dem Stuhl steht tatsächlich nur ein Stuhl. Du atmest tief ein und fühlst dich einfach wohl. Den Unterschied macht dein Blick, der den ganzen Tag über Dinge auffängt, die leise „Erledige mich“ rufen.
 
@@ -14,11 +14,11 @@ Dein Umfeld wirkt auf dich, jeden Tag und jede Minute. Es kann dich inspirieren 
 
 Antworte schnell und aus dem Bauch heraus, ohne Beschönigung.
 
-- Wann hast du zuletzt spontan jemanden zu dir eingeladen, ohne vorher eine Stunde „kurz durchzusaugen“?
+- Kannst du spontan jemanden zu dir einladen, ohne vorher eine Stunde „kurz durchzusaugen“?
 - Gibt es in deiner Wohnung eine Ecke, an der du immer ein bisschen schneller vorbeigehst?
 - Wie viele Gegenstände besitzt du, die du seit einem Jahr nicht angefasst hast, aber „ja irgendwann mal brauchen könntest“?
 - Hast du einen Platz, der nur dir gehört, auch wenn es nur ein Sessel ist?
-- Wenn dein Zukunfts-Ich gleich zu Besuch käme, würdest du die Tür sofort öffnen oder erst noch drei Dinge in den Flur schieben?
+- Wenn es jetzt klingelt, öffnest du gleich oder wirfst du erst einen prüfenden Blick ins Wohnzimmer?
 
 Wer bei mehr als zwei Fragen schmunzeln musste, ist in bester Gesellschaft. Du wohnst, klar. Aber so richtig ankommen fühlt sich anders an.
 
@@ -100,7 +100,7 @@ Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem St
 
 > Ich verbringe zu viel Zeit am Handy. Hilf mir, meine Bildschirmzeit zu reduzieren, ohne etwas Wichtiges zu verpassen. Meine größten Zeitfresser sind Instagram, E-Mails am Abend und Nachrichtenseiten. Mach mir einen Plan für eine Woche.
 
-Dein Plan bringt handyfreie Zeiten, einem Vorschlag, welche Benachrichtigungen du abschalten kannst, und kleinen Ersatzhandlungen für das Scrollen.
+Dein Plan bringt handyfreie Zeiten, einen Vorschlag, welche Benachrichtigungen du abschalten kannst, und kleine Ersatzhandlungen für das Scrollen.
 
 ## Alltagsgeschichte: Sabine und die Kommode
 

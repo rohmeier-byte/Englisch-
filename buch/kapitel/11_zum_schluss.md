@@ -4,13 +4,11 @@
 
 ## Was nach dem Buch bleibt
 
-Das Buch ist ausgelesen, und vermutlich liegt irgendwo ein Handy mit deutlich mehr Chatverläufen als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich ausdauernder Gesprächspartner ist, auch um 23 Uhr.
+Das Buch ist ausgelesen, und vermutlich liegt irgendwo ein Handy mit deutlich mehr Chatverläufen als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich ausdauernder Gesprächspartner ist, auch nach Feierabend.
 
 Damit dieser Schwung sich hält, helfen dir Gewohnheiten, die in den Alltag passen. Je genauer du beschreibst, was du willst, desto besser wird die Antwort. Gib deiner KI eine Rolle, zum Beispiel Kommunikationstrainerin, Planerin oder Ideengeberin, und sag dazu, wie sie klingen soll: sachlich, herzlich oder mit einem Augenzwinkern. Wenn die Antwort nicht passt, schreib einfach „Kürzer“ oder „Freundlicher“. Dein Assistent ist weder beleidigt noch müde, und er bleibt geduldig bis zur letzten Korrektur.
 
 Eine Sache gehört trotzdem in deine eigenen Hände. Deine KI kennt Muster und liefert Vorschläge, die Wahrheit über dein Leben kennst nur du. Bei Gesundheit, Geld und großen Lebensentscheidungen bist du die letzte Instanz. Prüfe, was du liest, und entscheide dann selbst, mit KI an deiner Seite.
-
-Damit es sofort weitergeht, folgen ein Plan für die ersten dreißig Tage und eine Toolbox mit den besten Prompts zum Nachschlagen.
 
 ## Dein 30-Tage-Glow-up-Plan
 

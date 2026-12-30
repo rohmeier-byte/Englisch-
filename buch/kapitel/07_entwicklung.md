@@ -5,7 +5,7 @@ Deine KI fragt nach, bis du den ersten kennst.*
 
 Dein Vorsatz vom Januar wartet noch, leicht eingestaubt, irgendwo zwischen Fitnessstudio-Vertrag und Spanischkurs. Jetzt darf er raus, denn nun ist deine persönliche Entwicklung dran. Deine KI hilft dir, aus dem guten Vorhaben einen ersten Schritt für diese Woche zu machen.
 
-Sonntag, 21:40 Uhr. Die Wäsche liegt (ungefähr) im Schrank, und du sitzt auf dem Sofa mit dem Gefühl, dass irgendwas fehlt. Im Kühlschrank liegt es nicht, im Terminkalender auch nicht. Es fehlt in der Rubrik „Ich“.
+Das Wochenende ist fast vorbei. Die Wäsche liegt (ungefähr) im Schrank, und du sitzt auf dem Sofa mit dem Gefühl, dass irgendwas fehlt. Im Kühlschrank liegt es nicht, im Terminkalender auch nicht. Es fehlt in der Rubrik „Ich“.
 
 Vielleicht gehörst du zu denen, die sagen: „Persönliche Entwicklung? Klingt anstrengend. Ich bleibe einfach, wie ich bin.“ Oder du denkst: „Ich will wachsen, Neues lernen, mutiger werden, meine Träume verwirklichen. Aber wo fange ich an?“ Deine Talente sind derweil gut beschäftigt, mit Wäschebergen, Elternabenden und dem Weiterleiten fremder Probleme.
 
@@ -17,7 +17,7 @@ Im Spiegel steht manchmal jemand, die genau weiß, was sie will. Meistens gleich
 
 Beantworte kurz und ohne zu schummeln. Es liest nur dein Kater mit.
 
-- Wann hast du zuletzt ja gesagt, obwohl du nein gemeint hast? Gestern? Heute Morgen?
+- Welches Ja aus dieser Woche war eigentlich ein Nein? Das von gestern? Das von heute Morgen?
 - Gibt es einen Wunsch, den du seit Jahren mit dir herumträgst und nie ausgesprochen hast?
 - Wie oft sagst du „Ich bin halt so“, wenn du eigentlich meinst „Ich traue mich nicht“?
 - Auf einer Skala von 1 bis 10: Wie sehr fühlt sich dein Leben nach dir an? Und was würde die Zahl um einen Punkt erhöhen?

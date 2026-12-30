@@ -5,9 +5,9 @@ Sprich es aus und mach mit KI einen Plan daraus.*
 
 Gibt es einen Wunsch, den du höchstens im Flüsterton denkst? Das eigene kleine Café, drei Monate am Meer oder der Satz „Ich will mehr verdienen“. Bei der Manifestation, dem Weg vom Wunsch zur Wirklichkeit, darf er laut werden, und deine KI hört zu, ohne eine Augenbraue zu heben.
 
-Es ist 23:40 Uhr, du liegst im Bett und scrollst dich durch fremde Traumleben. Eine Frau in Leinenhose trinkt Kaffee auf einer Terrasse, ein Hund liegt malerisch im Gras, und niemand hat Marmelade auf dem Shirt. Du legst das Handy weg und denkst: „Bei mir hängt das Traumleben wohl noch in der Warteschleife fest.“
+Du liegst im Bett, das Licht ist längst aus, und du scrollst dich durch fremde Traumleben. Eine Frau in Leinenhose trinkt Kaffee auf einer Terrasse, ein Hund liegt malerisch im Gras, und niemand hat Marmelade auf dem Shirt. Du legst das Handy weg und denkst: „Bei mir hängt das Traumleben wohl noch in der Warteschleife fest.“
 
-Vielleicht hängt an deiner Wand sogar ein Vision Board, und du entdeckst Zeichen, wo andere nur Zufall sehen. Vielleicht hast du es auch einmal probiert, und es ist beim Probieren geblieben. Beides ist in Ordnung. Dann merkst du, dass du dich nicht einmal genau erinnerst, was du eigentlich wolltest. Nur dass es sich anders anfühlen sollte als gerade.
+Vielleicht hängt an deiner Wand sogar ein Vision Board, und du entdeckst Zeichen, wo andere nur Zufall sehen. Vielleicht hast du es auch einmal probiert, und es ist beim Probieren geblieben. Du bist in beiden Fällen richtig. Dann merkst du, dass du dich nicht einmal genau erinnerst, was du eigentlich wolltest. Nur dass es sich anders anfühlen sollte als gerade.
 
 Mal dir kurz aus, wie es wäre, wenn dein Leben sich ganz nach dir anfühlt. Dein Job inspiriert dich und lässt dir Raum. Dein Zuhause ist so eingerichtet, dass du aufatmest, sobald du zur Tür hereinkommst. Du fühlst dich mit deinem Körper verbunden, und deine Beziehungen sind lebendig und warm. Das ist eine Richtung, auf die du dich zubewegen kannst, und niemand muss dafür Esoterik studiert haben. Der Kristall auf dem Nachttisch darf trotzdem bleiben.
 
@@ -47,7 +47,7 @@ Danach übersetzt du den Satz in einen Schritt, der unter zehn Minuten dauert. A
 
 ## KI im Einsatz
 
-Dein Assistent ist gut darin, aus Gefühlsnebel Sätze zu machen. Er stellt Fragen, die du dir um Mitternacht nicht stellen würdest, und er kennt keine Peinlichkeit. Alle Prompts funktionieren in ChatGPT genauso wie in jeder anderen KI.
+Dein Assistent ist gut darin, aus Gefühlsnebel Sätze zu machen. Er stellt Fragen, die du dir um Mitternacht nicht stellen würdest, und er kennt keine Peinlichkeit.
 
 Zuerst brauchst du eine Bestandsaufnahme, denn ohne die weißt du nicht, wohin du dich ausrichtest.
 
@@ -89,7 +89,7 @@ Mit dem Traumtag verbindest du Gefühl und Alltag, damit aus dem Wunsch eine Woc
 
 So entsteht ein Plan, den du Woche für Woche abhaken kannst.
 
-## Carla und der Satz im Chat
+## Alltagsgeschichte: Carla und der Satz im Chat
 
 Carla war 41, Projektleiterin und seit Monaten mit dem Gefühl unterwegs, dass ihr Leben ein sehr gut organisiertes Wartezimmer ist. Sie wollte Sinn, Freiheit und höchstens eine Folie pro Woche über Quartalszahlen. Nur was genau, konnte sie nicht sagen.
 
@@ -131,7 +131,7 @@ Du bekommst einen Text zum Vorlesen oder Anhören im Sprachmodus.
 
 Als tägliche Übung reicht eine Minute: Stell dir dein Leben vor, als wäre es schon da, und spüre, was in deinem Körper passiert. Dazu eine Frage am Abend: Was habe ich heute getan, das mich meinem Wunschleben nähergebracht hat?
 
-## Mini-Action
+## Mini-Action für heute
 
 Damit dein Wunschleben Material bekommt, setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. Ein Foto der Liste darf anschließend auf dein Handy.
 

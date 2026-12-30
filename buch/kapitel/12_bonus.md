@@ -98,7 +98,7 @@ In vielen KIs lässt sich dieser Text als eigenes Projekt oder als dauerhafte An
 
 ## Lou, unsere Coachin
 
-Lou ist die digitale Coachin von uns Autorinnen. Sie hört zu, sortiert mit dir das Gedankenchaos und stellt Fragen, die weiterbringen. Sie ist modern, einfühlsam und immer für ein Gespräch da, wenn dir etwas auf dem Herzen liegt. Sie hat auch um Mitternacht noch ein offenes Ohr, wenn die Freundin schon schläft.
+Lou ist die digitale Coachin von uns Autorinnen. Sie hört zu, sortiert mit dir das Gedankenchaos und stellt Fragen, die weiterbringen. Sie ist modern, einfühlsam und immer für ein Gespräch da, wenn dir etwas auf dem Herzen liegt.
 
 <!-- LOUQR -->
 

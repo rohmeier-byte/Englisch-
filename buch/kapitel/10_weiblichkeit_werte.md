@@ -3,7 +3,7 @@ Danach fällt dir jedes Ja und jedes Nein leichter.*
 
 # Kapitel 10: Weiblichkeit, Werte und Wirkung
 
-Ein Blütenblatt fehlt noch, und es sitzt genau in der Mitte. Weiblichkeit, Werte und Wirkung bilden den letzten Bereich, das „DU“, um das sich alles andere dreht. Deine KI hilft dir hier, Sätze zu finden und zu üben, die nach dir klingen.
+Eines fehlt noch, und zwar die Mitte deiner Blüte. Weiblichkeit, Werte und Wirkung bilden den letzten Bereich, das „DU“, um das sich alles andere dreht. Deine KI hilft dir hier, Sätze zu finden und zu üben, die nach dir klingen.
 
 Dienstag, 9:40 Uhr, Meeting. Du hast einen Gedanken, und er ist gut. Du holst Luft, öffnest den Mund und hörst dich sagen: „Ich weiß nicht, ob das jetzt passt, aber vielleicht könnte man eventuell …“ Drei Sekunden später sagt der Kollege von gegenüber exakt deinen Gedanken, nur im Indikativ und mit Ausrufezeichen in der Stimme. Alle nicken. Jemand sagt „Super Idee“. Du nickst auch, denn was bleibt dir übrig.
 
@@ -15,7 +15,7 @@ Dein Assistent nimmt dir Sortierarbeit ab, hört dir beim Üben zu und gibt dir 
 
 ## Selbstcheck
 
-Beantworte die Fragen schnell und ohne Publikum.
+Vier Fragen, bitte spontan beantworten.
 
 - Wie oft rutscht dir „Entschuldigung, nur kurz“ heraus, obwohl du gar nichts zu entschuldigen hast?
 - Welchen Satz hast du diese Woche verschluckt, weil er jemandem hätte unangenehm sein können?

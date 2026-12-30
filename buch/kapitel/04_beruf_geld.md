@@ -2,7 +2,7 @@
 
 # Kapitel 4: Beruf und Geld
 
-Wie viel Energie du mitbringst, merkt man deinem Arbeitstag an, und wie der Arbeitstag läuft, merkt abends dein Körper. Deshalb sind nun Beruf und Geld an der Reihe, und deine KI hilft dir beim Sortieren, Rechnen und Üben.
+Wie viel Energie du mitbringst, merkt man deinem Arbeitstag an, und wie der Arbeitstag läuft, merkt abends dein Körper. Deshalb sind nun Beruf und Geld an der Reihe. Beim Sortieren, Rechnen und Üben geht dir deine KI zur Hand.
 
 Montagmorgen, 9:03 Uhr. Dein Kalender sieht aus wie ein Tetris-Spiel kurz vor dem Game over, der Kaffee ist schon kalt, und du springst von Call zu Call. Alles läuft. Und trotzdem meldet sich irgendwo zwischen dem dritten „Kannst du kurz?“ und der vierten Folie mit dem Titel „Status Q3“ dieses leise Ziehen: Bin ich eigentlich noch auf dem richtigen Kurs?
 
@@ -233,4 +233,4 @@ Das Buch erklärt Geldthemen für Frauen ohne Fachchinesisch und mit viel Alltag
 
 Im Job hast du dir ein Dashboard bauen lassen, das Gehaltsgespräch mit der KI als knausrigem Chef geübt und deine Stärken in klare Sätze gefasst. Bei deinem Geld hast du die alten Sätze umgedeutet und dein Einkommen auf drei Konten verteilt, mit Quoten, die zu deinem Leben passen.
 
-Geld ist wichtig, keine Frage, aber was nützt dir ein prall gefülltes Konto, wenn du niemanden hast, mit dem du beim Italiener deines Vertrauens die beste Pasta der Stadt teilst? Jetzt, da Job und Finanzen Struktur haben, schauen wir auf den Lebensbereich, der unbezahlbar ist. Es geht um Beziehungen und Kommunikation, um Partner, Freundinnen und die Menschen, die dich zum Lachen bringen, selbst wenn dein Montag aussieht wie ein Tetris-Spiel.
+Geld ist wichtig, keine Frage, aber was nützt dir ein prall gefülltes Konto, wenn du niemanden hast, mit dem du beim Italiener deines Vertrauens die beste Pasta der Stadt teilst? Jetzt, da Job und Finanzen Struktur haben, schauen wir auf den Lebensbereich, der unbezahlbar ist. Es geht um Partner, Freundinnen und die Menschen, die dich zum Lachen bringen, selbst wenn dein Montag aussieht wie ein Tetris-Spiel.

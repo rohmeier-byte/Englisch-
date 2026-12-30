@@ -3,9 +3,9 @@ Die passenden Fragen dazu liefert dir dein Assistent.*
 
 # Kapitel 8: Achtsamkeit und Intuition
 
-Die Spülmaschine ist durch, das Handy schweigt ausnahmsweise, und für ungefähr vier Sekunden will niemand etwas von dir. Hast du so einen Moment neulich bemerkt? Um diese Stille geht es bei Achtsamkeit und Intuition, und deine KI hilft dir, mitten im lauten Tag öfter eine davon zu finden.
+Die Spülmaschine ist durch, das Handy schweigt ausnahmsweise, und für ungefähr vier Sekunden will niemand etwas von dir. Hast du so einen Moment neulich bemerkt? Um diese Stille geht es bei Achtsamkeit und Intuition. Mit deiner KI findest du mitten im lauten Tag öfter eine davon.
 
-## Dienstag, 22:10 Uhr
+## Drei Bildschirme und ein leises Gefühl
 
 Du liegst auf dem Sofa, der Laptop auf den Knien, das Handy in der Hand, der Fernseher läuft im Hintergrund. Drei Bildschirme, null Gedanken, die du zu Ende denkst. Dein Partner fragt, ob du noch Hunger hast. Du sagst „Hm“, und das war gleichzeitig Ja, Nein und „Lass mich in Ruhe, ich lese gerade, wie man in Ruhe liest“.
 
@@ -19,7 +19,7 @@ Vielleicht sehnst du dich danach, den Tag mit einem Atemzug zu beginnen, bevor d
 
 Beantworte die Fragen schnell, ohne Schönfärben. Dein erster Impuls trifft meistens am besten, auch wenn er unbequem ist.
 
-- Wann hast du zuletzt zehn Minuten gesessen, ohne dabei auf einen Bildschirm zu schauen?
+- Wie viele Minuten deines Tages vergehen ohne Ton und Flimmern?
 - Greifst du morgens zum Handy, bevor du überhaupt weißt, wie du dich fühlst?
 - Hast du schon einmal Ja gesagt, während dein Körper längst Nein gerufen hat?
 - Welche Entscheidung hast du in diesem Monat getroffen, ohne vorher drei Menschen und zwei Suchmaschinen zu befragen?
@@ -75,7 +75,7 @@ Wer kleine Pausen sammelt, hat nach einer Woche mehr Stille als jemand, der sich
 
 ## Reflexionsübung: Fünf Minuten mit dir
 
-Diese Übung gibt deinem neuen Schwung eine Richtung, weil du dir selbst zuhörst, bevor jemand anderes etwas will. Setz dich hin und schließe die Augen. Dein Zukunfts-Ich aus dem Bereich persönliche Entwicklung schaut vorbei, die Version von dir, die gelassen durchs Leben geht und trotzdem alles erledigt bekommt (ja, die gibt es, vermutlich hat sie einen guten Assistenten). Was würde sie dir raten? Schreib die ersten Gedanken auf, die auftauchen, ohne sie zu bewerten. Danach beantwortest du für dich:
+Diese Übung gibt deinem neuen Schwung eine Richtung, weil du dir selbst zuhörst, bevor jemand anderes etwas will. Setz dich hin und schließe die Augen. Dein Zukunfts-Ich aus dem Bereich persönliche Entwicklung schaut vorbei, gelassen und trotzdem mit allem fertig (ja, das gibt es, vermutlich hat es einen guten Assistenten). Was würde sie dir raten? Schreib die ersten Gedanken auf, die auftauchen, ohne sie zu bewerten. Danach beantwortest du für dich:
 
 - Wie sieht deine Beziehung zu dir selbst gerade aus?
 - Bei welcher Gelegenheit hast du diese Woche bei dir eingecheckt?
@@ -166,4 +166,4 @@ Damit hast du das Wichtigste in wenigen Minuten beisammen. Prüfe die Zusammenfa
 
 Du hast dem Kühlschrank im Nebenzimmer wieder zugehört. Mit fünf Minuten Stille, einer Morgenfrage, einer Atemübung und Fragen für große Entscheidungen hast du gelernt, erst zu spüren und dann zu prüfen.
 
-Sobald es innen leiser wird, hörst du auch wieder, was du dir wünschst. Daraus macht die Manifestation ein Vorhaben, den Weg vom Wunsch zur Realität. Ein Vorgeschmack: Wünsche aufschreiben ist erlaubt, Aufräumen danach auch.
+Sobald es innen leiser wird, hörst du auch wieder, was du dir wünschst. Daraus macht die Manifestation ein Vorhaben. Ein Vorgeschmack: Wünsche aufschreiben ist erlaubt, Aufräumen danach auch.
