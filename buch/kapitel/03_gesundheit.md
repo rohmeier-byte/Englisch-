@@ -1,10 +1,10 @@
-*Dein Körper ist dein Zuhause für den Rest des Lebens. Ein Anruf bei der Vermieterin lohnt sich ab und zu.*
+*Mehr Kraft im Alltag beginnt mit kleinen Gewohnheiten, und deine KI hilft dir, die passenden zu finden.*
 
 # Kapitel 3: Gesundheit und Energie
 
-Jetzt steigen wir in den ersten Lebensbereich ein, um ihm mit KI einen Glow-up zu verschaffen: deinem Körper. Die Standortbestimmung mit der Blüte liegt hinter dir, und bei dem Blütenblatt für Gesundheit hast du vielleicht kurz geschluckt. Genau da fangen wir an, weil alles andere leichter wird, wenn der Akku nicht dauernd im roten Bereich steht.
+Wie geht es eigentlich deinem Körper? Um ihn und deine Energie dreht sich dieses Kapitel, und deine KI hilft dir, mit kleinen Schritten wieder mehr Kraft zu tanken.
 
-Es ist 15:12 Uhr. Du sitzt vor einer Tabelle, die dir seit zehn Minuten dieselbe Zeile zeigt. Dein Kopf fühlt sich an wie Watte mit Schnupfen. Auf dem Schreibtisch steht der dritte Kaffee, kalt, daneben liegt die halbe Packung Kekse, die „nur für Notfälle“ da war. Dieser Notfall hat einen Namen: Nachmittagstief, Dienstag, Edition Mittagessen im Stehen.
+15:12 Uhr, und du sitzt vor einer Tabelle, die dir seit zehn Minuten dieselbe Zeile zeigt. Dein Kopf fühlt sich an wie Watte mit Schnupfen. Auf dem Schreibtisch steht der dritte Kaffee, kalt, daneben liegt die halbe Packung Kekse, die „nur für Notfälle“ da war. Dieser Notfall hat einen Namen: Nachmittagstief, Dienstag, Edition Mittagessen im Stehen.
 
 Morgens schlägt der Tag schon beim Aufwachen zu. Du drückst die Schlummertaste, einmal, zweimal, und dein Kopf läuft im Autopilot, bevor du überhaupt aus dem Bett gestiegen bist. Du startest motiviert, spürst aber spätestens am Nachmittag, wie die Kraft nachlässt, und abends bist du so erschöpft, dass selbst die Fernbedienung schwer wirkt. Der Vorsatz, später noch eine Runde Yoga zu machen, sinkt mit dir aufs Sofa. Später ist ein Ort, an dem du bisher nie angekommen bist.
 
@@ -12,13 +12,13 @@ Gesundheit bedeutet mehr, als keine Krankheit zu haben. Dazu gehören Lebensfreu
 
 ## Selbstcheck
 
-Beantworte die Fragen für dich, ohne Publikum und ohne Ausreden, die kennst du ohnehin alle auswendig:
+Geh die Fragen in Ruhe durch, ohne Publikum und ohne Ausreden, die kennst du ohnehin alle auswendig:
 
 - Wie oft drückst du morgens die Schlummertaste, bis der Wecker aufgibt?
 - Wann hast du zuletzt einen Spaziergang gemacht, bei dem du kein Telefonat geführt hast?
 - Was war dein Mittagessen gestern, und hast du es gesehen, bevor es weg war?
 - Bei wie vielen Mahlzeiten pro Woche sitzt du, ohne dabei auf einen Bildschirm zu schauen?
-- Wann hast du zuletzt einen ganzen Abend nichts getan und dich dabei nicht schlecht gefühlt?
+- Kannst du einen ganzen Abend nichts tun, ohne dich dabei schlecht zu fühlen?
 
 ## Vier Stellschrauben, ein Körper
 
@@ -26,11 +26,11 @@ Schlaf, Bewegung, Ernährung und Kopf hängen zusammen wie die Kabel hinter dem 
 
 ### Schlaf
 
-Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Nach einer kurzen Nacht fällt dir das Konzentrieren schwerer, du bist dünnhäutiger als sonst, und der Heißhunger auf etwas Süßes meldet sich zuverlässig vor dem Mittag. Dein Körper läuft auf Reserve und holt sich Treibstoff, wo er ihn schnell kriegt, meist in Form von Schokolade. Eine Stunde früher aufstehen, um Zeit zu gewinnen, ist deshalb ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren.
+Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Nach einer kurzen Nacht fällt dir das Konzentrieren schwerer, du bist dünnhäutiger als sonst, und der Heißhunger auf etwas Süßes meldet sich zuverlässig vor dem Mittag. Dein Körper läuft auf Reserve und holt sich Treibstoff, wo er ihn schnell kriegt, meist in Form von Schokolade. Eine Stunde früher aufstehen, um Zeit zu gewinnen, ist deshalb ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren. Mehr hast du von einer festen Uhrzeit, zu der der Abend ausklingt.
 
-Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. Noch eine Folge, noch ein Video, noch ein Blick aufs Handy, das praktischerweise direkt neben dem Kopfkissen liegt. Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet.
+Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. Noch eine Folge, noch ein Video, noch ein Blick aufs Handy, das praktischerweise direkt neben dem Kopfkissen liegt. Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet. Eine Erinnerung um 22 Uhr, die dich Richtung Bett schickt, bricht diese Schleife.
 
-Viele Frauen erzählen, dass abends keine Zeit für Rituale bleibt. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war. Etwas weniger Koffein am Nachmittag hilft vielen.
+Abends bleibt scheinbar nie Zeit für Rituale. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Drei Sätze in ein Notizbuch, was gut war. Etwas weniger Koffein am Nachmittag hilft vielen.
 
 Eine Routine hält nur, wenn sie zu deinem Leben passt, und genau dafür ist deine KI gut. Sie kennt Wäscheberge und Elternabende, und die Yogalehrerin auf Bali darf draußen bleiben.
 
@@ -38,7 +38,7 @@ Eine Routine hält nur, wenn sie zu deinem Leben passt, und genau dafür ist dei
 
 > Ich gehe meist gegen 23 Uhr ins Bett, stehe um 6:30 Uhr auf und habe abends zwei Kinder, die um 20 Uhr noch Hausaufgaben entdecken. Bau mir eine Abendroutine, die höchstens 20 Minuten dauert und zu meinem Alltag passt. Gib mir eine Version für normale Abende und eine für Abende, an denen ich völlig fertig bin.
 
-Heraus kommt ein Ablauf mit zwei Varianten, die du direkt ausprobieren kannst, auch an Tagen, an denen du dich vor dem Zähneputzen drücken willst.
+So entsteht ein Ablauf mit zwei Varianten, die du direkt ausprobieren kannst, auch an Tagen, an denen du dich vor dem Zähneputzen drücken willst.
 
 Das Handy im Schlafzimmer ist für viele die härteste Nuss. Ein Plan in Mini-Schritten knackt sie, ohne dass du dich auf einen Schlag von deinem Wecker trennen musst.
 
@@ -46,7 +46,7 @@ Das Handy im Schlafzimmer ist für viele die härteste Nuss. Ein Plan in Mini-Sc
 
 > Ich schaue abends bis zum Einschlafen aufs Handy und nutze es morgens als Wecker. Hilf mir, es in einer Woche aus dem Schlafzimmer zu bekommen. Plane kleine Schritte für jeden Tag, schlage einen Platz zum Laden vor und sag mir, was ich mit den fünf Minuten im Bett anfangen kann.
 
-Du bekommst einen Wochenplan mit Mini-Schritten, bei dem du allenfalls Handy-Mönchin in Teilzeit wirst.
+Am Ende hast du einen Wochenplan mit Mini-Schritten, bei dem du allenfalls Handy-Mönchin in Teilzeit wirst.
 
 Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App oft ein KI-Coach. Er zeigt dir, wie lange du geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst.
 
@@ -64,7 +64,7 @@ Wer den ganzen Tag sitzt, braucht Bewegung, die ohne Umziehen funktioniert. Kurz
 
 > Ich sitze viel am Schreibtisch und merke oft zu spät, dass mein Körper verspannt ist. Gib mir fünf kleine Übungen, die ich im Arbeitsalltag ohne Umziehen und ohne Matte machen kann, jeweils unter zwei Minuten. Sortiere sie nach Nacken, Rücken und Beinen.
 
-Du bekommst fünf Mini-Übungen, die auch im Büro funktionieren, ohne dass jemand fragt, was du da machst.
+Das ergibt fünf Mini-Übungen, die auch im Büro funktionieren, ohne dass jemand fragt, was du da machst.
 
 Der Spaziergang in der Mittagspause scheitert am Wetter, am Kalender und an der Lust um 12 Uhr, die Beine machen selten Probleme. Ein Plan mit Varianten räumt diese Ausreden vorab ab.
 
@@ -85,13 +85,13 @@ Ein paar kleine Stellschrauben, die sich im Alltag bewährt haben:
 - **Weniger Verarbeitetes.** Wirf beim Einkauf einen Blick auf die Zutatenliste. Je kürzer sie ist und je mehr du davon aussprechen kannst, desto besser.
 - **Wasser.** Eine gefüllte Flasche auf dem Schreibtisch erinnert dich öfter als jede App. Hinter manchem Nachmittagstief steckt schlicht Durst.
 
-Das Schwierige liegt beim Planen, denn um 18:30 Uhr hast du keine Lust mehr zu denken. Die Antwort auf „Was gibt es heute?“ lautet dann meistens Toast, und das Gemüsefach starrt dich vorwurfsvoll an. Hier hilft ein Foto. Du machst ein Bild von deinem Kühlschrank, schickst es ab und lässt dir ein Abendessen bauen.
+Am leichtesten isst du gut, wenn das Planen schon erledigt ist, denn um 18:30 Uhr hast du keine Lust mehr zu denken. Die Antwort auf „Was gibt es heute?“ lautet dann meistens Toast, und das Gemüsefach starrt dich vorwurfsvoll an. Hier hilft ein Foto. Du machst ein Bild von deinem Kühlschrank, schickst es ab und lässt dir ein Abendessen bauen.
 
 **Prompt:**
 
 > Hey KI, das ist ein Foto meines Kühlschrank-Inhalts. Zeig mir, was du draufhast, und kreiere daraus spontan ein leckeres Abendessen. Gerne einfach, und ein Wow-Effekt wäre schön!
 
-Heraus kommt ein Rezept aus dem, was da ist, auch wenn es nur zwei Eier, ein halber Brokkoli und der Rest Feta sind. Wenn du magst, ergänze „vegetarisch“ oder „in 15 Minuten“. Wer Allergien hat oder etwas nicht verträgt, schreibt das dazu, denn Gedanken liest dein Assistent nicht.
+Dein Assistent kocht in Gedanken mit dem, was da ist, auch wenn es nur zwei Eier, ein halber Brokkoli und der Rest Feta sind. Wenn du magst, ergänze „vegetarisch“ oder „in 15 Minuten“. Wer Allergien hat oder etwas nicht verträgt, schreibt das dazu, denn Gedanken liest dein Assistent nicht.
 
 Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefert.
 
@@ -99,7 +99,7 @@ Für die ganze Woche lohnt sich ein Plan, der die Einkaufsliste gleich mitliefer
 
 > Plane mir fünf Abendessen für vier Personen, jeweils unter 30 Minuten, mit Eiweiß und mindestens einer Portion Gemüse. Meine Tochter verträgt keine Nüsse, mein Mann hasst Rosenkohl, und im Vorrat liegen Linsen, Reis und Tomaten aus der Dose. Schreib dazu eine Einkaufsliste, nach Supermarktabteilungen sortiert.
 
-Du bekommst fünf Gerichte und eine Einkaufsliste, damit du am Donnerstag nicht wieder vor dem offenen Kühlschrank stehst und auf Inspiration wartest.
+Fünf Gerichte samt Einkaufsliste stehen dann bereit, damit du am Donnerstag nicht wieder vor dem offenen Kühlschrank stehst und auf Inspiration wartest.
 
 ### Kopf
 
@@ -113,7 +113,7 @@ Stress trifft meist im ungünstigsten Moment ein, kurz vor dem Termin oder der P
 
 > Ich bin gerade gestresst, weil ich morgen präsentiere und die Folien noch nicht fertig sind. Gib mir drei Methoden, mit denen ich innerhalb von fünf Minuten runterkomme und meine Gedanken ordne. Erkläre jede in zwei Sätzen, damit ich sie sofort machen kann.
 
-Du bekommst drei Mini-Übungen für den Moment, in dem du am liebsten die Tür zuknallen würdest.
+Damit hast du drei Mini-Übungen für den Moment, in dem du am liebsten die Tür zuknallen würdest.
 
 Wenn der Handyabend bei dir an der Umsetzung scheitert, hilft ein Plan mit Plan B, denn gegen die Gewohnheit, abends zu scrollen, gewinnt nur eine bessere Idee.
 
@@ -129,7 +129,7 @@ Zum Schluss bündelt ein Wochenplan alles, was bisher einzeln stand. Er verteilt
 
 > Erstelle mir einen Wochenplan mit festen Zeiten für Essen, Bewegung und kleine Pausen. Ich arbeite Montag bis Freitag von 8 bis 17 Uhr, habe zweimal pro Woche Termine am Abend und möchte am Wochenende nicht verplant sein. Plane an jedem Tag einen Puffer ein.
 
-Du bekommst einen Plan, der Luft lässt und deshalb eine Chance hat, die erste Woche zu überleben.
+So bekommt deine Woche einen Plan, der Luft lässt und deshalb eine Chance hat, die erste Woche zu überleben.
 
 > **Wann Fachleute gefragt sind**
 >
@@ -157,4 +157,4 @@ Mach ein Foto von deinem Kühlschrank und schick es mit dem Prompt von oben an d
 
 Du hast dir ein Abendessen aus dem Kühlschrankfoto bauen lassen, eine Abendroutine mit zwei Varianten ausprobiert und das Handy Schritt für Schritt aus dem Schlafzimmer gelockt. Für den Nachmittag stehen jetzt Mini-Übungen, Spaziergang-Varianten und eine Notfallkiste gegen Stress bereit, und ein Wochenplan mit Puffer hält alles zusammen.
 
-Gut gemacht, dein Körper ist jetzt gecheckt. Atme tief durch, gönn dir einen Schluck Wasser und mach dich bereit für den Bereich, in dem du die meisten wachen Stunden verbringst. Als Nächstes geht es um Beruf und Geld, um volle Kalender, Gehaltsgespräche und ein Konto, das dir keine Vorwürfe mehr machen soll.
+Gut gemacht, dein Körper ist jetzt gecheckt. Atme tief durch, gönn dir einen Schluck Wasser und mach dich bereit für den Bereich, in dem du die meisten wachen Stunden verbringst. Dort warten Beruf und Geld mit vollen Kalendern, Gehaltsgesprächen und einem Konto, das dir keine Vorwürfe mehr machen soll.

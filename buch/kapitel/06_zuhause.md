@@ -1,10 +1,10 @@
-*Wo es aufgeräumt ist, passt dein Kopf auch wieder rein.*
+*Wie fühlt es sich an, heimzukommen und sofort durchzuatmen? Mit deiner KI findest du es heraus, Schublade für Schublade.*
 
 # Kapitel 6: Dein Zuhause als Kraftort
 
-Nach den Beziehungen steigen wir jetzt in den nächsten Lebensbereich ein, in dein Zuhause. Auch dem verschaffen wir mit KI einen Glow-up, denn die beste Freundschaft hilft wenig, wenn du dich zwischen den eigenen vier Wänden nicht wohlfühlst.
+Dein Tag beginnt in deiner Wohnung, und dort endet er auch. Grund genug, dein Zuhause jetzt genauer anzuschauen, mit deiner KI als geduldiger Aufräumplanerin an der Seite.
 
-Es ist 6:50 Uhr. Du schlägst die Augen auf, und das Erste, was du siehst, ist der Stuhl. Du weißt, welcher. Darauf liegen drei Pullover, eine Jeans, die „nur kurz“ da liegt, seit der Mond noch anders aussah, und ein BH, der eindeutig Ambitionen hat, Hausmeister zu werden. Daneben der Wäscheständer, der seit Mittwoch Dauergast ist, und auf dem Esstisch die Post, die du „später“ öffnest. Noch vor dem ersten Kaffee hat dein Gehirn fünf Baustellen gezählt, und du fühlst dich wie eine Hausverwaltung im Rückstand.
+Um 6:50 Uhr schlägst du die Augen auf, und das Erste, was du siehst, ist der Stuhl. Du weißt, welcher. Darauf liegen drei Pullover, eine Jeans, die „nur kurz“ da liegt, seit der Mond noch anders aussah, und ein BH, der eindeutig Ambitionen hat, Hausmeister zu werden. Daneben der Wäscheständer, der seit Mittwoch Dauergast ist, und auf dem Esstisch die Post, die du „später“ öffnest. Noch vor dem ersten Kaffee hat dein Gehirn fünf Baustellen gezählt, und du fühlst dich wie eine Hausverwaltung im Rückstand.
 
 Dann gibt es den anderen Morgen. Die Sonne fällt aufs Fensterbrett, die Pflanze hat überlebt, die Tischplatte ist frei, und auf dem Stuhl steht tatsächlich nur ein Stuhl. Du atmest tief ein und fühlst dich einfach wohl. Den Unterschied macht dein Blick, der den ganzen Tag über Dinge auffängt, die leise „Erledige mich“ rufen.
 
@@ -12,7 +12,7 @@ Dein Umfeld wirkt auf dich, jeden Tag und jede Minute. Es kann dich inspirieren 
 
 ## Selbstcheck: Wie sieht es bei dir aus?
 
-Beantworte die Fragen für dich, am besten schnell und ohne Beschönigung.
+Antworte schnell und aus dem Bauch heraus, ohne Beschönigung.
 
 - Wann hast du zuletzt spontan jemanden zu dir eingeladen, ohne vorher eine Stunde „kurz durchzusaugen“?
 - Gibt es in deiner Wohnung eine Ecke, an der du immer ein bisschen schneller vorbeigehst?
@@ -26,7 +26,7 @@ Wer bei mehr als zwei Fragen schmunzeln musste, ist in bester Gesellschaft. Du w
 
 Dein Zuhause begleitet dich jeden Tag, ob du willst oder nicht. Es ist die Kulisse für dein Frühstück, deine Telefonate, deine Streits und dein Sofa mit den Füßen hoch. Wenn diese Kulisse ständig Aufgaben anzeigt, arbeitet ein Teil von dir immer mit, wie ein Browserfenster, das im Hintergrund Musik spielt, und du findest nicht heraus, in welchem Tab.
 
-Warum Unordnung so müde macht, lässt sich im Alltag gut beobachten. Jeder Haufen ist eine offene Schleife. Die Post will beantwortet werden, die Jeans will zurück in den Schrank, das Paket will zur Retoure. Dein Blick streift das alles im Vorbeigehen, und dein Kopf bucht jedes Mal einen kleinen Termin dazu. Dazu kommen die Mini-Entscheidungen: Wohin mit dem Ladekabel, dem Schlüssel, dem Kinderfoto aus der Schule? Wo kein fester Platz existiert, entscheidest du jedes Mal neu, und abends fehlt dir dafür der Akku. Viele Frauen erzählen, dass sie in einer aufgeräumten Küche plötzlich Lust zum Kochen haben, obwohl sich am Kühlschrankinhalt nichts geändert hat.
+Warum Unordnung so müde macht, lässt sich im Alltag gut beobachten. Jeder Haufen ist eine offene Schleife. Die Post will beantwortet werden, die Jeans will zurück in den Schrank, das Paket will zur Retoure. Dein Blick streift das alles im Vorbeigehen, und dein Kopf bucht jedes Mal einen kleinen Termin dazu. Dazu kommen die Mini-Entscheidungen: Wohin mit dem Ladekabel, dem Schlüssel, dem Kinderfoto aus der Schule? Wo kein fester Platz existiert, entscheidest du jedes Mal neu, und abends fehlt dir dafür die Geduld. Ein Haken für den Schlüssel und eine Schale für die Kabel nehmen dir das ab. Auch eine freie Arbeitsplatte wirkt, denn mit ihr kommt oft die Lust zum Kochen zurück.
 
 Drei Dinge machen aus einer Wohnung einen Ort, der dich auflädt.
 
@@ -46,7 +46,7 @@ Ein Blick von außen entdeckt, was du seit Jahren übersiehst. Deine KI bietet d
 
 > Ich zeige dir gleich per Kamera mein Wohnzimmer. Sag mir danach, was du siehst, und gib mir fünf konkrete, günstige Ideen, wie der Raum gemütlicher und besser strukturiert wird. Ich mag es hell und skandinavisch, und ich habe am Wochenende zwei Stunden Zeit.
 
-Heraus kommt eine Einschätzung, die direkter ausfällt als die deiner Schwiegermutter, und dazu eine kurze Liste für den Samstag. Wer lieber Fotos hochlädt, bekommt dasselbe Ergebnis.
+Dann folgt eine Einschätzung, die direkter ausfällt als die deiner Schwiegermutter, und dazu eine kurze Liste für den Samstag. Wer lieber Fotos hochlädt, bekommt dasselbe Ergebnis.
 
 Auch der Ort selbst darf zu dir passen. Mit diesem Prompt klärst du, welche Umgebung dir Kraft gibt, bevor du über einen Umzug nachdenkst.
 
@@ -54,7 +54,7 @@ Auch der Ort selbst darf zu dir passen. Mit diesem Prompt klärst du, welche Umg
 
 > Welche Umgebung passt zu meiner Persönlichkeit? Ich bin eher introvertiert, liebe Natur und kleine Cafés und brauche keine Clubs vor der Haustür. Stell mir fünf Fragen, bevor du etwas empfiehlst.
 
-Du bekommst eine Antwort, die zu dir passt, auch wenn sie in keinem Wohnmagazin vorkommt.
+So landest du bei einer Antwort, die zu dir passt, auch wenn sie in keinem Wohnmagazin vorkommt.
 
 Und falls du merkst, dass du etwas Neues brauchst, spart dir dein Assistent den Kampf mit dem leeren Blatt bei der Wohnungsbewerbung.
 
@@ -62,7 +62,7 @@ Und falls du merkst, dass du etwas Neues brauchst, spart dir dein Assistent den 
 
 > Formuliere mir eine sympathische, überzeugende Bewerbung für eine Wohnung in Hamburg Eimsbüttel. Kurz, freundlich, mit meinem Beruf als Grundschullehrerin, einem sicheren Einkommen und dem Wunsch nach langfristigem Wohnen.
 
-Dabei entsteht ein Text, den Vermieter tatsächlich zu Ende lesen. Kontonummern und Ausweisdaten gehören nicht hinein.
+Daraus wird ein Text, den Vermieter tatsächlich zu Ende lesen. Kontonummern und Ausweisdaten gehören nicht hinein.
 
 ## Minimalismus: Raum für das, was zählt
 
@@ -94,13 +94,13 @@ Das Halten fällt schwerer als das Aussortieren. Ein paar kleine Regeln tragen w
 
 ## Digitaler Minimalismus
 
-Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem Stuhl. Tausende ungelesene Mails, eine Fotomediathek mit 14 Versionen desselben Sonnenuntergangs und ein Feed, der dich um 23 Uhr noch einmal schnell „was nachsehen“ lässt, bis es 23:50 Uhr ist. Die Bildschirmzeit findest du in den Einstellungen deines Handys, dort siehst du schwarz auf weiß, wie viele Stunden dein Daumen schon geleistet hat. Mit dieser Zahl im Gepäck bekommst du von deiner KI einen Plan, der zu deinen Zeitfressern passt.
+Auch dein Handy ist ein Zuhause, und dort sieht es bei vielen aus wie auf dem Stuhl. Tausende ungelesene Mails, eine Fotomediathek mit 14 Versionen desselben Sonnenuntergangs und ein Feed, der dich um 23 Uhr noch einmal schnell „was nachsehen“ lässt, bis es 23:50 Uhr ist. Die Bildschirmzeit findest du in den Einstellungen deines Handys, dort siehst du genau, wie viele Stunden dein Daumen schon geleistet hat. Mit dieser Zahl im Gepäck bekommst du von deiner KI einen Plan, der zu deinen Zeitfressern passt.
 
 **Prompt:**
 
 > Ich verbringe zu viel Zeit am Handy. Hilf mir, meine Bildschirmzeit zu reduzieren, ohne etwas Wichtiges zu verpassen. Meine größten Zeitfresser sind Instagram, E-Mails am Abend und Nachrichtenseiten. Mach mir einen Plan für eine Woche.
 
-Heraus kommt ein Wochenplan mit handyfreien Zeiten, einem Vorschlag, welche Benachrichtigungen du abschalten kannst, und kleinen Ersatzhandlungen für das Scrollen.
+Dein Plan bringt handyfreie Zeiten, einem Vorschlag, welche Benachrichtigungen du abschalten kannst, und kleinen Ersatzhandlungen für das Scrollen.
 
 ## Alltagsgeschichte: Sabine und die Kommode
 
@@ -116,7 +116,7 @@ Nach drei Monaten hatte sie freie Flächen und einen Esstisch, an dem wieder geg
 
 ## Mini-Action für heute
 
-Dein Zukunfts-Ich, die Version von dir, die schon mitten im Glow-up lebt, kommt dich heute besuchen. Gelassen, gut gelaunt, mit einem Alltag, der leichter läuft als deiner. Würde sie sich bei dir wohlfühlen, oder würde sie sich als Erstes auf den Stuhl setzen wollen und erschrecken?
+Dein Zukunfts-Ich, die Version von dir, die schon richtig aufgeblüht ist, kommt dich heute besuchen. Gelassen, gut gelaunt, mit einem Alltag, der leichter läuft als deiner. Würde sie sich bei dir wohlfühlen, oder würde sie sich als Erstes auf den Stuhl setzen wollen und erschrecken?
 
 Mach ein Foto von dem Raum, in dem du am meisten Zeit verbringst, und schick es deinem Assistenten.
 
@@ -139,4 +139,4 @@ Wer das Buch nicht lesen will, lässt es sich zusammenfassen:
 
 Dein Zuhause hat ein Update bekommen. Du hast deinen Raum per Kamera prüfen lassen, dir die 30-Tage-Challenge als geplante Aufgabe schicken lassen, deinem Handy einen Wochenplan verpasst und dem Stuhl mit den Klamotten den Kampf angesagt.
 
-Dein Zuhause ist ein Spiegel deiner inneren Welt, und das gilt umgekehrt auch für dich. Was nützt das schönste Umfeld, wenn du dich innerlich blockiert fühlst oder dein Potenzial liegen lässt wie die Jeans auf dem Stuhl? Dein Wachstum hört an der Haustür nicht auf, es beginnt in dir. Als Nächstes geht es um deine persönliche Entwicklung und darum, wohin du eigentlich wachsen willst.
+Dein Zuhause ist ein Spiegel deiner inneren Welt, und das gilt umgekehrt auch für dich. Was nützt das schönste Umfeld, wenn du dich innerlich blockiert fühlst oder dein Potenzial liegen lässt wie die Jeans auf dem Stuhl? Dein Wachstum hört an der Haustür nicht auf, es beginnt in dir. Nun richtet sich der Blick auf deine persönliche Entwicklung und darauf, wohin du eigentlich wachsen willst.

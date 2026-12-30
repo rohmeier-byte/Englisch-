@@ -1,10 +1,10 @@
-*Dein Gehalt darf sich sehen lassen. Dein Konto auch, sobald du weißt, wohin es verschwindet.*
+*Lass die KI den Papierkram sortieren, damit du im Job glänzen und dein Geld im Blick behalten kannst.*
 
 # Kapitel 4: Beruf und Geld
 
-Dein Körper hat jetzt Rückenwind, und der darf gleich mit ins Büro. Denn dort sitzt er die längste Zeit der Woche. Jetzt steigen wir in den nächsten Lebensbereich ein, in Beruf und Geld, und verschaffen ihm mit KI einen Glow-up.
+Wie viel Energie du mitbringst, merkt man deinem Arbeitstag an, und wie der Arbeitstag läuft, merkt abends dein Körper. Deshalb sind nun Beruf und Geld an der Reihe, und deine KI hilft dir beim Sortieren, Rechnen und Üben.
 
-Es ist Montag, 9:03 Uhr. Dein Kalender sieht aus wie ein Tetris-Spiel kurz vor dem Game over, der Kaffee ist schon kalt, und du springst von Call zu Call. Alles läuft. Und trotzdem meldet sich irgendwo zwischen dem dritten „Kannst du kurz?“ und der vierten Folie mit dem Titel „Status Q3“ dieses leise Ziehen: Bin ich eigentlich noch auf dem richtigen Kurs?
+Montagmorgen, 9:03 Uhr. Dein Kalender sieht aus wie ein Tetris-Spiel kurz vor dem Game over, der Kaffee ist schon kalt, und du springst von Call zu Call. Alles läuft. Und trotzdem meldet sich irgendwo zwischen dem dritten „Kannst du kurz?“ und der vierten Folie mit dem Titel „Status Q3“ dieses leise Ziehen: Bin ich eigentlich noch auf dem richtigen Kurs?
 
 Dein Job ist mehr als ein Titel. Er spiegelt, wie sehr du deine Stärken leben kannst, wie du dich selbst siehst und ob du in dem, was du tust, Bedeutung findest. Fühlst du dich wie eine Karriere-Queen mit Vision? Oder eher wie jemand, die sich anstrengt, sichtbar zu bleiben, mitten in Aufgaben, die mit dem, was dich ausmacht, wenig zu tun haben? Du funktionierst, lieferst und hältst die Fäden zusammen. Aber die Sinnfrage klopft leise an, und mit ihr die Frage, ob deine Energie überhaupt noch ankommt.
 
@@ -14,12 +14,12 @@ Vielleicht hast du ein gutes Gespür für Menschen, bringst Ruhe in hektische Ph
 
 ## Selbstcheck: Wo zwickt es?
 
-Beantworte die Fragen im Kopf oder, noch besser, per Sprachnachricht an dich selbst.
+Du kannst im Kopf antworten oder, noch besser, per Sprachnachricht an dich selbst.
 
 - Wann hast du zuletzt mittags gedacht: „Das hätte jede andere genauso gut machen können“?
 - Welche Aufgabe schiebst du seit Wochen vor dir her, obwohl sie dich nur eine Stunde kosten würde?
 - Wüsstest du aus dem Stand, was du im Monat für Abos ausgibst? Auf zehn Euro genau?
-- Wann hast du zuletzt um mehr Geld gebeten? Und was hast du hinterher gedacht?
+- Wie lange liegt deine letzte Bitte um mehr Geld zurück, und was hast du hinterher gedacht?
 - Welcher Satz über Geld stammt von deiner Mutter, deiner Oma oder einer Tante auf einem Familienfest?
 
 ## Was du mitbringst
@@ -32,7 +32,7 @@ Die Stärkenliste liefert dir die Argumente fürs Gehaltsgespräch, und dein Ass
 
 > Ich arbeite als Projektassistentin und erledige in einer normalen Woche diese Dinge: Termine für fünf Leute koordinieren, Protokolle schreiben, Rechnungen prüfen, neue Kolleginnen einarbeiten und die Dienstreisen organisieren, bei denen sonst alle den Zug verpassen würden. Bitte finde heraus, welche meiner Stärken in dieser Liste stecken, die ich selbst für selbstverständlich halte. Formuliere zu jeder Stärke einen Satz, den ich in einem Mitarbeitergespräch sagen könnte.
 
-Du bekommst eine Liste mit Stärken in Sätzen, die nach dir klingen und nach Argument.
+Nun stehen deine Stärken in Sätzen vor dir, die nach dir klingen und nach Argument.
 
 ## KI im Büro: Schluss mit der Zettelwirtschaft
 
@@ -48,7 +48,7 @@ Das klingt nach IT-Abteilung, geht aber so: Du kippst deine ganze Wochenlage in 
 
 > Ich diktiere dir gleich alles, was gerade in meinem Job offen ist: Projekte, Termine, Aufgaben und Dinge, auf die ich warte. Bitte baue daraus ein Dashboard als Tabelle mit den Spalten Projekt, nächster Schritt, Frist, Dringlichkeit (rot, gelb, grün) und Wer ist gefragt. Sortiere nach Frist. Markiere oben, was heute passieren muss, und frag nach, wenn Angaben fehlen.
 
-Heraus kommt eine Übersicht, die du in Excel weiterpflegst oder als Seite in einem Projekt deiner KI behältst. Wichtig ist nur die Gewohnheit. Freitags zehn Minuten aktualisieren, und die Spalte „Wer ist gefragt“ zeigt dir und allen anderen schwarz auf weiß, woran es hängt.
+Auf dem Bildschirm steht dann eine Übersicht, die du in Excel weiterpflegst oder als Seite in einem Projekt deiner KI behältst. Wichtig ist nur die Gewohnheit. Freitags zehn Minuten aktualisieren, und die Spalte „Wer ist gefragt“ zeigt dir und allen anderen sofort, woran es hängt.
 
 ### Excel: Zahlen auf Bestellung
 
@@ -58,7 +58,7 @@ Auswertungen in Excel fühlten sich lange an wie ein Vortrag auf Finnisch. Man n
 
 > Hier sind die Spalten meiner Excel-Tabelle: Datum, Kunde, Projekt, Stunden, Betrag. Ich möchte sehen, wie sich der Umsatz pro Kunde und Monat entwickelt. Erkläre mir Schritt für Schritt in einfachem Deutsch, wie ich das in Excel auswerte, und schreib dazu, was ich anklicken muss.
 
-Du bekommst eine Anleitung, die du neben das Excel-Fenster legst.
+Die Anleitung legst du einfach neben das Excel-Fenster.
 
 ### Präsentationen in einer Viertelstunde
 
@@ -78,7 +78,7 @@ Ein KI-Agent erledigt Schritte selbst und liefert mehr als eine Antwort. Er rech
 
 > Bereite mich auf ein Gespräch mit der Einkaufsleiterin eines mittelständischen Möbelherstellers vor. Recherchiere, was es zuletzt Neues über das Unternehmen gibt, was die Branche gerade beschäftigt und welche Fragen ich stellen sollte. Fasse alles auf einer Seite zusammen, nenne die Quellen und markiere, was du nicht sicher weißt.
 
-Das Ergebnis ist ein Steckbrief mit Gesprächsansätzen. Prüfe die Quellen kurz, bevor du etwas davon als Tatsache vorträgst.
+Vor dir liegt dann ein Steckbrief mit Gesprächsansätzen. Prüfe die Quellen kurz, bevor du etwas davon als Tatsache vorträgst.
 
 ### Meeting-Notizen und englische Mails
 
@@ -90,7 +90,7 @@ Auch für Mails und Konzepte auf Englisch hilft dir deine KI. Du schreibst auf D
 
 > Hier sind meine Notizen von einem Meeting mit dem Vertriebsteam: Der Rabatt für Neukunden bleibt bei zehn Prozent, Tom schickt bis Mittwoch das Angebot an die Firma Berger, ich kläre mit der Buchhaltung die Zahlungsfrist, und der nächste Termin ist in zwei Wochen. Mach daraus ein kurzes Protokoll und eine To-do-Liste mit Namen und Fristen. Schreib dazu eine freundliche Mail an das Team auf Deutsch und auf Englisch.
 
-Du bekommst ein Protokoll, eine Aufgabenliste und eine Mail, die du nur noch absendest.
+Zurück kommen ein Protokoll, eine Aufgabenliste und eine Mail, die du nur noch absendest.
 
 ### Dein Karriere-Check am Monatsende
 
@@ -100,7 +100,7 @@ Gönn dir einmal im Monat zwanzig Minuten mit deiner KI, am besten samstags mit 
 
 > Erstelle mir ein Karriere-Template, das ich jeden Monat in zwanzig Minuten durchgehen kann. Es soll Reflexionsfragen zu meinen Erfolgen und meiner Energie im Job enthalten, drei Ziele für den nächsten Monat und ein Feld für Fähigkeiten, die ich lernen möchte. Frag mich Schritt für Schritt danach und fasse am Ende alles auf einer Seite zusammen.
 
-Du bekommst eine Vorlage, die du in ein Projekt legst, damit dein Assistent nächsten Monat noch weiß, was du dir vorgenommen hast.
+Leg die fertige Vorlage in ein Projekt, damit dein Assistent nächsten Monat noch weiß, was du dir vorgenommen hast.
 
 ## Gehaltsverhandlung: Üben mit dem knausrigen Chef
 
@@ -110,23 +110,23 @@ Hier macht KI den größten Unterschied. Viele Frauen haben das Gespräch hunder
 
 > Spiele meinen Chef bzw. meine Chefin in einem Gehaltsgespräch. Du bist freundlich, aber knausrig und weichst aus („Budget ist knapp“, „Mal sehen im nächsten Quartal“). Ich bin seit vier Jahren Teamassistentin in einer Agentur, verdiene derzeit 3.400 Euro brutto und möchte 3.800 Euro. Meine Argumente: Ich habe das neue Buchungssystem eingeführt, zwei Kolleginnen eingearbeitet und übernehme seit einem Jahr die Urlaubsvertretung der Office Managerin. Führe das Gespräch Satz für Satz mit mir, antworte immer nur mit einem kurzen Absatz und bleib in der Rolle. Wenn ich sage „Stopp“, gibst du mir Feedback zu meiner Wortwahl.
 
-Du bekommst ein Gespräch, das dir bei der dritten Runde schon leichter fällt. Sprich deine Antworten ruhig laut ein, per Spracheingabe, damit sie schon einmal in deinem Mund waren.
+Spätestens bei der dritten Runde fällt dir das Gespräch leichter. Sprich deine Antworten ruhig laut ein, per Spracheingabe, damit sie schon einmal in deinem Mund waren.
 
 Zum Schluss lass dir das Wichtigste aus dem Übungsgespräch zusammenfassen. Welche drei Sätze haben am besten funktioniert, und wo hast du dich entschuldigt, ohne dass jemand etwas verlangt hätte?
 
 ## Geld als Werkzeug für Freiheit
 
-Geld ist mehr als eine Zahl auf deinem Konto. Es beeinflusst, wie sicher du dich fühlst, welche Entscheidungen du treffen kannst und wie viel Freiheit du im Alltag erlebst. Viele Frauen verdienen ordentlich und haben trotzdem nie gelernt, mit Geld auf gutem Fuß zu stehen. Meistens bremsen sie die Sätze, die sie über Geld im Kopf mitschleppen.
+Geld ist mehr als eine Zahl auf deinem Konto. Es beeinflusst, wie sicher du dich fühlst, welche Entscheidungen du treffen kannst und wie viel Freiheit du im Alltag erlebst. Mit Geld auf gutem Fuß zu stehen, lässt sich in jedem Alter lernen, auch wenn es dir nie jemand beigebracht hat. Ein guter Anfang ist ein Blick auf die Sätze, die du über Geld im Kopf mitschleppst.
 
 Ist dein Konto ein Ruhepol, oder gleicht es eher einer Spardose mit Loch? Wer sich nach Freiheit, Sicherheit und ein bisschen Luxus sehnt, nimmt sich selbst ernst. In diesem Teil geht es um Mindset und Struktur. Geld wird dabei zum Werkzeug, mit dem du dir Freiheit baust, und deine KI rechnet, sortiert und formuliert mit.
 
 ### Warum du dich um dein Geld kümmern solltest
 
-Viele Frauen erzählen, dass sich um das Geld irgendjemand anderes kümmert: der Partner, der Vater, die Steuerberaterin der Familie. Das fühlt sich bequem an, bis eine Pause kommt. Wer in Teilzeit arbeitet, Kinder betreut oder Eltern pflegt, hat oft weniger Spielraum zum Zurücklegen, und gerade dann hilft es, die eigenen Zahlen zu kennen. Ein Gehalt, das du nicht einordnen kannst, verhandelst du schlechter. Eine Trennung, eine Kündigung oder eine kaputte Waschmaschine sind einfacher, wenn du weißt, was du hast und was du brauchst. Dafür musst du kein Finanzprofi werden. Eine Viertelstunde im Monat mit deinen Zahlen schlägt jedes schlechte Gewissen.
+In vielen Familien kümmert sich irgendjemand anderes um das Geld: der Partner, der Vater, die Steuerberaterin der Familie. Das fühlt sich bequem an, bis eine Pause kommt. Wer in Teilzeit arbeitet, Kinder betreut oder Eltern pflegt, hat oft weniger Spielraum zum Zurücklegen, und gerade dann hilft es, die eigenen Zahlen zu kennen. Ein Gehalt, das du nicht einordnen kannst, verhandelst du schlechter. Eine Trennung, eine Kündigung oder eine kaputte Waschmaschine sind einfacher, wenn du weißt, was du hast und was du brauchst. Dafür musst du kein Finanzprofi werden. Eine Viertelstunde im Monat mit deinen Zahlen schlägt jedes schlechte Gewissen.
 
 ## Geld und Kopf: Die Sätze, die du von früher mitschleppst
 
-Ein Konto ist eine Zahl. Ein Gefühl zu Geld ist eine Geschichte, die oft älter ist als du. „Geld ist schwer zu verdienen.“ „Ich bin nicht gut mit Zahlen.“ „Geld verdirbt den Charakter.“ „Ich darf nicht mehr verdienen als mein Partner.“ Viele Frauen erzählen, dass sie solche Sätze in ihrer Kindheit am Küchentisch gehört haben, zwischen Suppe und Schweigen.
+Ein Konto ist eine Zahl. Ein Gefühl zu Geld ist eine Geschichte, die oft älter ist als du. „Geld ist schwer zu verdienen.“ „Ich bin nicht gut mit Zahlen.“ „Geld verdirbt den Charakter.“ „Ich darf nicht mehr verdienen als mein Partner.“ Oft stammen solche Sätze aus der Kindheit, vom Küchentisch, irgendwo zwischen Suppe und Schweigen.
 
 Solche Glaubenssätze arbeiten wie ein Betriebssystem im Hintergrund. Du merkst sie nur, wenn etwas hängt, zum Beispiel wenn du bei einer Gehaltsfrage plötzlich den Raum verlassen möchtest. Oder wenn du den Satz „Ich bin nicht gut mit Zahlen“ sagst, während du im Job täglich Termine, Budgets und Fristen jonglierst. Das Gute daran: Du kannst dieses Betriebssystem umschreiben.
 
@@ -144,7 +144,7 @@ Die KI erkennt Muster in deinen Sätzen, die du selbst nach dem dritten Kaffee �
 
 > Ich habe diese Überzeugungen über Geld: „Über Geld spricht man nicht.“ „Ich kann nicht mit Geld umgehen.“ „Reich werden nur die anderen.“ Bitte stell mir drei Fragen, mit denen ich herausfinde, woher sie kommen. Dann schlag mir zu jedem Satz eine realistische Alternative vor, die ich ohne Augenrollen aussprechen kann. Keine Affirmationen mit Glitzer.
 
-Du bekommst Sätze, die du dir auf einen Zettel schreiben kannst, ohne dass dein innerer Kritiker die Stirn runzelt.
+Heraus kommen Sätze, die du dir auf einen Zettel schreiben kannst, ohne dass dein innerer Kritiker die Stirn runzelt.
 
 ## Das Drei-Konten-Modell: 70, 20, 10
 
@@ -154,7 +154,7 @@ Die Idee ist einfach und deshalb gut. Dein Einkommen wird beim Eintreffen auf dr
 
 **2. Spaß-Konto (etwa 20 Prozent).** Restaurant, Kino, Wochenendtrip, Kleidung, der Kurs, den du schon ewig machen wolltest. Eine eigene Karte dafür hilft. Ist das Geld weg, ist es weg, und du gibst es trotzdem mit gutem Gewissen aus, weil es genau dafür da war.
 
-**3. Spar-Konto (etwa 10 Prozent).** Notgroschen und Rücklagen für große Ziele wie Weiterbildung oder Sabbatical. Überweise gleich am Monatsanfang. Was gar nicht erst auf dem Girokonto liegt, gibst du nicht aus.
+**3. Spar-Konto (etwa 10 Prozent).** Notgroschen und Rücklagen für große Ziele wie Weiterbildung oder Sabbatical. Überweise gleich am Monatsanfang. Was nicht mehr auf dem Girokonto liegt, gibst du auch nicht aus.
 
 **Zum Notgroschen:** Das ist dein Puffer für Dinge, die nie im Plan stehen: die Waschmaschine, die ausgerechnet vor dem Urlaub aufgibt, die Zahnarztrechnung, ein paar Monate zwischen zwei Jobs. Eine gängige Faustregel nennt drei Monatsausgaben als Ziel. Das klingt nach einem Berg, deshalb fang klein an. Das erste Etappenziel ist ein Betrag, der die nächste Reparatur abfedert, damit du nicht den Dispo oder die Familie fragen musst. Danach wächst der Puffer mit jedem Dauerauftrag von allein.
 
@@ -171,7 +171,7 @@ Bei 2.200 Euro ist der Spielraum eng, und die 70 Prozent sind schnell ausgeschö
 
 > Ich verdiene 2.200 Euro netto im Monat. Meine Fixkosten sind ungefähr 1.500 Euro. Erstelle mir einen Plan nach dem Drei-Konten-Modell mit der Aufteilung 70, 20 und 10 Prozent und zeig mir, wo meine Zahlen davon abweichen. Schlag mir eine realistische Aufteilung vor und gib mir eine Tabelle, die ich in Excel übernehmen kann.
 
-Das Ergebnis ist ein Plan mit deinen Zahlen aus deinem Leben.
+So siehst du einen Plan mit den Zahlen aus deinem eigenen Leben.
 
 Beim Aufspüren von Fixkosten gibt es meist ein Aha-Erlebnis. Das Fitnessstudio, in dem du seit April nicht warst, kostet noch immer.
 
@@ -179,7 +179,7 @@ Beim Aufspüren von Fixkosten gibt es meist ein Aha-Erlebnis. Das Fitnessstudio,
 
 > Ich verdiene 2.200 Euro netto, und das sind meine monatlichen Fixkosten: Miete 850 Euro, Strom 70 Euro, Internet 35 Euro, Handy 35 Euro, Fitnessstudio 40 Euro, zwei Streamingdienste 25 Euro, Autoversicherung 60 Euro, Haftpflicht und Hausrat 50 Euro, Zeitschriftenabo 15 Euro und Lebensmittel 320 Euro, zusammen 1.500 Euro. Welche davon lassen sich realistisch senken, kündigen oder wechseln, ohne dass sich mein Alltag schlechter anfühlt? Sortiere nach Sparpotenzial und schreib mir für den größten Posten einen Kündigungs- oder Verhandlungstext.
 
-Du bekommst eine Rangliste und einen fertigen Text für die größte Baustelle.
+Rangliste und fertiger Text für die größte Baustelle liegen jetzt bereit.
 
 Mit einer Zahl fürs Ziel und einer für den Anfang fällt dir der Notgroschen leichter.
 
@@ -199,13 +199,13 @@ Jeden Morgen, wenn der Kaffee durchläuft, kannst du diese kleine Routine einbau
 2. **Triff eine Geldentscheidung,** und zwar eine, die du aussprichst: kaufen, ablehnen, zur Seite legen.
 3. **Lies abends drei Minuten** etwas über Finanzen, am besten im Buchtipp unten.
 
-Wenn dir das zu viel Disziplin am Morgen ist, lass dir den Gedanken des Tages von deiner KI schicken. Die Frage lässt sich auch als geplante Aufgabe einrichten, dann steht der Impuls morgens von allein auf dem Handy. Wie das geht, steht als Bonus am Ende des Buchs.
+Wenn dir das zu viel Disziplin am Morgen ist, lass dir den Gedanken des Tages von deiner KI schicken. Die Frage lässt sich auch als geplante Aufgabe einrichten, dann steht der Impuls morgens von allein auf dem Handy. Die Anleitung dafür findest du ganz hinten im Bonusteil.
 
 **Prompt:**
 
 > Schick mir jeden Morgen um 7:30 Uhr einen kurzen Gedanken zum Umgang mit Geld, mit einer kleinen Aufgabe für den Tag. Keine Floskeln, keine Anlagetipps, maximal drei Sätze.
 
-Du bekommst jeden Tag einen Impuls, der in den Flur zwischen Mantel und Schlüssel passt.
+Jeden Tag landet dann ein Impuls bei dir, der in den Flur zwischen Mantel und Schlüssel passt.
 
 ## Alltagsgeschichte: Sarah und der Montag mit dem Zahlen-Schock
 
@@ -231,6 +231,6 @@ Das Buch erklärt Geldthemen für Frauen ohne Fachchinesisch und mit viel Alltag
 
 <!-- GLOWUP 40 -->
 
-Im Job hast du dir ein Dashboard bauen lassen, das Gehaltsgespräch mit der KI als knausrigem Chef geübt und deine Stärken schwarz auf weiß. Bei deinem Geld hast du die alten Sätze umgedeutet und dein Einkommen auf drei Konten verteilt, mit Quoten, die zu deinem Leben passen.
+Im Job hast du dir ein Dashboard bauen lassen, das Gehaltsgespräch mit der KI als knausrigem Chef geübt und deine Stärken in klare Sätze gefasst. Bei deinem Geld hast du die alten Sätze umgedeutet und dein Einkommen auf drei Konten verteilt, mit Quoten, die zu deinem Leben passen.
 
 Geld ist wichtig, keine Frage, aber was nützt dir ein prall gefülltes Konto, wenn du niemanden hast, mit dem du beim Italiener deines Vertrauens die beste Pasta der Stadt teilst? Jetzt, da Job und Finanzen Struktur haben, schauen wir auf den Lebensbereich, der unbezahlbar ist. Es geht um Beziehungen und Kommunikation, um Partner, Freundinnen und die Menschen, die dich zum Lachen bringen, selbst wenn dein Montag aussieht wie ein Tetris-Spiel.
