@@ -43,3 +43,9 @@
 - Datenschutz wird einmal kurz erwähnt (Kapitel 1). In den anderen Kapiteln keine Datenschutzabsätze, höchstens ein halber Satz, wo ein Prompt sonst zu Leichtsinn verleiten würde.
 - Struktur jedes Lebensbereichs: Am Anfang steht klar, dass wir jetzt in den nächsten Lebensbereich einsteigen, um ihm mit KI einen Glow-up zu verschaffen. Ein Bild der Blüte ist dafür nicht nötig. Danach folgt die Alltagsszene mit Kontext aus dem alten Buch. Die Reihenfolge der Kapitel bleibt.
 - Die Probe (Einleitung, Kapitel 1 und 4) ist im Ton freigegeben. Die übrigen Kapitel werden nach demselben Muster umgebaut.
+
+## 20. Schlussteil (Interview 30.12.2026)
+- Bausteine: Ausblick „Und jetzt?“, 30-Tage-Glow-up-Plan, Prompts zum Nachschlagen als Prompt-Toolbox (ersetzt die lange Tool-Liste des alten Buchs), Bonus Morgennachricht, Bonus „Deine Geschäftsidee mit KI“ (Nebenjob und Selbstständigkeit: Idee aus Stärken, testen, Angebot, Name, erster Beitrag oder erste Anfrage), Bonus eigener Glow-up-Coach per Prompt, LOU mit QR-Code, Abschluss und Dank mit Bitte um Bewertung, Über die Autorinnen, Impressum unverändert.
+- Nicht gewählt: Blüte zum zweiten Ausmalen, Prompt-Baukasten als eigene Seite.
+- LOU bleibt mit QR-Code. Link aus dem alten QR-Code: https://chatgpt.com/g/g-683c711092c88191bdf795ebb6b5db4d-bettermind-mit-lou-glow-up-fur-dein-leben. Die Autorin prüft, ob er noch funktioniert.
+- Dateien: kapitel/11_zum_schluss.md, kapitel/12_bonus.md, kapitel/13_abschluss.md.
