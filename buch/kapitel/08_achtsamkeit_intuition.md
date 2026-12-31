@@ -7,7 +7,7 @@ Die passenden Fragen dazu liefert dir dein Assistent.*
 
 ## Drei Bildschirme und ein leises Gefühl
 
-Du liegst auf dem Sofa, der Laptop auf den Knien, das Handy in der Hand, der Fernseher läuft im Hintergrund. Drei Bildschirme, null Gedanken, die du zu Ende denkst. Dein Partner fragt, ob du noch Hunger hast. ⟦Du sagst „Hm“, und das hieß gleichzeitig „ja“, „später“ und „Lass mich in Ruhe, ich lese gerade, wie man in Ruhe liest“.⟧
+Du liegst auf dem Sofa, der Laptop auf den Knien, das Handy in der Hand, der Fernseher läuft im Hintergrund. Drei Bildschirme, null Gedanken, die du zu Ende denkst. Dein Partner fragt, ob du noch Hunger hast. ⟦Du sagst „Hm“, und das heißt gleichzeitig „ja“, „später“ und „Lass mich in Ruhe, ich lese gerade, wie man in Ruhe liest“.⟧
 
 Irgendwo zwischen der vierten Benachrichtigung und dem dritten Tab über Schlafhygiene meldet sich etwas in dir. Leise, ungefähr so laut wie ein Kühlschrank im Nebenzimmer. Es sagt: „Eigentlich will ich diese Zusage morgen nicht abschicken.“ Du scrollst weiter. Der Kopf hat bessere Argumente, schönere Listen und eine deutlich lautere Stimme.
 
@@ -149,7 +149,7 @@ Nach drei Monaten war sie immer noch Lena, und im Schrank hing keine Kutte. Sie 
 
 ## Mini-Action für heute
 
-⟦Damit dein Tag ruhiger anfängt, bitte deinen Assistenten um eine Fünf-Minuten-Atemübung und mach sie heute, bevor du die erste Nachricht liest.⟧ Das Doomscrolling kann warten. Es ist geduldig und wird dich morgen genauso vermissen.
+⟦Damit dein Tag ruhiger anfängt, bitte deinen Assistenten um eine Fünf-Minuten-Atemübung und mach sie heute, bevor du ins Postfach schaust.⟧ Das Doomscrolling kann warten. Es ist geduldig und wird dich morgen genauso vermissen.
 
 ## Buchtipp
 

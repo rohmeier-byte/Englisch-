@@ -5,7 +5,7 @@ Die gewonnene Zeit gehört ganz dir.*
 
 Kurze Frage zum Aufwärmen: Wie viele Tabs hast du gerade offen? Im Browser und im Kopf? Wenn die Antwort „zu viele“ lautet und du dabei leise lachst, bist du hier richtig.
 
-⟦Warum KI dir im Leben hilft? Sie nimmt dir das Sortieren, Formulieren und Dranbleiben ab, und du gewinnst Zeit und Überblick für alles, worauf du Lust hast. Das bringt wirklich in jedem Lebensbereich eine Verbesserung. Bei der Gesundheit plant sie ein Abendessen, das dir guttut, im Job entwirft sie die knifflige Mail, beim Geld spürt sie das vergessene Abo auf, und in deinen Beziehungen findet sie mit dir Worte für ein heikles Gespräch. Zu Hause verteilt sie den Putzplan auf alle Schultern, für deine Entwicklung teilt sie den Italienischkurs in kleine Häppchen, und für die innere Ruhe führt sie dich durch fünf Minuten Atempause.⟧
+⟦Warum KI dir im Leben hilft? Sie nimmt dir das Sortieren, Formulieren und Dranbleiben ab, und du gewinnst Zeit und Überblick für alles, worauf du Lust hast. Das bringt wirklich in jedem Lebensbereich eine Verbesserung. Bei der Gesundheit plant sie ein Abendessen, das dir guttut, im Job entwirft sie die knifflige Mail, beim Geld spürt sie das vergessene Abo auf, und in deinen Beziehungen findet sie mit dir Worte für ein heikles Gespräch. Zu Hause verteilt sie den Putzplan auf alle Schultern, für deine Entwicklung teilt sie den Gitarrenkurs in kleine Häppchen, und für die innere Ruhe führt sie dich durch fünf Minuten Atempause.⟧
 
 Die Technik ist gerade so schnell unterwegs wie der Verkehr auf der Überholspur. Wer KI links liegen lässt, fährt mit der Pferdekutsche auf der Autobahn. Das sieht charmant aus, aber rechts und links ziehen die anderen vorbei, erledigen ihre Mails, planen ihre Woche und sind längst an der Ausfahrt Feierabend. Und der Abstand wächst jeden Monat ein bisschen. Die gute Nachricht: Umsteigen ist leicht, du brauchst dafür weder einen neuen Führerschein noch Benzin im Blut. Genau dabei hilft dir dieses Buch.
 
@@ -19,7 +19,7 @@ Die Technik ist gerade so schnell unterwegs wie der Verkehr auf der Überholspur
 
 ⟦Und jetzt wird es schön. Eignen sich Frauen KI-Wissen selbst an, steigt laut D21 und IAB ihre Nutzung um 15 Prozentpunkte, bei Männern um 8. Selber lernen zahlt sich für dich besonders aus, und dieses Buch ist dein Lernweg dafür.⟧
 
-Du musst dafür kein Technikprofi sein. Wer WhatsApp bedienen kann, kann auch mit ChatGPT schreiben. ⟦Es ist der Einfachheit halber unser Beispiel, obwohl es auch andere KIs wie Gemini, Claude oder Grok gibt, und du nimmst die, die dir am meisten liegt.⟧ Du tippst oder sprichst einfach so, wie du mit einer Freundin reden würdest, und bekommst Antworten, mit denen du im Alltag etwas anfangen kannst.
+Du musst dafür kein Technikprofi sein. Wer WhatsApp bedienen kann, kann auch mit ChatGPT schreiben. ⟦ChatGPT ist hier der Einfachheit halber unser Beispiel. Es gibt auch andere KIs wie Gemini, Claude oder Grok, und du nimmst die, die dir am meisten liegt.⟧ Du tippst oder sprichst einfach so, wie du mit einer Freundin reden würdest, und bekommst Antworten, mit denen du im Alltag etwas anfangen kannst.
 
 ## Damals: der klassische Morgen
 
@@ -55,7 +55,7 @@ Und warum dein früheres Ich sich wünschen wird, es schon viel eher gelesen zu 
 
 **Geld? Läuft.** Dein Money-Mindset lässt das Chaos mit den Kontoauszügen hinter sich. Du denkst in Möglichkeiten, du planst, ohne dich einzuengen, und du schaffst dir Luft für Freiheit, für schöne Dinge, für dich.
 
-⟦**Im Job geht mehr.** Die Fleißarbeit wandert an deine KI, das Protokoll, die Terminsuche, der erste Entwurf fürs Angebot. So hast du mehr Zeit für das, was du richtig gut kannst. Und vor dem Gehaltsgespräch übst du deine Argumente so lange mit ihr, bis du dich traust, deine Zahl laut zu sagen.⟧
+⟦**Im Job geht mehr.** Das Protokoll, die Terminsuche und den ersten Entwurf fürs Angebot übernimmt deine KI. So hast du mehr Zeit für das, was du richtig gut kannst. Und vor dem Gehaltsgespräch übst du deine Argumente so lange mit ihr, bis du dich traust, deine Zahl laut zu sagen.⟧
 
 **Entscheidungen mit Klarheit.** Du hörst auf, Entscheidungen nach dem Zufallsprinzip zu treffen. Aus „Mal schauen, was sich ergibt“ wird: „Ich weiß, was ich will, und ich weiß, warum.“ Im Job, in Beziehungen und in deinen täglichen Abläufen entscheidest du in deinem Tempo.
 

@@ -28,7 +28,7 @@ Schlaf, Bewegung, Ernährung und Kopf hängen zusammen wie die Kabel hinter dem 
 
 Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Nach einer kurzen Nacht fällt dir das Konzentrieren schwerer, du bist dünnhäutiger als sonst, und der Heißhunger auf etwas Süßes meldet sich zuverlässig vor dem Mittag. Dein Körper läuft auf Reserve und holt sich Treibstoff, wo er ihn schnell kriegt, meist in Form von Schokolade. Eine Stunde früher aufstehen, um Zeit zu gewinnen, ist deshalb ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren. Mehr hast du von einer festen Uhrzeit, zu der der Abend ausklingt.
 
-Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. ⟦Noch eine Folge, noch ein Video, noch eine Seite im Versandkatalog, obwohl dir längst die Augen zufallen.⟧ Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet. Eine Erinnerung um 22 Uhr, die dich Richtung Bett schickt, bricht diese Schleife.
+Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. ⟦Noch eine Folge, noch ein Video, noch ein Kapitel im Krimi, obwohl dir längst die Augen zufallen.⟧ Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet. Eine Erinnerung um 22 Uhr, die dich Richtung Bett schickt, bricht diese Schleife.
 
 Abends bleibt scheinbar nie Zeit für Rituale. Dann fang klein an. ⟦Bildschirme eine Stunde vor dem Schlafen ausschalten.⟧ Eine Tasse Tee. Die Kleidung für morgen schon am Abend herauslegen. Etwas weniger Koffein am Nachmittag hilft vielen.
 
@@ -131,7 +131,9 @@ So bekommt deine Woche einen Plan, der Luft lässt und deshalb eine Chance hat, 
 
 ⟦**Prompt:**⟧
 
-> ⟦Gestalte mir ein Gesundheits-Dashboard auf einer Seite, als Bild oder zum Ausdrucken, mit warmen Farben, passenden Symbolen und kleinen Balken. Schlaf in Stunden von Montag bis Sonntag: 6, 6,5, 7, 5,5, 7, 8, 7,5. Bewegung in Minuten: 10, 25, 0, 15, 30, 45, 20. Wasser in Gläsern: 4, 5, 6, 3, 6, 7, 6. Energie von 1 bis 10: 4, 5, 6, 3, 6, 8, 7. Stimmung: müde, okay, gut, gereizt, gut, super, entspannt. Schreib darunter, was in dieser Woche gut lief.⟧
+> ⟦Gestalte mir ein Gesundheits-Dashboard auf einer Seite, als Bild oder zum Ausdrucken, mit warmen Farben, passenden Symbolen und kleinen Balken. Schlaf in Stunden von Montag bis Sonntag: 6; 6,5; 7; 5,5; 7; 8; 7,5. Bewegung in Minuten: 10; 25; 0; 15; 30; 45; 20. Wasser in Gläsern: 4; 5; 6; 3; 6; 7; 6. Energie von 1 bis 10: 4; 5; 6; 3; 6; 8; 7. Stimmung: müde, okay, gut, gereizt, gut, super, entspannt. Schreib darunter, was in dieser Woche gut lief.⟧
+
+⟦Schau dir die fertige Seite in Ruhe an und such dir eine Sache aus, die du nächste Woche ausbauen willst.⟧
 
 > **Wann Fachleute gefragt sind**
 >

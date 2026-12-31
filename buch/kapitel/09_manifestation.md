@@ -133,7 +133,7 @@ Als tägliche Übung reicht eine Minute: Stell dir dein Leben vor, als wäre es 
 
 ## Mini-Action für heute
 
-Damit dein Wunschleben Material bekommt, setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. ⟦Heb die Liste gut auf, du brauchst sie gleich wieder.⟧
+Damit dein Wunschleben Material bekommt, setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. ⟦Heb die Liste gut auf und lies sie in einem halben Jahr wieder.⟧
 
 ## Buchtipp
 
