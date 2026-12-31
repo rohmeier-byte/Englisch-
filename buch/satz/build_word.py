@@ -30,6 +30,12 @@ def div(style, text):
     return f'::: {{custom-style="{style}"}}\n{text}\n:::\n'
 
 
+SHY = "\u00ad"
+TRENNSTELLEN = {w.replace("|", ""): w.replace("|", SHY) for w in [
+    "geld|entscheidung", "geld|ent|scheidungen", "spar|ziel", "geld|routine", "geld|glaubens|satz", "gehalts|gespräch",
+    "lebens|bereich", "glaubens|satz", "ziel|setzung", "kontoauszüge", "abend|routine", "morgen|routine"]}
+
+
 def kapitel_md(name):
     s = (KAP / f"{name}.md").read_text(encoding="utf-8")
     # Änderungsmarkierung: ⟦Text⟧ wird in der Lesefassung gelb hinterlegt, sonst nur entfernt
@@ -50,6 +56,10 @@ def kapitel_md(name):
     else:
         stich, titel = kopf.split(": ", 1) if ": " in kopf else ("Einleitung", kopf)
         kicker, nummer = stich.upper(), None
+    # Zusammengesetzte Wörter, die die automatische Trennung falsch zerlegt: weiche Trennstelle vorgeben
+    for wort, fuge in TRENNSTELLEN.items():
+        s = s.replace(wort, fuge)
+        s = s.replace(wort.capitalize(), fuge[0].upper() + fuge[1:])
     # Checklisten mit Kästchen
     rumpf = re.sub(r"^- \[ \] (.*)$", lambda mm: div("Checkliste", "□ " + mm.group(1)), rumpf, flags=re.M)
     # Bildpfad und Breite

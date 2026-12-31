@@ -5,21 +5,21 @@ Die gewonnene Zeit gehört ganz dir.*
 
 Kurze Frage zum Aufwärmen: Wie viele Tabs hast du gerade offen? Im Browser und im Kopf? Wenn die Antwort „zu viele“ lautet und du dabei leise lachst, bist du hier richtig.
 
-Dieses Buch lädt dich ein, dein Leben ein bisschen leichter, bunter und vielleicht sogar etwas schöner zu gestalten, mit Hilfe von KI. Die nimmt dir die nervigen Sachen ab, die Packliste, die Steuerunterlagen, die dritte Erinnerungsmail an den Handwerker, damit mehr Zeit bleibt für alles, worauf du Lust hast.
+⟦Warum KI dir im Leben hilft? Sie nimmt dir das Sortieren, Formulieren und Dranbleiben ab, und du gewinnst Zeit und Überblick für alles, worauf du Lust hast. Das bringt wirklich in jedem Lebensbereich eine Verbesserung. Bei der Gesundheit plant sie ein Abendessen, das dir guttut, im Job entwirft sie die knifflige Mail, beim Geld spürt sie das vergessene Abo auf, und in deinen Beziehungen findet sie mit dir Worte für ein heikles Gespräch. Zu Hause verteilt sie den Putzplan auf alle Schultern, für deine Entwicklung teilt sie den Italienischkurs in kleine Häppchen, und für die innere Ruhe führt sie dich durch fünf Minuten Atempause.⟧
 
 Die Technik ist gerade so schnell unterwegs wie der Verkehr auf der Überholspur. Wer KI links liegen lässt, fährt mit der Pferdekutsche auf der Autobahn. Das sieht charmant aus, aber rechts und links ziehen die anderen vorbei, erledigen ihre Mails, planen ihre Woche und sind längst an der Ausfahrt Feierabend. Und der Abstand wächst jeden Monat ein bisschen. Die gute Nachricht: Umsteigen ist leicht, du brauchst dafür weder einen neuen Führerschein noch Benzin im Blut. Genau dabei hilft dir dieses Buch.
 
 ## Frauen und KI: was die Forschung zeigt
 
-Falls du bisher eher vom Kutschbock aus zugeschaut hast, bist du in großer Gesellschaft. Eine Studie der Initiative D21 und des Instituts für Arbeitsmarkt- und Berufsforschung (IAB) aus dem Jahr 2026 zeigt für Deutschland: 37 Prozent der Frauen nutzen KI, bei den Männern sind es 53 Prozent.
+⟦Falls du bisher eher vom Kutschbock aus zugeschaut hast, bist du in großer Gesellschaft. Laut einer Studie der Initiative D21 und des Forschungsinstituts IAB von 2026 nutzen in Deutschland 37 Prozent der Frauen KI, bei den Männern sind es 53 Prozent.⟧
 
-Das ist auch anderswo so. Forschende der Harvard Business School um Nicholas Otis und Rembrand Koning haben 18 Studien mit mehr als 140.000 Menschen weltweit ausgewertet. Frauen nutzen generative KI, also Programme, die Texte oder Bilder erzeugen, rund 20 Prozent seltener als Männer. Als Gründe nennen die Forschenden weniger Vertrautheit, weniger Zutrauen in die eigenen Fähigkeiten und häufiger die Sorge, KI zu nutzen sei so etwas wie Schummeln. Begabung kommt auf dieser Liste gar nicht vor.
+⟦Forschende der Harvard Business School haben 18 Studien mit mehr als 140.000 Menschen ausgewertet. Frauen nutzen generative KI rund 20 Prozent seltener als Männer. Als Gründe gelten weniger Vertrautheit, weniger Zutrauen und häufiger die Sorge, das sei Schummeln.⟧
 
-In Dänemark haben Anders Humlum und Emilie Vestergaard rund 100.000 Beschäftigte untersucht, veröffentlicht 2025 in der Fachzeitschrift PNAS. Frauen hatten ChatGPT für die Arbeit 16 Prozentpunkte seltener genutzt als Männer im selben Beruf. Als Hürde nannten sie am häufigsten fehlende Schulung.
+⟦In Dänemark hatten Frauen ChatGPT für die Arbeit 16 Prozentpunkte seltener genutzt als Männer im selben Beruf (Fachzeitschrift PNAS, 2025). Als Hürde nannten sie am häufigsten fehlende Schulung.⟧
 
-Und jetzt kommt der Teil, der Lust macht. Laut D21 und IAB steigt die Nutzung bei Frauen um 15 Prozentpunkte, wenn sie sich KI-Wissen selbst aneignen, bei Männern um 8. Selber lernen zahlt sich für dich also besonders aus. Vertrautheit und Zutrauen wachsen beim Ausprobieren, und dieses Buch ist dein Lernweg dafür. Schummeln darfst du dabei getrost von deiner Sorgenliste streichen.
+⟦Und jetzt wird es schön. Eignen sich Frauen KI-Wissen selbst an, steigt laut D21 und IAB ihre Nutzung um 15 Prozentpunkte, bei Männern um 8. Selber lernen zahlt sich für dich besonders aus, und dieses Buch ist dein Lernweg dafür.⟧
 
-Du musst dafür kein Technikprofi sein. Wer WhatsApp bedienen kann, kann auch mit ChatGPT schreiben. Du tippst oder sprichst einfach so, wie du mit einer Freundin reden würdest, und bekommst Antworten, mit denen du im Alltag etwas anfangen kannst.
+Du musst dafür kein Technikprofi sein. Wer WhatsApp bedienen kann, kann auch mit ChatGPT schreiben. ⟦Es ist der Einfachheit halber unser Beispiel, obwohl es auch andere KIs wie Gemini, Claude oder Grok gibt, und du nimmst die, die dir am meisten liegt.⟧ Du tippst oder sprichst einfach so, wie du mit einer Freundin reden würdest, und bekommst Antworten, mit denen du im Alltag etwas anfangen kannst.
 
 ## Damals: der klassische Morgen
 
@@ -35,7 +35,7 @@ Mit einem Marmeladenbrot in der Hand hetzt du los. Natürlich landet die Marmela
 
 ## Heute: willkommen in der neuen Zeit
 
-Derselbe Montag, anderer Start. Ab halb sieben füllt ein Licht langsam dein Schlafzimmer, wie ein Sonnenaufgang mit Zeitschaltuhr. Auf dem Handy wartet eine Nachricht von deiner KI, der Begleiterin durch dieses Buch, mit einer Stimme wie Motivation im Morgenmantel:
+Derselbe Montag, anderer Start. Ab halb sieben füllt ein Licht langsam dein Schlafzimmer, wie ein Sonnenaufgang mit Zeitschaltuhr. ⟦Auf dem Nachttisch wartet schon eine Nachricht von deiner KI, der Begleiterin durch dieses Buch, mit einer Stimme wie Motivation im Morgenmantel:⟧
 
 > Guten Morgen, du wundervolles Wesen! Heute ist Montag, also gönn dir beim Kaffee ruhig einen Extraschuss Kakao. Ich habe deine Mails überflogen: eine nette Nachricht von deiner Kollegin, sonst nichts Dramatisches. Soll ich sie dir vorlesen, während du langsam wach wirst? Deine Top-3-To-do-Liste für heute liegt bereit, passend zu deinen Prioritäten. Deine Präsentation um 10 Uhr ist fertig und poliert. Und das zähe Meeting am Nachmittag habe ich für dich abgesagt, eine kurze, charmante Mail reicht völlig.
 
@@ -55,6 +55,8 @@ Und warum dein früheres Ich sich wünschen wird, es schon viel eher gelesen zu 
 
 **Geld? Läuft.** Dein Money-Mindset lässt das Chaos mit den Kontoauszügen hinter sich. Du denkst in Möglichkeiten, du planst, ohne dich einzuengen, und du schaffst dir Luft für Freiheit, für schöne Dinge, für dich.
 
+⟦**Im Job geht mehr.** Die Fleißarbeit wandert an deine KI, das Protokoll, die Terminsuche, der erste Entwurf fürs Angebot. So hast du mehr Zeit für das, was du richtig gut kannst. Und vor dem Gehaltsgespräch übst du deine Argumente so lange mit ihr, bis du dich traust, deine Zahl laut zu sagen.⟧
+
 **Entscheidungen mit Klarheit.** Du hörst auf, Entscheidungen nach dem Zufallsprinzip zu treffen. Aus „Mal schauen, was sich ergibt“ wird: „Ich weiß, was ich will, und ich weiß, warum.“ Im Job, in Beziehungen und in deinen täglichen Abläufen entscheidest du in deinem Tempo.
 
 **Tiefere Beziehungen.** Du spürst, wer dir guttut und wer nur da ist, weil du dich nicht traust, Stille auszuhalten. Small Talk mit „Hasi“ war gestern. Du suchst Nähe, die sich leicht anfühlt, und Gespräche, bei denen du nicht aufpassen musst, was du sagst.
@@ -72,7 +74,7 @@ Die Kapitel zu den Lebensbereichen sind ähnlich aufgebaut, damit du dich schnel
 - die **Alltagsgeschichte** einer Frau, die es ausprobiert hat
 - eine **Mini-Action** für heute
 - einen **Buchtipp**, falls du tiefer einsteigen willst
-- dein **Glow-up-Level**, das Kapitel für Kapitel wächst
+- ⟦dein **Glow-up-Level**. Glow-up heißt, dass du eine spürbare Verbesserung erlebst und aufblühst, und am Ende jedes Kapitels zeigt ein Balken, wie weit dein Level schon gestiegen ist.⟧
 
 Leg dir einen Stift und ein Notizbuch neben das Buch, für alles, was dir beim Lesen einfällt.
 

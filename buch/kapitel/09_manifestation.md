@@ -5,7 +5,7 @@ Sprich es aus und mach mit KI einen Plan daraus.*
 
 Gibt es einen Wunsch, den du höchstens im Flüsterton denkst? Das eigene kleine Café, drei Monate am Meer oder der Satz „Ich will mehr verdienen“. Bei der Manifestation, dem Weg vom Wunsch zur Wirklichkeit, darf er laut werden, und deine KI hört zu, ohne eine Augenbraue zu heben.
 
-Du liegst im Bett, das Licht ist längst aus, und du scrollst dich durch fremde Traumleben. Eine Frau in Leinenhose trinkt Kaffee auf einer Terrasse, ein Hund liegt malerisch im Gras, und niemand hat Marmelade auf dem Shirt. Du legst das Handy weg und denkst: „Bei mir hängt das Traumleben wohl noch in der Warteschleife fest.“
+Du liegst im Bett, das Licht ist längst aus, und du scrollst dich durch fremde Traumleben. Eine Frau in Leinenhose trinkt Kaffee auf einer Terrasse, ein Hund liegt malerisch im Gras, und niemand hat Marmelade auf dem Shirt. ⟦Du machst die Augen zu und denkst: „Bei mir hängt das Traumleben wohl noch in der Warteschleife fest.“⟧
 
 Vielleicht hängt an deiner Wand sogar ein Vision Board, und du entdeckst Zeichen, wo andere nur Zufall sehen. Vielleicht hast du es auch einmal probiert, und es ist beim Probieren geblieben. Du bist in beiden Fällen richtig. Dann merkst du, dass du dich nicht einmal genau erinnerst, was du eigentlich wolltest. Nur dass es sich anders anfühlen sollte als gerade.
 
@@ -133,7 +133,7 @@ Als tägliche Übung reicht eine Minute: Stell dir dein Leben vor, als wäre es 
 
 ## Mini-Action für heute
 
-Damit dein Wunschleben Material bekommt, setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. Ein Foto der Liste darf anschließend auf dein Handy.
+Damit dein Wunschleben Material bekommt, setz dich hin und schreib alles auf, was du in den nächsten sechs Monaten erleben möchtest. Ohne Zensur und ohne falsche Bescheidenheit. Stell den Timer auf zehn Minuten. Du kannst die Liste auch ins Handy diktieren, wenn dir das Tippen zu brav wird. ⟦Heb die Liste gut auf, du brauchst sie gleich wieder.⟧
 
 ## Buchtipp
 
@@ -145,6 +145,6 @@ Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Geda
 
 <!-- GLOWUP 90 -->
 
-Du hast deine Wünsche aufgeschrieben und auf Fremdbestimmung geprüft, den Zweifel daran auseinandergenommen, ein Vision Board gebaut und aus dem Traumtag einen Dreimonatsplan gemacht. Damit hat dein Wunschleben endlich Szenen, Termine und ein Bild auf dem Handy.
+Du hast deine Wünsche aufgeschrieben und auf Fremdbestimmung geprüft, den Zweifel daran auseinandergenommen, ein Vision Board gebaut und aus dem Traumtag einen Dreimonatsplan gemacht. ⟦Damit hat dein Wunschleben endlich Szenen, Termine und ein Bild, das du jeden Tag siehst.⟧
 
 Wer sich ein Wunschleben ausmalt, merkt schnell, wie sehr es an den Rollen hängt, die man spielt: Tochter, Kollegin, Mutter, Projektleiterin. Dein Wunschleben braucht auch eine Frau, die darin wohnt. Zum Abschluss geht es deshalb um Weiblichkeit, Werte und Wirkung, also darum, wer unter diesen Rollen steckt und was ein Satz im Meeting ausrichten kann.

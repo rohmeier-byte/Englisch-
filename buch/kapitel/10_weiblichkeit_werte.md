@@ -9,7 +9,7 @@ Dienstag, 9:40 Uhr, Meeting. Du hast einen Gedanken, und er ist gut. Du holst Lu
 
 Kennst du das Gefühl, an dem vorbeizuleben, was dich eigentlich ausmacht? Du funktionierst, erfüllst Erwartungen, machst deinen Job, und trotzdem bleibt etwas auf der Strecke: du. Mal sitzt der Kollege im Meeting, mal ist es die Kita-WhatsApp-Gruppe, in der du dreimal liest, ob dein Nein auch freundlich genug klingt, bevor du auf „Senden“ drückst. Bei vielen stammt das Muster aus einer Zeit, in der Anpassung sich ausgezahlt hat: höflich sein, charmant, fleißig, aber bitte nicht zu laut. Zu spüren, was im Raum los ist, kann eine Stärke sein. Zum Problem wird es erst, wenn du dich dabei selbst verlierst. Dagegen hilft eine kurze Pause vor jeder Zusage, mit der Frage, was du selbst gerade willst.
 
-Wonach du dich sehnst, ist meistens klein und konkret. Du willst nein sagen, wo du dich sonst kleinmachst. Du willst deiner Kreativität wieder Platz geben, auch wenn sie in keiner Kennzahl auftaucht. Du willst im Meeting sagen, was du denkst, auch wenn es nicht bestellt wurde. Selbstverwirklichung klingt groß, im Alltag ist sie ein Satz, der endlich ohne Entschuldigung herauskommt.
+Wonach du dich sehnst, ist meistens klein und konkret. ⟦Du willst für dich einstehen, wo du dich sonst kleinmachst.⟧ Du willst deiner Kreativität wieder Platz geben, auch wenn sie in keiner Kennzahl auftaucht. Du willst im Meeting sagen, was du denkst, auch wenn es nicht bestellt wurde. Selbstverwirklichung klingt groß, im Alltag ist sie ein Satz, der endlich ohne Entschuldigung herauskommt.
 
 Dein Assistent nimmt dir Sortierarbeit ab, hört dir beim Üben zu und gibt dir Ideen, damit du mehr Platz hast für das, was dich erfüllt. Deine Persönlichkeit darfst du behalten, sie ist bereits ziemlich gut.
 
@@ -74,17 +74,17 @@ Du bekommst eine kleine Erlaubnis, genau dann, wenn du sie brauchst.
 
 Empowerment ist die tägliche Entscheidung, nicht leiser zu werden, wenn du dir sicher bist. Es besteht aus kleinen Handgriffen, eine Instagram-Kachel brauchst du dafür nicht.
 
-Du vertraust dir, auch wenn niemand klatscht. Nimm das nächste Kompliment an und sag nur „Danke“, ohne die Bluse als uralt zu entschuldigen. Du setzt eine Grenze aus Respekt vor dir selbst, ohne Türenknallen. Formuliere heute ein klares, freundliches Nein. Und sag einen Satz, der sonst im Hals stecken geblieben wäre.
+Du vertraust dir, auch wenn niemand klatscht. Nimm das nächste Kompliment an und sag nur „Danke“, ohne die Bluse als uralt zu entschuldigen. Du setzt eine Grenze aus Respekt vor dir selbst, ohne Türenknallen. ⟦Formuliere heute eine klare, freundliche Absage.⟧ Und sag einen Satz, der sonst im Hals stecken geblieben wäre.
 
-Dein Assistent hilft dir, deine eigene Stimme zu hören, weil er dich nie unterbricht. Das Nein ist die beste Übung dafür, denn hier bekommst du Formulierungen zum Ausprobieren, ohne dass jemand die Stirn runzelt.
+Dein Assistent hilft dir, deine eigene Stimme zu hören, weil er dich nie unterbricht. ⟦Das Absagen ist die beste Übung dafür, denn hier bekommst du Formulierungen zum Ausprobieren, ohne dass jemand die Stirn runzelt.⟧
 
 **Prompt:**
 
-> Ich muss meiner Chefin absagen, die mich gebeten hat, zusätzlich zu meinem Projekt die Weihnachtsfeier zu organisieren. Schreib mir drei Versionen eines Neins mit höchstens drei Sätzen: eine sachlich, eine herzlich, eine kurz und bestimmt. Streich alle Entschuldigungen raus, die ich nicht brauche.
+> Ich muss meiner Chefin absagen, die mich gebeten hat, zusätzlich zu meinem Projekt die Weihnachtsfeier zu organisieren. ⟦Schreib mir drei Versionen einer Absage mit höchstens drei Sätzen: eine sachlich, eine herzlich, eine kurz und bestimmt.⟧ Streich alle Entschuldigungen raus, die ich nicht brauche.
 
 Nimm die Absage, bei der dein Magen am ruhigsten bleibt, und schick sie ab, bevor du es dir anders überlegst.
 
-Das ist Training für den Ernstfall. Du übst das Nein erst im Chat, dann beim Abendessen und irgendwann im Meeting. Mit jeder Runde wird der Satz kürzer und die Pause danach weniger peinlich. Die Pause gehört dazu. Wer nach einem klaren Satz zwei Sekunden Stille aushält, wirkt sicherer, als er sich fühlt.
+Das ist Training für den Ernstfall. ⟦Du übst die Absage erst im Chat, dann beim Abendessen und irgendwann im Meeting.⟧ Mit jeder Runde wird der Satz kürzer und die Pause danach weniger peinlich. Die Pause gehört dazu. Wer nach einem klaren Satz zwei Sekunden Stille aushält, wirkt sicherer, als er sich fühlt.
 
 ## KI und Gefühl: Technologie braucht beides
 
@@ -188,6 +188,6 @@ Das hat unser Assistent vorgeschlagen, und wir lassen es hier stehen:
 
 <!-- GLOWUP 100 -->
 
-Du hast deinen Satz fürs Meeting geübt, bis er in eine Atemlänge passt, ein Nein formuliert, das dein Magen mittragen kann, und deine drei wichtigsten Werte auf den Tisch gelegt. Damit ist die Mitte der Blüte fertig, und alle Blätter drumherum leuchten mit, vom Körper bis zu deinen Wünschen. Dein Balken steht auf 100.
+⟦Du hast deinen Satz fürs Meeting geübt, bis er in eine Atemlänge passt, eine Absage formuliert, die dein Magen mittragen kann, und deine drei wichtigsten Werte auf den Tisch gelegt.⟧ Damit ist die Mitte der Blüte fertig, und alle Blätter drumherum leuchten mit, vom Körper bis zu deinen Wünschen. Dein Balken steht auf 100.
 
 Und jetzt? Jetzt fängt das eigentliche Leben mit diesem Wissen an, mit kleinen Routinen und Prompts, die zu dir passen. Auf den nächsten Seiten findest du einen Ausblick, einen Plan für dreißig Tage, eine Toolbox mit den besten Prompts zum Nachschlagen und obendrauf ein paar Extras.

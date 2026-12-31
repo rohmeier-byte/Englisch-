@@ -8,7 +8,7 @@ Wie geht es eigentlich deinem Körper? Um ihn und deine Energie dreht sich diese
 
 Morgens schlägt der Tag schon beim Aufwachen zu. Du drückst die Schlummertaste, einmal, zweimal, und dein Kopf läuft im Autopilot, bevor du überhaupt aus dem Bett gestiegen bist. Du startest motiviert, spürst aber spätestens am Nachmittag, wie die Kraft nachlässt, und abends bist du so erschöpft, dass selbst die Fernbedienung schwer wirkt. Der Vorsatz, später noch eine Runde Yoga zu machen, sinkt mit dir aufs Sofa. Später ist ein Ort, an dem du bisher nie angekommen bist.
 
-Gesundheit bedeutet mehr, als keine Krankheit zu haben. Dazu gehören Lebensfreude und das gute Gefühl im eigenen Körper. Wie fühlst du dich gerade, eher wie eine Powerfrau oder wie ein Handy mit zehn Prozent Akku? Dein Körper spricht dauernd mit dir, und manchmal reicht eine stille Minute, um zu hören, was er sagt. Seit Monaten schreibt er dir Nachrichten, und du hast sie alle auf „später lesen“ gestellt.
+Gesundheit bedeutet mehr, als keine Krankheit zu haben. Dazu gehören Lebensfreude und das gute Gefühl im eigenen Körper. ⟦Wie fühlst du dich gerade, eher wie eine Powerfrau oder wie eine Taschenlampe mit fast leeren Batterien?⟧ Dein Körper spricht dauernd mit dir, und manchmal reicht eine stille Minute, um zu hören, was er sagt. Seit Monaten schreibt er dir Nachrichten, und du hast sie alle auf „später lesen“ gestellt.
 
 ## Selbstcheck
 
@@ -28,9 +28,9 @@ Schlaf, Bewegung, Ernährung und Kopf hängen zusammen wie die Kabel hinter dem 
 
 Wer schlecht schläft, bekommt die Rechnung am nächsten Tag: Alles dauert länger, die Laune kippt schneller, und der Kollege mit der Reply-all-Mail wirkt plötzlich wie ein Gegner. Nach einer kurzen Nacht fällt dir das Konzentrieren schwerer, du bist dünnhäutiger als sonst, und der Heißhunger auf etwas Süßes meldet sich zuverlässig vor dem Mittag. Dein Körper läuft auf Reserve und holt sich Treibstoff, wo er ihn schnell kriegt, meist in Form von Schokolade. Eine Stunde früher aufstehen, um Zeit zu gewinnen, ist deshalb ein schlechtes Geschäft, denn die gewonnene Stunde verbringst du am nächsten Tag mit Starren. Mehr hast du von einer festen Uhrzeit, zu der der Abend ausklingt.
 
-Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. Noch eine Folge, noch ein Video, noch ein Blick aufs Handy, das praktischerweise direkt neben dem Kopfkissen liegt. Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet. Eine Erinnerung um 22 Uhr, die dich Richtung Bett schickt, bricht diese Schleife.
+Im Alltag läuft es oft so: Der Abend ist die einzige Zeit, die dir allein gehört, also wird er verlängert. ⟦Noch eine Folge, noch ein Video, noch eine Seite im Versandkatalog, obwohl dir längst die Augen zufallen.⟧ Um 23:40 Uhr fällt dir ein, dass der Wecker um 6:15 Uhr klingelt, und das Rechnen beginnt. Dazu kommt der Kaffee um 16 Uhr, der sich harmlos anfühlt und sich nachts meldet. Eine Erinnerung um 22 Uhr, die dich Richtung Bett schickt, bricht diese Schleife.
 
-Abends bleibt scheinbar nie Zeit für Rituale. Dann fang klein an. Handy eine Stunde vor dem Schlafen aus dem Bett verbannen. Eine Tasse Tee. Die Kleidung für morgen schon am Abend herauslegen. Etwas weniger Koffein am Nachmittag hilft vielen.
+Abends bleibt scheinbar nie Zeit für Rituale. Dann fang klein an. ⟦Bildschirme eine Stunde vor dem Schlafen ausschalten.⟧ Eine Tasse Tee. Die Kleidung für morgen schon am Abend herauslegen. Etwas weniger Koffein am Nachmittag hilft vielen.
 
 Eine Routine hält nur, wenn sie zu deinem Leben passt, und genau dafür ist deine KI gut. Sie kennt Wäscheberge und Elternabende, und die Yogalehrerin auf Bali darf draußen bleiben.
 
@@ -46,7 +46,7 @@ Das Handy im Schlafzimmer ist für viele die härteste Nuss. Ein Plan in Mini-Sc
 
 > Ich schaue abends bis zum Einschlafen aufs Handy und nutze es morgens als Wecker. Hilf mir, es in einer Woche aus dem Schlafzimmer zu bekommen. Plane kleine Schritte für jeden Tag, schlage einen Platz zum Laden vor und sag mir, was ich mit den fünf Minuten im Bett anfangen kann.
 
-Am Ende hast du einen Wochenplan mit Mini-Schritten, bei dem du allenfalls Handy-Mönchin in Teilzeit wirst.
+⟦Am Ende hast du einen Wochenplan mit Mini-Schritten, für den du keineswegs ins Kloster ziehen musst.⟧
 
 Wenn du eine Smartwatch oder einen Fitnessring trägst, steckt in der zugehörigen App oft ein KI-Coach. Er zeigt dir, wie lange du geschlafen hast und wann du unruhig warst. Das ist ein guter Anfang für ein Gespräch mit dir selbst.
 
@@ -103,7 +103,7 @@ Fünf Gerichte samt Einkaufsliste stehen dann bereit, damit du am Donnerstag nic
 
 ### Kopf
 
-Der gesündeste Smoothie bringt wenig, wenn dein Kopf im Dauerstress hängt. Dauerstress sitzt selten nur im Kopf: Er drückt auf den Schlaf, macht Lust auf Süßes und lässt die Schultern Richtung Ohren wandern. Im Alltag sieht das so aus, dass du beim Zähneputzen Mails liest, beim Kochen Nachrichten beantwortest und dich abends wunderst, warum im Kopf noch Licht brennt. Das Handy ist dabei der Dauergast, der nie nach Hause geht.
+Der gesündeste Smoothie bringt wenig, wenn dein Kopf im Dauerstress hängt. Dauerstress sitzt selten nur im Kopf: Er drückt auf den Schlaf, macht Lust auf Süßes und lässt die Schultern Richtung Ohren wandern. Im Alltag sieht das so aus, dass du beim Zähneputzen Mails liest, beim Kochen Nachrichten beantwortest und dich abends wunderst, warum im Kopf noch Licht brennt. ⟦Die offene To-do-Liste ist dabei der Dauergast, der nie nach Hause geht.⟧
 
 Kleine Pausen helfen mehr, als man denkt. Stell dich zwischen zwei Aufgaben ans offene Fenster, iss dein Mittagessen ohne Posteingang und leg einen Termin so, dass davor zehn Minuten frei bleiben. Schreib abends einen Zettel für morgen, damit dein Kopf die offenen Punkte nicht mit ins Bett nimmt.
 
@@ -125,6 +125,14 @@ Zum Schluss bündelt ein Wochenplan alles, was bisher einzeln stand. Er verteilt
 
 So bekommt deine Woche einen Plan, der Luft lässt und deshalb eine Chance hat, die erste Woche zu überleben.
 
+### ⟦Extra: dein Gesundheits-Dashboard⟧
+
+⟦Wenn du magst, gestaltet dir deine KI aus deiner Woche eine richtig schöne Übersicht: eine einzige Seite mit Schlaf, Bewegung, Wasser, Energie und Stimmung, mit Farben, Symbolen und kleinen Balken. Du trägst deine Werte ein, sie übernimmt das Design, zum Ausdrucken oder als Bild für den Kühlschrank. Das motiviert, weil du deinen Fortschritt auf einen Blick siehst, auch den kleinen.⟧
+
+⟦**Prompt:**⟧
+
+> ⟦Gestalte mir ein Gesundheits-Dashboard auf einer Seite, als Bild oder zum Ausdrucken, mit warmen Farben, passenden Symbolen und kleinen Balken. Schlaf in Stunden von Montag bis Sonntag: 6, 6,5, 7, 5,5, 7, 8, 7,5. Bewegung in Minuten: 10, 25, 0, 15, 30, 45, 20. Wasser in Gläsern: 4, 5, 6, 3, 6, 7, 6. Energie von 1 bis 10: 4, 5, 6, 3, 6, 8, 7. Stimmung: müde, okay, gut, gereizt, gut, super, entspannt. Schreib darunter, was in dieser Woche gut lief.⟧
+
 > **Wann Fachleute gefragt sind**
 >
 > Dein Assistent stellt keine Diagnose, und die Werte deiner Uhr sind keine Befunde. Bei Brustschmerzen, Atemnot, Ohnmacht oder plötzlichen Lähmungen wähle den Notruf 112. Wenn Erschöpfung länger als zwei Wochen anhält, du dauerhaft schlecht schläfst oder Schmerzen nicht verschwinden, gehört das in die Hausarztpraxis. Wenn es dir seelisch richtig schlecht geht, erreichst du die Telefonseelsorge unter 0800 111 0 111, kostenlos und rund um die Uhr.
@@ -133,7 +141,7 @@ So bekommt deine Woche einen Plan, der Luft lässt und deshalb eine Chance hat, 
 
 Lina, 34, arbeitet im Marketing und lebte von drei Tassen Kaffee am Morgen und einem Mittagessen, das sie zwischen zwei Calls verschluckte. Abends lag sie erschöpft auf dem Sofa, den Vorsatz „heute noch Sport“ im Gepäck, den sie nie auspackte.
 
-Eines Abends fotografierte sie den Kühlschrank, aus purer Neugier und ohne jede Hoffnung. Zwei Minuten später stand ein Linsengericht auf dem Plan, das sie tatsächlich kochte. Am nächsten Tag ließ sie sich vom Assistenten eine Abendroutine bauen, in der das Handy um 21:30 Uhr im Flur landet. Ihr Freund fand das erst übertrieben, dann ruhig.
+Eines Abends fotografierte sie den Kühlschrank, aus purer Neugier und ohne jede Hoffnung. Zwei Minuten später stand ein Linsengericht auf dem Plan, das sie tatsächlich kochte. ⟦Am nächsten Tag ließ sie sich vom Assistenten eine Abendroutine bauen, in der um 21:30 Uhr der Fernseher ausgeht.⟧ Ihr Freund fand das erst übertrieben, dann ruhig.
 
 Die App ihrer Uhr schlug ihr nach zwei Wochen vor, den Spaziergang nach dem Mittagessen zu verlängern. Lina machte daraus ihr heimliches Telefonat-Ritual. Dazu kam eine Flasche Wasser auf dem Schreibtisch, die sie anfangs für Deko hielt. Als ihr der Assistent beim Wochenplan zeigte, wie viel Eiweiß fehlte, tauschte sie die Kekse im Notfallfach gegen Nüsse und Joghurt. Nach einem Monat war sie um 15 Uhr noch wach, was für ihre Verhältnisse an ein Wunder grenzte. Ihr Kommentar dazu: „Mein Nachmittagstief ist noch da, aber wir duzen uns jetzt.“
 

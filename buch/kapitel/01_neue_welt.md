@@ -3,11 +3,11 @@ desto besser kann sie dir helfen.*
 
 # Kapitel 1: Neue Welt: KI als Alltagshelferin
 
-Du stehst im Flur, in der einen Hand den Autoschlüssel, in der anderen das Handy, und fragst dich, ob du die Mülltonne rausgestellt hast. Die Antwort steht nirgends. Im Kalender steht dafür, dass heute Zahnarzt ist. Seit zwanzig Minuten schon. Dein Kopf wollte dich gestern Abend noch daran erinnern, aber der hatte offenbar schon Feierabend.
+⟦Du stehst im Flur, in der einen Hand den Autoschlüssel, in der anderen den Thermobecher, und fragst dich, ob du die Mülltonne rausgestellt hast.⟧ Die Antwort steht nirgends. Im Kalender steht dafür, dass heute Zahnarzt ist. Seit zwanzig Minuten schon. Dein Kopf wollte dich gestern Abend noch daran erinnern, aber der hatte offenbar schon Feierabend.
 
-Willkommen im 21. Jahrhundert, in dem dein Handy klüger ist als dein Mathelehrer und dein Kühlschrank dich besser kennt als deine Mutter. Technik ist längst in deinem Alltag angekommen, still und ohne großen Auftritt. Künstliche Intelligenz klingt nach einem großen Wort, aber im Kern hat sie eine ganz einfache Aufgabe. Sie hält dir den Rücken frei. Sie vereinfacht das Komplizierte und ordnet das Zeitraubende, damit du Luft zum Denken hast und zum Atmen.
+⟦Willkommen im 21. Jahrhundert, in dem deine Armbanduhr klüger ist als dein Mathelehrer und dein Kühlschrank dich besser kennt als deine Mutter.⟧ Technik ist längst in deinem Alltag angekommen, still und ohne großen Auftritt. Künstliche Intelligenz klingt nach einem großen Wort, aber im Kern hat sie eine ganz einfache Aufgabe. Sie hält dir den Rücken frei. Sie vereinfacht das Komplizierte und ordnet das Zeitraubende, damit du Luft zum Denken hast und zum Atmen.
 
-Es gibt diese Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Dann hilft dir eine Idee, ein kleiner Impuls, der die innere Tür einen Spalt weit öffnet. Hier kommt ChatGPT ins Spiel. Es ist wie eine sehr belesene Kollegin, die nie genervt die Augen verdreht. Blinklicht und Roboterarme gibt es dabei keine, und das Handy lädt sich nachts weiterhin nur über dein Kabel.
+Es gibt diese Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Dann hilft dir eine Idee, ein kleiner Impuls, der die innere Tür einen Spalt weit öffnet. Hier kommt ChatGPT ins Spiel. Es ist wie eine sehr belesene Kollegin, die nie genervt die Augen verdreht. ⟦Blinklicht und Roboterarme gibt es dabei keine, und den Müll bringt weiterhin jemand aus Fleisch und Blut runter.⟧
 
 Der erste Schritt ist der kleinste. Du lernst ChatGPT kennen.
 
@@ -21,7 +21,7 @@ Die Routineaufgaben wandern zu deiner KI, damit du Platz hast für den Teil des 
 
 ## Wie du ChatGPT bekommst
 
-Lade dir die ChatGPT-App aufs Smartphone oder öffne die Website im Browser, ganz wie es dir lieber ist. Du legst ein Konto an, mit deiner E-Mail-Adresse, und schon kann es losgehen. Die Grundversion kostet nichts. Sie hat Grenzen, die du im Alltag kaum merkst, und für den Anfang reicht sie völlig. Alles in diesem Buch funktioniert genauso mit jeder anderen KI, die du gern nutzt.
+Lade dir die ChatGPT-App aufs Smartphone oder öffne die Website im Browser, ganz wie es dir lieber ist. Du legst ein Konto an, mit deiner E-Mail-Adresse, und schon kann es losgehen. Die Grundversion kostet nichts. Sie hat Grenzen, die du im Alltag kaum merkst, und für den Anfang reicht sie völlig.
 
 Ein bisschen Neugier genügt völlig. Tippe deine Frage einfach ein, oder tippe auf das Mikrofon und sprich sie hinein. Wer beim Kochen, im geparkten Auto oder auf dem Sofa mit hochgelegten Füßen lieber redet als tippt, wird den Sprachmodus lieben. Dein Daumen wird es dir danken.
 
@@ -155,7 +155,7 @@ Du hast einen Entwurf, in den nur noch deine eigene Lieblingserinnerung gehört.
 
 **Prompt:**
 
-> Ich gehe gegen 23:30 Uhr ins Bett, brauche eine halbe Stunde zum Einschlafen, scrolle vorher auf dem Handy und trinke meinen letzten Kaffee um 16 Uhr. Gib mir drei konkrete Tipps, wie ich schneller einschlafen und erholter aufwachen kann.
+> ⟦Ich gehe gegen 23:30 Uhr ins Bett, brauche eine halbe Stunde zum Einschlafen, schaue vorher noch eine Serie und trinke meinen letzten Kaffee um 16 Uhr.⟧ Gib mir drei konkrete Tipps, wie ich schneller einschlafen und erholter aufwachen kann.
 
 Das Ergebnis sind drei Änderungen, die du heute Abend ausprobieren kannst.
 
