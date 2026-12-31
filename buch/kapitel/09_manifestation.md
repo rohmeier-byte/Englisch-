@@ -137,9 +137,9 @@ Damit dein Wunschleben Material bekommt, setz dich hin und schreib alles auf, wa
 
 ## Buchtipp
 
-**Rhonda Byrne: „The Secret. Das Geheimnis“**, Goldmann, 2007 (Originalausgabe 2006) [prüfen]
+**Rhonda Byrne: „The Secret. Das Geheimnis“**
 
-Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Gedanken und Gefühle haben für die Autorin Einfluss darauf, was uns begegnet, Dankbarkeit verstärkt das, und Visualisieren hilft beim Dranbleiben. Das Buch beschreibt eine Überzeugung, Belege fehlen. Lies es als Anregung.
+Ein Klassiker, der das Thema Anziehung populär gemacht hat. Die Kernideen: Gedanken und Gefühle haben für die Autorin Einfluss darauf, was uns begegnet, Dankbarkeit verstärkt das, und Visualisieren hilft beim Dranbleiben. Das Buch beschreibt eine Überzeugung. Lies es als Anregung.
 
 ## Dein Glow-up-Level
 

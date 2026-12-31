@@ -205,7 +205,7 @@ Frag deine KI, welche Aufgabe in deinem Job dir am meisten Kraft raubt und wie d
 
 ## Buchtipp
 
-**Natascha Wegelin: „Madame Moneypenny“** (Untertitel, Verlag und Erscheinungsjahr [prüfen])
+**Natascha Wegelin: „Madame Moneypenny“**
 
 Das Buch erklärt Geldthemen für Frauen ohne Fachchinesisch und mit viel Alltag, von der Absicherung bis zur Frage, wie man mit dem Partner über Geld spricht. Ideal, wenn du nach diesem Kapitel mehr wissen willst, ohne dass dir jemand ein Produkt verkauft.
 

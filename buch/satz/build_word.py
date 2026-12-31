@@ -87,7 +87,7 @@ def vorspann_md(toc_zeilen):
     t.append(div("Untertitel", UNTERTITEL))
     t.append(div("Untertitel2", "Wie moderne Technik deinen Alltag leichter und schöner macht"))
     t.append(div("Autorinnen", "Nicole Rohmeier-Schlass\\\n&\\\nDiana Becker-Rohmeier"))
-    t.append(div("Impressumseite", "Copyright © 2025, aktualisierte Ausgabe 2026\\\nAlle Rechte vorbehalten.\\\nISBN: 9798283578439"))
+    t.append(div("Impressumseite", "Copyright © 2025, aktualisierte Ausgabe 2027\\\nAlle Rechte vorbehalten.\\\nISBN: 9798283578439"))
     t.append(div("TOCTitel", "Inhalt"))
     t.append(toc_zeilen)
     t.append(div("Leerseite", "\u00a0"))
@@ -144,9 +144,9 @@ def styles_xml(orig):
         "Kapitelnummer": pstyle("Kapitelnummer", "Kapitelnummer", '<w:keepNext/><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(font=DISPLAY, sz=120, color="C9C9C9")),
         "Motto": pstyle("Motto", "Motto", '<w:pBdr><w:top w:val="single" w:sz="6" w:space="10" w:color="222222"/></w:pBdr><w:spacing w:before="60" w:after="420" w:line="280" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(sz=20, italic=True, color="555555")),
         "Checkliste": pstyle("Checkliste", "Checkliste", '<w:spacing w:after="80"/><w:ind w:left="284" w:hanging="284"/><w:jc w:val="left"/>', rpr(sz=22)),
-        "Buchtitel": pstyle("Buchtitel", "Buchtitel", '<w:spacing w:before="1800" w:after="360" w:line="240" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(font=DISPLAY, sz=60, color="111111")),
-        "Untertitel": pstyle("Untertitel", "Untertitel", '<w:pBdr><w:top w:val="single" w:sz="12" w:space="10" w:color="111111"/></w:pBdr><w:spacing w:after="120"/><w:jc w:val="left"/>', rpr(sz=26, bold=True, color="111111")),
-        "Untertitel2": pstyle("Untertitel2", "Untertitel 2", '<w:spacing w:after="1800"/><w:jc w:val="left"/>', rpr(sz=20, color="555555")),
+        "Buchtitel": pstyle("Buchtitel", "Buchtitel", '<w:spacing w:before="1800" w:after="280" w:line="240" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(font=DISPLAY, sz=36, color="111111")),
+        "Untertitel": pstyle("Untertitel", "Untertitel", '<w:pBdr><w:top w:val="single" w:sz="12" w:space="10" w:color="111111"/></w:pBdr><w:spacing w:after="240" w:line="276" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(sz=56, bold=True, color="111111")),
+        "Untertitel2": pstyle("Untertitel2", "Untertitel 2", '<w:spacing w:after="1500" w:line="300" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(sz=36, color="555555")),
         "Autorinnen": pstyle("Autorinnen", "Autorinnen", '<w:spacing w:after="0" w:line="300" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(sz=20, bold=True, color="333333")),
         "Impressumseite": pstyle("Impressumseite", "Impressumseite", '<w:pageBreakBefore/><w:spacing w:before="8400" w:after="0" w:line="280" w:lineRule="auto"/><w:jc w:val="left"/>', rpr(sz=16, color="555555")),
         "TOCTitel": pstyle("TOCTitel", "Inhalt Titel", '<w:pageBreakBefore/><w:spacing w:before="600" w:after="300"/><w:jc w:val="left"/>', rpr(font=DISPLAY, sz=44, color="111111")),

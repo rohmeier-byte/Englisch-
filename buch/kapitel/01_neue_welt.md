@@ -5,7 +5,7 @@ desto besser kann sie dir helfen.*
 
 Du stehst im Flur, in der einen Hand den Autoschlüssel, in der anderen den Thermobecher, und fragst dich, ob du die Mülltonne rausgestellt hast. Die Antwort steht nirgends. Im Kalender steht dafür, dass heute Zahnarzt ist. Seit zwanzig Minuten schon. Dein Kopf wollte dich gestern Abend noch daran erinnern, aber der hatte offenbar schon Feierabend.
 
-Willkommen im 21. Jahrhundert, in dem deine Armbanduhr klüger ist als dein Mathelehrer und dein Kühlschrank dich besser kennt als deine Mutter. Technik ist längst in deinem Alltag angekommen, still und ohne großen Auftritt. Künstliche Intelligenz klingt nach einem großen Wort, aber im Kern hat sie eine ganz einfache Aufgabe. Sie hält dir den Rücken frei. Sie vereinfacht das Komplizierte und ordnet das Zeitraubende, damit du Luft zum Denken hast und zum Atmen.
+Willkommen im 21. Jahrhundert, in dem deine Smartwatch klüger ist als dein Mathelehrer und dein Kühlschrank dich besser kennt als deine Mutter. Technik ist längst in deinem Alltag angekommen, still und ohne großen Auftritt. Künstliche Intelligenz klingt nach einem großen Wort, aber im Kern hat sie eine ganz einfache Aufgabe. Sie hält dir den Rücken frei. Sie vereinfacht das Komplizierte und ordnet das Zeitraubende, damit du Luft zum Denken hast und zum Atmen.
 
 Es gibt diese Tage, an denen dein Gehirn aussieht wie ein Schreibtisch kurz vor der Steuererklärung. Zettel links, Zettel rechts, einer klebt am Ellbogen. Dann hilft dir eine Idee, ein kleiner Impuls, der die innere Tür einen Spalt weit öffnet. Hier kommt ChatGPT ins Spiel. Es ist wie eine sehr belesene Kollegin, die nie genervt die Augen verdreht. Blinklicht und Roboterarme gibt es dabei keine, und den Müll bringt weiterhin jemand aus Fleisch und Blut runter.
 
@@ -69,7 +69,7 @@ Warum das für dein Glow-up zählt? Weil deine KI mit deiner Persönlichkeit mit
 
 > Merk dir bitte ein paar Dinge über mich, damit du mich besser kennenlernst. Ich heiße Petra, bin 47 und arbeite halbtags im Büro. Ich wohne mit meinem Mann und unserem Sohn zusammen, wir haben einen Hund. Mir ist wichtig, dass ich mehr Zeit für mich habe und abends nicht mehr völlig erschöpft aufs Sofa falle. Sprich mich bitte mit Du an, kurz und freundlich, und gern mit einem Augenzwinkern.
 
-Die KI bestätigt dir meist, was sie sich gemerkt hat. Später sagst du jederzeit „Merk dir auch noch, dass ich montags frei habe“ oder „Vergiss das mit dem Hund“. Wenn du es lieber auf Nummer sicher gehst, wirf einen Blick in die Einstellungen, denn dort siehst du alle Erinnerungen und kannst sie einzeln löschen. Je nach Version findest du die Funktion dort unter „Personalisierung“.
+Die KI bestätigt dir meist, was sie sich gemerkt hat. Wenn du es lieber auf Nummer sicher gehst, wirf einen Blick in die Einstellungen, denn dort siehst du alle Erinnerungen und kannst sie einzeln löschen. Je nach Version findest du die Funktion dort unter „Personalisierung“.
 
 Sensible Daten wie Gesundheitsdaten, Kontonummern und Passwörter bleiben draußen, ganz egal, wie vertraut sich das Gespräch anfühlt. Auch vollständige Namen anderer Menschen brauchst du nicht. Für Anna aus der Buchhaltung reicht „eine Kollegin“. In den Datenschutzeinstellungen kannst du außerdem abschalten, dass deine Chats zum Training der KI genutzt werden. Für heikle Fragen gibt es den temporären Chat, der nicht im Verlauf auftaucht und nichts im Gedächtnis hinterlässt.
 
@@ -79,7 +79,7 @@ Ein Spaziergang trainiert die Beine, und eine tägliche Frage trainiert dein Min
 
 **Prompt:**
 
-> Stell mir eine einzige Frage, über die ich beim Kaffee nachdenken kann. Sie soll mich zu einer kleinen Entscheidung für heute bringen, auf die ich in einem Jahr stolz sein werde. Jeden Tag eine andere Frage.
+> Stell mir täglich eine Mindset-Frage, über die ich beim Kaffee nachdenken kann. Sie soll mich zu einer kleinen Entscheidung für heute bringen, auf die ich in einem Jahr stolz sein werde. Jeden Tag eine andere Frage.
 
 Du startest mit einem Gedanken, der dir gehört, bevor dir die Nachrichten das Herz schwer machen. Dabei bekommst du Rückfragen, zum Beispiel „Was würde dir heute guttun?“ Das gibt dir einen Impuls ohne Tschakka und ohne Druck, eine Einladung, bei dir anzukommen. Wer will, kann daraus später eine feste Morgennachricht machen, die dein Assistent jeden Tag von selbst schickt. Die Anleitung dafür wartet ganz hinten bei den Extras.
 
@@ -179,7 +179,7 @@ Du bekommst fünf Minuten, die auch im Schlafanzug klappen.
 
 **Prompt:**
 
-> Nenn mir fünf kleine Veränderungen, die ich heute umsetzen kann, damit mein Alltag umweltfreundlicher wird. Ich wohne zur Miete in einer Dreizimmerwohnung in der Stadt und habe pro Woche etwa eine Stunde Zeit.
+> Nenn mir fünf kleine Veränderungen, die ich heute umsetzen kann, damit mein Alltag umweltfreundlicher wird. Ich wohne zur Miete in einer Dreizimmerwohnung in der Stadt und fahre einen Smart.
 
 Das Ergebnis sind fünf Ideen im Maßstab deines Lebens, ohne dass du morgen deine Möbel verbrennst.
 

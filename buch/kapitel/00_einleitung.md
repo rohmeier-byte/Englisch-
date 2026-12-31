@@ -19,7 +19,7 @@ In Dänemark hatten Frauen ChatGPT für die Arbeit 16 Prozentpunkte seltener gen
 
 Und jetzt wird es schön. Eignen sich Frauen KI-Wissen selbst an, steigt laut D21 und IAB ihre Nutzung um 15 Prozentpunkte, bei Männern um 8. Selber lernen zahlt sich für dich besonders aus, und dieses Buch ist dein Lernweg dafür.
 
-Du musst dafür kein Technikprofi sein. Wer WhatsApp bedienen kann, kann auch mit ChatGPT schreiben. ChatGPT ist hier der Einfachheit halber unser Beispiel. Es gibt auch andere KIs wie Gemini, Claude oder Grok, und du nimmst die, die dir am meisten liegt. Du tippst oder sprichst einfach so, wie du mit einer Freundin reden würdest, und bekommst Antworten, mit denen du im Alltag etwas anfangen kannst.
+Du musst dafür kein Technikprofi sein. Wer WhatsApp bedienen kann, kann auch mit ChatGPT schreiben. ChatGPT ist hier der Einfachheit halber unser Beispiel. Es gibt auch andere KIs wie Gemini, Claude, Copilot oder Grok, und du nimmst die, die dir am meisten liegt. Du tippst oder sprichst einfach so, wie du mit einer Freundin reden würdest, und bekommst Antworten, mit denen du im Alltag etwas anfangen kannst.
 
 ## Damals: der klassische Morgen
 
@@ -41,7 +41,7 @@ Derselbe Montag, anderer Start. Ab halb sieben füllt ein Licht langsam dein Sch
 
 Du probierst deinen Kaffee, und hey, er schmeckt einfach nach Kaffee, ohne Beigeschmack von Krisenbewältigung. Du hast einen Moment Ruhe und den Überblick, ganz ohne hektisches Suchen. Beim zweiten Schluck wirft dir dein Assistent ganz nonchalant deine Life-Changer-Frage zu:
 
-> Welche kleine Entscheidung kannst du heute treffen, auf die du in einem Jahr stolz zurückblickst?
+> **Mindset-Frage:** Welche kleine Entscheidung kannst du heute treffen, auf die du in einem Jahr stolz zurückblickst?
 
 Gute Frage, denkst du und lehnst dich lächelnd zurück. Das Marmeladenbrot isst du heute im Sitzen, das weiße Shirt bleibt weiß, und dein Morgen fühlt sich plötzlich nach Gestalten an.
 
@@ -74,10 +74,10 @@ Die Kapitel zu den Lebensbereichen sind ähnlich aufgebaut, damit du dich schnel
 - die **Alltagsgeschichte** einer Frau, die es ausprobiert hat
 - eine **Mini-Action** für heute
 - einen **Buchtipp**, falls du tiefer einsteigen willst
-- dein **Glow-up-Level**. Glow-up heißt, dass du eine spürbare Verbesserung erlebst und aufblühst, und am Ende jedes Kapitels zeigt ein Balken, wie weit dein Level schon gestiegen ist.
+- dein **Glow-up-Level**. Glow-up heißt, dass du eine spürbare Verbesserung erlebst und aufblühst, und am Ende jedes Kapitels zeigt ein Balken, wie weit dein Level im jeweiligen Lebensbereich schon gestiegen ist.
 
 Leg dir einen Stift und ein Notizbuch neben das Buch, für alles, was dir beim Lesen einfällt.
 
 ## Los geht’s
 
-Zum Start machst du es dir gemütlich und lernst ChatGPT kennen, ohne Eile und ohne Vorkenntnisse. Danach malst du dein Lebensrad aus, eine Blüte, die dir zeigt, wo du gerade stehst, und von dort geht es in die einzelnen Lebensbereiche. Also schnall dich an, die beste Version von dir hat gerade erst angefangen. Wir freuen uns, dass du dabei bist.
+Zum Start machst du es dir gemütlich und lernst ChatGPT kennen, ohne Eile und ohne Vorkenntnisse. Danach malst du dein Lebensrad aus, eine Blüte, die dir zeigt, wo du gerade stehst, und von dort geht es in die einzelnen Lebensbereiche. Wo kannst du dein Leben verbessern? Also schnall dich an, die beste Version von dir hat gerade erst angefangen. Wir freuen uns, dass du dabei bist.

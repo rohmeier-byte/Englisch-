@@ -74,3 +74,4 @@
 - Buchtipp Frankl (Konzentrationslager) ist zu schwer und negativ: ersetzen.
 - Lebens-Dashboard als kleine Zusatzidee bei Gesundheit: die KI baut ein schön gestaltetes Dashboard.
 - **Dauerhafte Regel für Überarbeitungen:** Geänderte Stellen werden mit ⟦ ⟧ markiert und erscheinen in der Lesefassung gelb hinterlegt, damit die Autorinnen gezielt gegenlesen können. Vor dem Druck werden die Marker entfernt.
+- Lou ist entfallen, weil der Link nicht mehr funktioniert (31.12.2026). Kein QR-Code mehr im Bonus.

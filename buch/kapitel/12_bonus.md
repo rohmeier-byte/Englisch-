@@ -2,7 +2,7 @@
 
 # Bonus: Extras für dich
 
-Hier findest du Zugaben für alle, die Lust auf mehr haben: eine Morgennachricht, die von selbst kommt, eine Geschäftsidee zum Ausprobieren, einen persönlichen Coach in deiner KI und Lou, unsere digitale Coachin.
+Hier findest du Zugaben für alle, die Lust auf mehr haben: eine Morgennachricht, die von selbst kommt, eine Geschäftsidee zum Ausprobieren und einen persönlichen Coach in deiner KI.
 
 ## Deine Morgennachricht
 
@@ -95,11 +95,3 @@ Du kannst dir in deiner KI einen persönlichen Coach anlegen, der dich in allen 
 > Du bist ab jetzt mein persönlicher Coach. Sprich mich mit du an, freundlich, klar und mit einem Augenzwinkern, ohne Floskeln. Meine Ziele: mehr Bewegung im Alltag, im Job eine Gehaltsverhandlung wagen, am Wochenende Zeit für Freundinnen und abends zwanzig Minuten Ruhe. Stell mir pro Gespräch höchstens drei Fragen, erst nach meinem Gefühl, dann nach dem nächsten kleinen Schritt. Frag mich am Ende, was ich bis morgen konkret tue, und erinnere mich beim nächsten Mal daran.
 
 In vielen KIs lässt sich dieser Text als eigenes Projekt oder als dauerhafte Anweisung speichern. Dann musst du ihn nicht jedes Mal neu einfügen, und dein Coach meldet sich beim nächsten Gespräch schon mit dem Wissen von gestern. Alle paar Wochen bittest du ihn, mit dir zu prüfen, was sich getan hat und welches Blütenblatt wieder Aufmerksamkeit braucht. So bleibt dein Glow-up eine Gewohnheit und lebt weiter, wenn die guten Vorsätze längst im Altpapier liegen.
-
-## Lou, unsere Coachin
-
-Lou ist die digitale Coachin von uns Autorinnen. Sie hört zu, sortiert mit dir das Gedankenchaos und stellt Fragen, die weiterbringen. Sie ist modern, einfühlsam und immer für ein Gespräch da, wenn dir etwas auf dem Herzen liegt.
-
-<!-- LOUQR -->
-
-Scanne den Code mit deiner Kamera. Für Lou brauchst du ein kostenloses ChatGPT-Konto.

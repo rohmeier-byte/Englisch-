@@ -131,19 +131,19 @@ Wenn du magst, gestaltet dir deine KI aus deiner Woche eine richtig schöne Übe
 
 **Prompt:**
 
-> Gestalte mir ein Gesundheits-Dashboard auf einer Seite, als Bild oder zum Ausdrucken, mit warmen Farben, passenden Symbolen und kleinen Balken. Schlaf in Stunden von Montag bis Sonntag: 6; 6,5; 7; 5,5; 7; 8; 7,5. Bewegung in Minuten: 10; 25; 0; 15; 30; 45; 20. Wasser in Gläsern: 4; 5; 6; 3; 6; 7; 6. Energie von 1 bis 10: 4; 5; 6; 3; 6; 8; 7. Stimmung: müde, okay, gut, gereizt, gut, super, entspannt. Schreib darunter, was in dieser Woche gut lief.
+> Gestalte mir ein personalisiertes Gesundheits-Dashboard auf einer Seite, als HTML, Bild oder zum Ausdrucken, mit warmen Farben, passenden Symbolen und kleinen Balken. Zeige von Montag bis Sonntag meinen Schlaf in Stunden, meine Bewegung in Minuten, mein Wasser in Gläsern, mein Energielevel von 1 bis 10 und meine Stimmung, diese Woche: müde, okay, gut, gereizt, gut, super, entspannt. Ergänze für jeden Tag ein Motto des Tages.
 
 Schau dir die fertige Seite in Ruhe an und such dir eine Sache aus, die du nächste Woche ausbauen willst.
 
 > **Wann Fachleute gefragt sind**
 >
-> Dein Assistent stellt keine Diagnose, und die Werte deiner Uhr sind keine Befunde. Bei Brustschmerzen, Atemnot, Ohnmacht oder plötzlichen Lähmungen wähle den Notruf 112. Wenn Erschöpfung länger als zwei Wochen anhält, du dauerhaft schlecht schläfst oder Schmerzen nicht verschwinden, gehört das in die Hausarztpraxis. Wenn es dir seelisch richtig schlecht geht, erreichst du die Telefonseelsorge unter 0800 111 0 111, kostenlos und rund um die Uhr.
+> Dein Assistent stellt keine Diagnose, und die Werte deiner Uhr sind keine Befunde. Bei Brustschmerzen, Atemnot, Ohnmacht oder plötzlichen Lähmungen wähle den Notruf.
 
 ## Alltagsgeschichte: Lina
 
 Lina, 34, arbeitet im Marketing und lebte von drei Tassen Kaffee am Morgen und einem Mittagessen, das sie zwischen zwei Calls verschluckte. Abends lag sie erschöpft auf dem Sofa, den Vorsatz „heute noch Sport“ im Gepäck, den sie nie auspackte.
 
-Eines Abends fotografierte sie den Kühlschrank, aus purer Neugier und ohne jede Hoffnung. Zwei Minuten später stand ein Linsengericht auf dem Plan, das sie tatsächlich kochte. Am nächsten Tag ließ sie sich vom Assistenten eine Abendroutine bauen, in der um 21:30 Uhr der Fernseher ausgeht. Ihr Freund fand das erst übertrieben, dann ruhig.
+Eines Abends fotografierte sie den Kühlschrank, aus purer Neugier und ohne jede Hoffnung. Zwei Minuten später stand ein Linsengericht auf dem Plan, das sie tatsächlich kochte. Am nächsten Tag ließ sie sich vom Assistenten eine Abendroutine bauen, in der um 21:30 Uhr der Fernseher ausgeht. Ihr Freund fand das erst übertrieben, dann fand er es auch gut.
 
 Die App ihrer Uhr schlug ihr nach zwei Wochen vor, den Spaziergang nach dem Mittagessen zu verlängern. Lina machte daraus ihr heimliches Telefonat-Ritual. Dazu kam eine Flasche Wasser auf dem Schreibtisch, die sie anfangs für Deko hielt. Als ihr der Assistent beim Wochenplan zeigte, wie viel Eiweiß fehlte, tauschte sie die Kekse im Notfallfach gegen Nüsse und Joghurt. Nach einem Monat war sie um 15 Uhr noch wach, was für ihre Verhältnisse an ein Wunder grenzte. Ihr Kommentar dazu: „Mein Nachmittagstief ist noch da, aber wir duzen uns jetzt.“
 

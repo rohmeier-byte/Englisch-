@@ -142,7 +142,7 @@ Nach sechs Monaten bewarb sie sich auf eine Stelle im Vertrieb. Im Vorstellungsg
 
 ## Buchtipp
 
-Carol Dweck: „Selbstbild. Wie unser Denken Erfolge oder Niederlagen bewirkt“, Piper [prüfen: Ausgabe und Jahr]. Die Psychologin zeigt, dass Fähigkeiten durch Lernen wachsen und dass dein Bild von dir selbst dabei viel ausmacht. Fehler werden darin zur Übung, und das passt bestens zu deinem Lernmoment des Tages.
+Carol Dweck: „Selbstbild. Wie unser Denken Erfolge oder Niederlagen bewirkt“. Die Psychologin zeigt, dass Fähigkeiten durch Lernen wachsen und dass dein Bild von dir selbst dabei viel ausmacht. Fehler werden darin zur Übung, und das passt bestens zu deinem Lernmoment des Tages.
 
 ## Dein Glow-up-Level
 

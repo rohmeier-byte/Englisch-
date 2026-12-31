@@ -4,7 +4,7 @@
 
 ## Was nach dem Buch bleibt
 
-Das Buch ist ausgelesen, und vermutlich sind deine Chatverläufe deutlich länger als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich ausdauernder Gesprächspartner ist, auch nach Feierabend.
+Das Buch ist ausgelesen, und vermutlich sind deine KI-Chatverläufe deutlich länger als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich ausdauernder Gesprächspartner ist, auch nach Feierabend.
 
 Damit dieser Schwung sich hält, helfen dir Gewohnheiten, die in den Alltag passen. Je genauer du beschreibst, was du willst, desto besser wird die Antwort. Gib deiner KI eine Rolle, zum Beispiel Kommunikationstrainerin, Planerin oder Ideengeberin, und sag dazu, wie sie klingen soll: sachlich, herzlich oder mit einem Augenzwinkern. Dein Assistent ist weder beleidigt noch müde, und er bleibt geduldig bis zur letzten Korrektur.
 

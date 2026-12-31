@@ -26,7 +26,7 @@ Dein Lebensrad ist eine Blüte, und jedes ihrer sechs Blätter steht für einen 
 
 Weiblichkeit, Werte und Wirkung sitzen in der Mitte der Grafik, wo „DU“ steht, und halten alle sechs Blätter zusammen. Dort geht es darum, wofür du stehst und was du ausstrahlst.
 
-## Deine Blüte
+## Dein Lebensrad
 
 ![Dein Lebensrad als Blüte mit sechs Blütenblättern](../grafik/lebensrad_bluete.png)
 

@@ -74,7 +74,7 @@ Du bekommst eine kleine Erlaubnis, genau dann, wenn du sie brauchst.
 
 Empowerment ist die tägliche Entscheidung, nicht leiser zu werden, wenn du dir sicher bist. Es besteht aus kleinen Handgriffen, eine Instagram-Kachel brauchst du dafür nicht.
 
-Du vertraust dir, auch wenn niemand klatscht. Nimm das nächste Kompliment an und sag nur „Danke“, ohne die Bluse als uralt zu entschuldigen. Du setzt eine Grenze aus Respekt vor dir selbst, ohne Türenknallen. Formuliere heute eine klare, freundliche Absage. Und sag einen Satz, der sonst im Hals stecken geblieben wäre.
+Du vertraust dir, auch wenn niemand klatscht. Nimm das nächste Kompliment an und sag nur „Danke“, ohne die Bluse als uralt zu entschuldigen. Du setzt eine Grenze aus Respekt vor dir selbst, ohne Türenknallen. Formuliere heute eine klare, freundliche Absage.
 
 Dein Assistent hilft dir, deine eigene Stimme zu hören, weil er dich nie unterbricht. Das Absagen ist die beste Übung dafür, denn hier bekommst du Formulierungen zum Ausprobieren, ohne dass jemand die Stirn runzelt.
 
@@ -182,7 +182,7 @@ Das hat unser Assistent vorgeschlagen, und wir lassen es hier stehen:
 
 ## Buchtipp
 
-**Tara Brach: „Radical Acceptance“** (Bantam, 2003). Titel, Verlag und Erscheinungsjahr der deutschen Ausgabe [prüfen]. Ein Buch über Mitgefühl mit dir selbst und mit anderen. Es zeigt, wie Veränderung durch liebevolle Zuwendung entsteht. Lies zuerst die Leseprobe und schau, ob der Ton dich abholt.
+**Tara Brach: „Radical Acceptance“**. Ein Buch über Mitgefühl mit dir selbst und mit anderen. Es zeigt, wie Veränderung durch liebevolle Zuwendung entsteht.
 
 ## Dein Glow-up-Level
 

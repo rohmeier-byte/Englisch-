@@ -30,7 +30,7 @@ Sie schreiben über Werkzeuge, die im Alltag funktionieren, über Fragen, die we
 ## Impressum
 
 Alle Rechte vorbehalten.\
-Copyright © 2025, aktualisierte Ausgabe 2026
+Copyright © 2025, aktualisierte Ausgabe 2027
 
 Dieses Buch ist mit viel Herz und Sorgfalt entstanden. Bitte respektiere die Arbeit der Autorinnen. Kein Teil des Buchs darf ohne unsere vorherige schriftliche Zustimmung vervielfältigt oder weitergegeben werden. Ausgenommen sind kurze Zitate in Rezensionen oder in nicht kommerziellem Zusammenhang. Danke für dein Verständnis.
 

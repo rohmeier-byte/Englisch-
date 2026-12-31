@@ -13,7 +13,7 @@ Irgendwo zwischen der vierten Benachrichtigung und dem dritten Tab über Schlafh
 
 Auch mit aufgeräumtem Regal und durchstrukturiertem Kalender kann es innen rastlos zugehen. Viele Frauen balancieren zwischen Alltag, Verantwortung und dem eigenen Anspruch und verlieren dabei sich selbst aus den Augen. Du bist mehr als deine To-do-Listen, die Erwartungen anderer und dein Output, und ein paar ruhige Minuten am Tag erinnern dich daran.
 
-Vielleicht sehnst du dich danach, den Tag mit einem Atemzug zu beginnen, bevor die erste Nachricht dran ist. Du möchtest morgens fragen: „Was will ich heute erschaffen?“ und „Was fühlt sich für mein Herz und für meinen Kopf richtig an?“ Das nennt sich Selbstführung, und es ist die Königsdisziplin unter den Upgrades. Die KI kann mithelfen, die Bildschirme leiser zu stellen und die richtigen Fragen zu stellen. Antworten bekommst du nur von dir selbst.
+Vielleicht sehnst du dich danach, den Tag mit einem entspannten Atemzug zu beginnen, bevor die erste Nachricht dran ist. Du möchtest morgens fragen: „Was will ich heute erschaffen?“ und „Was fühlt sich für mein Herz und für meinen Kopf richtig an?“ Das nennt sich Selbstführung, und es ist die Königsdisziplin unter den Upgrades. Die KI kann mithelfen, die Bildschirme leiser zu stellen und die richtigen Fragen zu stellen. Antworten bekommst du nur von dir selbst.
 
 ## Selbstcheck: Wie laut ist es bei dir?
 
@@ -153,7 +153,7 @@ Damit dein Tag ruhiger anfängt, bitte deinen Assistenten um eine Fünf-Minuten-
 
 ## Buchtipp
 
-**Michael A. Singer: „Die Seele will frei sein“** (Ullstein, 2016 [prüfen]). Singer beschreibt, wie du die ständige innere Stimme beobachten lernst, ohne dich von jeder Laune mitreißen zu lassen. Das Buch liest sich wie ein ruhiger Spaziergang mit jemandem, der viel nachgedacht hat. Fang mit zehn Seiten an und beobachte am nächsten Tag, wie oft deine innere Stimme den Wetterbericht kommentiert.
+**Michael A. Singer: „Die Seele will frei sein“**. Singer beschreibt, wie du die ständige innere Stimme beobachten lernst, ohne dich von jeder Laune mitreißen zu lassen. Das Buch liest sich wie ein ruhiger Spaziergang mit jemandem, der viel nachgedacht hat.
 
 ## Dein Glow-up-Level
 
