@@ -2,9 +2,9 @@
 
 # Kapitel 5: Beziehungen und Kommunikation
 
-⟦Am Küchentisch erzählt jemand vom Tag, eine Freundin schickt ein Foto, und deine Mutter wartet noch auf den Rückruf.⟧ Um all diese Menschen geht es jetzt, um Beziehungen und Kommunikation. Deine KI liefert dir Ideen und Fragen für mehr Nähe, damit Freundschaft aus mehr besteht als einem Herzchen unter dem Bild.
+Am Küchentisch erzählt jemand vom Tag, eine Freundin schickt ein Foto, und deine Mutter wartet noch auf den Rückruf. Um all diese Menschen geht es jetzt, um Beziehungen und Kommunikation. Deine KI liefert dir Ideen und Fragen für mehr Nähe, damit Freundschaft aus mehr besteht als einem Herzchen unter dem Bild.
 
-Endlich Feierabend. ⟦Ihr sitzt auf dem Sofa, jeder in seiner eigenen Welt, dazwischen die Fernbedienung als neutrale Zone. Er studiert Fußballergebnisse, du eine Zeitschrift voller Menschen, die im Urlaub glücklicher aussehen als du.⟧ Irgendwann fragt einer von euch: „Was wollen wir schauen?“ Der andere sagt: „Keine Ahnung, du?“ Zwanzig Minuten später läuft die dritte Folge einer Serie, die keinen von euch interessiert.
+Endlich Feierabend. Ihr sitzt auf dem Sofa, jeder in seiner eigenen Welt, dazwischen die Fernbedienung als neutrale Zone. Er studiert Fußballergebnisse, du eine Zeitschrift voller Menschen, die im Urlaub glücklicher aussehen als du. Irgendwann fragt einer von euch: „Was wollen wir schauen?“ Der andere sagt: „Keine Ahnung, du?“ Zwanzig Minuten später läuft die dritte Folge einer Serie, die keinen von euch interessiert.
 
 Es ist schlicht nichts passiert, und so etwas schleicht sich an. Die Finanzen laufen, der Job läuft, der Haushalt läuft irgendwie. Nur die Beziehung läuft so nebenher mit, wie das Radio in der Küche. Dabei fühlt sich Partnerschaft für jede anders an. Die eine liebt Freiheit, braucht ihren eigenen Raum und schätzt am meisten das gemeinsame Erleben, ohne dass jemand klammert. Die andere ist der Typ Herzemoji im Dauerabo, blüht in Nähe auf, lebt für tiefe Gespräche und fühlt sich am meisten geliebt, wenn ihr auf einer Wellenlänge schwingt. Vielleicht findest du dich je nach Lebensphase mal hier und mal dort wieder.
 
@@ -26,7 +26,7 @@ Wenn du bei der dritten Frage länger überlegen musstest als bei der Frage nach
 
 Mit 90 blickst du zurück, und die Steuererklärung, die du um 23:57 Uhr abgeschickt hast, ist längst vergessen. Hängengeblieben sind Menschen, Gespräche und stille Gesten, die mehr gesagt haben als drei Absätze Text.
 
-Trotzdem gibst du ausgerechnet dafür die schlechtesten Zeiten her. ⟦Das Abendessen kann schön sein oder zur Nebensache werden, wenn beide mit dem Kopf noch in der Mail von 16 Uhr stecken.⟧ Nähe verabschiedet sich ohne Knall und ohne Abschiedsbrief. Zurückholen lässt sie sich schon mit einem Essen ohne Bildschirm.
+Trotzdem gibst du ausgerechnet dafür die schlechtesten Zeiten her. Das Abendessen kann schön sein oder zur Nebensache werden, wenn beide mit dem Kopf noch in der Mail von 16 Uhr stecken. Nähe verabschiedet sich ohne Knall und ohne Abschiedsbrief. Zurückholen lässt sie sich schon mit einem Essen ohne Bildschirm.
 
 Warum verstaubt Nähe ausgerechnet bei den Menschen, die dir am wichtigsten sind? Weil sie nicht weglaufen. Der Chef bekommt die pünktliche Mail, die Kita die Unterschrift, und der Partner bekommt den Rest vom Tag, wenn überhaupt. Gespräche bestehen dann aus Zuständigkeiten, also aus der Frage, wer abholt, wer einkauft und wann der Handwerker kommt. Das gehört geklärt, und danach ist der Abend trotzdem vorbei, ohne dass du erfahren hast, was ihn gerade beschäftigt. Eine einzige Frage nach seinem Tag, die nichts organisieren will, ändert das.
 
@@ -96,7 +96,7 @@ Die Entwürfe passt du im Handumdrehen an. Gib ihnen eine eigene Note, denn Robo
 
 ## Familie: Gruppenchat und Sonntagsanruf
 
-In der Familie schläft das Gespräch auf eigene Art ein, weil du glaubst, schon alles zu wissen. ⟦Deine Mutter erzählt zum dritten Mal vom Nachbarn, du sortierst nebenbei die Wäsche, und beide ahnen, dass das Gespräch nach vier Minuten endet.⟧ Der Familienchat besteht aus Terminen, Geburtstagsgrüßen und einem Meme von Onkel Rolf. Dazwischen liegen die Fragen, die keiner stellt, etwa wie das damals bei Oma war oder was dich gerade beschäftigt.
+In der Familie schläft das Gespräch auf eigene Art ein, weil du glaubst, schon alles zu wissen. Deine Mutter erzählt zum dritten Mal vom Nachbarn, du sortierst nebenbei die Wäsche, und beide ahnen, dass das Gespräch nach vier Minuten endet. Der Familienchat besteht aus Terminen, Geburtstagsgrüßen und einem Meme von Onkel Rolf. Dazwischen liegen die Fragen, die keiner stellt, etwa wie das damals bei Oma war oder was dich gerade beschäftigt.
 
 Hier helfen feste Rhythmen, die zum Alltag passen. Ein Anruf am Sonntag, während du spazieren gehst, klappt besser als der gute Vorsatz für einen langen Abend. Ein Foto vom Abendessen an die Eltern, ein Rezept der Großmutter, das du dir diktieren lässt, bevor es verloren geht, eine Frage beim Zähneputzen mit den Kindern, was heute das Beste war. Der nächste Prompt bringt Schwung in Telefonate, die sonst nach Wetterbericht klingen.
 
@@ -112,7 +112,7 @@ Julia und Tobias waren seit zwölf Jahren verheiratet, und dann kam der Alltag. 
 
 Julia spürte, dass etwas fehlte. Aufs Wunder von allein wollte sie nicht warten und tippte in ihre KI: „Gib mir fünf tiefgehende Fragen für meinen Partner, um unsere Beziehung wieder zu vertiefen.“ Beim Abendessen stellte sie die erste. Tobias schaute sie an, als hätte sie gefragt, ob er ihr die Steuererklärung macht. Dann antwortete er, und zwar lange. Er sprach über Dinge, die er seit Jahren nicht mehr gesagt hatte.
 
-Ein paar Tage später bat sie um Date-Ideen für Eltern mit wenig Zeit. ⟦Eine Woche später saßen die beiden um sieben Uhr morgens mit einem Thermobecher Kaffee im Park, ganz ohne Programm.⟧ Das war ein kleiner Anfang, und Tobias bestellte danach von sich aus den nächsten Termin.
+Ein paar Tage später bat sie um Date-Ideen für Eltern mit wenig Zeit. Eine Woche später saßen die beiden um sieben Uhr morgens mit einem Thermobecher Kaffee im Park, ganz ohne Programm. Das war ein kleiner Anfang, und Tobias bestellte danach von sich aus den nächsten Termin.
 
 ## Mini-Action für heute
 

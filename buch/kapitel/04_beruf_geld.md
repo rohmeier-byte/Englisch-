@@ -10,7 +10,7 @@ Dein Job ist mehr als ein Titel. Er spiegelt, wie sehr du deine Stärken leben k
 
 Arbeit formt dein Selbstbild und dein Energielevel, sie trägt dein ganzes Lebensgefühl oder zieht daran. Wenn du dich gesehen, eingebunden und wirksam fühlst, blühst du auf. Wenn du nur noch reagierst, dich verbiegst oder innerlich auf Sparflamme läufst, wird selbst der kleinste Termin zur Last. Du spürst das in der Pause, die sich nicht mehr nach Erholung anfühlt. Oder kurz vor dem nächsten Call, wenn für einen Augenblick Stille herrscht und eine Stimme in dir fragt: Will ich das hier wirklich noch?
 
-Vielleicht hast du ein gutes Gespür für Menschen, bringst Ruhe in hektische Phasen oder rettest die Stimmung im Team mit einem Satz. Das steht in keiner Stellenbeschreibung und verschwindet deshalb zwischen Projektstatus und Abstimmungsrunden. In dir steckt mehr, als dein Kalender zeigt. Deine KI nimmt dir die Fleißarbeit ab, damit dieses Mehr wieder Platz bekommt. ⟦Danach schaust du auf dein Geld, denn Beruf und Geld gehören im Alltag zusammen.⟧
+Vielleicht hast du ein gutes Gespür für Menschen, bringst Ruhe in hektische Phasen oder rettest die Stimmung im Team mit einem Satz. Das steht in keiner Stellenbeschreibung und verschwindet deshalb zwischen Projektstatus und Abstimmungsrunden. In dir steckt mehr, als dein Kalender zeigt. Deine KI nimmt dir die Fleißarbeit ab, damit dieses Mehr wieder Platz bekommt. Danach schaust du auf dein Geld, denn Beruf und Geld gehören im Alltag zusammen.
 
 ## Selbstcheck: Wo zwickt es?
 

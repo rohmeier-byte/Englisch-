@@ -32,7 +32,7 @@ Weiblichkeit, Werte und Wirkung sitzen in der Mitte der Grafik, wo „DU“ steh
 
 Nimm einen Stift. Jedes Blütenblatt hat zehn Stufen, innen die 1 (läuft gar nicht), außen die 10 (könnte nicht besser sein). Mal jedes Blatt von der Mitte aus bis zu der Zahl aus, die dir zuerst einfällt. Wer zu lange nachdenkt, rechnet sich die Lage schön, und die Blüte blüht dann nur auf dem Papier.
 
-Am Ende siehst du auf einen Blick, wo deine Blüte schon offen ist und wo sie noch Sonne braucht. ⟦Fotografier die ausgemalte Seite.⟧ In ein paar Monaten malst du die Blüte noch einmal aus und legst beide Fotos nebeneinander.
+Am Ende siehst du auf einen Blick, wo deine Blüte schon offen ist und wo sie noch Sonne braucht. Fotografier die ausgemalte Seite. In ein paar Monaten malst du die Blüte noch einmal aus und legst beide Fotos nebeneinander.
 
 Dann kommt der eigentliche Trick. Schreib zu jedem Bereich den kleinsten Schritt auf, der dir einen Punkt mehr bringen würde.
 

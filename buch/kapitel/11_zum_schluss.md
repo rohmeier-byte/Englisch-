@@ -4,7 +4,7 @@
 
 ## Was nach dem Buch bleibt
 
-⟦Das Buch ist ausgelesen, und vermutlich sind deine Chatverläufe deutlich länger als noch vor ein paar Wochen.⟧ Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich ausdauernder Gesprächspartner ist, auch nach Feierabend.
+Das Buch ist ausgelesen, und vermutlich sind deine Chatverläufe deutlich länger als noch vor ein paar Wochen. Du hast Fragen gestellt, Prompts ausprobiert und gemerkt, dass dein Assistent ein ziemlich ausdauernder Gesprächspartner ist, auch nach Feierabend.
 
 Damit dieser Schwung sich hält, helfen dir Gewohnheiten, die in den Alltag passen. Je genauer du beschreibst, was du willst, desto besser wird die Antwort. Gib deiner KI eine Rolle, zum Beispiel Kommunikationstrainerin, Planerin oder Ideengeberin, und sag dazu, wie sie klingen soll: sachlich, herzlich oder mit einem Augenzwinkern. Dein Assistent ist weder beleidigt noch müde, und er bleibt geduldig bis zur letzten Korrektur.
 
@@ -22,7 +22,7 @@ Der Plan holt das Gelernte in deinen Alltag, Lebensbereich für Lebensbereich, i
 - [ ] Tag 4: Frag deine KI, welche Aufgabe im Job dir am meisten Kraft raubt, und sprich die Antwort ein.
 - [ ] Tag 5: Such dir einen Posten aus deinen Fixkosten und lass dir einen Kündigungs- oder Verhandlungstext schreiben.
 - [ ] Tag 6: Nimm dir fünf Minuten für deine Geld-Routine und notiere in einem Satz, wie du heute mit Geld umgehen möchtest.
-- [ ] Tag 7: Ruhetag. ⟦Heute darfst du alles liegen lassen.⟧
+- [ ] Tag 7: Ruhetag. Heute darfst du alles liegen lassen.
 
 ### Woche 2
 
@@ -38,7 +38,7 @@ Der Plan holt das Gelernte in deinen Alltag, Lebensbereich für Lebensbereich, i
 
 - [ ] Tag 15: Sag deiner KI: „Ich möchte besser verstehen, was ich mir wünsche. Stell mir die erste Frage.“ Beantworte sie.
 - [ ] Tag 16: Gib einen bremsenden Glaubenssatz ein und lass dir drei neue Formulierungen vorschlagen.
-- [ ] Tag 17: ⟦Mach gleich nach dem Aufstehen eine Atemübung von fünf Minuten.⟧
+- [ ] Tag 17: Mach gleich nach dem Aufstehen eine Atemübung von fünf Minuten.
 - [ ] Tag 18: Schreib am Abend drei Dinge auf, für die du heute dankbar bist, so genau wie möglich.
 - [ ] Tag 19: Schreib zehn Minuten lang auf, was du in den nächsten sechs Monaten erleben möchtest.
 - [ ] Tag 20: Nimm einen Wunsch von gestern, mach ihn überprüfbar und trag den ersten Schritt in den Kalender ein.
@@ -47,7 +47,7 @@ Der Plan holt das Gelernte in deinen Alltag, Lebensbereich für Lebensbereich, i
 ### Woche 4
 
 - [ ] Tag 22: Übe zehn Minuten lang mit deiner KI einen klaren Satz für dein nächstes Meeting, bis er in eine Atemlänge passt.
-- [ ] Tag 23: ⟦Lass dir eine Absage in drei Versionen formulieren und schick die passende ab.⟧
+- [ ] Tag 23: Lass dir eine Absage in drei Versionen formulieren und schick die passende ab.
 - [ ] Tag 24: Nimm einen Text, der noch im Entwurf liegt, polier ihn genau eine Runde und schick ihn ab.
 - [ ] Tag 25: Finde in einer Viertelstunde mit deiner KI deine drei wichtigsten Werte heraus.
 - [ ] Tag 26: Schreib einer Kollegin oder Freundin eine wertschätzende Nachricht mit einem konkreten Detail.
@@ -140,11 +140,11 @@ Damit wird aus einem vagen Wunsch eine Reihe kleiner Schritte, die in deinen Kal
 
 ### Weiblichkeit, Werte und Wirkung
 
-⟦Mit diesem Prompt übst du eine Absage, die freundlich bleibt und trotzdem gilt.⟧
+Mit diesem Prompt übst du eine Absage, die freundlich bleibt und trotzdem gilt.
 
 **Prompt:**
 
-> Ich muss meiner Chefin absagen, die mich gebeten hat, zusätzlich zu meinem Projekt die Weihnachtsfeier zu organisieren. ⟦Schreib mir drei Versionen einer Absage mit höchstens drei Sätzen: eine sachlich, eine herzlich, eine kurz und bestimmt.⟧ Streich alle Entschuldigungen raus, die ich nicht brauche.
+> Ich muss meiner Chefin absagen, die mich gebeten hat, zusätzlich zu meinem Projekt die Weihnachtsfeier zu organisieren. Schreib mir drei Versionen einer Absage mit höchstens drei Sätzen: eine sachlich, eine herzlich, eine kurz und bestimmt. Streich alle Entschuldigungen raus, die ich nicht brauche.
 
 Dieser Prompt führt dich zu deinen drei wichtigsten Werten und zu je einer Handlung dafür.
 

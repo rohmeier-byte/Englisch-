@@ -3,29 +3,29 @@ Die passenden Fragen dazu liefert dir dein Assistent.*
 
 # Kapitel 8: Achtsamkeit und Intuition
 
-⟦Die Spülmaschine ist durch, die Wohnung schweigt ausnahmsweise, und für ungefähr vier Sekunden will niemand etwas von dir.⟧ Hast du so einen Moment neulich bemerkt? Um diese Stille geht es bei Achtsamkeit und Intuition. Deine KI unterstützt dich dabei, mitten im lauten Tag öfter eine davon zu erwischen.
+Die Spülmaschine ist durch, die Wohnung schweigt ausnahmsweise, und für ungefähr vier Sekunden will niemand etwas von dir. Hast du so einen Moment neulich bemerkt? Um diese Stille geht es bei Achtsamkeit und Intuition. Deine KI unterstützt dich dabei, mitten im lauten Tag öfter eine davon zu erwischen.
 
 ## Drei Bildschirme und ein leises Gefühl
 
-Du liegst auf dem Sofa, der Laptop auf den Knien, das Handy in der Hand, der Fernseher läuft im Hintergrund. Drei Bildschirme, null Gedanken, die du zu Ende denkst. Dein Partner fragt, ob du noch Hunger hast. ⟦Du sagst „Hm“, und das heißt gleichzeitig „ja“, „später“ und „Lass mich in Ruhe, ich lese gerade, wie man in Ruhe liest“.⟧
+Du liegst auf dem Sofa, der Laptop auf den Knien, das Handy in der Hand, der Fernseher läuft im Hintergrund. Drei Bildschirme, null Gedanken, die du zu Ende denkst. Dein Partner fragt, ob du noch Hunger hast. Du sagst „Hm“, und das heißt gleichzeitig „ja“, „später“ und „Lass mich in Ruhe, ich lese gerade, wie man in Ruhe liest“.
 
 Irgendwo zwischen der vierten Benachrichtigung und dem dritten Tab über Schlafhygiene meldet sich etwas in dir. Leise, ungefähr so laut wie ein Kühlschrank im Nebenzimmer. Es sagt: „Eigentlich will ich diese Zusage morgen nicht abschicken.“ Du scrollst weiter. Der Kopf hat bessere Argumente, schönere Listen und eine deutlich lautere Stimme.
 
 Auch mit aufgeräumtem Regal und durchstrukturiertem Kalender kann es innen rastlos zugehen. Viele Frauen balancieren zwischen Alltag, Verantwortung und dem eigenen Anspruch und verlieren dabei sich selbst aus den Augen. Du bist mehr als deine To-do-Listen, die Erwartungen anderer und dein Output, und ein paar ruhige Minuten am Tag erinnern dich daran.
 
-⟦Vielleicht sehnst du dich danach, den Tag mit einem Atemzug zu beginnen, bevor die erste Nachricht dran ist.⟧ Du möchtest morgens fragen: „Was will ich heute erschaffen?“ und „Was fühlt sich für mein Herz und für meinen Kopf richtig an?“ Das nennt sich Selbstführung, und es ist die Königsdisziplin unter den Upgrades. Die KI kann mithelfen, die Bildschirme leiser zu stellen und die richtigen Fragen zu stellen. Antworten bekommst du nur von dir selbst.
+Vielleicht sehnst du dich danach, den Tag mit einem Atemzug zu beginnen, bevor die erste Nachricht dran ist. Du möchtest morgens fragen: „Was will ich heute erschaffen?“ und „Was fühlt sich für mein Herz und für meinen Kopf richtig an?“ Das nennt sich Selbstführung, und es ist die Königsdisziplin unter den Upgrades. Die KI kann mithelfen, die Bildschirme leiser zu stellen und die richtigen Fragen zu stellen. Antworten bekommst du nur von dir selbst.
 
 ## Selbstcheck: Wie laut ist es bei dir?
 
 Beantworte die Fragen schnell, ohne Schönfärben. Dein erster Impuls trifft meistens am besten, auch wenn er unbequem ist.
 
 - Wie viele Minuten deines Tages vergehen ohne Ton und Flimmern?
-- ⟦Liest du morgens Nachrichten, bevor du überhaupt weißt, wie du dich fühlst?⟧
+- Liest du morgens Nachrichten, bevor du überhaupt weißt, wie du dich fühlst?
 - Hast du schon einmal Ja gesagt, während dein Körper längst Nein gerufen hat?
 - Welche Entscheidung hast du in diesem Monat getroffen, ohne vorher drei Menschen und zwei Suchmaschinen zu befragen?
 - Gibt es etwas, das du schon lange spürst und dir trotzdem nicht erlaubst, auszusprechen?
 
-Wenn du bei zwei oder mehr Fragen innerlich geseufzt hast, bist du in guter Gesellschaft. ⟦Deine To-do-Liste liegt vermutlich griffbereit neben dem Buch und beobachtet dich beim Seufzen.⟧
+Wenn du bei zwei oder mehr Fragen innerlich geseufzt hast, bist du in guter Gesellschaft. Deine To-do-Liste liegt vermutlich griffbereit neben dem Buch und beobachtet dich beim Seufzen.
 
 ## Was Achtsamkeit ist und was nicht verlangt wird
 
@@ -57,7 +57,7 @@ Zwischen deinem Bauchgefühl und einer KI besteht ein klarer Arbeitsunterschied.
 
 Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen üben.
 
-**1. Eine Stunde ohne Bildschirm.** ⟦Einmal am Tag alle Bildschirme aus, raus an die frische Luft, Tee in der Hand.⟧ Die erste Viertelstunde fühlt sich an wie Entzug, die zweite wie Urlaub.
+**1. Eine Stunde ohne Bildschirm.** Einmal am Tag alle Bildschirme aus, raus an die frische Luft, Tee in der Hand. Die erste Viertelstunde fühlt sich an wie Entzug, die zweite wie Urlaub.
 
 **2. Fünf Minuten Stille.** Hinsetzen, atmen, nichts optimieren. Wenn dir mittendrin einfällt, dass du noch Zahnpasta kaufen musst, ist das normal. Gedanken notieren, weiteratmen. Die ersten Tage sind meist holprig, und der Kopf verhält sich wie ein Hund an der Leine, der jedes Eichhörnchen kommentiert. Das gibt sich, wenn du täglich zur selben Zeit sitzt, etwa mit dem ersten Kaffee.
 
@@ -67,7 +67,7 @@ Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen 
 
 ## Digital Detox im Alltag
 
-Zwischen Meeting und Abendessen findet niemand eine freie Stunde, also bau Stille in Wege ein, die du ohnehin gehst. ⟦Gönn dir Funkstille, solange du im Aufzug stehst, auf die Bahn wartest oder die Spülmaschine ausräumst.⟧ Beim Zähneputzen schaust du aus dem Fenster und lässt den Bildschirm im Schrank. Nach dem Mittagessen drehst du eine Runde um den Block, ohne Kopfhörer, dafür mit offenen Ohren für die Vögel, den Lieferwagen und den Nachbarn, der schon wieder mit seinem Laubbläser kämpft.
+Zwischen Meeting und Abendessen findet niemand eine freie Stunde, also bau Stille in Wege ein, die du ohnehin gehst. Gönn dir Funkstille, solange du im Aufzug stehst, auf die Bahn wartest oder die Spülmaschine ausräumst. Beim Zähneputzen schaust du aus dem Fenster und lässt den Bildschirm im Schrank. Nach dem Mittagessen drehst du eine Runde um den Block, ohne Kopfhörer, dafür mit offenen Ohren für die Vögel, den Lieferwagen und den Nachbarn, der schon wieder mit seinem Laubbläser kämpft.
 
 Die größte Stellschraube steckt im Handy selbst. Schalte Benachrichtigungen für alles aus, was keine Menschen sind: Shopping-Apps, Push-Meldungen der Nachrichtenportale, das Spiel, das dich angeblich vermisst. Verbanne die lautesten Apps vom Startbildschirm, damit dein Daumen erst suchen muss. Ein bildschirmfreier Sonntagvormittag klingt nach 1995, funktioniert aber erstaunlich gut.
 
@@ -109,7 +109,7 @@ Viele Ruhekiller sind Gewohnheiten, die du längst nicht mehr bemerkst. Von auß
 
 > Welche meiner Gewohnheiten rauben mir leise, aber ständig meine Ruhe? Ich schaue morgens zuerst aufs Handy und abends im Bett noch einmal. Stell mir zehn Fragen zu meinem Alltag und fasse danach zusammen, was dir auffällt.
 
-⟦Der Assistent hält dir einen Spiegel hin, in dem manchmal auftaucht, was du lieber übersehen hättest.⟧
+Der Assistent hält dir einen Spiegel hin, in dem manchmal auftaucht, was du lieber übersehen hättest.
 
 Wenn alles gleichzeitig dringend wirkt, holst du dir mit diesem Prompt den Überblick zurück, bevor der Stress entscheidet.
 
@@ -143,13 +143,13 @@ Lena war immer unterwegs. Meetings, Deadlines, To-do-Listen, dazwischen ein Jogh
 
 Dann zog ihr Körper die Reißleine. Sie schlief schlecht, hatte ständig Kopfschmerzen und fuhr bei Kleinigkeiten aus der Haut, einmal wegen eines Kugelschreibers. Nichts Dramatisches, aber genug, um aufzuwachen. Sie ließ sich ärztlich durchchecken, es war nichts Ernstes, und die Ärztin sagte nur: „Sie brauchen Pausen.“
 
-Lenas erster Schritt war winzig. ⟦Sie nahm sich fünf Minuten Stille am Morgen vor, noch vor allem anderen.⟧ Ein KI-Assistent kam ins Spiel, als sie abends ihre Grübelthemen einsprach und sich eine einzige Rückfrage geben ließ. Dazu installierte sie Insight Timer und hörte kurze Meditationen, meistens im Bus. Bevor sie die Nachrichten öffnete, schrieb sie drei Dinge auf, für die sie dankbar war. Anfangs war das „Kaffee, Kaffee, Kaffee“.
+Lenas erster Schritt war winzig. Sie nahm sich fünf Minuten Stille am Morgen vor, noch vor allem anderen. Ein KI-Assistent kam ins Spiel, als sie abends ihre Grübelthemen einsprach und sich eine einzige Rückfrage geben ließ. Dazu installierte sie Insight Timer und hörte kurze Meditationen, meistens im Bus. Bevor sie die Nachrichten öffnete, schrieb sie drei Dinge auf, für die sie dankbar war. Anfangs war das „Kaffee, Kaffee, Kaffee“.
 
 Nach drei Monaten war sie immer noch Lena, und im Schrank hing keine Kutte. Sie rannte nicht mehr durch den Tag, und wenn sie Ja sagte, war es wieder ihr eigenes Ja. Zu ihrer Schwester sagte sie: „Ich dachte früher, Achtsamkeit sei etwas für Leute mit viel Zeit. Inzwischen weiß ich, dass es mir Zeit gibt.“
 
 ## Mini-Action für heute
 
-⟦Damit dein Tag ruhiger anfängt, bitte deinen Assistenten um eine Fünf-Minuten-Atemübung und mach sie heute, bevor du ins Postfach schaust.⟧ Das Doomscrolling kann warten. Es ist geduldig und wird dich morgen genauso vermissen.
+Damit dein Tag ruhiger anfängt, bitte deinen Assistenten um eine Fünf-Minuten-Atemübung und mach sie heute, bevor du ins Postfach schaust. Das Doomscrolling kann warten. Es ist geduldig und wird dich morgen genauso vermissen.
 
 ## Buchtipp
 

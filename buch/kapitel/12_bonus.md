@@ -6,7 +6,7 @@ Hier findest du Zugaben für alle, die Lust auf mehr haben: eine Morgennachricht
 
 ## Deine Morgennachricht
 
-⟦Eine Morgennachricht schickt dir deine KI jeden Tag von selbst, noch bevor du sie ansprichst.⟧ Dein Morgen bekommt damit einen Anfang, den du dir ausgesucht hast, während Nachrichten und Newsletter warten dürfen. Technisch heißt das geplante Aufgabe: Du erklärst deinem Assistenten einmal, was er wann tun soll, und ab dann meldet er sich allein. Die Menüs ändern sich bei den Anbietern ständig, deshalb gibt es hier keine Klickwege. Im Zweifel fragst du den Assistenten selbst, wo er die Funktion versteckt hat. Die Einrichtung ist an einem ruhigen Abend erledigt, und danach hast du jeden Tag einen kleinen Vorsprung vor deiner To-do-Liste.
+Eine Morgennachricht schickt dir deine KI jeden Tag von selbst, noch bevor du sie ansprichst. Dein Morgen bekommt damit einen Anfang, den du dir ausgesucht hast, während Nachrichten und Newsletter warten dürfen. Technisch heißt das geplante Aufgabe: Du erklärst deinem Assistenten einmal, was er wann tun soll, und ab dann meldet er sich allein. Die Menüs ändern sich bei den Anbietern ständig, deshalb gibt es hier keine Klickwege. Im Zweifel fragst du den Assistenten selbst, wo er die Funktion versteckt hat. Die Einrichtung ist an einem ruhigen Abend erledigt, und danach hast du jeden Tag einen kleinen Vorsprung vor deiner To-do-Liste.
 
 **Schritt 1: Assistent bereithalten.** Du brauchst die App deiner KI auf dem Handy und ein Konto. Geplante Aufgaben gibt es je nach Anbieter nur mit Abo. Schau kurz nach, was bei dir freigeschaltet ist, bevor du dich über eine fehlende Funktion ärgerst.
 
@@ -24,7 +24,7 @@ Hier findest du Zugaben für alle, die Lust auf mehr haben: eine Morgennachricht
 
 > Richte eine zweite geplante Aufgabe ein, jeden Morgen um 7:30 Uhr. Stell mir eine einzige Frage, über die ich beim Kaffee nachdenken kann. Sie soll mich zu einer kleinen Entscheidung für heute bringen, auf die ich in einem Jahr stolz sein werde. Jeden Tag eine andere Frage, nie dieselbe zweimal.
 
-**Schritt 5: Mitteilungen erlauben.** Damit die Nachricht dich erreicht, braucht die App die Erlaubnis, dir Mitteilungen zu schicken. ⟦Hier scheitern die meisten, weil die App fragt und man gedankenlos auf „Nicht erlauben“ tippt.⟧
+**Schritt 5: Mitteilungen erlauben.** Damit die Nachricht dich erreicht, braucht die App die Erlaubnis, dir Mitteilungen zu schicken. Hier scheitern die meisten, weil die App fragt und man gedankenlos auf „Nicht erlauben“ tippt.
 
 **Schritt 6: Einmal testen.** Bitte den Assistenten, die Aufgabe jetzt sofort auszuführen. Passt der Ton nicht, sagst du ihm, was anders sein soll: kürzer, frecher, ohne Smileys. Er merkt sich das für die nächsten Tage.
 
@@ -102,4 +102,4 @@ Lou ist die digitale Coachin von uns Autorinnen. Sie hört zu, sortiert mit dir 
 
 <!-- LOUQR -->
 
-⟦Scanne den Code mit deiner Kamera.⟧ Für Lou brauchst du ein kostenloses ChatGPT-Konto.
+Scanne den Code mit deiner Kamera. Für Lou brauchst du ein kostenloses ChatGPT-Konto.

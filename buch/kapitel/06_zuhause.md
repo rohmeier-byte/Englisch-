@@ -90,7 +90,7 @@ Der Stuhl mit den Klamotten dürfte früh auf der Liste auftauchen, falls du ihn
 
 ### Ordnung halten, ohne zur Hausverwaltung zu werden
 
-Das Halten fällt schwerer als das Aussortieren. Ein paar kleine Regeln tragen weiter als jeder Großputz. ⟦Die Abendrunde dauert fünf Minuten und räumt alles zurück an seinen Platz, am besten mit Musik.⟧ Für die Post gibt es genau einen Korb, und einmal pro Woche wird er geleert, auch wenn das Öffnen kein Spaß macht. Kommt etwas Neues ins Haus, dann geht etwas anderes hinaus, bei Pullovern ebenso wie bei Küchengeräten, die du genau einmal benutzt hast.
+Das Halten fällt schwerer als das Aussortieren. Ein paar kleine Regeln tragen weiter als jeder Großputz. Die Abendrunde dauert fünf Minuten und räumt alles zurück an seinen Platz, am besten mit Musik. Für die Post gibt es genau einen Korb, und einmal pro Woche wird er geleert, auch wenn das Öffnen kein Spaß macht. Kommt etwas Neues ins Haus, dann geht etwas anderes hinaus, bei Pullovern ebenso wie bei Küchengeräten, die du genau einmal benutzt hast.
 
 ## Digitaler Minimalismus
 

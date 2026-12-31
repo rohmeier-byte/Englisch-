@@ -17,7 +17,7 @@ Im Spiegel steht manchmal jemand, die sehr klar ist in dem, was sie will. Meiste
 
 Beantworte kurz und ohne zu schummeln. Es liest nur dein Kater mit.
 
-- ⟦Welches Ja aus dieser Woche hättest du am liebsten zurückgenommen?⟧ Das von gestern? Das von heute Morgen?
+- Welches Ja aus dieser Woche hättest du am liebsten zurückgenommen? Das von gestern? Das von heute Morgen?
 - Trägst du seit Jahren einen Wunsch mit dir herum, den du nie ausgesprochen hast?
 - Wie oft sagst du „Ich bin halt so“, wenn du eigentlich meinst „Ich traue mich nicht“?
 - Auf einer Skala von 1 bis 10: Wie sehr fühlt sich dein Leben nach dir an? Und was würde die Zahl um einen Punkt erhöhen?
@@ -142,7 +142,7 @@ Nach sechs Monaten bewarb sie sich auf eine Stelle im Vertrieb. Im Vorstellungsg
 
 ## Buchtipp
 
-⟦Carol Dweck: „Selbstbild. Wie unser Denken Erfolge oder Niederlagen bewirkt“, Piper [prüfen: Ausgabe und Jahr]. Die Psychologin zeigt, dass Fähigkeiten durch Lernen wachsen und dass dein Bild von dir selbst dabei viel ausmacht. Fehler werden darin zur Übung, und das passt bestens zu deinem Lernmoment des Tages.⟧
+Carol Dweck: „Selbstbild. Wie unser Denken Erfolge oder Niederlagen bewirkt“, Piper [prüfen: Ausgabe und Jahr]. Die Psychologin zeigt, dass Fähigkeiten durch Lernen wachsen und dass dein Bild von dir selbst dabei viel ausmacht. Fehler werden darin zur Übung, und das passt bestens zu deinem Lernmoment des Tages.
 
 ## Dein Glow-up-Level
 
