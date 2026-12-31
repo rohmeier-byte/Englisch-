@@ -58,8 +58,8 @@ def kapitel_md(name):
         kicker, nummer = stich.upper(), None
     # Zusammengesetzte Wörter, die die automatische Trennung falsch zerlegt: weiche Trennstelle vorgeben
     for wort, fuge in TRENNSTELLEN.items():
-        s = s.replace(wort, fuge)
-        s = s.replace(wort.capitalize(), fuge[0].upper() + fuge[1:])
+        rumpf = rumpf.replace(wort, fuge)
+        rumpf = rumpf.replace(wort.capitalize(), fuge[0].upper() + fuge[1:])
     # Checklisten mit Kästchen
     rumpf = re.sub(r"^- \[ \] (.*)$", lambda mm: div("Checkliste", "□ " + mm.group(1)), rumpf, flags=re.M)
     # Bildpfad und Breite
