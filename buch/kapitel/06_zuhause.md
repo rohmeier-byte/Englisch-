@@ -126,7 +126,7 @@ Erledige davon eine, noch heute. Die Version von dir, die abends die Tür aufsch
 
 ## Buchtipp
 
-Marie Kondo: „Magic Cleaning. Wie richtiges Aufräumen Ihr Leben verändert“, Rowohlt, 2013 [prüfen]
+Marie Kondo: „Magic Cleaning. Wie richtiges Aufräumen Ihr Leben verändert“
 
 Wenn du wenig Zeit hast, lies zuerst den Teil über das Falten und probier ihn an einer Schublade mit T-Shirts aus.
 

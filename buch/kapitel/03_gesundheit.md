@@ -131,7 +131,7 @@ Wenn du magst, gestaltet dir deine KI aus deiner Woche eine richtig schöne Übe
 
 **Prompt:**
 
-> Gestalte mir ein personalisiertes Gesundheits-Dashboard auf einer Seite, als HTML, Bild oder zum Ausdrucken, mit warmen Farben, passenden Symbolen und kleinen Balken. Zeige von Montag bis Sonntag meinen Schlaf in Stunden, meine Bewegung in Minuten, mein Wasser in Gläsern, mein Energielevel von 1 bis 10 und meine Stimmung, diese Woche: müde, okay, gut, gereizt, gut, super, entspannt. Ergänze für jeden Tag ein Motto des Tages.
+> Gestalte mir ein personalisiertes Gesundheits-Dashboard auf einer Seite, als HTML, Bild oder zum Ausdrucken, mit warmen Farben, passenden Symbolen und kleinen Balken. Zeige von Montag bis Sonntag meinen Schlaf in Stunden, meine Bewegung in Minuten, mein Wasser in Gläsern, mein Energielevel von 1 bis 10 und meine Stimmung, diese Woche: müde, okay, gut, gereizt, gut, super, entspannt. Ergänze für jeden Tag ein Motto des Tages. Frag mich zuerst nach meinen Werten für diese Woche.
 
 Schau dir die fertige Seite in Ruhe an und such dir eine Sache aus, die du nächste Woche ausbauen willst.
 
