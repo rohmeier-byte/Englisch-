@@ -63,3 +63,14 @@
 - **KI und Coaching verbinden:** Klar machen, dass die KI wie ein Coach mit dir arbeitet und das Lebensrad ein Werkzeug aus dem Coaching ist. Klar machen, dass es danach mit Gesundheit und den weiteren Bereichen weitergeht.
 - **Gute Tipps, positiv formuliert:** Jeder Lebensbereich gibt handfeste Tipps und bleibt im Ton aufbauend.
 - **Dauerhafte Regel gegen Wiederholungen:** Keine Doppelungen im Inhalt und im Wording. Kapitelanfänge werden jedes Mal anders formuliert (keine Schablone wie „Jetzt steigen wir in den nächsten Lebensbereich ein“). „Glow-up“ sparsam: außer in der Überschrift „Dein Glow-up-Level“ höchstens einmal pro Kapitel im Fließtext.
+
+## 23. Kleinigkeiten nach dem zweiten Lesen (31.12.2026)
+- **Ändert Punkt 19:** Am Anfang steht einmal kurz als Nebensatz, dass es auch andere KIs gibt, etwa Gemini, Claude und Grok. Der Einfachheit halber nehmen wir ChatGPT als Beispiel, und jede nutzt, was sie am liebsten mag. Sonst weiter „deine KI“.
+- Einleitung beginnt mit einem Überblick, warum KI im Leben hilft, und macht klar, dass KI für jeden Lebensbereich eine Verbesserung bringt. Ein kurzer Satz in der Einleitung erklärt, was Glow-up bedeutet und was der Balken am Kapitelende zeigt.
+- In der Einleitung fehlt der Job bei dem, was du mitnimmst: ergänzen.
+- Forschungsteil kürzer.
+- Weniger über das Handy, weniger „Nein sagen“.
+- „Beruf und Geld sind Zwillinge“ wird zu „gehören zusammen“ (die Autorinnen sind Zwillinge, das Bild soll nicht doppelt belegt sein).
+- Buchtipp Frankl (Konzentrationslager) ist zu schwer und negativ: ersetzen.
+- Lebens-Dashboard als kleine Zusatzidee bei Gesundheit: die KI baut ein schön gestaltetes Dashboard.
+- **Dauerhafte Regel für Überarbeitungen:** Geänderte Stellen werden mit ⟦ ⟧ markiert und erscheinen in der Lesefassung gelb hinterlegt, damit die Autorinnen gezielt gegenlesen können. Vor dem Druck werden die Marker entfernt.

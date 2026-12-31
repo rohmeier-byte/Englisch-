@@ -32,6 +32,13 @@ def div(style, text):
 
 def kapitel_md(name):
     s = (KAP / f"{name}.md").read_text(encoding="utf-8")
+    # Änderungsmarkierung: ⟦Text⟧ wird in der Lesefassung gelb hinterlegt, sonst nur entfernt
+    kopfzeile = re.search(r"^# .*$", s, flags=re.M)
+    s = s[:kopfzeile.start()] + kopfzeile.group(0).replace("⟦", "").replace("⟧", "") + s[kopfzeile.end():]
+    if os.environ.get("MARKIERT") == "1":
+        s = re.sub(r"⟦(.+?)⟧", lambda mm: "[" + mm.group(1) + ']{custom-style="Markiert"}', s, flags=re.S)
+    else:
+        s = s.replace("⟦", "").replace("⟧", "")
     # Motto: kursiver Absatz vor der ersten Überschrift
     vor, rest = s.split("\n# ", 1)
     motto = " ".join(l.strip() for l in vor.strip().splitlines()).strip("*").strip()
@@ -242,6 +249,7 @@ def nachbearbeiten(src, dst, leer_vor=()):
         neu_cols = "".join(f'<w:gridCol w:w="{round(c * 6160 / summe)}"/>' for c in cols)
         return '<w:tblGrid>' + neu_cols + '</w:tblGrid>'
     doc = re.sub(r'<w:tblGrid>.*?</w:tblGrid>', tabelle_anpassen, doc, flags=re.S)
+    doc = re.sub(r'<w:rStyle w:val="Markiert" ?/>', '<w:highlight w:val="yellow"/>', doc)
     def zusammenhalten(m):
         p = m.group(0)
         runs = re.findall(r'<w:r>.*?</w:r>', p, flags=re.S)
