@@ -71,7 +71,7 @@ Warum das für dein Glow-up zählt? Weil deine KI mit deiner Persönlichkeit mit
 
 Die KI bestätigt dir meist, was sie sich gemerkt hat. Wenn du es lieber auf Nummer sicher gehst, wirf einen Blick in die Einstellungen, denn dort siehst du alle Erinnerungen und kannst sie einzeln löschen. Je nach Version findest du die Funktion dort unter „Personalisierung“.
 
-Sensible Daten wie Gesundheitsdaten, Kontonummern und Passwörter bleiben draußen, ganz egal, wie vertraut sich das Gespräch anfühlt. Auch vollständige Namen anderer Menschen brauchst du nicht. Für Anna aus der Buchhaltung reicht „eine Kollegin“. In den Datenschutzeinstellungen kannst du außerdem abschalten, dass deine Chats zum Training der KI genutzt werden. Für heikle Fragen gibt es den temporären Chat, der nicht im Verlauf auftaucht und nichts im Gedächtnis hinterlässt.
+Sensible Daten wie Gesundheitsdaten, Kontonummern und Passwörter bleiben draußen, ganz egal, wie vertraut sich das Gespräch anfühlt. Was du über deinen Alltag erzählst, etwa über Schlaf oder Stimmung, entscheidest du selbst. Auch vollständige Namen anderer Menschen brauchst du nicht. Für Anna aus der Buchhaltung reicht „eine Kollegin“. In den Datenschutzeinstellungen kannst du außerdem abschalten, dass deine Chats zum Training der KI genutzt werden. Für heikle Fragen gibt es den temporären Chat, der nicht im Verlauf auftaucht und nichts im Gedächtnis hinterlässt.
 
 ## Die tägliche Frage: Training fürs Mindset
 

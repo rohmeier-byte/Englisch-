@@ -134,7 +134,7 @@ Miriam war seit vielen Jahren Bürokauffrau, gut in ihrem Job und leise in den M
 
 Dann beschloss sie, sich wichtiger zu nehmen, und startete mit einer Gewohnheit, an der man nicht scheitern kann: jeden Abend den Lernmoment des Tages notieren, anfangs Sätze wie „Der Drucker mag keine Eile“. Ihrem Assistenten sprach sie aufs Handy, was sie umtrieb, und er hakte nach, bis sie selbst merkte, wo das Problem lag. Außerdem ließ sie sich Fachbücher über Vertrieb und Immobilien zusammenfassen, auf dem Weg zur Arbeit.
 
-Nach sechs Monaten bewarb sie sich auf eine Stelle im Vertrieb. Im Vorstellungsgespräch trat sie ruhig auf, weil sie die schwierigen Fragen vorher mit ihrem Assistenten durchgespielt hatte, inklusive der gemeinen. Sie bekam die Stelle. Einen Satz klebte sie sich an den Badezimmerspiegel: „Ich habe aufgehört, darauf zu warten, dass sich etwas verändert. Ich bin selbst die Veränderung geworden.“
+Nach sechs Monaten bewarb sie sich auf eine Stelle im Vertrieb eines Immobilienbüros. Im Vorstellungsgespräch trat sie ruhig auf, weil sie die schwierigen Fragen vorher mit ihrem Assistenten durchgespielt hatte, inklusive der gemeinen. Sie bekam die Stelle. Einen Satz klebte sie sich an den Badezimmerspiegel: „Ich habe aufgehört, darauf zu warten, dass sich etwas verändert. Ich bin selbst die Veränderung geworden.“
 
 ## Mini-Action für heute
 

@@ -268,6 +268,17 @@ def nachbearbeiten(src, dst, leer_vor=()):
             return re.sub(r'(<w:pStyle w:val="[^"]*" ?/>)', r'\1<w:keepNext/>', p, count=1)
         return p
     doc = re.sub(r'<w:p>(?:(?!</w:p>).)*?<w:pStyle w:val="(?:BodyText|FirstParagraph)" ?/>.*?</w:p>', zusammenhalten, doc, flags=re.S)
+    # Kästen zusammenhalten: keine Kastenzeile allein am Seitenende, kein Kasten über zwei Seiten
+    absaetze = re.split(r'(<w:p>(?:(?!</w:p>).)*?</w:p>)', doc, flags=re.S)
+    idx = [k for k, t in enumerate(absaetze) if t.startswith('<w:p>')]
+    for n, k in enumerate(idx):
+        if '<w:pStyle w:val="BlockText"' not in absaetze[k]:
+            continue
+        zusatz = '<w:keepLines/>'
+        if n + 1 < len(idx) and '<w:pStyle w:val="BlockText"' in absaetze[idx[n + 1]] and not absaetze[k + 1].strip():
+            zusatz = '<w:keepNext/>' + zusatz
+        absaetze[k] = re.sub(r'(<w:pStyle w:val="BlockText" ?/>)', r'\1' + zusatz, absaetze[k], count=1)
+    doc = "".join(absaetze)
     # Absätze mit festen Zeilenumbrüchen (Adresse) linksbündig, damit nichts auseinandergezogen wird
     doc = re.sub(r'<w:p>(?:(?!</w:p>).)*?<w:br />.*?</w:p>',
                  lambda mm: mm.group(0).replace('</w:pPr>', '<w:jc w:val="left"/></w:pPr>', 1) if '<w:jc ' not in mm.group(0) else mm.group(0),
@@ -353,7 +364,8 @@ def seiten_finden(pdf, eintraege):
                 treffer = re.search(r"^\s*%s\s*$" % nummer, t, re.M) and wort in t
             else:
                 # Auftaktseite ohne Nummer: ganzer Titel auf einer fast leeren Seite
-                treffer = " ".join(titel.split()) in " ".join(t.split()) and len(t.split()) < 60
+                zeilen = [" ".join(z.split()) for z in t.splitlines()]
+                treffer = " ".join(titel.split()) in zeilen and len(t.split()) < 60
             if treffer:
                 seiten.append(str(i - start + 1)); ab = i + 1; break
         else:

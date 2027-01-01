@@ -45,7 +45,7 @@ Du probierst deinen Kaffee, und hey, er schmeckt einfach nach Kaffee, ohne Beige
 
 Gute Frage, denkst du und lehnst dich lächelnd zurück. Das Marmeladenbrot isst du heute im Sitzen, das weiße Shirt bleibt weiß, und dein Morgen fühlt sich plötzlich nach Gestalten an.
 
-Das klingt nach Zukunft, ist aber schon heute möglich. Wie das geht, steht am Ende des Buchs. Du musst dafür nichts einrichten, bevor du loslegst. Das Tempo bestimmst du, und niemand schaut dir dabei über die Schulter.
+Das klingt nach Zukunft, ist aber schon heute möglich. Du musst dafür nichts einrichten, bevor du loslegst. Das Tempo bestimmst du, und niemand schaut dir dabei über die Schulter.
 
 ## Was du nach diesem Buch garantiert mitnimmst
 
@@ -63,7 +63,7 @@ Und warum dein früheres Ich sich wünschen wird, es schon viel eher gelesen zu 
 
 **KI plus Intuition ist dein Dreamteam.** Dein Bauchgefühl bleibt, und du trainierst es sogar. Die KI spielt dort mit, wo es dir hilft, Dinge zu klären, wie eine schlaue Assistentin, die mitdenkt und dir das letzte Wort lässt. Herz und Verstand arbeiten wieder zusammen, und deine Entscheidungen fühlen sich an wie ein klares „Ja, genau das“.
 
-**Dein Mindset ist abgelevelt.** Du gestaltest deinen Tag, und der Autopilot hat Pause. Dein innerer Antrieb bekommt neuen Schwung und gehört wieder dir.
+**Dein Mindset ist upgelevelt.** Du gestaltest deinen Tag, und der Autopilot hat Pause. Dein innerer Antrieb bekommt neuen Schwung und gehört wieder dir.
 
 ## So liest du dieses Buch
 
@@ -74,7 +74,7 @@ Die Kapitel zu den Lebensbereichen sind ähnlich aufgebaut, damit du dich schnel
 - die **Alltagsgeschichte** einer Frau, die es ausprobiert hat
 - eine **Mini-Action** für heute
 - einen **Buchtipp**, falls du tiefer einsteigen willst
-- dein **Glow-up-Level**. Glow-up heißt, dass du eine spürbare Verbesserung erlebst und aufblühst, und am Ende jedes Kapitels zeigt ein Balken, wie weit dein Level im jeweiligen Lebensbereich schon gestiegen ist.
+- dein **Glow-up-Level**. Glow-up heißt, dass du eine spürbare Verbesserung erlebst und aufblühst, und am Ende jedes Kapitels zeigt ein Balken, wie weit dein KI-Wissenslevel im jeweiligen Lebensbereich schon gestiegen ist.
 
 Leg dir einen Stift und ein Notizbuch neben das Buch, für alles, was dir beim Lesen einfällt.
 

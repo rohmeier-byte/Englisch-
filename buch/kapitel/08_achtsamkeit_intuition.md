@@ -3,7 +3,7 @@ Die passenden Fragen dazu liefert dir dein Assistent.*
 
 # Kapitel 8: Achtsamkeit und Intuition
 
-Die Spülmaschine ist durch, die Wohnung schweigt ausnahmsweise, und für ungefähr vier Sekunden will niemand etwas von dir. Hast du so einen Moment neulich bemerkt? Um diese Stille geht es bei Achtsamkeit und Intuition. Deine KI unterstützt dich dabei, mitten im lauten Tag öfter eine davon zu erwischen.
+Die Spülmaschine ist durch, die Wohnung schweigt ausnahmsweise, und für ungefähr vier Sekunden will niemand etwas von dir. Hast du so einen Moment neulich bemerkt? Um diese Stille geht es bei Achtsamkeit und Intuition. Deine KI unterstützt dich dabei, mitten im lauten Tag öfter so einen Moment zu erwischen.
 
 ## Drei Bildschirme und ein leises Gefühl
 
@@ -67,7 +67,7 @@ Intuition spricht leise. Dagegen hilft Ruhe, und die kannst du in kleinen Dosen 
 
 ## Digital Detox im Alltag
 
-Zwischen Meeting und Abendessen findet niemand eine freie Stunde, also bau Stille in Wege ein, die du ohnehin gehst. Gönn dir Funkstille, solange du im Aufzug stehst, auf die Bahn wartest oder die Spülmaschine ausräumst. Beim Zähneputzen schaust du aus dem Fenster und lässt den Bildschirm im Schrank. Nach dem Mittagessen drehst du eine Runde um den Block, ohne Kopfhörer, dafür mit offenen Ohren für die Vögel, den Lieferwagen und den Nachbarn, der schon wieder mit seinem Laubbläser kämpft.
+Ist an vollen Tagen keine freie Stunde drin, hol dir die Stille zwischendurch. Leg das Handy weg. Gönn dir Funkstille, solange du im Aufzug stehst, auf die Bahn wartest oder die Spülmaschine ausräumst. Beim Zähneputzen schaust du aus dem Fenster und lässt den Bildschirm im Schrank. Nach dem Mittagessen drehst du eine Runde um den Block, ohne Kopfhörer, dafür mit offenen Ohren für die Vögel, den Lieferwagen und den Nachbarn, der schon wieder mit seinem Laubbläser kämpft.
 
 Die größte Stellschraube steckt im Handy selbst. Schalte Benachrichtigungen für alles aus, was keine Menschen sind: Shopping-Apps, Push-Meldungen der Nachrichtenportale, das Spiel, das dich angeblich vermisst. Verbanne die lautesten Apps vom Startbildschirm, damit dein Daumen erst suchen muss. Ein bildschirmfreier Sonntagvormittag klingt nach 1995, funktioniert aber erstaunlich gut.
 
@@ -87,7 +87,7 @@ Diese Übung gibt deinem neuen Schwung eine Richtung, weil du dir selbst zuhörs
 
 Der Assistent ist hier eine Taschenlampe. Du entscheidest, wohin du leuchtest. Er stellt Fragen und sortiert Gedanken, das Spüren bleibt deine Aufgabe.
 
-Deine tägliche Frage darf auch leiser klingen. An vollen Wochen tauschst du sie gegen eine, die zuerst nach innen schaut.
+Deine tägliche Frage darf auch leiser klingen. In vollen Wochen tauschst du sie gegen eine, die zuerst nach innen schaut.
 
 **Prompt:**
 

@@ -176,7 +176,7 @@ Das hat unser Assistent vorgeschlagen, und wir lassen es hier stehen:
 - **Tag 2:** Sag bei der nächsten Frage nach dem Restaurant, wohin du willst.
 - **Tag 3:** Tu etwas, das du sonst vermeidest, und feier dich dafür.
 - **Tag 4:** Schreib abends den Satz auf, mit dem du heute für dich eingestanden bist.
-- **Tag 5:** Plane 30 Minuten für dich, ohne Handy.
+- **Tag 5:** Plane 10 Minuten für dich, ohne Handy.
 - **Tag 6:** Sag einem Menschen, warum er dir wichtig ist.
 - **Tag 7:** Gönn dir etwas Schönes, ohne vorher etwas dafür geleistet zu haben.
 

@@ -183,7 +183,7 @@ Jeden Morgen, wenn der Kaffee durchläuft, kannst du diese kleine Routine einbau
 
 1. **Notiere in einem Satz,** wie du heute mit Geld umgehen möchtest. Zum Beispiel: „Ich schaue vor dem Kauf zwei Minuten auf mein Spaß-Konto.“
 2. **Triff eine Geldentscheidung,** und zwar eine, die du aussprichst: kaufen, ablehnen, zur Seite legen.
-3. **Lies abends drei Minuten** etwas über Finanzen, am besten im Buchtipp unten.
+3. **Lies drei Minuten** etwas über Finanzen, am besten im Buchtipp unten.
 
 Wer seine tägliche Frage schon hat, tauscht sie an ein paar Tagen im Monat gegen eine Geldfrage aus: Welche Ausgabe von gestern würde ich heute wieder machen? Die Antwort zeigt dir schnell, wofür du dein Geld gern hergibst und was nur aus Gewohnheit vom Konto wandert.
 

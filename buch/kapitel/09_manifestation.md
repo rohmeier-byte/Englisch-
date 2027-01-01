@@ -43,7 +43,7 @@ Frage dich dazu immer: Was bringt mir dieses Ziel gefühlsmäßig? Und wie will 
 
 Konkret wird ein Wunsch, sobald du ihn prüfen könntest. „Mehr Zeit für mich“ lässt sich nicht prüfen. „Dienstag und Donnerstag ab 18 Uhr gehört mir, egal ob ich laufe oder auf dem Sofa liege“ schon.
 
-Danach übersetzt du den Satz in einen Schritt, der unter zehn Minuten dauert. Aus „Ich öffne mich für Nähe“ wird: Ich sage am Donnerstag einer Freundin, dass ich mich mehr Verabredungen wünsche. Aus „Ich treffe kluge Geldentscheidungen“ wird: Ich schaue am Sonntag einmal in meine Kontoübersicht. Klein genug, dass du ihn nicht auf morgen schiebst, und konkret genug, dass du abends sagen kannst, ob er passiert ist.
+Danach übersetzt du den Satz in einen Schritt, der unter zehn Minuten dauert. Aus „Ich öffne mich für Nähe“ wird: Ich sage am Donnerstag einer Freundin, dass ich mir mehr Verabredungen wünsche. Aus „Ich treffe kluge Geldentscheidungen“ wird: Ich schaue am Sonntag einmal in meine Kontoübersicht. Klein genug, dass du ihn nicht auf morgen schiebst, und konkret genug, dass du abends sagen kannst, ob er passiert ist.
 
 ## KI im Einsatz
 

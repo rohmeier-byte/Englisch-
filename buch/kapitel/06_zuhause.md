@@ -6,7 +6,7 @@ Dein Tag beginnt in deiner Wohnung, und dort endet er auch. Grund genug, dein Zu
 
 Du schlägst die Augen auf, und das Erste, was du siehst, ist der Stuhl. Du weißt, welcher. Darauf liegen drei Pullover, eine Jeans, die „nur kurz“ da liegt, seit der Mond noch anders aussah, und ein BH, der eindeutig Ambitionen hat, Hausmeister zu werden. Daneben der Wäscheständer, der seit Mittwoch Dauergast ist, und auf dem Esstisch die Post, die du „später“ öffnest. Noch vor dem ersten Kaffee hat dein Gehirn fünf Baustellen gezählt, und du fühlst dich wie eine Hausverwaltung im Rückstand.
 
-Dann gibt es den anderen Morgen. Die Sonne fällt aufs Fensterbrett, die Pflanze hat überlebt, die Tischplatte ist frei, und auf dem Stuhl steht tatsächlich nur ein Stuhl. Du atmest tief ein und fühlst dich einfach wohl. Den Unterschied macht dein Blick, der den ganzen Tag über Dinge auffängt, die leise „Erledige mich“ rufen.
+Dann gibt es den anderen Morgen. Die Sonne fällt aufs Fensterbrett, die Pflanze hat überlebt, die Tischplatte ist frei, und der Stuhl ist schön leer. Du atmest tief ein und fühlst dich einfach wohl. Den Unterschied macht dein Blick, der den ganzen Tag über Dinge auffängt, die leise „Erledige mich“ rufen.
 
 Dein Umfeld wirkt auf dich, jeden Tag und jede Minute. Es kann dich inspirieren oder ausbremsen, dir Kraft geben oder welche abziehen. Dein Zuhause sollte dich abends empfangen wie ein guter Freund, mit Ruhe, Geborgenheit und einem tiefen Atemzug, der sagt: Hier bist du richtig. Tatsächlich schiebst du Besuch lieber auf, weil du vorher noch drei Dinge in den Flur räumen müsstest. Egal, ob du gerade zwischen Wäscheberg und Papierchaos dein Sofa suchst oder dein Zuhause schon ein kleiner Tempel ist: Du kannst dein Umfeld gestalten, mit deinem Assistenten als Verstärkung.
 
@@ -110,7 +110,7 @@ Sie wollte radikal werden, hatte aber weder Zeit noch Kraft. Also fragte sie ihr
 
 > Wie kann ich mein Zuhause entrümpeln, ohne mich überfordert zu fühlen?
 
-Die Antwort war unspektakulär. Sie solle mit der einfachsten Ecke anfangen, der Kommode im Flur, und danach jeden Tag eine einzige Schublade vornehmen. Sabine probierte es aus, nach Marie Kondos Frage: „Macht mich das glücklich?“ Eine Schublade am Tag, mit einem Kind, das ständig dazwischenfragte, ob es auch aussortiert wird.
+Die Antwort war unspektakulär. Sie solle mit der einfachsten Ecke anfangen, der Kommode im Flur, und sich danach jeden Tag eine einzige Schublade vornehmen. Sabine probierte es aus, nach Marie Kondos Frage: „Macht mich das glücklich?“ Eine Schublade am Tag, mit einem Kind, das ständig dazwischenfragte, ob es auch aussortiert wird.
 
 Nach drei Monaten hatte sie freie Flächen und einen Esstisch, an dem wieder gegessen wurde. „Ich hätte nie gedacht, dass mein Chaos draußen so viel mit dem Chaos in meinem Kopf zu tun hat. Als die Wohnung ruhiger wurde, wurde ich es auch.“
 
