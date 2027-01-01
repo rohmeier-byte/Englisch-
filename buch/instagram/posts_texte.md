@@ -1,8 +1,8 @@
-# Drei Posts: Prompt zum Abtippen
+# Sechs Posts: Prompt zum Abtippen
 
-Reihenfolge beim Posten: zuerst 03, dann 02, dann 01. Instagram zeigt den neuesten Beitrag links oben, so stehen die Kacheln im Raster als 01, 02, 03 nebeneinander.
+Reihenfolge beim Posten: zuerst 03, dann 02, dann 01. Instagram zeigt den neuesten Beitrag links oben, so stehen die Kacheln im Raster als 01, 02, 03 nebeneinander. Die Posts 04 bis 06 kommen später in der Reihenfolge 06, 05, 04 dazu. Sie bilden dann die oberste Reihe.
 
-Die Bilder liegen als post_01.jpg bis post_03.jpg bereit (1080 × 1350). Die Quellen zum Nachbauen liegen im Ordner quelle.
+Die Bilder liegen als post_01.jpg bis post_06.jpg bereit (1080 × 1350). Die Quellen zum Nachbauen liegen im Ordner quelle.
 
 ## Post 01: Was koche ich heute? (post_01.jpg)
 
@@ -30,3 +30,30 @@ Speicher dir den Post und fang heute Abend an 🔖
 Das Buch gibt es als Taschenbuch und als E-Book, der Link ist in der Bio.
 
 #DigitalDetox #Handyspeicher #KIimAlltag #ChatGPT #Prompt #KIfürFrauen #FrauenAb40
+
+## Post 04: Spülmaschine streikt? (post_04.jpg)
+
+Die Spülmaschine ist fertig, und unten steht noch Wasser? 🫠
+Bevor du den Kundendienst rufst, frag deine KI. Sie geht mit dir Schritt für Schritt durch, was du selbst gefahrlos prüfen kannst, vom Sieb bis zum Schlauch. Und sie sagt dir, ab wann sich der Anruf lohnt.
+Speicher dir den Post für den Fall der Fälle 🔖
+In unserem Buch findest du viele solcher Prompts für Haushalt und Alltag, der Link ist in der Bio.
+
+#Haushaltstipps #KIimAlltag #ChatGPT #Prompt #KIfürFrauen #Alltagshelfer #FrauenAb40
+
+## Post 05: Fünf Minuten. Kein Schweiß. (post_05.jpg)
+
+Morgens fit werden, ohne Sportklamotten und ohne Geräte? 🙌
+Mit diesem Prompt baut dir deine KI ein kleines Workout, das den Kreislauf weckt und auf dein Knie Rücksicht nimmt. Schreib einfach dazu, was bei dir gerade zwickt.
+Wer macht morgen früh mit? Schreib ein 🙋‍♀️ in die Kommentare!
+Mehr Prompts für Gesundheit und Wohlbefinden stehen in unserem Buch, auch als E-Book.
+
+#Morgenroutine #FitAb40 #KIimAlltag #ChatGPT #Prompt #KIfürFrauen #FrauenAb40
+
+## Post 06: Ab an die Ostsee! (post_06.jpg)
+
+Drei Tage Urlaub mit Kindern, und der Koffer ist noch leer? 🏖️
+Deine KI macht dir eine Packliste, nach Koffern sortiert. Danach fragt sie nach euren Plänen, damit vom Sonnenhut bis zur Regenjacke nichts fehlt.
+Speicher dir den Post für die nächsten Ferien 🔖
+Das Buch gibt es als Taschenbuch und als E-Book, der Link ist in der Bio.
+
+#Packliste #UrlaubmitKindern #KIimAlltag #ChatGPT #Prompt #KIfürFrauen #FrauenAb40
