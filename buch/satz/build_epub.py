@@ -19,7 +19,7 @@ ZIEL = OUT / "High_Tech_High_Vibes_Happy_Life_2027_Kindle.epub"
 COVER = OUT / "High_Tech_High_Vibes_Happy_Life_2027_Kindle_Cover.jpg"
 
 CSS = """
-body { margin: 0 3%; line-height: 1.5; }
+body { margin: 0 3%; }
 p { margin: 0 0 0.8em 0; text-indent: 0; }
 h1.unlisted { display: none; }
 img { max-width: 100%; height: auto; }
@@ -30,7 +30,7 @@ h2 { font-size: 1.25em; line-height: 1.25; margin: 1.4em 0 0.5em 0; page-break-a
 h3 { font-size: 0.95em; text-transform: uppercase; letter-spacing: 0.08em; color: #444444; margin: 1.2em 0 0.4em 0; page-break-after: avoid; }
 p.kicker { font-size: 0.8em; letter-spacing: 0.15em; color: #777777; margin: 2em 0 0 0; }
 p.motto { font-style: italic; color: #444444; margin: 0 0 2em 0; }
-blockquote { margin: 0.4em 0 1.2em 0; padding: 0.6em 0.8em; background-color: #F1F1F1; border-left: 0.3em solid #222222; }
+blockquote { margin: 0.4em 0 1.2em 0; padding: 0.2em 0 0.2em 0.9em; border-left: 0.3em solid #888888; }
 blockquote p { margin: 0 0 0.5em 0; }
 blockquote p:last-child { margin-bottom: 0; }
 div.glowup { text-align: center; margin: 0.5em 0 1.2em 0; }
@@ -80,6 +80,10 @@ def kapitel_md(name):
     rumpf = re.sub(r"<!--\s*GLOWUP\s+(\d+)\s*-->",
                    lambda mm: f'\n<div class="glowup"><img src="{TMP}/bilder/glowup_{int(mm.group(1)):03d}.png" alt="Glow-up-Level {int(mm.group(1))} Prozent" /></div>\n', rumpf)
     rumpf = re.sub(r"<!--.*?-->", "", rumpf, flags=re.S)
+    # Stellen, die im E-Book anders funktionieren als auf Papier
+    rumpf = rumpf.replace("Kopiere sie, tausche die Beispielangaben", "Tipp sie ab oder sprich sie ein, tausche die Beispielangaben")
+    rumpf = rumpf.replace("\nNimm einen Stift. Jedes Blütenblatt",
+        "\n*Du liest das E-Book? Dann zeichne die Blüte mit sechs Blättern auf ein Blatt Papier oder notiere dir für jeden Bereich einfach eine Zahl von 1 bis 10 im Notizbuch oder am Handy.*\n\nNimm einen Stift. Jedes Blütenblatt")
     # Impressum im E-Book: die ISBN gehört zum Taschenbuch
     rumpf = rumpf.replace("ISBN: 9798283578439", "ISBN der Taschenbuchausgabe: 9798283578439")
     teile = [f"# {kopf.strip()}\n"]
