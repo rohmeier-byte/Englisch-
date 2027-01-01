@@ -1,5 +1,7 @@
 # Umschlag Taschenbuch (Variante B Pink dunkel)
 
+Die fertigen Druckdateien liegen in ../druck_kdp/.
+
 - Format 6 x 9 Zoll, Innenteil schwarzweiß, weißes Papier, 195 Seiten (KDP rechnet 196)
 - Rücken 0,4414 Zoll, Gesamtgröße 12,6914 x 9,25 Zoll mit 0,125 Zoll Beschnitt
 - Barcodefeld unten rechts auf der Rückseite bleibt frei, KDP setzt den Barcode
