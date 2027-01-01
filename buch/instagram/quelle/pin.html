@@ -1,0 +1,76 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Caveat:wght@600&family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0;background:#fff}
+.p{position:relative;width:1080px;height:1350px;overflow:hidden;background:#F7F0EA;font-family:Inter,sans-serif;color:#2B1B24}
+.abs{position:absolute}
+.foto{left:50px;top:50px;width:980px;height:700px;border-radius:40px;object-fit:cover}
+h1{margin:0;left:64px;top:786px;width:540px;font-family:'Playfair Display';font-weight:600;font-size:68px;line-height:76px;letter-spacing:-.5px}
+h1 i{font-weight:500;color:#FF2F86}
+.hand{font-family:Caveat;font-size:46px;line-height:48px;color:#FF2F86;transform:rotate(-3deg);transform-origin:left}
+/* Handy */
+.phone{left:598px;top:520px;width:420px;height:770px;border-radius:64px;background:#F4F4F6;border:3px solid #D8D6DA;box-shadow:0 30px 60px rgba(60,30,40,.28),inset 0 0 0 10px #FFFFFF;transform:rotate(3deg)}
+.screen{position:absolute;left:14px;top:14px;right:14px;bottom:14px;border-radius:52px;background:#FFFFFF;overflow:hidden}
+.notch{position:absolute;left:50%;top:14px;width:120px;height:34px;margin-left:-60px;border-radius:20px;background:#1E1B1D}
+.bar{position:absolute;left:0;right:0;top:64px;padding:0 28px;display:flex;align-items:center;gap:14px;font-weight:600;font-size:22px;color:#2B1B24}
+.av{width:44px;height:44px;border-radius:50%;background:#FFE3EF;color:#FF2F86;font-weight:600;font-size:18px;display:flex;align-items:center;justify-content:center}
+.bubble{position:absolute;left:30px;right:18px;background:#FF2F86;color:#fff;border-radius:30px 30px 8px 30px;padding:22px 24px;font-size:26.5px;line-height:36px;font-weight:500;box-shadow:0 6px 18px rgba(255,47,134,.3)}
+.typing{position:absolute;left:22px;display:flex;gap:8px;background:#F1ECEF;border-radius:26px 26px 26px 8px;padding:18px 22px}
+.typing span{width:12px;height:12px;border-radius:50%;background:#B9AEB4}
+.input{position:absolute;left:22px;right:22px;bottom:26px;height:58px;border-radius:30px;background:#F4F1F3;display:flex;align-items:center;padding:0 24px;font-size:21px;color:#A79CA2;justify-content:space-between}
+.mic{width:38px;height:38px;border-radius:50%;background:#FF2F86}
+/* Buch */
+.book{width:150px;height:225px;transform:rotate(-8deg);box-shadow:14px 18px 28px rgba(60,30,40,.32);border-radius:2px 6px 6px 2px;overflow:hidden}
+.book img{width:100%;height:100%;display:block}
+.book:after{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(255,255,255,.18) 45%,rgba(0,0,0,0))}
+.pad{width:200px;height:266px;border-radius:22px;background:#EDEDF0;border:2px solid #CFCDD2;box-shadow:12px 18px 30px rgba(60,30,40,.28);padding:11px;box-sizing:border-box}.pad:before{content:'';position:absolute;left:50%;top:4px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#8E8A90}.pad .scr{width:100%;height:100%;background:#FBF8F5;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}.pad .scr i{display:block;width:70%;height:3px;border-radius:2px;background:linear-gradient(90deg,#FF2F86 8%,#E4DDE1 8%)}
+.pad img{height:82%;display:block;box-shadow:0 3px 8px rgba(0,0,0,.2)}
+.foot{font-size:21px;line-height:30px;color:#6D5A63;white-space:nowrap}
+.foot b{color:#2B1B24;font-weight:600}
+.herz{font-family:Caveat;color:#FF2F86}
+#p3 .pad{width:172px;height:229px}#p3 .book{width:132px;height:198px}#p3 .bubble{font-size:24.5px;line-height:33px}
+</style></head><body>
+<div class="p" id="p1">
+ <img class="abs foto" src="foto_kuehlschrank.jpg" style="object-position:30% 30%">
+ <h1 class="abs">Was koche<br>ich <i>heute?</i></h1>
+ <div class="abs hand" style="left:68px;top:952px;width:520px">Foto vom Kühlschrank,<br>ab an die KI!</div>
+ <div class="abs book" style="left:80px;top:1092px"><img src="cover.jpg"></div>
+ <div class="abs foot" style="left:300px;top:1236px;width:260px">Aus unserem Buch <span class="herz">♥</span><br><b>@better.mind.co</b></div>
+ <div class="abs phone"><div class="screen">
+  <div class="notch"></div>
+  <div class="bar"><div class="av">KI</div>Deine KI</div>
+  <div class="bubble">Hey KI, das ist ein Foto meines <span style="white-space:nowrap">Kühlschrank-Inhalts</span>. Zeig mir, was du draufhast, und kreiere daraus spontan ein leckeres Abendessen. Gerne einfach, und ein <span style="white-space:nowrap">Wow-Effekt</span> wäre schön!</div>
+  <div class="typing" id="tp1"><span></span><span></span><span></span></div>
+  <div class="input">Nachricht …<div class="mic"></div></div>
+ </div></div>
+</div>
+<div class="p" id="p2">
+ <img class="abs foto" src="foto_rede.jpg" style="object-position:40% 30%">
+ <h1 class="abs">Papa wird 70.<br>Du sollst <i>reden.</i></h1>
+ <div class="abs hand" style="left:68px;top:952px;width:520px">Mit einem Lacher, bitte!</div>
+ <div class="abs pad" style="left:74px;top:1062px;transform:rotate(-6deg)"><div class="scr"><img src="cover.jpg"><i></i></div></div>
+ <div class="abs foot" style="left:300px;top:1236px;width:260px">Aus unserem Buch <span class="herz">♥</span><br><b>@better.mind.co</b></div>
+ <div class="abs phone"><div class="screen">
+  <div class="notch"></div>
+  <div class="bar"><div class="av">KI</div>Deine KI</div>
+  <div class="bubble">Mein Vater wird 70, und ich soll ein paar Worte sagen. Er war Busfahrer, repariert alles selbst und erzählt jeden Witz zweimal. Schreib mir eine Rede von zwei Minuten, herzlich und mit einem Lacher.</div>
+  <div class="typing" id="tp2"><span></span><span></span><span></span></div>
+  <div class="input">Nachricht …<div class="mic"></div></div>
+ </div></div>
+</div>
+<div class="p" id="p3">
+ <img class="abs foto" src="foto_handy.jpg" style="object-position:35% 25%">
+ <h1 class="abs">Speicher voll.<br><i>Schon wieder.</i></h1>
+ <div class="abs hand" style="left:68px;top:952px;width:520px">Jeden Tag nur<br>zehn Minuten!</div>
+ <div class="abs pad" style="left:56px;top:1070px;transform:rotate(-9deg)"><div class="scr"><img src="cover.jpg"><i></i></div></div><div class="abs book" style="left:236px;top:1112px;transform:rotate(6deg)"><img src="cover.jpg"></div>
+ <div class="abs foot" style="left:392px;top:1250px;width:190px;font-size:19px">Aus unserem Buch <span class="herz">♥</span><br><b>@better.mind.co</b></div>
+ <div class="abs phone"><div class="screen">
+  <div class="notch"></div>
+  <div class="bar"><div class="av">KI</div>Deine KI</div>
+  <div class="bubble">Mein Handy ist voll. Ich habe etwa 6.000 Fotos, 3.000 ungelesene Mails und viele Apps, die ich nie öffne. Mach mir einen Aufräumplan für eine Woche, jeden Tag höchstens zehn Minuten, und sag mir, was ich vor dem Löschen sichern sollte.</div>
+  <div class="typing" id="tp3"><span></span><span></span><span></span></div>
+  <div class="input">Nachricht …<div class="mic"></div></div>
+ </div></div>
+</div>
+<script>document.fonts.ready.then(()=>document.querySelectorAll('.bubble').forEach(b=>{const t=b.parentNode.querySelector('.typing');const inp=b.parentNode.querySelector('.input');t.style.top=(inp.offsetTop-24-t.offsetHeight)+'px';b.style.top=(inp.offsetTop-24-t.offsetHeight-20-b.offsetHeight)+'px';}));</script>
+</body></html>
