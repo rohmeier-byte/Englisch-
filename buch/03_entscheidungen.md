@@ -75,3 +75,7 @@
 - Lebens-Dashboard als kleine Zusatzidee bei Gesundheit: die KI baut ein schön gestaltetes Dashboard.
 - **Dauerhafte Regel für Überarbeitungen:** Geänderte Stellen werden mit ⟦ ⟧ markiert und erscheinen in der Lesefassung gelb hinterlegt, damit die Autorinnen gezielt gegenlesen können. Vor dem Druck werden die Marker entfernt.
 - Lou ist entfallen, weil der Link nicht mehr funktioniert (31.12.2026). Kein QR-Code mehr im Bonus.
+
+## Instagram
+- Aufgeschlagenes Buch in Fotos, von außen gesehen: Rückseite links, Buchrücken in der Mitte, Vorderseite rechts. Nie vertauschen, auch wenn die Vorderseite dann kleiner wirkt (Korrektur „von der Logik falschrum“).
+- Reihen im Profil zählt Nicole in der Reihenfolge, in der gepostet wird: Reihe 1 zuerst, dann Reihe 2 usw. Innerhalb einer Reihe von rechts nach links posten.

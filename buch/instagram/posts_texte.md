@@ -1,8 +1,13 @@
-# Sechs Posts: Prompt zum Abtippen
+# Neun Posts für better.mind.co
 
-Reihenfolge beim Posten: zuerst 03, dann 02, dann 01. Instagram zeigt den neuesten Beitrag links oben, so stehen die Kacheln im Raster als 01, 02, 03 nebeneinander. Die Posts 04 bis 06 kommen später in der Reihenfolge 06, 05, 04 dazu. Sie bilden dann die oberste Reihe.
+Reihenfolge beim Posten, Reihe für Reihe:
+1. Reihe: zuerst 03, dann 02, dann 01
+2. Reihe: zuerst 09 (Ibiza), dann 08 (Cover im Spotlicht), dann 07 (Wohnzimmer)
+3. Reihe: zuerst 06, dann 05, dann 04
 
-Die Bilder liegen als post_01.jpg bis post_06.jpg bereit (1080 × 1350). Die Quellen zum Nachbauen liegen im Ordner quelle.
+Innerhalb einer Reihe postet ihr von rechts nach links, weil Instagram den neuesten Beitrag immer links oben zeigt. Die zuletzt gepostete Reihe steht im Profil ganz oben.
+
+Die Bilder liegen als post_01.jpg bis post_09 bereit (1080 × 1350). Die Quellen zum Nachbauen liegen im Ordner quelle.
 
 ## Post 01: Was koche ich heute? (post_01.jpg)
 
@@ -57,3 +62,29 @@ Speicher dir den Post für die nächsten Ferien 🔖
 Das Buch gibt es als Taschenbuch und als E-Book, der Link ist in der Bio.
 
 #Packliste #UrlaubmitKindern #KIimAlltag #ChatGPT #Prompt #KIfürFrauen #FrauenAb40
+
+## Post 07: Feierabend (post_07_wohnzimmer.jpg)
+
+Tee, Lieblingssessel, gutes Licht und ein Buch, das dir den Alltag leichter macht. ☕️
+In „High-Tech, High Vibes, Happy Life“ zeigen wir dir Schritt für Schritt, wie du KI für dein eigenes Leben nutzt. Fürs Zuhause, den Job, die Gesundheit und für dich selbst.
+Wo liest du am liebsten? Schreib es uns in die Kommentare 👇
+Den Link zum Buch findest du in der Bio.
+
+#Lesezeit #Buchtipp #KIimAlltag #KIfürFrauen #FrauenAb40 #Glowup #Feierabend
+
+## Post 08: Cover im Spotlicht (Karussell: post_08_cover_1.jpg, dann post_08_cover_2.jpg)
+
+Bühne frei für die Ausgabe 2027! ✨
+Überarbeitet, mit gut lesbarer Schrift und fast 100 Prompts zum Abtippen. Wisch einmal nach links, dann siehst du, was dich im Buch erwartet.
+Als Taschenbuch und als E-Book, der Link ist in der Bio.
+
+#Neuerscheinung #Buchtipp #KIfürFrauen #KIimAlltag #FrauenAb40 #Glowup #Selfpublishing
+
+## Post 09: Urlaubslektüre (post_09_ibiza.jpg)
+
+Sonne, Meer und endlich Zeit für dich. 🌊
+Unser Buch passt in jede Strandtasche und bringt dich auf neue Ideen, wie KI dir im Alltag Arbeit abnimmt. Wenn du zurückkommst, probierst du die Prompts direkt aus.
+Welches Buch kommt bei dir mit in den Urlaub?
+Das E-Book gibt es auch, den Link findest du in der Bio.
+
+#Urlaubslektüre #Buchtipp #Strandlektüre #KIfürFrauen #KIimAlltag #FrauenAb40 #Glowup
